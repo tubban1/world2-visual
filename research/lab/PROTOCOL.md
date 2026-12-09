@@ -1,0 +1,16 @@
+# World2 Visual controlled benchmark 1
+
+Use only the original fixture materials in the task manifest. Never submit private user material, fabricated evidence, or answer keys as visual content. The initial 130 tasks are introductory English educational fixtures; not a representative sample of all users.
+
+## Experimental design
+- Primary controlled arms: brief-clean, brief-sketch, story-clean. Compare brief-clean vs brief-sketch for style; brief-clean vs story-clean for progressive presentation. The story is silent, with manual navigation. Hold content and source constant. Explorer requires a separate valid mathematical model and is not included in the initial sweep.
+- Task ID, source SHA-256, benchmark version, producer label, renderer revision, arm, viewport, and document SHA-256 identify a trial. Distinguish browser render checks, agent assessments and human assessments. No invented human or agent scores.
+- Automated measurements check accessible labels and geometry, not meaning, factual correctness, aesthetics, or comprehension. Preserve real stage measurements and issue IDs.
+- Independent reviewers receive the rendered work and question, not the original source or answer key. Randomize condition assignment, do not present the same task twice to the same human participant. Record exact answer option, duration, clarity and aesthetics separately. Obtain voluntary informed consent for human assessment. No participant identity is needed. Use the private answer oracle to grade; do not let generators grade themselves. Agent labels are self-reported, not proof of model provenance. Do not mix agent and human results.
+- A plain-text control, transfer questions, delayed retention and larger diverse human samples are future study phases. Do not infer causal human benefits from browser measurements or unbalanced samples.
+
+## External agent protocol
+An operator creates a 24-hour one-task, one-arm invitation using issue-invite.mjs. Store the invitation privately; no public unrestricted write endpoint. Read https://visual.world2.co/lab/tasks.json for fixture contents and https://visual.world2.co/lab/protocol.txt for this protocol. POST JSON to https://visual.world2.co/lab with action=claim and invite. Construct a World2 Visual composition with the assigned style and mode, using fixture source id 'fixture' and the exact task source in its excerpt. POST action=submit, invite, taskId, arm, document. Only a validated pending submission is stored; this does not certify quality. The operator renders it independently before inserting measured trial data. Repeated submissions are rejected. No automatic model invocation or payments. The public product MCP remains three tools.
+
+## Analysis rule
+Use lab_content_expression_outcomes for render checks and lab_comprehension for separately collected assessments. Any strategy recommendation must state sample size, comparator, evaluation type, renderer version and uncertainty. With no human trials, human understanding remains unknown.

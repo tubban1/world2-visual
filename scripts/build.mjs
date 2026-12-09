@@ -1,4 +1,4 @@
-import {build} from "esbuild";import {mkdir,writeFile,readFile} from "node:fs/promises";
+import {build} from "esbuild";import {publicTasks,version,arms} from "../research/lab/tasks.mjs";import {mkdir,writeFile,readFile} from "node:fs/promises";
 await mkdir("public/assets/v050",{recursive:true});
 for(const name of ["echarts","p5","konva","three"]){
  await build({entryPoints:["ui/engines/"+name+".js"],bundle:true,minify:true,format:"iife",target:"es2022",outfile:"public/assets/v050/"+name+".js",legalComments:"none"});
@@ -11,3 +11,4 @@ await mkdir("public",{recursive:true});
 await writeFile("public/index.html",html);
 await writeFile("lib/widget.generated.mjs","export const widgetHtml="+JSON.stringify(html)+";\n");
 console.log("Widget built:",Buffer.byteLength(html),"bytes");
+await mkdir("public/lab",{recursive:true});await writeFile("public/lab/tasks.json",JSON.stringify({version,arms,tasks:publicTasks()}));await writeFile("public/lab/protocol.txt",await readFile("research/lab/PROTOCOL.md","utf8"));

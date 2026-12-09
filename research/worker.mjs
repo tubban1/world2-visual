@@ -1,3 +1,4 @@
+import {labRoute} from "./lab/worker.mjs";
 import {authorize} from "./oidc.mjs";
 const modes=["brief","story","explorer"],layouts=["sequence","compare","network","layers","overview","freeform","unknown"],styles=["auto","sketch","clean","technical","illustrative","unknown"],langs=["en","zh","de","fr","unknown"],categories=["business","education","science","technology","news","project","personal","other"];
 const one=(x,list)=>list.includes(x),integer=(x,max)=>Number.isInteger(x)&&x>=0&&x<=max,id=x=>typeof x==="string"&&/^[a-f0-9-]{36}$/.test(x),token=x=>typeof x==="string"&&/^[a-f0-9]{64}$/.test(x);
@@ -6,10 +7,10 @@ const hex=bytes=>Array.from(bytes,x=>x.toString(16).padStart(2,"0")).join("");
 const digest=async v=>hex(new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(v))));
 const random=()=>hex(crypto.getRandomValues(new Uint8Array(32)));
 const only=(b,keys)=>b&&typeof b==="object"&&!Array.isArray(b)&&Object.keys(b).every(k=>keys.includes(k));
-const version="0.7.0";
+const version="0.8.0";
 const eventKeys=["id","stage","mode","outcome","input_kind","layout","style","language","latency_ms","warnings","candidates","overflow_before","overflow_after","small_labels","corrections","rating","version"];
 const insertEvent=(db,b)=>db.prepare("INSERT OR IGNORE INTO usage_events(id,day,stage,mode,outcome,input_kind,layout,style,language,latency_ms,warnings,candidates,overflow_before,overflow_after,small_labels,corrections,rating,version) VALUES(?,date('now'),?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)").bind(...eventKeys.map(k=>b[k]));
-function metric(b){return only(b,eventKeys)&&id(b.id)&&one(b.stage,["call","render","rating"])&&one(b.mode,modes)&&one(b.outcome,["ok","error"])&&one(b.input_kind,["plan","document","unknown"])&&one(b.layout,layouts)&&one(b.style,styles)&&one(b.language,langs)&&integer(b.latency_ms,120000)&&integer(b.warnings,64)&&integer(b.candidates,3)&&integer(b.overflow_before,64)&&integer(b.overflow_after,64)&&integer(b.small_labels,64)&&integer(b.corrections,64)&&integer(b.rating,5)&&b.version===version}
+function metric(b){return only(b,eventKeys)&&id(b.id)&&one(b.stage,["call","render","rating"])&&one(b.mode,modes)&&one(b.outcome,["ok","error"])&&one(b.input_kind,["plan","document","unknown"])&&one(b.layout,layouts)&&one(b.style,styles)&&one(b.language,langs)&&integer(b.latency_ms,120000)&&integer(b.warnings,64)&&integer(b.candidates,3)&&integer(b.overflow_before,64)&&integer(b.overflow_after,64)&&integer(b.small_labels,64)&&integer(b.corrections,64)&&integer(b.rating,5)&&/^0\.[78]\.0$/.test(b.version)}
 async function cleanup(db){await db.batch([db.prepare("DELETE FROM research_samples WHERE expires_at<=datetime('now')"),db.prepare("DELETE FROM research_capabilities WHERE expires_at<=datetime('now')"),db.prepare("DELETE FROM usage_events WHERE day<date('now','-90 days')")]);}
 async function capability(db,t){if(!token(t))return null;return db.prepare("SELECT id,mode,input_kind,layout,style,language FROM research_capabilities WHERE token_hash=? AND expires_at>datetime('now')").bind(await digest(t)).first();}
 const empty={latency_ms:0,warnings:0,candidates:0,overflow_before:0,overflow_after:0,small_labels:0,corrections:0,rating:0};
@@ -17,6 +18,7 @@ function feedbackId(id,n){return id.slice(0,-1)+n;}
 export default {
  async fetch(req,env){if(!await authorize(req,{onReject:reason=>console.warn(JSON.stringify({event:"oidc_reject",reason}))}))return response(401,{error:"unauthorized"});if(req.method!=="POST")return response(405,{error:"method"});let b;try{const text=await req.text();if(text.length>18000)return response(413,{error:"too_large"});b=JSON.parse(text)}catch{return response(400,{error:"invalid_json"})}
  const path=new URL(req.url).pathname,db=env.DB;try{
+ if(path==="/lab/claim"||path==="/lab/submit")return await labRoute(db,path,b);
  if(path==="/call"){
  if(!metric(b)||b.stage!=="call")return response(400,{error:"invalid_event"});
  // Independent event and capability IDs, no stable visitor identity.

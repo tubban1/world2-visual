@@ -1,0 +1,10 @@
+import {readFile,writeFile,mkdir} from "node:fs/promises";import {createHash} from "node:crypto";import {tasks,arms,version} from "./tasks.mjs";
+const dir=process.argv[2]??"/tmp/world2-visual-benchmark";let rows=JSON.parse(await readFile(dir+"/results.json","utf8"));
+const q=v=>v===null?"NULL":typeof v==="number"?String(v):"'"+String(v).replaceAll("'","''")+"'";
+const stmt=(table,cols,values)=>"INSERT OR IGNORE INTO "+table+"("+cols.join(",")+") VALUES("+values.map(q).join(",")+");";
+const hash=v=>createHash("sha256").update(v).digest("hex");
+const byId=new Map(tasks.map(t=>[t.id,t]));
+const sql=tasks.map(t=>stmt("lab_tasks",["id","benchmark_version","domain","intent","source_hash","features_json","fact_count"],[t.id,version,t.domain,t.intent,hash(t.source),JSON.stringify(t.features),t.facts.length]));
+for(const r of rows){let t=byId.get(r.taskId);if(!t||!arms.includes(r.arm)||r.sourceHash!==hash(t.source)||r.benchmarkVersion!==version||r.measurement!=="actual-dom-v1")throw Error("Unverified trial");const nums=[r.viewport,r.elapsedMs,r.stageCount,r.factCount,r.visibleFacts,r.missing,r.clipped,r.overlap,r.small,r.browserErrors];if(!nums.every(n=>Number.isSafeInteger(n)&&n>=0))throw Error("invalid metrics");sql.push(stmt("lab_trials",["id","task_id","benchmark_version","revision","producer","arm","mode","style","layout","viewport","document_hash","source_hash","elapsed_ms","stage_count","fact_count","visible_facts","missing","clipped","overlap_count","small","page_overflow","browser_errors","issues_json","measurement"],[r.id,r.taskId,r.benchmarkVersion,r.revision,r.producer,r.arm,r.mode,r.style,r.layout,r.viewport,r.documentHash,r.sourceHash,r.elapsedMs,r.stageCount,r.factCount,r.visibleFacts,r.missing,r.clipped,r.overlap,r.small,Number(r.pageOverflow),r.browserErrors,JSON.stringify(r.issues),r.measurement]));}
+await mkdir(dir+"/sql",{recursive:true});for(let i=0;i<sql.length;i+=40)await writeFile(dir+"/sql/"+String(i/40).padStart(3,"0")+".sql",sql.slice(i,i+40).join("\n"));
+console.log({tasks:tasks.length,trials:rows.length,batches:Math.ceil(sql.length/40)});
