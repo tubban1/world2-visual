@@ -1,0 +1,5 @@
+// Operator-run refresh: only public RSA verification keys from fixed official Vercel issuers.
+import {execFileSync} from 'node:child_process';
+const issuers=['https://oidc.vercel.com/tubbans-projects-c58b36e6','https://oidc.vercel.com'];
+const quote=s=>"'"+s.replaceAll("'","''")+"'";
+for(const issuer of issuers){const r=await fetch(issuer+'/.well-known/jwks',{signal:AbortSignal.timeout(5000),redirect:'error'});if(!r.ok)throw Error('Official JWKS fetch failed');const j=await r.json();const keys=j.keys?.filter(k=>k.kty==='RSA'&&k.alg==='RS256'&&typeof k.kid==='string'&&typeof k.n==='string'&&typeof k.e==='string');if(!keys?.length||keys.length>32)throw Error('Invalid JWKS');const sql='INSERT OR REPLACE INTO workload_jwks(issuer,keys_json,expires_ms) VALUES('+quote(issuer)+','+quote(JSON.stringify(keys))+','+(Date.now()+48*3600000)+')';execFileSync('cf',['d1','query','1944c8e2-2081-4055-9aab-533b0ccb4207','--sql',sql],{stdio:['ignore','ignore','pipe']});}console.log('Official verification keys refreshed for 48 hours. No credentials stored.');

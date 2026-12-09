@@ -1,24 +1,31 @@
-import {snapshot} from "./public-jwks.mjs";
 // Only the exact production Vercel project is trusted. No account-wide or long-lived credential.
 const owner="tubbans-projects-c58b36e6",project="world2-visual",projectId="prj_jnO8yCdAXidbhEApyjn7DidqJI4x",ownerId="team_QN3H1ExnSFCPFiJPh0qLyUJ0";
 const issuers=["https://oidc.vercel.com/"+owner,"https://oidc.vercel.com"];
 const dec=s=>Uint8Array.from(atob(s.replace(/-/g,"+").replace(/_/g,"/").padEnd(Math.ceil(s.length/4)*4,"=")),x=>x.charCodeAt(0));
 const json=s=>JSON.parse(new TextDecoder().decode(dec(s)));
 let jwks=new Map();
-async function keys(issuer,force=false){
- const k=jwks.get(issuer);if(!force&&k&&k.exp>Date.now())return k.keys;
- if(!force&&Date.now()<snapshot.expiresAt&&snapshot.issuers[issuer]?.length)return snapshot.issuers[issuer];
+export async function keys(issuer,force=false){
+ if(!issuers.includes(issuer))throw Error("issuer");
+ const cached=jwks.get(issuer);if(!force&&cached&&cached.exp>Date.now())return cached.keys;
+ // The relay is part of the exact trusted production project, returns only public official keys.
+ // The direct official endpoint is a secondary route. Fail closed if both fail.
+ const scope=issuer.endsWith("/"+owner)?"team":"global";
+ const routes=[["relay","https://visual.world2.co/api/jwks?scope="+scope],["official",issuer+"/.well-known/jwks"]];
+ for(const [source,url] of routes){
  try{
- const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),2500);
- let r;try{r=await fetch(issuer+"/.well-known/jwks",{signal:controller.signal,redirect:"error"});}finally{clearTimeout(timer)}
- if(!r.ok)throw Error("jwks_http");const data=await r.json();if(!Array.isArray(data.keys))throw Error("jwks_format");
- jwks.set(issuer,{keys:data.keys,exp:Date.now()+300000});return data.keys;
- }catch(e){
- // Network-failure-only bounded fallback, never trust caller-provided keys.
- // Successful authoritative refresh overrides the snapshot, including rotations.
- if(Date.now()<snapshot.expiresAt&&snapshot.issuers[issuer]?.length){console.warn(JSON.stringify({event:"oidc_public_key_snapshot_fallback"}));jwks.set(issuer,{keys:snapshot.issuers[issuer],exp:Math.min(Date.now()+60000,snapshot.expiresAt)});return snapshot.issuers[issuer];}
- throw e;
+ const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),1500);
+ let r;try{r=await fetch(url,{signal:ctrl.signal,redirect:"error"});}finally{clearTimeout(timer)}
+ if(!r.ok)throw Error("http");
+ const data=await r.json();
+ if(source==="relay"&&data.issuer!==issuer)throw Error("issuer");
+ if(!Array.isArray(data.keys)||!data.keys.length||data.keys.length>32)throw Error("keys");
+ const keys=data.keys.filter(k=>k.kty==="RSA"&&(!k.alg||k.alg==="RS256")&&typeof k.kid==="string"&&typeof k.n==="string"&&typeof k.e==="string");
+ if(!keys.length)throw Error("empty_keys");
+ jwks.set(issuer,{keys,exp:Date.now()+120000});
+ console.info(JSON.stringify({event:"oidc_jwks_refresh",source,count:keys.length}));return keys;
+ }catch(e){console.warn(JSON.stringify({event:"oidc_jwks_fetch_failed",source,errorType:e?.name??"Error"}))}
  }
+ throw Error("jwks_unavailable");
 }
 export async function authorize(req,{now=Math.floor(Date.now()/1000),getKeys=keys,onReject=()=>{}}={}){
  const reject=reason=>{onReject(reason);return false};

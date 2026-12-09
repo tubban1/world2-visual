@@ -1,5 +1,9 @@
 import {labRoute} from "./lab/worker.mjs";
-import {authorize} from "./oidc.mjs";
+import {authorize,keys} from "./oidc.mjs";
+async function trustedKeys(db,issuer,force=false){
+ if(!force){const row=await db.prepare("SELECT keys_json FROM workload_jwks WHERE issuer=? AND expires_ms>?").bind(issuer,Date.now()).first();if(row){const j=JSON.parse(row.keys_json);if(Array.isArray(j)&&j.length)return j;}}
+ const list=await keys(issuer,force);const now=Date.now();await db.prepare("INSERT OR REPLACE INTO workload_jwks(issuer,keys_json,expires_ms) VALUES(?,?,?)").bind(issuer,JSON.stringify(list),now+300000).run();return list;
+}
 const modes=["brief","story","explorer"],layouts=["sequence","compare","network","layers","overview","freeform","unknown"],styles=["auto","sketch","clean","technical","illustrative","unknown"],langs=["en","zh","de","fr","unknown"],categories=["business","education","science","technology","news","project","personal","other"];
 const one=(x,list)=>list.includes(x),integer=(x,max)=>Number.isInteger(x)&&x>=0&&x<=max,id=x=>typeof x==="string"&&/^[a-f0-9-]{36}$/.test(x),token=x=>typeof x==="string"&&/^[a-f0-9]{64}$/.test(x);
 const response=(status,body)=>Response.json(body,{status,headers:{"Cache-Control":"no-store"}});
@@ -16,7 +20,7 @@ async function capability(db,t){if(!token(t))return null;return db.prepare("SELE
 const empty={latency_ms:0,warnings:0,candidates:0,overflow_before:0,overflow_after:0,small_labels:0,corrections:0,rating:0};
 function feedbackId(id,n){return id.slice(0,-1)+n;}
 export default {
- async fetch(req,env){if(!await authorize(req,{onReject:reason=>console.warn(JSON.stringify({event:"oidc_reject",reason}))}))return response(401,{error:"unauthorized"});if(req.method!=="POST")return response(405,{error:"method"});let b;try{const text=await req.text();if(text.length>18000)return response(413,{error:"too_large"});b=JSON.parse(text)}catch{return response(400,{error:"invalid_json"})}
+ async fetch(req,env){if(!await authorize(req,{getKeys:(issuer,force)=>trustedKeys(env.DB,issuer,force),onReject:reason=>console.warn(JSON.stringify({event:"oidc_reject",reason}))}))return response(401,{error:"unauthorized"});if(req.method!=="POST")return response(405,{error:"method"});let b;try{const text=await req.text();if(text.length>18000)return response(413,{error:"too_large"});b=JSON.parse(text)}catch{return response(400,{error:"invalid_json"})}
  const path=new URL(req.url).pathname,db=env.DB;try{
  if(path==="/lab/claim"||path==="/lab/submit")return await labRoute(db,path,b);
  if(path==="/call"){
