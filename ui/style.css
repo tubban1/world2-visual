@@ -33,3 +33,7 @@
 .timeline-controls input[type=range]{flex:1 1 160px;min-width:100px;max-width:100%}.timeline-clock{font-variant-numeric:tabular-nums;font-size:12px;white-space:nowrap}
 
 .works-panel{border-top:1px solid var(--v-grid,#ddd);padding:12px 0;margin:14px 0;font-size:13px}.works-panel>div{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.works-panel>div p{flex-basis:100%;overflow-wrap:anywhere}.works-panel input[type=file]{max-width:100%;font-size:12px}.works-panel label{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.works-panel select{max-width:100%}.works-panel button:disabled{opacity:.5}
+
+.space-extra-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:4px 0;font:12px var(--theme-font,system-ui,sans-serif)}.space-extra-controls label{display:flex;align-items:center;gap:4px}.space-extra-controls input{width:88px;max-width:100%}
+
+#app[data-theme] .canvas-toolbar{gap:var(--visual-spacing,8px)}#app[data-theme] .studio-hero .summary{font-size:var(--visual-caption-size,14px);line-height:1.5}

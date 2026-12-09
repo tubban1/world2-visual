@@ -1,4 +1,4 @@
-# World2 Visual v0.10.0
+# World2 Visual v0.11.0
 A stateless MCP App for turning verified information into visual briefs, narrated visual stories and interactive explorers. The caller performs semantic understanding and supplies a validated visual composition. No separate paid model is required. Visual generation is stateless; optional encrypted artwork storage and bounded research telemetry use Cloudflare D1.
 
 **MCP endpoint:** https://visual.world2.co/mcp
@@ -46,3 +46,7 @@ Continuous silent stories accept a bounded timeline with explicit cue times and 
 Explicit Save encrypted work uses browser AES-GCM, a random stable work ID, a separate access token and recovery key. D1 stores ciphertext, a token hash and version metadata, not decryption keys; 90-day fixed expiry, 20 versions per work, a 100-work global launch cap and one creation per recent MCP capability. Recovery files confer read/write/delete authority; loss is unrecoverable. User must keep the file private. No automatic artwork collection. Native host recovery-file operations still require independent verification. See privacy.html.
 ECharts series now support explicit numeric scatter, bar/line combo, reference lines, supplied uncertainty intervals and difference, percent change, moving average and cumulative transformations. Undefined values remain missing. Percent changes require a shared percentage axis. Error intervals on grouped/stacked bars and transformed data are rejected rather than misrepresented.
 Konva boards support coordinate-free automatic and explicit swimlane layout, directed edges, branching, feedback and reciprocal relations. Orthogonal route scoring avoids nodes and seeks available label positions; bounded routing failures are reported, not hidden. It is not a guarantee of crossing-free arbitrary graphs.
+
+## v0.11.0 — professional visual primitives and portable works
+
+Freeform vector commands (M/L/Q/C/Z) support patterns and clipping; Three scenes support parametric solids, dimensions, rotation, material appearance, axes, adjustable clipping and spatial movement synchronized with continuous story time. Text roles share a typography scale. Export current mixed-engine frames to SVG (embedded raster panels) or PNG, or a silent timeline video up to 30 seconds on supported browsers. Editable work files preserve documents, modes, timelines and scenarios and can be reopened locally; they are unencrypted and carry no cloud access credentials. No automatic upload or public sharing. See docs/VIS-ROADMAP.md for tested limits.

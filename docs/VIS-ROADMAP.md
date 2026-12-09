@@ -1,7 +1,7 @@
 # World2 Visual — VIS acceptance register
 
 Scope: the user's VIS-001–014 requirements, not a claim that all fourteen are finished.
-Release 0.10.0 extends the VIS-001–006 foundation with VIS-007–010; VIS-011–014 remain open.
+Release 0.11.0 implements the principal features of VIS-001–014. Acceptance remains bounded by the evidence and limitations below.
 
 | ID | Priority | Acceptance requirement | Current evidence / limitation |
 |---|---|---|---|
@@ -12,15 +12,17 @@ Release 0.10.0 extends the VIS-001–006 foundation with VIS-007–010; VIS-011�
 | VIS-005 | P1 | Single parameter changes at least three different visual engines | Actual D3, ECharts and p5 values match at four revisions (4,11,0,4); broader bidirectional engine events remain open. |
 | VIS-006 | P1 | Coordinate-free desktop and mobile composition | Rich plan compiler, native-resolution nested panels, portrait/desktop switch and shared data. Actual responsive fixture 1120→390→1120; no nested label issues after adaptive ticks. Not universal freeform reflow; bounded height; large plans need splitting. |
 | VIS-007 | P1 | Unified timeline, trajectories, keyframes, pause, seek/fast-forward and repeat | Implemented: shared continuous clock, x/y/opacity keyframes, cue changes, seek, pause, speed and repeat; six browser configurations passed locally. Explicit silent timeline; device speech remains step-based; embedded panel positions, not arbitrary internal engine animation tracks. |
-| VIS-008 | P1 | Stable work ID, local changes, history and cross-session recovery | Implemented: explicit AES-GCM save, stable work ID, append-only revisions, private recovery file, history, cross-context recovery and delete. Local browser/SQLite tests pass; production D1 verification required. Fixed 90-day expiry, 20 revisions, 100-work launch cap; no automatic save or key recovery. |
+| VIS-008 | P1 | Stable work ID, local changes, history and cross-session recovery | Implemented: explicit AES-GCM save, stable work ID, append-only revisions, private recovery file, history, cross-context recovery and delete. Local browser/SQLite tests and the 0.10.0 production D1 verification passed. Fixed 90-day expiry, 20 revisions, 100-work launch cap; no automatic save or key recovery. |
 | VIS-009 | P1 | Scatter, reference lines, intervals, combination charts and advanced transforms | Implemented: numeric scatter, supplied intervals, bar/line combo, reference lines, difference/percent change/moving average/cumulative transforms; browser evidence and boundary unit tests. Grouped/stacked or transformed uncertainty not inferred. |
 | VIS-010 | P1 | Branches, feedback, bidirectional edges, swimlanes and label avoidance | Implemented: deterministic automatic/swimlane layout, directed orthogonal routes, branch/feedback/reciprocal edges and label placement; real rendered fixture passed. Dense arbitrary graphs may require refinement; fallback routes explicitly flagged. |
-| VIS-011 | P2 | 3D solids, materials, axes, sections, spatial animation and camera controls | Open: spatial graph and camera controls exist. |
-| VIS-012 | P2 | Bézier curves, complex vector shapes, clipping, layers, patterns | Open: existing shapes, paths, fills and themes do not satisfy the full requirement. |
-| VIS-013 | P2 | Consistent typography, fonts, spacing, themes and colors across engines | Open: shared theme and measured quality foundation exist. |
-| VIS-014 | P2 | Static vector/image, animation video and editable sharing | Open: SVG for non-embedded canvases and editable JSON exports exist; mixed export, video and sharing remain open. |
+| VIS-011 | P2 | 3D solids, materials, axes, sections, spatial animation and camera controls | Implemented: six solids, dimensions, rotations, matte/metal/translucent appearance, axes, adjustable clipping plane, linked spatial motion and camera controls. Browser fixture verifies cylinder/torus, clipping and motion. Clipping is not a capped CAD section; no arbitrary mesh import. |
+| VIS-012 | P2 | Bézier curves, complex vector shapes, clipping, layers, patterns | Implemented: validated M/L/Q/C/Z vector commands, multiple subpaths, ordered composition layers, dot/stripe patterns, opacity and rectangular/elliptical clipping. No unrestricted raw SVG or external assets. |
+| VIS-013 | P2 | Consistent typography, fonts, spacing, themes and colors across engines | Implemented foundation: shared theme colors/font families, semantic typography roles and spacing tokens, quality checks use role size, Konva labels use shared fonts. Glyph-level availability and independent professional-design assessment remain open. |
+| VIS-014 | P2 | Static vector/image, animation video and editable sharing | Implemented: SVG with embedded raster snapshots of live engine canvases, 2x PNG, silent timeline video (up to 30 seconds; browser-dependent codec), explicit unencrypted editable file export/import and encrypted works. No automatic publication, cloud sharing links, guaranteed fixed video frame rate or native-host download proof. |
 
 Acceptance evidence: test/visual-evidence-browser.mjs, test/visual-quality-browser.mjs,
 test/render-evidence.test.mjs, test/visual-linkage-browser.mjs,
 test/visual-plan-browser.mjs, test/visual-plan.test.mjs, test/presentation.test.mjs.
 Additional evidence: test/timeline-browser.mjs, test/works-browser.mjs, test/statistics-browser.mjs, test/board-layout-browser.mjs and corresponding unit suites. Synthetic evidence only; no user artwork is silently persisted.
+
+Professional evidence: test/professional.test.mjs, test/professional-browser.mjs and test/fixtures/professional.mjs. Local Chromium/Firefox/WebKit desktop and 390px simulated mobile tests passed for geometry, controls, vector and static downloads; Chromium desktop additionally passed WebM and fresh-context editable-file restore.

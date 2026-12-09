@@ -1,3 +1,4 @@
+import {validatePortableWork} from "../lib/portable.mjs";
 import {worksPanel} from "./works-panel.js";
 import {createScenarioStore} from "../lib/presentation.mjs";
 import rough from "roughjs";
@@ -90,10 +91,14 @@ function renderComposition(){
  const view=createCompositionView(d,{isDemo,bridge,mode:presentation?.mode??(d.steps.length?"story":"brief"),story:presentation?.story??null,portrait:presentation?.portrait??null,onChange:doc=>{composition=doc;if(presentation)presentation.document=doc}});appEl.append(view.element);activeView=view;playback.push(view.dispose);
  }
  if(d.sources.length){const sources=el("details","sources");sources.append(el("summary",null,d.language==="zh"?"全部来源":"All sources ("+d.sources.length+")"));for(const s of d.sources){let e=add(el("div","source"),el("strong",null,"["+s.id+"] "+s.label));if(s.excerpt)e.append(el("p",null,s.excerpt));sources.append(e)}appEl.append(sources)}
- const renderGeneration=generation;appEl.append(worksPanel({language:d.language,capability:isDemo?null:feedbackCapability,state:workState,isCurrent:()=>generation===renderGeneration,getBundle:()=>{
+ const renderGeneration=generation;const getBundle=()=>{
  const mode=presentation?.mode??(d.steps.length?"story":"brief"),layouts=activeView.getLayouts(),payload=activeView.getPayload();
- return {format:"world2-work-1",mode,document:layouts.document,...(layouts.portrait?{portrait:layouts.portrait}:{}),...(mode==="story"?{story:presentation?.story??{voice:"silent"}}:{}),...(mode==="explorer"?{explorer:payload.explorer}:{})};
- },onRestore:bundle=>{receive({structuredContent:{presentation:bundle}},true)}}));
+ return validatePortableWork({format:"world2-work-1",mode,document:layouts.document,...(layouts.portrait?{portrait:layouts.portrait}:{}),...(mode==="story"?{story:presentation?.story??{voice:"silent"}}:{}),...(mode==="explorer"?{explorer:payload.explorer}:{})});
+ };
+ const portable=el("details","sources"),zh=d.language==="zh",statusEl=el("p","canvas-status");portable.append(el("summary",null,zh?"可编辑作品文件":"Editable work file"),el("p",null,zh?"导出的文件包含未加密作品内容，不含云端访问密钥。仅分享给你信任的人。":"This file contains unencrypted artwork, not cloud access keys. Share only with people you trust."));
+ const save=button(zh?"导出可编辑作品":"Export editable work",()=>{try{const blob=new Blob([JSON.stringify(getBundle(),null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=el("a");a.href=url;a.download="world2-work.json";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);statusEl.textContent=""}catch(e){statusEl.textContent=e.message}},"quiet");
+ const open=el("input");open.type="file";open.accept=".json,application/json";open.setAttribute("aria-label",zh?"打开可编辑作品":"Open editable work");open.onchange=async()=>{try{const f=open.files?.[0];if(!f)return;if(f.size>400000)throw Error("File too large");const bundle=validatePortableWork(JSON.parse(await f.text()));if(renderGeneration!==generation)return;receive({structuredContent:{presentation:bundle}})}catch(e){statusEl.textContent=e.message}finally{open.value=""}};const openLabel=el("label",null,zh?"打开可编辑作品 ":"Open editable work ");openLabel.append(open);portable.append(save,openLabel,statusEl);appEl.append(portable);
+ appEl.append(worksPanel({language:d.language,capability:isDemo?null:feedbackCapability,state:workState,isCurrent:()=>generation===renderGeneration,getBundle,onRestore:bundle=>{receive({structuredContent:{presentation:bundle}},true)}}));
  if(!isDemo)appEl.append(researchPanel({doc:d,capability:feedbackCapability,report:layoutReport,getView:()=>activeView,bridge}));
  appEl.append(el("footer",null,"World2 Visual · Composed from caller-supplied information"));
  }
@@ -106,6 +111,6 @@ function renderComposition(){
  appEl.append(controls,results,holder);if(m.assumptions.length){let assumptions=el("details","sources");assumptions.append(el("summary",null,d.language==="zh"?"假设与模型":"Assumptions & model"));m.assumptions.forEach(x=>assumptions.append(el("p",null,x)));appEl.append(assumptions)}refresh();playback.push(()=>{unsubscribe();if(frame!==null)cancelAnimationFrame(frame);view?.dispose()});
  }
  function receive(result,restore=false){try{if(!restore)workState={session:null};const data=result?.structuredContent??result;const p=data?.presentation;if(!p)return;presentation=prepare(p.mode,{document:p.document,story:p.story,explorer:p.explorer});const selected=chooseLayout(presentation.document,p.layoutReview,appEl);composition=selected.document;presentation.document=composition;if(p.portrait){try{presentation.portrait=prepare(p.mode,{document:p.portrait,story:p.story,explorer:p.explorer}).document}catch{}}layoutReport=selected.report;const cap=result?._meta?.["world2/feedback"]?.capability;feedbackCapability=typeof cap==="string"&&/^[a-f0-9]{64}$/.test(cap)?cap:null;isDemo=false;render()}catch(e){appEl.replaceChildren(el("p","error","Invalid visual document: "+e.message));}}
-if(window.parent!==window){appEl.replaceChildren(el("p","loading","Preparing your visual explanation…"));bridge=new App({name:"World2 Visual",version:"0.10.0"});bridge.ontoolresult=receive;bridge.connect().catch(()=>{if(isDemo)appEl.replaceChildren(el("p","error","Unable to connect to the MCP App host."));});}else render();
+if(window.parent!==window){appEl.replaceChildren(el("p","loading","Preparing your visual explanation…"));bridge=new App({name:"World2 Visual",version:"0.11.0"});bridge.ontoolresult=receive;bridge.connect().catch(()=>{if(isDemo)appEl.replaceChildren(el("p","error","Unable to connect to the MCP App host."));});}else render();
 if(window.openai?.toolOutput)receive(window.openai.toolOutput);
 window.addEventListener("openai:set_globals",e=>{if(e.detail?.globals?.toolOutput)receive(e.detail.globals.toolOutput)});
