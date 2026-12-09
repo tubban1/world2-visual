@@ -30,3 +30,11 @@ test("arithmetic handles signed inputs, division and percentage by zero and boun
  r=evaluate(m,{a:1,b:0});assert.equal(r.divide,null);assert.equal(r.percent,null);assert.equal(r.multiply,0);
  assert.equal(evaluate(m,{a:1e12,b:1e12}).multiply,null);assert.equal(evaluate(m,{a:null,b:2}).min,null);
 });
+import {createScenarioStore} from "../lib/presentation.mjs";
+import {linkedExplorer} from "./fixtures/linked-explorer.mjs";
+test("one validated scenario revision projects into D3, ECharts and exact p5 counts",()=>{
+ const p=prepare("explorer",structuredClone(linkedExplorer)),store=createScenarioStore(p.explorer);let events=[];const stop=store.subscribe(e=>events.push(e));store.set("n",11);assert.equal(events.length,1);assert.equal(events[0].revision,1);
+ let r=project(p.document,p.explorer,store.snapshot().values).document;assert.equal(r.elements.find(e=>e.id==="d3").data[0].value,11);assert.equal(r.elements.find(e=>e.id==="ec").scene.series[0].values[0],11);assert.equal(r.elements.find(e=>e.id==="p5").scene.items[0].count,11);
+ store.set("n",null);r=project(p.document,p.explorer,store.snapshot().values).document;assert.equal(r.elements.find(e=>e.id==="p5").scene.items[0].count,null);assert.equal(r.elements.find(e=>e.id==="ec").scene.series[0].values[0],null);
+ assert.throws(()=>store.set("n",21),/outside range/);assert.equal(store.snapshot().revision,2);store.reset();assert.equal(store.snapshot().values.n,4);stop();store.set("n",2);assert.equal(events.length,3);
+});
