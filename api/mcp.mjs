@@ -1,4 +1,5 @@
 import {StreamableHTTPServerTransport} from "@modelcontextprotocol/sdk/server/streamableHttp.js";
+import {recorder} from "../lib/telemetry.mjs";
 import {createServer} from "../lib/server.mjs";
 export default async function handler(req,res){
  const start=Date.now();
@@ -11,7 +12,7 @@ export default async function handler(req,res){
  if(origin&& !/^https:\/\/(?:[a-z0-9-]+\.)*(?:world2\.co|chatgpt\.com|openai\.com|claude\.ai)$/.test(origin)) return res.status(403).json({jsonrpc:"2.0",id:null,error:{code:-32000,message:"Origin not permitted"}});
  if(!String(req.headers["content-type"]??"").includes("application/json"))return res.status(415).json({error:"Expected application/json"});
  const size=Buffer.byteLength(JSON.stringify(req.body??null));if(size>180000)return res.status(413).json({error:"Payload too large"});
- const server=createServer();const transport=new StreamableHTTPServerTransport({sessionIdGenerator:undefined,enableJsonResponse:true});
+ const server=createServer({record:recorder(req.headers["x-vercel-oidc-token"])});const transport=new StreamableHTTPServerTransport({sessionIdGenerator:undefined,enableJsonResponse:true});
  try{await server.connect(transport);await transport.handleRequest(req,res,req.body);}
  catch{if(!res.headersSent)res.status(500).json({jsonrpc:"2.0",id:null,error:{code:-32603,message:"Internal error"}});}
  finally{await server.close();}

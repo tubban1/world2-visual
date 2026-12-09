@@ -1,9 +1,9 @@
-# World2 Visual v0.6.0
+# World2 Visual v0.7.0
 A stateless MCP App for turning verified information into visual briefs, narrated visual stories and interactive explorers. The caller performs semantic understanding and supplies a validated visual composition. No separate paid model, database or persistent content storage is required.
 
 **MCP endpoint:** https://visual.world2.co/mcp
 **Public tools:** `create_brief`, `create_story`, `create_explorer`
-**MCP Apps UI resource:** `ui://world2-visual/studio-v6.html`
+**MCP Apps UI resource:** `ui://world2-visual/studio-v7.html`
 
 ## Three modes, one composition model
 - Brief: a clickable visual composition with evidence, exact values, local edits and zoom.
@@ -27,3 +27,7 @@ Auto selects a visual theme using the presentation mode and scene structure. Ske
 ## Semantic composition and quality
 Each tool accepts exactly one of a freeform document or a semantic plan. A plan explicitly supplies a takeaway, 2–8 information units, intent (sequence, compare, network, layers, overview), optional focus, and evidence. The planner computes a bounded layout with stable item IDs, open pathway stations, aligned comparisons, a focus network, strata or editorial overview. Links are explicit and directed; sequence/layer ordering must come from the caller. No ungrounded ranking, causal inference or quantity is encoded by geometry. Story plans build progressive steps from the supplied items. Explorer plans can bind to item text or item-value IDs. Arbitrary visual composition remains possible with document.
 Geometry-based layout review returns advisory warnings for label fit, small text, overlap, density and repeated title. This is not a subjective aesthetic score or a semantic fact checker. Long supporting facts remain in detail fields, with a mobile reading index and evidence inspector. No external AI calls are added.
+
+## Research and visual feedback (v0.7)
+Semantic plans produce up to three vertical-spacing candidates. The browser renders candidate canvases offscreen and measures actual SVG text overflow, overlap and font size. It chooses a candidate without changing meaning, source evidence or values; freeform and mixed-engine work is reviewed without unsafe geometry changes. These checks are geometry/readability heuristics, not vision-model aesthetic judgment. Users can explicitly share a review back to their agent and optionally contribute a 1–5 rating.
+Production calls use a dedicated Cloudflare EU-jurisdiction D1 research database through an isolated Worker authenticated with verified Vercel production-project OIDC identity. No long-lived account-wide credential is needed. Operational rows contain bounded enum/numeric fields only, with random per-event IDs; no source text, account identifiers, IPs or original artwork. Tool handler events (not unique users or all HTTP requests) are retained for 90 days. Client feedback is optional. A separate explicitly reviewed text excerpt (up to 4000 characters), selected category and optional rating may be contributed with consent; no automatic raw conversation retention. Contributions expire after 30 days and may be deleted via a receipt; hourly cleanup handles expired active rows. Provider backups have their own retention. Public privacy notice: https://visual.world2.co/privacy.html. Statistics are queried via authenticated D1 console/CLI; no public data export endpoint. Storage failures never prevent generation of a visual work.

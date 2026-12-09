@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS usage_events(
+ id TEXT PRIMARY KEY, day TEXT NOT NULL, stage TEXT NOT NULL CHECK(stage IN ('call','render','rating')), mode TEXT NOT NULL, outcome TEXT NOT NULL, input_kind TEXT NOT NULL, layout TEXT NOT NULL, style TEXT NOT NULL, language TEXT NOT NULL, latency_ms INTEGER NOT NULL DEFAULT 0, warnings INTEGER NOT NULL DEFAULT 0, candidates INTEGER NOT NULL DEFAULT 0, overflow_before INTEGER NOT NULL DEFAULT 0, overflow_after INTEGER NOT NULL DEFAULT 0, small_labels INTEGER NOT NULL DEFAULT 0, corrections INTEGER NOT NULL DEFAULT 0, rating INTEGER NOT NULL DEFAULT 0, version TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS usage_day ON usage_events(day);
+CREATE TABLE IF NOT EXISTS research_samples(
+ id TEXT PRIMARY KEY, deletion_hash TEXT NOT NULL, created_at TEXT NOT NULL, expires_at TEXT NOT NULL, mode TEXT NOT NULL, category TEXT NOT NULL, language TEXT NOT NULL, excerpt TEXT NOT NULL CHECK(length(excerpt)<=4000), consent_version TEXT NOT NULL, rating INTEGER NOT NULL DEFAULT 0
+);
+CREATE INDEX IF NOT EXISTS research_expiry ON research_samples(expires_at);
+CREATE VIEW IF NOT EXISTS daily_metrics AS SELECT day, mode, stage, outcome, input_kind, layout, style, language, count(*) AS events, round(avg(latency_ms),1) AS avg_ms, sum(warnings) AS warnings, sum(candidates) AS candidates, sum(overflow_before) AS overflow_before, sum(overflow_after) AS overflow_after, sum(small_labels) AS small_labels, sum(corrections) AS corrections, avg(nullif(rating,0)) AS avg_rating FROM usage_events GROUP BY day,mode,stage,outcome,input_kind,layout,style,language;
+CREATE VIEW IF NOT EXISTS research_categories AS SELECT category,mode,language,count(*) AS samples,avg(nullif(rating,0)) AS avg_rating FROM research_samples WHERE expires_at>datetime('now') GROUP BY category,mode,language;
