@@ -18,6 +18,10 @@
     {
       "source": "/lab",
       "destination": "/api/lab"
+    },
+    {
+      "source": "/works",
+      "destination": "/api/works"
     }
   ],
   "headers": [

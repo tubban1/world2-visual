@@ -1,0 +1,27 @@
+import {newRecovery,validateRecovery,seal,unseal,workRequest} from "./works.js";
+const el=(tag,text)=>{let e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e};
+function file(r){const u=URL.createObjectURL(new Blob([JSON.stringify(r,null,2)],{type:"application/json"})),a=el("a");a.href=u;a.download="world2-recovery-"+r.id+".json";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+export function worksPanel({language,capability,state,getBundle,onRestore,isCurrent=()=>true}){
+ const l=language==="zh"?{title:"加密作品与历史版本",notice:"仅主动保存时上传客户端 AES-GCM 加密作品。服务器不持有解密密钥。保存期限90天，最多20个版本；请妥善保管恢复文件，遗失无法恢复。恢复文件持有人可访问、修改或删除作品。",save:"保存加密作品",append:"保存新版本",recover:"下载私密恢复文件",open:"打开恢复文件",history:"历史版本",load:"打开选中版本",refresh:"刷新历史",del:"永久删除所有版本",confirm:"确认删除该作品",ready:"已保存",unavailable:"新作品需要一次有效 MCP 调用；仍可恢复已有作品。",loading:"正在处理…",opened:"已恢复",deleted:"已删除"}:{title:"Encrypted work & version history",notice:"Only explicit saves upload client-encrypted AES-GCM artwork. The server has no decryption key. Retention: 90 days, up to 20 versions. Keep your private recovery file safe; loss means no recovery. Anyone holding it can read, edit or delete the work.",save:"Save encrypted work",append:"Save new version",recover:"Download private recovery file",open:"Open recovery file",history:"Version history",load:"Open selected version",refresh:"Refresh history",del:"Permanently delete all versions",confirm:"Confirm deletion of this work",ready:"Saved",unavailable:"Creating a work requires a recent successful MCP call; existing work can still be restored.",loading:"Working…",opened:"Restored",deleted:"Deleted"};
+ const root=el("details");root.className="works-panel";root.append(el("summary",l.title),el("p",l.notice));let content=el("div"),status=el("p");status.setAttribute("role","status");root.append(content,status);let busy=false;
+ const button=(label,fn)=>{let b=el("button",label);b.className="quiet";b.type="button";b.onclick=fn;return b};
+ function draw(){content.replaceChildren();const s=state.session,active=!!s?.head;
+ if(s){content.append(el("p","ID: "+s.recovery.id+(active?" · v"+s.head:"")));content.append(button(l.recover,()=>file(s.recovery)))}
+ const save=button(active?l.append:l.save,()=>run(async()=>{
+  if(!state.session)state.session={recovery:newRecovery(),head:0,versions:[]};
+  const s=state.session;if(!s.head){if(!capability)throw Error("creation_unavailable");s.pending??=await seal(s.recovery,1,getBundle());const j=await workRequest(s.recovery,"create",{capability,...s.pending});s.head=j.version;delete s.pending;file(s.recovery)}
+  else{if(s.head>=20)throw Error("version_limit");const sealed=await seal(s.recovery,s.head+1,getBundle()),j=await workRequest(s.recovery,"append",{expected:s.head,...sealed});s.head=j.version}
+  await refresh(s);status.textContent=l.ready+" v"+s.head;
+ }));save.disabled=busy||(!active&&!capability)||(active&&s.head>=20);content.append(save);
+ if(!capability&&!active)content.append(el("p",l.unavailable));
+ const input=el("input");input.type="file";input.accept=".json,application/json";input.setAttribute("aria-label",l.open);input.disabled=busy;input.onchange=()=>run(async()=>{const f=input.files?.[0];if(!f)return;if(f.size>4096)throw Error("invalid_recovery");const recovery=validateRecovery(JSON.parse(await f.text())),candidate={recovery,head:0,versions:[]};await refresh(candidate);await restore(candidate,candidate.head)});const label=el("label",l.open+" ");label.append(input);content.append(label);
+ if(active){
+  const list=el("select");list.setAttribute("aria-label",l.history);for(const v of s.versions){let opt=el("option","v"+v.version+" · "+v.created_at+" UTC");opt.value=v.version;list.append(opt)}const load=button(l.load,()=>run(()=>restore(s,Number(list.value))));const refreshBtn=button(l.refresh,()=>run(async()=>{await refresh(s)}));load.disabled=busy||!s.versions.length;refreshBtn.disabled=busy;
+  const confirm=el("input");confirm.type="checkbox";const cl=el("label",l.confirm);cl.append(confirm);const del=button(l.del,()=>run(async()=>{await workRequest(s.recovery,"delete");state.session=null;status.textContent=l.deleted}));del.disabled=true;confirm.onchange=()=>del.disabled=busy||!confirm.checked;content.append(list,load,refreshBtn,cl,del);if(s.expiresAt)content.append(el("p","UTC: "+s.expiresAt));
+ }
+ }
+ async function refresh(s){const j=await workRequest(s.recovery,"list");s.versions=j.versions;s.head=s.versions[0]?.version??0;s.expiresAt=j.expiresAt;if(!s.head)throw Error("empty_history")}
+ async function restore(s,v){const encrypted=await workRequest(s.recovery,"read",{version:v}),bundle=await unseal(s.recovery,v,encrypted);if(!isCurrent())return;state.session=s;onRestore(bundle,s);status.textContent=l.opened+" v"+v}
+ async function run(fn){if(busy)return;busy=true;status.textContent=l.loading;draw();try{await fn()}catch(e){status.textContent=String(e.message??"storage_unavailable").slice(0,160)}finally{busy=false;draw()}}
+ draw();return root;
+}

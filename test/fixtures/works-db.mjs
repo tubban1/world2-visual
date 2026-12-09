@@ -1,0 +1,5 @@
+import {DatabaseSync} from "node:sqlite";import {readFileSync} from "node:fs";import {createHash} from "node:crypto";
+export function workDb(){const sql=new DatabaseSync(":memory:");sql.exec("PRAGMA foreign_keys=ON; CREATE TABLE research_capabilities(token_hash TEXT PRIMARY KEY,expires_at TEXT);");sql.exec(readFileSync(new URL("../../research/works.sql",import.meta.url),"utf8"));
+ const adapter={prepare(q){const stmt=sql.prepare(q);return {bind(...args){return {async run(){return{meta:{changes:Number(stmt.run(...args).changes)}}},async first(){return stmt.get(...args)??null},async all(){return{results:stmt.all(...args)}}}}}},async batch(stmts){sql.exec("BEGIN");try{const results=[];for(const s of stmts)results.push(await s.run());sql.exec("COMMIT");return results}catch(e){sql.exec("ROLLBACK");throw e}}};
+ return {adapter,sql,authorize(t){sql.prepare("INSERT INTO research_capabilities VALUES(?,datetime('now','+1 day'))").run(createHash("sha256").update(t).digest("hex"))},close(){sql.close()}}
+}

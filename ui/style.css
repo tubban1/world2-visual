@@ -29,3 +29,7 @@
 
 /* Real HTML interaction plane: avoids WebKit foreignObject hit-testing failures. */
 .canvas-viewport{position:relative}.canvas-engine-layer{position:absolute;inset:0;pointer-events:none;overflow:hidden}.canvas-engine-layer .embedded-engine{position:absolute;left:0;top:0;transform-origin:0 0;pointer-events:auto}.canvas-engine-layer .embedded-engine[aria-hidden="true"]{pointer-events:none}.canvas-engine-layer .embedded-engine canvas{display:block}
+
+.timeline-controls input[type=range]{flex:1 1 160px;min-width:100px;max-width:100%}.timeline-clock{font-variant-numeric:tabular-nums;font-size:12px;white-space:nowrap}
+
+.works-panel{border-top:1px solid var(--v-grid,#ddd);padding:12px 0;margin:14px 0;font-size:13px}.works-panel>div{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.works-panel>div p{flex-basis:100%;overflow-wrap:anywhere}.works-panel input[type=file]{max-width:100%;font-size:12px}.works-panel label{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.works-panel select{max-width:100%}.works-panel button:disabled{opacity:.5}

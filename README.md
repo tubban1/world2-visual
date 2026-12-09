@@ -1,9 +1,9 @@
-# World2 Visual v0.7.0
-A stateless MCP App for turning verified information into visual briefs, narrated visual stories and interactive explorers. The caller performs semantic understanding and supplies a validated visual composition. No separate paid model, database or persistent content storage is required.
+# World2 Visual v0.10.0
+A stateless MCP App for turning verified information into visual briefs, narrated visual stories and interactive explorers. The caller performs semantic understanding and supplies a validated visual composition. No separate paid model is required. Visual generation is stateless; optional encrypted artwork storage and bounded research telemetry use Cloudflare D1.
 
 **MCP endpoint:** https://visual.world2.co/mcp
 **Public tools:** `create_brief`, `create_story`, `create_explorer`
-**MCP Apps UI resource:** `ui://world2-visual/studio-v7.html`
+**MCP Apps UI resource:** `ui://world2-visual/studio-v10.html`
 
 ## Three modes, one composition model
 - Brief: a clickable visual composition with evidence, exact values, local edits and zoom.
@@ -40,3 +40,9 @@ Separate from the three product MCP tools: 130 curated introductory tasks in 13 
 
 ## v0.9.0 — responsive visual composition
 Semantic plans (except focused networks and explorer) can carry a separate portrait document with preserved element IDs, facts and sources. The widget switches at 600px; freeform artwork is not automatically reinterpreted. Two matched 780-trial reruns, including final visual refinements, found zero small-label flags versus 390 in the original baseline. Results are versioned in D1; the three image-only Codex assessments apply to the pre-polish revision only, not human outcomes. The production Worker uses independent cloud JWKS refresh and strict workload authentication. Production expired-cache recovery and unauthorized request rejection have been verified.
+
+## v0.10.0 — continuous timeline, encrypted works, advanced charts and graph layout
+Continuous silent stories accept a bounded timeline with explicit cue times and ordered x/y/opacity keyframes. One clock drives SVG elements and embedded panel transforms; seek, pause, restart, repeat and 0.5–4x speeds are supported. Device speech remains separate step-based narration; arbitrary audio synchronization and per-engine internal animation tracks are not implemented.
+Explicit Save encrypted work uses browser AES-GCM, a random stable work ID, a separate access token and recovery key. D1 stores ciphertext, a token hash and version metadata, not decryption keys; 90-day fixed expiry, 20 versions per work, a 100-work global launch cap and one creation per recent MCP capability. Recovery files confer read/write/delete authority; loss is unrecoverable. User must keep the file private. No automatic artwork collection. Native host recovery-file operations still require independent verification. See privacy.html.
+ECharts series now support explicit numeric scatter, bar/line combo, reference lines, supplied uncertainty intervals and difference, percent change, moving average and cumulative transformations. Undefined values remain missing. Percent changes require a shared percentage axis. Error intervals on grouped/stacked bars and transformed data are rejected rather than misrepresented.
+Konva boards support coordinate-free automatic and explicit swimlane layout, directed edges, branching, feedback and reciprocal relations. Orthogonal route scoring avoids nodes and seeks available label positions; bounded routing failures are reported, not hidden. It is not a guarantee of crossing-free arbitrary graphs.
