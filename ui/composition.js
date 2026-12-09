@@ -16,19 +16,20 @@ function download(name,content,type){let url=URL.createObjectURL(new Blob([conte
 export function createCompositionView(input,{isDemo=false,bridge=null,onChange=()=>{},mode="story",story=null,exportPayload=null}={}){
  let doc=validateComposition(input),step=doc.steps.length?(story?0:doc.steps.length-1):-1,selected=null,playing=null,animation=null,zoomed=false,disposed=false,dirty=false;
  const lang=words[doc.language]??words.en,root=html("div","composition"),toolbar=html("div","canvas-toolbar"),viewport=html("div","canvas-viewport"),caption=html("div","canvas-narration"),inspect=html("details","canvas-inspector"),detail=html("div","canvas-details"),footer=html("div","canvas-toolbar canvas-actions"),live=html("p","canvas-status");
- const W=doc.canvas.width,H=doc.canvas.height;
+ const W=doc.canvas.width,H=doc.canvas.height;const index=html("details","canvas-reading-index");index.append(html("summary",null,doc.language==="zh"?"阅读画面内容":doc.language==="de"?"Bildinhalt lesen":doc.language==="fr"?"Lire le visuel":"Read visual content"));const indexBody=html("div","reading-index-items");index.append(indexBody);
  const picture=svg("svg",{viewBox:"0 0 "+W+" "+H,width:W,height:H,role:"group","aria-label":doc.title,xmlns:NS});
- viewport.append(picture);inspect.append(html("summary",null,lang.evidence),detail);root.append(toolbar,viewport,caption,inspect,footer,live);
+ viewport.append(picture);inspect.append(html("summary",null,lang.evidence),detail);root.append(toolbar,viewport,caption,index,inspect,footer,live);
  let engineCleanup=[];const nodes=new Map(),rc=rough.svg(picture),reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
  let voiceEnabled=story?.voice==="device";const speech=narrator({language:doc.language,rate:story?.rate??1,onStatus:s=>{voiceStatus.textContent=({voice:"Device voice",captions:"Captions only",paused:"Paused"})[s]??s}});
  let resolved=resolveStyle(doc,mode),theme=browserDesign(resolved);let color=e=>theme.tones[e.tone]??theme.tones.ink;
  function opts(e,seed=1,fill="none"){const c=color(e);return {seed,stroke:c,strokeWidth:e.stroke??theme.stroke,roughness:theme.roughness,bowing:theme.bowing,fill:fill==="none"?undefined:c,fillStyle:fill==="hachure"?theme.fill:"solid",fillWeight:.6,hachureGap:8,disableMultiStroke:theme.roughness===0}}
  function drawRect(g,x,y,w,h,e,seed,fill){let q=rc.rectangle(x,y,w,h,opts(e,seed,fill));if(fill==="wash"){for(const path of q.querySelectorAll("path[fill]"))if(path.getAttribute("fill")!=="none")path.setAttribute("fill-opacity",String(theme.wash))}g.append(q);return q}
  function wrapText(g,value,w,h,fs,weight,align,c,accent){const pad=2,ctx=document.createElement("canvas").getContext("2d");let font=weight==="750"&&fs>=30?theme.heading:theme.font;ctx.font=weight+" "+fs+"px "+font;let lines=[],row="";
- for(const ch of Array.from(value)){if(ch==="\n"){lines.push(row);row="";continue}if(row&&ctx.measureText(row+ch).width>w-pad*2){lines.push(row.trimEnd());row=ch.trimStart()}else row+=ch}if(row)lines.push(row.trimEnd());
+ const tokens=value.match(/\n|[^\S\n]+|[\u2e80-\uffff]|[^\s\u2e80-\uffff]+/gu)??[];
+ for(const token of tokens){if(token==="\n"){lines.push(row.trimEnd());row="";continue}if(!row&&/^\s+$/u.test(token))continue;if(ctx.measureText(row+token).width<=w-pad*2){row+=token;continue}if(row.trim()){lines.push(row.trimEnd());row=""}if(/^\s+$/u.test(token))continue;if(ctx.measureText(token).width<=w-pad*2){row=token;continue}for(const ch of Array.from(token)){if(row&&ctx.measureText(row+ch).width>w-pad*2){lines.push(row);row=""}row+=ch}}if(row)lines.push(row.trimEnd());
  const max=Math.max(1,Math.floor(h/(fs*1.18)));if(lines.length>max){const ratio=Math.max(.55,Math.min(.95,Math.sqrt(max/lines.length)));if(fs>13)return wrapText(g,value,w,h,Math.max(12,fs*ratio),weight,align,c,accent)}
  const text=svg("text",{x:align==="center"?w/2:align==="right"?w-pad:pad,y:fs*.92,"font-size":fs,"font-weight":weight,"text-anchor":align==="center"?"middle":align==="right"?"end":"start",fill:c,"font-family":font});
- const visible=lines.slice(0,max);if(lines.length>max&&visible.length){let last=visible.length-1;while(visible[last].length&&ctx.measureText(visible[last]+"…").width>w-pad*2)visible[last]=visible[last].slice(0,-1);visible[last]+="…"}
+ const visible=lines.slice(0,max);if(lines.length>max&&visible.length){let last=visible.length-1;while(visible[last].length&&ctx.measureText(visible[last]+"…").width>w-pad*2)visible[last]=visible[last].slice(0,-1);visible[last]+="…";g.setAttribute("data-text-truncated","true")}
  visible.forEach((l,i)=>text.append(svg("tspan",{x:text.getAttribute("x"),dy:i===0?0:fs*1.18},l)));g.append(text);
  if(accent==="underline")g.append(rc.line(pad,Math.min(h-2,fs*1.18*visible.length+4),Math.min(w-2,Math.max(...visible.map(l=>ctx.measureText(l).width),8)+pad),Math.min(h-2,fs*1.18*visible.length+4),{stroke:c,seed:37,strokeWidth:2.5,roughness:1}));
  }
@@ -70,6 +71,7 @@ export function createCompositionView(input,{isDemo=false,bridge=null,onChange=(
  if(visible&&!prior&&resolved==="sketch"){for(const q of g.querySelectorAll("path")){if(q.getAttribute("stroke")==="none")continue;try{let len=q.getTotalLength();if(len>0){gsap.set(q,{strokeDasharray:len,strokeDashoffset:len});animation.to(q,{strokeDashoffset:0,duration:theme.duration,clearProps:"strokeDasharray,strokeDashoffset"},.05)}}catch{}}}}
  if(selected&&shown&&!shown.has(selected)){selected=null;showDetails()}
  caption.replaceChildren();if(s){caption.append(html("span","story-count",(step+1)+" / "+doc.steps.length),html("strong",null,s.title));if(s.note)caption.append(html("p",null,s.note))}else caption.append(html("strong",null,lang.overview));
+ indexBody.replaceChildren();for(const e of doc.elements){if(shown&&!shown.has(e.id))continue;let label=e.kind==="text"?e.text:e.kind==="engine"?e.scene.title:e.kind==="chart"?lang.data:e.kind==="units"||e.kind==="shape"||e.kind==="symbol"?e.label:e.detail;if(!label)continue;const b=btn(label,()=>{selected=e.id;showDetails();inspect.open=true;nodes.forEach((v,id)=>v.classList.toggle("selected",id===selected));focusSelected();inspect.scrollIntoView({block:"nearest"})});indexBody.append(b)}
  back.disabled=step<=0;next.disabled=step<0||step>=doc.steps.length-1;focus.disabled=!selected&&!s?.focus.length;
  }
  function stop(){speech.cancel();if(playing&&playing!==true)clearInterval(playing);playing=null;playBtn.textContent=lang.play;voiceStatus.textContent="";animation?.pause()}

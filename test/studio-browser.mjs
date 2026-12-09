@@ -3,7 +3,7 @@ const remote=process.env.VISUAL_TEST_URL,base=remote||"http://127.0.0.1:4182",ch
 try{
 if(child)await new Promise((res,rej)=>{let timer=setTimeout(()=>rej(Error("startup")),8000);child.stdout.on("data",b=>{if(String(b).includes("4182")){clearTimeout(timer);res()}});child.once("exit",rej)});
 browser=await chromium.launch({executablePath:process.env.CHROME_PATH||"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",headless:true,args:["--enable-unsafe-swiftshader","--use-angle=swiftshader"]});
-let page=await browser.newPage({viewport:{width:1100,height:900},reducedMotion:"reduce",acceptDownloads:true});page.setDefaultTimeout(8000);let errors=[];page.on("pageerror",e=>errors.push(e.message));await page.goto(base,{waitUntil:"networkidle"});
+let page=await browser.newPage({viewport:{width:1100,height:900},reducedMotion:"reduce",acceptDownloads:true});page.setDefaultTimeout(8000);let errors=[];page.on("pageerror",e=>errors.push(e.message));await page.goto(base+"/?demo=story",{waitUntil:"networkidle"});
 let count=await page.locator(".composition-element").count();assert.equal(count,compositionDemo.elements.length);
 await page.locator('[data-element="twelve"]').click();assert.match(await page.locator(".canvas-details").innerText(),/Illustrative example, not measured performance/);
 await page.getByRole("button",{name:"Focus",exact:true}).click();let zoom=await page.locator(".canvas-viewport svg").getAttribute("viewBox");assert.notEqual(zoom,"0 0 900 620");

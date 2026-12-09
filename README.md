@@ -1,9 +1,9 @@
-# World2 Visual v0.5.0
+# World2 Visual v0.6.0
 A stateless MCP App for turning verified information into visual briefs, narrated visual stories and interactive explorers. The caller performs semantic understanding and supplies a validated visual composition. No separate paid model, database or persistent content storage is required.
 
 **MCP endpoint:** https://visual.world2.co/mcp
 **Public tools:** `create_brief`, `create_story`, `create_explorer`
-**MCP Apps UI resource:** `ui://world2-visual/studio-v5.html`
+**MCP Apps UI resource:** `ui://world2-visual/studio-v6.html`
 
 ## Three modes, one composition model
 - Brief: a clickable visual composition with evidence, exact values, local edits and zoom.
@@ -23,3 +23,7 @@ Open https://visual.world2.co/ for explicitly illustrative examples. No claim of
 
 ## Visual themes
 Auto selects a visual theme using the presentation mode and scene structure. Sketch, Editorial (schema value clean), Technical, and Illustrative use a shared palette, typography, stroke, fill, surface and motion token system across SVG and the four embedded renderers. Switching does not alter data, equations, story position or current explorer inputs. Interactive engine panels are rebuilt when the theme changes; their local camera/drag state may reset. Theme selection is stored in the exported composition, not on the server.
+
+## Semantic composition and quality
+Each tool accepts exactly one of a freeform document or a semantic plan. A plan explicitly supplies a takeaway, 2–8 information units, intent (sequence, compare, network, layers, overview), optional focus, and evidence. The planner computes a bounded layout with stable item IDs, open pathway stations, aligned comparisons, a focus network, strata or editorial overview. Links are explicit and directed; sequence/layer ordering must come from the caller. No ungrounded ranking, causal inference or quantity is encoded by geometry. Story plans build progressive steps from the supplied items. Explorer plans can bind to item text or item-value IDs. Arbitrary visual composition remains possible with document.
+Geometry-based layout review returns advisory warnings for label fit, small text, overlap, density and repeated title. This is not a subjective aesthetic score or a semantic fact checker. Long supporting facts remain in detail fields, with a mobile reading index and evidence inspector. No external AI calls are added.

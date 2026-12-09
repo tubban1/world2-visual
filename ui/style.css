@@ -22,3 +22,5 @@
 #app[data-theme="clean"] .studio-hero h1{font-weight:650}#app[data-theme="clean"] .canvas-viewport{border-left:0;border-right:0}#app[data-theme="technical"] .studio-hero h1{font-size:clamp(22px,3.6vw,34px);letter-spacing:-.045em}
 #app[data-theme="technical"] .brand{letter-spacing:.17em}#app[data-theme="illustrative"] .studio-hero h1{font-weight:800;letter-spacing:-.045em}#app[data-theme="illustrative"] .canvas-viewport{border-width:2px}
 @media(max-width:500px){#app[data-theme] .studio-header{align-items:flex-start;flex-wrap:wrap}.theme-switcher{max-width:100%}}
+
+.canvas-reading-index{margin:10px 0 14px}.reading-index-items{display:grid;gap:5px;margin-top:8px}.reading-index-items button{text-align:left;white-space:normal;overflow-wrap:anywhere;font-size:14px!important;padding:8px 12px;line-height:1.4}.canvas-reading-index{display:none}@media(max-width:600px){.canvas-reading-index{display:block}}.canvas-viewport svg{max-height:none}
