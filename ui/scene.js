@@ -47,14 +47,14 @@ export function sketchStory(b,style,cleanup){
 }
 const engines=new Map();
 export function lazyEngine(name,block,cleanup,theme="sketch"){
- let box=html("div","engine-shell"),mount=html("div","engine-mount");let msg=html("div","engine-status","Loading "+name+"…");box.append(mount,msg);
+ let box=html("div","engine-shell"),mount=html("div","engine-mount");let msg=html("div","engine-status","Loading "+name+"…");box.append(mount,msg);box.dataset.engine=name;box.dataset.renderState="loading";
  let active=true,dispose=null;
  const load=()=>{
  if(window.World2VisualEngines?.[name])return Promise.resolve(window.World2VisualEngines[name]);
- if(!engines.has(name))engines.set(name,new Promise((resolve,reject)=>{let s=document.createElement("script");s.src=(location.hostname==="127.0.0.1"||location.hostname==="localhost"?location.origin:"https://visual.world2.co")+"/assets/v050/"+name+".js";s.onload=()=>window.World2VisualEngines?.[name]?resolve(window.World2VisualEngines[name]):reject(Error("Engine registration missing"));s.onerror=()=>reject(Error("Engine could not load"));document.head.append(s)}).catch(e=>{engines.delete(name);throw e}));
+ if(!engines.has(name))engines.set(name,new Promise((resolve,reject)=>{let s=document.createElement("script");s.src=(location.hostname==="127.0.0.1"||location.hostname==="localhost"?location.origin:"https://visual.world2.co")+"/assets/v091/"+name+".js";s.onload=()=>window.World2VisualEngines?.[name]?resolve(window.World2VisualEngines[name]):reject(Error("Engine registration missing"));s.onerror=()=>reject(Error("Engine could not load"));document.head.append(s)}).catch(e=>{engines.delete(name);throw e}));
  return engines.get(name)};
  // Let the host commit the DOM before canvas/WebGL measurements.
- requestAnimationFrame(()=>load().then(fn=>{if(!active)return;mount.dataset.theme=theme;dispose=fn(mount,block,theme);msg.remove()}).catch(()=>{if(!active)return;msg.textContent="Interactive renderer unavailable in this host. The source data below is still readable.";mount.remove()}));
+ requestAnimationFrame(()=>load().then(fn=>{if(!active)return;mount.dataset.theme=theme;dispose=fn(mount,block,theme);box.dataset.renderState="ready";msg.remove()}).catch(err=>{if(!active)return;box.dataset.renderState="error";box.dataset.renderError=String(err?.message??err).slice(0,180);msg.textContent="Interactive renderer unavailable in this host. The source data below is still readable.";mount.remove()}));
  cleanup.push(()=>{active=false;if(typeof dispose==="function")dispose()});return box;
 }
 export function exactData(b){let d=html("details","scene-details");d.append(html("summary",null,"Exact data & evidence"));let table=html("table","scene-data");let rows=b.type==="series"?b.categories.map((c,i)=>[c,...b.series.map(s=>s.label+": "+(s.values[i]===null?"missing":s.values[i])+(b.unit?" "+b.unit:"")+(s.refs?.length?" ["+s.refs.join(", ")+"]":""))]):b.items.map(i=>[i.label,String(i.count)+" "+b.unit+(i.refs?.length?" ["+i.refs.join(", ")+"]":"")]);for(const row of rows){let tr=html("tr");row.forEach((v,i)=>tr.append(html(i===0?"th":"td",null,v)));table.append(tr)}d.append(table);return d;}

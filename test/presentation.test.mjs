@@ -17,3 +17,16 @@ test("narrator syncs to completion, pause/resume, cancels stale callbacks",()=>{
 test("caption-only fallback, pause and cancel do not call speech",()=>{let status=[],done=0;const n=narrator({speech:null,Utterance:null,onStatus:s=>status.push(s)});n.speak("caption",()=>done++);assert.equal(n.supported,false);assert.equal(n.active,true);n.pause();assert.equal(n.paused,true);n.resume();n.cancel();assert.equal(n.active,false);assert.equal(done,0);assert.ok(status.includes("captions"))});
 
 test("out of range or fractional count is missing, not clamped",()=>{const a=fresh();a.document.elements.push({id:"count",kind:"units",x:36,y:610,w:220,h:90,count:30,label:"Count",unit:"items"});a.document.canvas.height=720;a.explorer.bindings.push({element:"count",field:"count",value:"p"});const p=prepare("explorer",a);assert.equal(project(p.document,p.explorer,{r:0,c:70}).document.elements.find(e=>e.id==="count").count,null);assert.equal(project(p.document,p.explorer,{r:100,c:70}).document.elements.find(e=>e.id==="count").count,30)})
+
+test("explicit missing propagates through calculation and visualization, omitted input initializes",()=>{
+ const p=prepare("explorer",fresh());let r=project(p.document,p.explorer,{r:null,c:70});
+ assert.equal(r.values.r,null);assert.equal(r.values.p,null);assert.equal(r.values.m,null);assert.match(r.document.elements.find(e=>e.id==="profit").text,/—/);assert.deepEqual(r.document.elements.find(e=>e.id==="plot").scene.series[0].values,[null,70,null]);
+ assert.equal(evaluate(p.explorer,{}).p,30);assert.equal(evaluate(p.explorer,{r:0,c:0}).p,0);assert.equal(evaluate(p.explorer,{r:0,c:0}).m,null);
+ for(const invalid of [NaN,Infinity,-Infinity,undefined,"0"])assert.throws(()=>evaluate(p.explorer,{r:invalid}),/outside range/);
+});
+test("arithmetic handles signed inputs, division and percentage by zero and bounded overflow",()=>{
+ const m={variables:[{id:"a",min:-1e12,max:1e12,initial:0},{id:"b",min:-1e12,max:1e12,initial:0}],formulas:["add","subtract","multiply","divide","percent","min","max"].map(op=>({id:op,op,a:{kind:"variable",id:"a"},b:{kind:"variable",id:"b"}}))};
+ let r=evaluate(m,{a:-10,b:2});assert.deepEqual({...r},{a:-10,b:2,add:-8,subtract:-12,multiply:-20,divide:-5,percent:-500,min:-10,max:2});
+ r=evaluate(m,{a:1,b:0});assert.equal(r.divide,null);assert.equal(r.percent,null);assert.equal(r.multiply,0);
+ assert.equal(evaluate(m,{a:1e12,b:1e12}).multiply,null);assert.equal(evaluate(m,{a:null,b:2}).min,null);
+});
