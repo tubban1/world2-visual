@@ -1,19 +1,22 @@
-# World2 Visual
+# World2 Visual v0.4.0
+A stateless MCP App for turning verified information into visual briefs, narrated visual stories and interactive explorers. The caller performs semantic understanding and supplies a validated visual composition. No separate paid model, database or persistent content storage is required.
 
-A stateless MCP App for turning an agent's verified findings into interactive visual briefs. No paid model, database, account or content persistence is required. The caller performs semantic summarization. This service validates and renders bounded structured data; its optional text extractor selects verbatim candidate lines, not AI summaries.
+**MCP endpoint:** https://visual.world2.co/mcp
+**Public tools:** `create_brief`, `create_story`, `create_explorer`
+**MCP Apps UI resource:** `ui://world2-visual/studio-v4.html`
 
-Endpoint: https://visual.world2.co/mcp.
-Tools: `extract_information`, `visualize_information`.
-MCP Apps UI resource: `ui://world2-visual/studio-v3.html`.
+## Three modes, one composition model
+- Brief: a clickable visual composition with evidence, exact values, local edits and zoom.
+- Story: the same canvas with at least two explicit animation steps, optional device/browser narration, synchronized step progression, captions and controls.
+- Explorer: bounded parameters, ordered arithmetic formulas and bindings to visual text, exact count marks, D3 charts or ECharts values. Undefined calculations are missing, never substituted with zero. Export JSON includes the model and the current parameter values.
 
-Supported blocks: metrics, bar/line charts, linear flow, timeline, comparison, risks, sequential sketch story, notes. Rough.js draws hand-sketch marks; D3 handles scales. SVG and accessible HTML preserve the underlying data. No invented risk scores or dependencies; source references are optional, validated IDs. The visual style is switchable. Story playback is local, user-controlled, honors reduced-motion preference. No remote CDN or arbitrary HTML/JS execution. Tool content is request-scoped; the host and infrastructure have their own data handling policies. Do not submit secrets. The public endpoint has bounded requests and no external paid APIs; service-level quotas/rate limiting and private enterprise deployments are future work.
+## Hybrid visual engine
+Rough.js draws hand-sketch shapes and annotations; D3 handles data scales and SVG charts; GSAP controls visual transitions. The same free-position composition can include up to four embedded panels using ECharts (series), p5.js (exact quantities), Konva (draggable concepts) and Three.js (spatial scenes). Choose only meaningful engines; no remote CDN, arbitrary HTML/JS or invented data. The explicit scene model validates bounds, references, evidence and numeric values. Source data remains accessible in the inspector. A 3D layout is a diagram unless genuine measurements are supplied. SVG export is supported for SVG-only compositions; mixed canvas works export JSON to preserve the interactive specification.
 
-## Develop
+## Narration and host limitations
+Narration uses browser/device speech synthesis when available, preferring local voices where offered. It does not capture or control native agent voice; no server TTS is used. Caption playback remains available. Host-specific voice permissions, embedded WebGL support and model-context handoff must be verified separately. The public endpoint uses bounded requests and no paid APIs; service-level quotas/rate limiting remain future work. Do not submit secrets; host, browser and infrastructure have their own data handling policies.
+
+## Develop and verify
 Node 22; `npm ci`, `npm test`, `npm run build`, `npm run dev`.
-Connect a compatible MCP Apps host to the /mcp endpoint; open the site to see an explicitly illustrative demo. No claims of ChatGPT app-directory approval.
-
-## Visual scenes (v0.2.0)
-Rough.js and D3 render free/automatic graph layouts; GSAP reveals strokes and steps. ECharts renders numeric series, p5.js draws exact quantity marks, Konva provides draggable concept boards, Three.js provides explicitly positioned spatial scenes with orbit/zoom. Optional engines load only when their scene is used from versioned same-service static assets; MCP UI CSP allows this origin for assets only. All labels and data are validated declarative input; arbitrary executable content is prohibited. Text/number/relationship evidence remains accessible if a renderer is unavailable. The spatial scene represents a diagram, not automatically inferred real measurements. Source data stays in the widget. No external AI call or database. Not every EDU library is included: unrelated UI frameworks, audio, utility and game libraries are intentionally excluded.
-
-## Freeform studio (v0.3.0)
-Use compose_visual to design a single visual composition from ordered, bounded scene primitives instead of fixed templates. Each step specifies visible IDs, focal IDs and optional positions to move the same objects. Charts use source-supplied values; shape/text layout is authored by the agent, not inferred measurement. Click elements to inspect attached evidence and exact chart values. Edit labels/positions locally, export JSON/SVG, or explicitly share the edited document with an MCP Apps host using updateModelContext when supported. The compose tool accepts an existing document and validated edits; there is no server-side persistence. Optional UI engines from v0.2 remain available through visualize_information. No arbitrary HTML/JS, remote content or extra model call. Use a small number of visual elements and retain important context in detail fields.
+Run `node test/protocol.mjs`, `node test/presentation-browser.mjs`, `node test/studio-browser.mjs`, `node test/browser.mjs`; set VISUAL_TEST_URL for deployed verification and CHROME_PATH for a different Chromium executable. Voice synchronization tests use a simulated speech provider, not an audible-device test.
+Open https://visual.world2.co/ for explicitly illustrative examples. No claim of ChatGPT app-directory approval. Old public tools from v0.1–v0.3 are retired, not aliases.
