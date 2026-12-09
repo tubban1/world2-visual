@@ -1,0 +1,2 @@
+import {createServer} from "node:http";import {readFile} from "node:fs/promises";import handler from "../api/mcp.mjs";
+createServer(async(req,res)=>{res.status=n=>{res.statusCode=n;return res};res.json=x=>{res.setHeader("content-type","application/json");res.end(JSON.stringify(x))};if(req.url==="/mcp"){let b="";for await(const c of req)b+=c;try{req.body=JSON.parse(b)}catch{};return handler(req,res)}res.setHeader("content-type","text/html");res.end(await readFile("public/index.html"));}).listen(4182,"127.0.0.1",()=>console.log("http://127.0.0.1:4182"));

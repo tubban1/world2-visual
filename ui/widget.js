@@ -1,0 +1,68 @@
+import rough from "roughjs";
+import {scaleLinear,scaleBand,line,extent} from "d3";
+import {App} from "@modelcontextprotocol/ext-apps";
+import {demo,validateBrief} from "../lib/brief.mjs";
+const appEl=document.getElementById("app");
+const NS="http://www.w3.org/2000/svg";
+let current=demo,style="sketch",isDemo=true,playback=[],generation=0;
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+function svgEl(tag,attrs={},text){const e=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));if(text!=null)e.textContent=text;return e}
+function button(label,fn,cls){let b=el("button",cls,label);b.type="button";b.addEventListener("click",fn);return b}
+function add(parent,...children){parent.append(...children.filter(Boolean));return parent}
+function cited(ids){if(!ids?.length)return null;const a=el("span","refs",ids.map(id=>"["+id+"]").join(" "));a.title=ids.map(id=>current.sources.find(s=>s.id===id)?.label??id).join("; ");return a}
+function makeSvg(w,h,label){return svgEl("svg",{viewBox:"0 0 "+w+" "+h,role:"img","aria-label":label,xmlns:NS})}
+const palette={neutral:"#697d91",positive:"#37836b",warning:"#bb832b",negative:"#b95659"};
+function mark(svg,type,args,tone="neutral",seed=1){
+  const color=palette[tone]??palette.neutral;
+  if(style==="sketch"){
+    const rc=rough.svg(svg);const opts={seed,roughness:1.1,bowing:.7,stroke:color,strokeWidth:1.8,fill:color,fillStyle:"hachure",fillWeight:1,hachureGap:5};
+    const g=type==="rect"?rc.rectangle(...args,opts):type==="line"?rc.line(...args,{...opts,fill:undefined}):rc.circle(...args,opts);svg.append(g);return g;
+  }
+  let g;if(type==="rect")g=svgEl("rect",{x:args[0],y:args[1],width:args[2],height:args[3],rx:3,fill:color,opacity:.86});
+  else if(type==="line")g=svgEl("line",{x1:args[0],y1:args[1],x2:args[2],y2:args[3],stroke:color,"stroke-width":2});
+  else g=svgEl("circle",{cx:args[0],cy:args[1],r:args[2]/2,fill:color});
+  svg.append(g);return g;
+}
+function chart(block){
+ const W=650,H=285,m={l:58,r:22,t:23,b:70};let s=makeSvg(W,H,block.title);
+ let values=block.points.map(p=>p.value);const [lo,hi]=extent(values);
+ const y=scaleLinear().domain([Math.min(0,lo),Math.max(0,hi)||1]).nice().range([H-m.b,m.t]);
+ const x=scaleBand().domain(block.points.map((_,i)=>i)).range([m.l,W-m.r]).padding(.3);
+ for(let t of y.ticks(5)){s.append(svgEl("line",{x1:m.l,x2:W-m.r,y1:y(t),y2:y(t),stroke:"#8594a6","stroke-opacity":.22}));s.append(svgEl("text",{x:m.l-9,y:y(t)+4,"text-anchor":"end",class:"axis"},String(t)));}
+ const xy=block.points.map((p,i)=>[x(i)+x.bandwidth()/2,y(p.value)]);
+ if(block.chart==="line")s.append(svgEl("path",{d:line()(xy),fill:"none",stroke:palette.positive,"stroke-width":2.5,"stroke-linejoin":"round"}));
+ block.points.forEach((p,i)=>{
+ const cx=xy[i][0],cy=xy[i][1];let g;
+ if(block.chart==="bar")g=mark(s,"rect",[x(i),Math.min(y(0),cy),x.bandwidth(),Math.max(1,Math.abs(y(0)-cy))],p.value<0?"negative":"positive",i+3);
+ else g=mark(s,"circle",[cx,cy,10],"positive",i+3);
+ g.append(svgEl("title",{},p.label+": "+p.value+(block.unit?" "+block.unit:"")));
+ let label=svgEl("text",{x:cx,y:H-m.b+19,"text-anchor":"end",transform:"rotate(-35 "+cx+" "+(H-m.b+19)+")",class:"axis"},p.label.length>12?p.label.slice(0,11)+"…":p.label);s.append(label);
+ if(block.points.length<=10)s.append(svgEl("text",{x:cx,y:cy+(p.value<0?14:-8),"text-anchor":"middle",class:"value"},p.value));
+ });
+ if(block.unit)s.append(svgEl("text",{x:m.l,y:13,class:"axis"},block.unit));
+ const panel=el("div","chart-panel");panel.append(s);
+ const details=el("details","data-table");details.append(el("summary",null,"View exact data"));const table=el("table");for(const p of block.points){const row=el("tr");add(row,el("th",null,p.label),el("td",null,p.value+(block.unit?" "+block.unit:"")),add(el("td"),cited(p.refs)));table.append(row)}details.append(table);panel.append(details);panel.append(button("Export SVG",()=>saveSvg(s,block.title),"quiet"));return panel;
+}
+function saveSvg(svg,title){const data=new XMLSerializer().serializeToString(svg);const blob=new Blob([data],{type:"image/svg+xml"});const url=URL.createObjectURL(blob);const a=el("a");a.href=url;a.download=title.replace(/[^\p{L}\p{N}_-]/gu,"-").slice(0,70)+".svg";a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)}
+function rowItem(item,i,type){let li=el("li","entry "+item.tone);const icon=el("span","index",type==="flow"||type==="timeline"||type==="story"?String(i+1):"•");const body=add(el("div","entry-body"),el("strong",null,item.label),cited(item.refs));if(item.detail)body.append(el("p",null,item.detail));return add(li,icon,body)}
+function story(block){let out=el("div","story");const list=el("ol","steps");const rows=block.items.map((item,i)=>rowItem(item,i,"story"));rows.forEach(r=>list.append(r));let index=0,timer=null;
+ const status=el("span","counter");const next=button("Next",()=>show(index+1));const back=button("Back",()=>show(index-1),"quiet");let play=button("Play",()=>{if(timer){clearInterval(timer);timer=null;play.textContent="Play";return}if(index===rows.length-1)show(0);play.textContent="Pause";timer=setInterval(()=>{if(index>=rows.length-1){clearInterval(timer);timer=null;play.textContent="Play"}else show(index+1)},1100)});const all=button("Show all",()=>{if(timer){clearInterval(timer);timer=null;play.textContent="Play"}show(rows.length-1)},"quiet");
+ function show(n){index=Math.max(0,Math.min(rows.length-1,n));rows.forEach((r,i)=>{r.hidden=i>index;r.classList.toggle("active",i===index)});status.textContent=(index+1)+" / "+rows.length;back.disabled=index===0;next.disabled=index===rows.length-1}
+ const controls=add(el("div","controls"),back,next,play,all,status);show(0);playback.push(()=>{if(timer)clearInterval(timer)});return add(out,controls,list)}
+function blockView(b){const sec=el("section","block block-"+b.type);add(sec,add(el("h2"),document.createTextNode(b.title),cited(b.refs)));
+ if(b.type==="metrics"){let grid=el("div","metrics");b.items.forEach(i=>{let card=add(el("div","metric "+i.tone),el("span","label",i.label),el("div","metric-value",i.value),cited(i.refs));if(i.detail)card.append(el("p",null,i.detail));grid.append(card)});sec.append(grid)}
+ else if(b.type==="chart")sec.append(chart(b));
+ else if(b.type==="story")sec.append(story(b));
+ else {const list=el("ol","entries "+b.type);b.items.forEach((i,j)=>list.append(rowItem(i,j,b.type)));sec.append(list)}
+ return sec}
+function render(){playback.forEach(fn=>fn());playback=[];generation++;appEl.replaceChildren();appEl.dataset.style=style;
+ const header=el("header");add(header,add(el("div","brand"),el("span","dot"),el("span",null,"WORLD2 / VISUAL")),add(el("div","switcher"),button("Sketch",()=>{style="sketch";render()},style==="sketch"?"selected":"quiet"),button("Clean",()=>{style="clean";render()},style==="clean"?"selected":"quiet")));
+ const hero=add(el("div","hero"),isDemo?el("div","eyebrow","ILLUSTRATIVE DEMO"):null,el("h1",null,current.title),el("p","summary",current.summary));if(current.audience)hero.append(el("div","audience","For "+current.audience));
+ add(appEl,header,hero,...current.blocks.map(blockView));
+ if(current.sources.length){const d=el("details","sources");d.append(el("summary",null,"Sources & evidence ("+current.sources.length+")"));for(const s of current.sources){let b=add(el("div","source"),el("strong",null,"["+s.id+"] "+s.label));if(s.excerpt)b.append(el("p",null,s.excerpt));d.append(b)}appEl.append(d)}
+ appEl.append(el("footer",null,"World2 Visual · Information rendered from caller-supplied data"));}
+function receive(result){try{let brief=result?.structuredContent?.brief??result?.brief;if(!brief)return;current=validateBrief(brief);style=current.style;isDemo=false;render()}catch(e){appEl.replaceChildren(el("p","error","Invalid visual brief: "+e.message));}}
+render();
+if(window.parent!==window){const bridge=new App({name:"World2 Visual",version:"0.1.0"});bridge.ontoolresult=receive;bridge.connect().catch(()=>{});}
+if(window.openai?.toolOutput)receive(window.openai.toolOutput);
+window.addEventListener("openai:set_globals",e=>{if(e.detail?.globals?.toolOutput)receive(e.detail.globals.toolOutput)});

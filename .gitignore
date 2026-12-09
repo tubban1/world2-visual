@@ -1,0 +1,6 @@
+node_modules/
+.vercel/
+.env*
+public/index.html
+lib/widget.generated.mjs
+.DS_Store
