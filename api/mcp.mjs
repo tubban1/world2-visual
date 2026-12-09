@@ -1,6 +1,10 @@
 import {StreamableHTTPServerTransport} from "@modelcontextprotocol/sdk/server/streamableHttp.js";
 import {createServer} from "../lib/server.mjs";
 export default async function handler(req,res){
+ const start=Date.now();
+ const allowed=new Set(["initialize","notifications/initialized","tools/list","resources/list","resources/read","prompts/list","tools/call","ping"]);
+ const method=allowed.has(req.body?.method)?req.body.method:"other";
+ res.on("finish",()=>{if(method!=="tools/call")console.info(JSON.stringify({event:"mcp.discovery",httpMethod:req.method,rpcMethod:method,status:res.statusCode,durationMs:Date.now()-start}));});
  res.setHeader("Cache-Control","no-store");
  if(req.method!=="POST"){res.setHeader("Allow","POST");return res.status(405).json({jsonrpc:"2.0",id:null,error:{code:-32000,message:"Stateless MCP: use POST."}});}
  const origin=req.headers.origin;
