@@ -1,7 +1,7 @@
 import {build} from "esbuild";import {mkdir,writeFile,readFile} from "node:fs/promises";
-await mkdir("public/assets/v020",{recursive:true});
+await mkdir("public/assets/v050",{recursive:true});
 for(const name of ["echarts","p5","konva","three"]){
- await build({entryPoints:["ui/engines/"+name+".js"],bundle:true,minify:true,format:"iife",target:"es2022",outfile:"public/assets/v020/"+name+".js",legalComments:"none"});
+ await build({entryPoints:["ui/engines/"+name+".js"],bundle:true,minify:true,format:"iife",target:"es2022",outfile:"public/assets/v050/"+name+".js",legalComments:"none"});
 }
 const result=await build({entryPoints:["ui/widget.js"],bundle:true,format:"iife",minify:true,write:false,target:"es2022"});
 const js=result.outputFiles[0].text.replace(/<\/script/gi,"<\\/script");

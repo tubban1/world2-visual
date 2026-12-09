@@ -1,9 +1,9 @@
-# World2 Visual v0.4.0
+# World2 Visual v0.5.0
 A stateless MCP App for turning verified information into visual briefs, narrated visual stories and interactive explorers. The caller performs semantic understanding and supplies a validated visual composition. No separate paid model, database or persistent content storage is required.
 
 **MCP endpoint:** https://visual.world2.co/mcp
 **Public tools:** `create_brief`, `create_story`, `create_explorer`
-**MCP Apps UI resource:** `ui://world2-visual/studio-v4.html`
+**MCP Apps UI resource:** `ui://world2-visual/studio-v5.html`
 
 ## Three modes, one composition model
 - Brief: a clickable visual composition with evidence, exact values, local edits and zoom.
@@ -20,3 +20,6 @@ Narration uses browser/device speech synthesis when available, preferring local 
 Node 22; `npm ci`, `npm test`, `npm run build`, `npm run dev`.
 Run `node test/protocol.mjs`, `node test/presentation-browser.mjs`, `node test/studio-browser.mjs`, `node test/browser.mjs`; set VISUAL_TEST_URL for deployed verification and CHROME_PATH for a different Chromium executable. Voice synchronization tests use a simulated speech provider, not an audible-device test.
 Open https://visual.world2.co/ for explicitly illustrative examples. No claim of ChatGPT app-directory approval. Old public tools from v0.1–v0.3 are retired, not aliases.
+
+## Visual themes
+Auto selects a visual theme using the presentation mode and scene structure. Sketch, Editorial (schema value clean), Technical, and Illustrative use a shared palette, typography, stroke, fill, surface and motion token system across SVG and the four embedded renderers. Switching does not alter data, equations, story position or current explorer inputs. Interactive engine panels are rebuilt when the theme changes; their local camera/drag state may reset. Theme selection is stored in the exported composition, not on the server.
