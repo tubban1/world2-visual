@@ -1,0 +1,7 @@
+import {init,use} from "echarts/core";
+import {BarChart,LineChart} from "echarts/charts";
+import {GridComponent,TooltipComponent,LegendComponent,DatasetComponent,DataZoomComponent} from "echarts/components";
+import {CanvasRenderer} from "echarts/renderers";
+use([BarChart,LineChart,GridComponent,TooltipComponent,LegendComponent,DatasetComponent,DataZoomComponent,CanvasRenderer]);
+window.World2VisualEngines??={};
+window.World2VisualEngines.echarts=(mount,b)=>{mount.style.height="310px";let c=init(mount),dark=matchMedia("(prefers-color-scheme: dark)").matches,fg=dark?"#d5e3df":"#344f50";c.setOption({animation:!matchMedia("(prefers-reduced-motion: reduce)").matches,color:["#31816c","#ba7b28","#71849a","#ba535c","#8b6cab","#547eab"],textStyle:{color:fg,fontFamily:"system-ui"},grid:{left:54,right:20,top:42,bottom:65,containLabel:true},tooltip:{trigger:"axis",renderMode:"richText",confine:true},legend:{textStyle:{color:fg},type:"scroll"},xAxis:{type:"category",data:b.categories,axisLabel:{color:fg,rotate:b.categories.length>5?30:0,overflow:"truncate",width:100}},yAxis:{type:"value",name:b.unit??"",axisLabel:{color:fg},splitLine:{lineStyle:{color:dark?"#3a4d4e":"#d9e1df"}}},series:b.series.map(s=>({name:s.label,type:b.chart==="line"?"line":"bar",stack:b.chart==="stacked"?"total":undefined,data:s.values,connectNulls:false,emphasis:{focus:"series"},showSymbol:true,barMaxWidth:50}))});let ro=new ResizeObserver(()=>c.resize());ro.observe(mount);return()=>{ro.disconnect();c.dispose()}};

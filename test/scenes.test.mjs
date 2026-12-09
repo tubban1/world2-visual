@@ -1,0 +1,16 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {validateBrief} from "../lib/brief.mjs";
+import {studioDemo} from "../lib/scenes.mjs";
+const fresh=()=>structuredClone(studioDemo);
+test("studio validates all six scene types",()=>{assert.deepEqual(validateBrief(fresh()).blocks.map(b=>b.type),["diagram","series","units","story","board","space"])});
+test("rejects invalid graph edge",()=>{let x=fresh();x.blocks[0].edges[0].to="unknown";assert.throws(()=>validateBrief(x),/Invalid edge endpoint/)});
+test("rejects duplicate node identifiers",()=>{let x=fresh();x.blocks[0].nodes[1].id=x.blocks[0].nodes[0].id;assert.throws(()=>validateBrief(x),/Duplicate node ID/)});
+test("rejects incomplete free positions",()=>{let x=fresh();delete x.blocks[0].nodes[0].y;assert.throws(()=>validateBrief(x),/paired x\/y/)});
+test("rejects unknown node evidence",()=>{let x=fresh();x.blocks[0].nodes[0].refs=["missing"];assert.throws(()=>validateBrief(x),/Unknown source reference/)});
+test("rejects series length mismatch",()=>{let x=fresh();x.blocks[1].series[0].values.pop();assert.throws(()=>validateBrief(x),/match category count/)});
+test("preserves null missing values and negative numbers",()=>{let x=fresh();x.blocks[1].series[0].values=[null,-2,0,9];assert.deepEqual(validateBrief(x).blocks[1].series[0].values,[null,-2,0,9])});
+test("rejects fractional quantity",()=>{let x=fresh();x.blocks[2].items[0].count=1.5;assert.throws(()=>validateBrief(x))});
+test("rejects excessive quantity marks",()=>{let x=fresh();x.blocks[2].items=Array.from({length:4},(_,i)=>({label:"Item "+i,count:200}));assert.throws(()=>validateBrief(x),/600 visible units/)});
+test("rejects missing 3D coordinates",()=>{let x=fresh();delete x.blocks[5].nodes[0].z;assert.throws(()=>validateBrief(x))});
+test("rejects executable payload field",()=>{let x=fresh();x.blocks[0].javascript="alert(1)";assert.throws(()=>validateBrief(x))});

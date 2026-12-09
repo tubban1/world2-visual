@@ -1,7 +1,10 @@
 import rough from "roughjs";
 import {scaleLinear,scaleBand,line,extent} from "d3";
 import {App} from "@modelcontextprotocol/ext-apps";
-import {demo,validateBrief} from "../lib/brief.mjs";
+import {validateBrief} from "../lib/brief.mjs";
+import {studioDemo} from "../lib/scenes.mjs";
+import {diagram,sketchStory,lazyEngine,accessibleGraph,exactData} from "./scene.js";
+const demo=validateBrief(studioDemo);
 const appEl=document.getElementById("app");
 const NS="http://www.w3.org/2000/svg";
 let current=demo,style="sketch",isDemo=true,playback=[],generation=0;
@@ -52,17 +55,20 @@ function story(block){let out=el("div","story");const list=el("ol","steps");cons
 function blockView(b){const sec=el("section","block block-"+b.type);add(sec,add(el("h2"),document.createTextNode(b.title),cited(b.refs)));
  if(b.type==="metrics"){let grid=el("div","metrics");b.items.forEach(i=>{let card=add(el("div","metric "+i.tone),el("span","label",i.label),el("div","metric-value",i.value),cited(i.refs));if(i.detail)card.append(el("p",null,i.detail));grid.append(card)});sec.append(grid)}
  else if(b.type==="chart")sec.append(chart(b));
- else if(b.type==="story")sec.append(story(b));
+ else if(b.type==="story")sec.append(sketchStory(b,style,playback));
+ else if(b.type==="diagram")sec.append(diagram(b,style,playback));
+ else if(b.type==="flow"||b.type==="timeline"){let graph={title:b.title,type:"diagram",layout:"free",nodes:b.items.map((i,j)=>({id:String(j),label:i.label,detail:i.detail,tone:i.tone,refs:i.refs,shape:j===0||j===b.items.length-1?"circle":"box",x:10+80*(j%3)/Math.min(2,b.items.length-1),y:b.items.length<=3?50:10+80*Math.floor(j/3)/Math.max(1,Math.ceil(b.items.length/3)-1)})),edges:b.items.slice(1).map((_,i)=>({from:String(i),to:String(i+1),refs:[]}))};sec.append(diagram(graph,style,playback));}
+ else if(b.type==="board"||b.type==="space"){sec.append(lazyEngine(b.type==="board"?"konva":"three",b,playback),accessibleGraph(b));}
+ else if(b.type==="units"||b.type==="series"){sec.append(lazyEngine(b.type==="units"?"p5":"echarts",b,playback),exactData(b));}
  else {const list=el("ol","entries "+b.type);b.items.forEach((i,j)=>list.append(rowItem(i,j,b.type)));sec.append(list)}
  return sec}
 function render(){playback.forEach(fn=>fn());playback=[];generation++;appEl.replaceChildren();appEl.dataset.style=style;
  const header=el("header");add(header,add(el("div","brand"),el("span","dot"),el("span",null,"WORLD2 / VISUAL")),add(el("div","switcher"),button("Sketch",()=>{style="sketch";render()},style==="sketch"?"selected":"quiet"),button("Clean",()=>{style="clean";render()},style==="clean"?"selected":"quiet")));
  const hero=add(el("div","hero"),isDemo?el("div","eyebrow","ILLUSTRATIVE DEMO"):null,el("h1",null,current.title),el("p","summary",current.summary));if(current.audience)hero.append(el("div","audience","For "+current.audience));
- add(appEl,header,hero,...current.blocks.map(blockView));
+ add(appEl,header,hero);const editorial=el("div","editorial");current.blocks.forEach(b=>editorial.append(blockView(b)));appEl.append(editorial);
  if(current.sources.length){const d=el("details","sources");d.append(el("summary",null,"Sources & evidence ("+current.sources.length+")"));for(const s of current.sources){let b=add(el("div","source"),el("strong",null,"["+s.id+"] "+s.label));if(s.excerpt)b.append(el("p",null,s.excerpt));d.append(b)}appEl.append(d)}
  appEl.append(el("footer",null,"World2 Visual · Information rendered from caller-supplied data"));}
 function receive(result){try{let brief=result?.structuredContent?.brief??result?.brief;if(!brief)return;current=validateBrief(brief);style=current.style;isDemo=false;render()}catch(e){appEl.replaceChildren(el("p","error","Invalid visual brief: "+e.message));}}
-render();
-if(window.parent!==window){const bridge=new App({name:"World2 Visual",version:"0.1.0"});bridge.ontoolresult=receive;bridge.connect().catch(()=>{});}
+if(window.parent!==window){appEl.replaceChildren(el("p","loading","Preparing your visual explanation…"));const bridge=new App({name:"World2 Visual",version:"0.2.0"});bridge.ontoolresult=receive;bridge.connect().catch(()=>{if(isDemo)appEl.replaceChildren(el("p","error","Unable to connect to the MCP App host."));});}else render();
 if(window.openai?.toolOutput)receive(window.openai.toolOutput);
 window.addEventListener("openai:set_globals",e=>{if(e.detail?.globals?.toolOutput)receive(e.detail.globals.toolOutput)});

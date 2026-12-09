@@ -4,3 +4,4 @@ node_modules/
 public/index.html
 lib/widget.generated.mjs
 .DS_Store
+public/assets/
