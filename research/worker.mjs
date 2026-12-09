@@ -1,9 +1,6 @@
 import {labRoute} from "./lab/worker.mjs";
-import {authorize,keys} from "./oidc.mjs";
-async function trustedKeys(db,issuer,force=false){
- if(!force){const row=await db.prepare("SELECT keys_json FROM workload_jwks WHERE issuer=? AND expires_ms>?").bind(issuer,Date.now()).first();if(row){const j=JSON.parse(row.keys_json);if(Array.isArray(j)&&j.length)return j;}}
- const list=await keys(issuer,force);const now=Date.now();await db.prepare("INSERT OR REPLACE INTO workload_jwks(issuer,keys_json,expires_ms) VALUES(?,?,?)").bind(issuer,JSON.stringify(list),now+300000).run();return list;
-}
+import {authorize} from "./oidc.mjs";
+import {trustedKeys,renewPublicKeys} from "./jwks-cache.mjs";
 const modes=["brief","story","explorer"],layouts=["sequence","compare","network","layers","overview","freeform","unknown"],styles=["auto","sketch","clean","technical","illustrative","unknown"],langs=["en","zh","de","fr","unknown"],categories=["business","education","science","technology","news","project","personal","other"];
 const one=(x,list)=>list.includes(x),integer=(x,max)=>Number.isInteger(x)&&x>=0&&x<=max,id=x=>typeof x==="string"&&/^[a-f0-9-]{36}$/.test(x),token=x=>typeof x==="string"&&/^[a-f0-9]{64}$/.test(x);
 const response=(status,body)=>Response.json(body,{status,headers:{"Cache-Control":"no-store"}});
@@ -57,5 +54,5 @@ export default {
  }
  return response(404,{error:"not_found"});
  }catch{return response(503,{error:"storage_unavailable"})}},
- async scheduled(_controller,env,ctx){ctx.waitUntil(cleanup(env.DB))}
+ async scheduled(_controller,env,ctx){ctx.waitUntil(Promise.all([cleanup(env.DB),renewPublicKeys(env.DB)]))}
 };

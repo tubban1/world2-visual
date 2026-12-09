@@ -1,6 +1,6 @@
 // Only the exact production Vercel project is trusted. No account-wide or long-lived credential.
 const owner="tubbans-projects-c58b36e6",project="world2-visual",projectId="prj_jnO8yCdAXidbhEApyjn7DidqJI4x",ownerId="team_QN3H1ExnSFCPFiJPh0qLyUJ0";
-const issuers=["https://oidc.vercel.com/"+owner,"https://oidc.vercel.com"];
+export const issuers=["https://oidc.vercel.com/"+owner,"https://oidc.vercel.com"];
 const dec=s=>Uint8Array.from(atob(s.replace(/-/g,"+").replace(/_/g,"/").padEnd(Math.ceil(s.length/4)*4,"=")),x=>x.charCodeAt(0));
 const json=s=>JSON.parse(new TextDecoder().decode(dec(s)));
 let jwks=new Map();
@@ -10,12 +10,12 @@ export async function keys(issuer,force=false){
  // The relay is part of the exact trusted production project, returns only public official keys.
  // The direct official endpoint is a secondary route. Fail closed if both fail.
  const scope=issuer.endsWith("/"+owner)?"team":"global";
- const routes=[["relay","https://visual.world2.co/api/jwks?scope="+scope],["official",issuer+"/.well-known/jwks"]];
+ const routes=[["official",issuer+"/.well-known/jwks"],["relay","https://visual.world2.co/api/jwks?scope="+scope]];
  for(const [source,url] of routes){
  try{
  const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),1500);
- let r;try{r=await fetch(url,{signal:ctrl.signal,redirect:"error"});}finally{clearTimeout(timer)}
- if(!r.ok)throw Error("http");
+ let r;try{r=await fetch(url,{signal:ctrl.signal,redirect:"manual"});}finally{clearTimeout(timer)}
+ if(r.status!==200)throw Error("http_"+r.status);
  const data=await r.json();
  if(source==="relay"&&data.issuer!==issuer)throw Error("issuer");
  if(!Array.isArray(data.keys)||!data.keys.length||data.keys.length>32)throw Error("keys");
