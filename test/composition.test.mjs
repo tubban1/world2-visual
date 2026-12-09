@@ -1,0 +1,16 @@
+import test from "node:test";import assert from "node:assert/strict";import {compositionDemo,validateComposition,applyEdits} from "../lib/composition.mjs";
+const fresh=()=>structuredClone(compositionDemo);
+test("freeform demo and narrative valid",()=>{const d=validateComposition(fresh());assert.equal(d.steps.length,3);assert.ok(d.elements.length>=15)});
+test("duplicate ids rejected",()=>{let d=fresh();d.elements.push(d.elements[0]);assert.throws(()=>validateComposition(d),/Duplicate/)});
+test("unknown references rejected",()=>{let d=fresh();d.elements[0].refs=["bogus"];assert.throws(()=>validateComposition(d),/Unknown source/)});
+test("canvas bounds enforced",()=>{let d=fresh();d.elements[0].x=899;assert.throws(()=>validateComposition(d),/outside canvas/)});
+test("story cannot reference hidden focus",()=>{let d=fresh();d.steps[0].focus=["one"];assert.throws(()=>validateComposition(d),/Invalid step/)});
+test("story cannot move unknown object",()=>{let d=fresh();d.steps[0].moves=[{id:"no",x:1,y:1}];assert.throws(()=>validateComposition(d),/Invalid step/)});
+test("all elements must appear",()=>{let d=fresh();d.steps.forEach(s=>s.show=s.show.filter(id=>id!=="end"));assert.throws(()=>validateComposition(d),/Every element/)});
+test("arbitrary code rejected",()=>{let d=fresh();d.elements[0].html="<script>alert(1)</script>";assert.throws(()=>validateComposition(d))});
+test("move updates stable ID and keyframe positions",()=>{let d=applyEdits(fresh(),[{op:"move",id:"paper1",x:58,y:173}]);assert.equal(d.elements.find(e=>e.id==="paper1").x,58);assert.equal(d.steps[1].moves.find(m=>m.id==="paper1").x,48)});
+test("edit text and color preserves unrelated data",()=>{let before=fresh(),after=applyEdits(before,[{op:"text",id:"headline",text:"A new headline"},{op:"tone",id:"questions",tone:"blue"}]);assert.equal(after.elements.find(e=>e.id==="headline").text,"A new headline");assert.deepEqual(after.sources,before.sources);assert.deepEqual(after.steps,before.steps)});
+test("bad edits rejected atomically",()=>{let d=fresh();assert.throws(()=>applyEdits(d,[{op:"move",id:"paper1",x:890,y:173}]),/outside canvas/);assert.equal(d.elements.find(e=>e.id==="paper1").x,48)});
+test("donut rejects negative and zero total",()=>{let d=fresh();d.steps=[];d.elements=[{id:"a",kind:"chart",chart:"donut",x:10,y:10,w:300,h:220,data:[{label:"x",value:2},{label:"y",value:-1}]},d.elements[0]];assert.throws(()=>validateComposition(d),/Donut/);d.elements[0].data[0].value=0;d.elements[0].data[1].value=0;assert.throws(()=>validateComposition(d),/Donut/)});
+test("exact chart values preserved including negative and zero",()=>{let d=fresh();d.steps=[];d.elements=[{id:"a",kind:"chart",chart:"bar",x:10,y:10,w:300,h:220,data:[{label:"x",value:0},{label:"y",value:-1}]},d.elements[0]];assert.deepEqual(validateComposition(d).elements[0].data,d.elements[0].data)});
+test("rejects undersized count diagram",()=>{let d=fresh();d.steps=[];d.elements=[{id:"a",kind:"units",x:10,y:10,w:80,h:20,count:3,unit:"checks",label:"tiny"},d.elements[0]];assert.throws(()=>validateComposition(d),/Units too small/)});

@@ -2,12 +2,14 @@ import rough from "roughjs";
 import {scaleLinear,scaleBand,line,extent} from "d3";
 import {App} from "@modelcontextprotocol/ext-apps";
 import {validateBrief} from "../lib/brief.mjs";
+import {compositionDemo,validateComposition} from "../lib/composition.mjs";
+import {createCompositionView} from "./composition.js";
 import {studioDemo} from "../lib/scenes.mjs";
 import {diagram,sketchStory,lazyEngine,accessibleGraph,exactData} from "./scene.js";
 const demo=validateBrief(studioDemo);
 const appEl=document.getElementById("app");
 const NS="http://www.w3.org/2000/svg";
-let current=demo,style="sketch",isDemo=true,playback=[],generation=0;
+let current=demo,composition=new URLSearchParams(location.search).get("gallery")==="engines"?null:compositionDemo,bridge=null,style="sketch",isDemo=true,playback=[],generation=0;
 function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
 function svgEl(tag,attrs={},text){const e=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));if(text!=null)e.textContent=text;return e}
 function button(label,fn,cls){let b=el("button",cls,label);b.type="button";b.addEventListener("click",fn);return b}
@@ -63,12 +65,23 @@ function blockView(b){const sec=el("section","block block-"+b.type);add(sec,add(
  else {const list=el("ol","entries "+b.type);b.items.forEach((i,j)=>list.append(rowItem(i,j,b.type)));sec.append(list)}
  return sec}
 function render(){playback.forEach(fn=>fn());playback=[];generation++;appEl.replaceChildren();appEl.dataset.style=style;
+ if(composition){renderComposition();return;}
  const header=el("header");add(header,add(el("div","brand"),el("span","dot"),el("span",null,"WORLD2 / VISUAL")),add(el("div","switcher"),button("Sketch",()=>{style="sketch";render()},style==="sketch"?"selected":"quiet"),button("Clean",()=>{style="clean";render()},style==="clean"?"selected":"quiet")));
  const hero=add(el("div","hero"),isDemo?el("div","eyebrow","ILLUSTRATIVE DEMO"):null,el("h1",null,current.title),el("p","summary",current.summary));if(current.audience)hero.append(el("div","audience","For "+current.audience));
  add(appEl,header,hero);const editorial=el("div","editorial");current.blocks.forEach(b=>editorial.append(blockView(b)));appEl.append(editorial);
  if(current.sources.length){const d=el("details","sources");d.append(el("summary",null,"Sources & evidence ("+current.sources.length+")"));for(const s of current.sources){let b=add(el("div","source"),el("strong",null,"["+s.id+"] "+s.label));if(s.excerpt)b.append(el("p",null,s.excerpt));d.append(b)}appEl.append(d)}
  appEl.append(el("footer",null,"World2 Visual · Information rendered from caller-supplied data"));}
-function receive(result){try{let brief=result?.structuredContent?.brief??result?.brief;if(!brief)return;current=validateBrief(brief);style=current.style;isDemo=false;render()}catch(e){appEl.replaceChildren(el("p","error","Invalid visual brief: "+e.message));}}
-if(window.parent!==window){appEl.replaceChildren(el("p","loading","Preparing your visual explanation…"));const bridge=new App({name:"World2 Visual",version:"0.2.0"});bridge.ontoolresult=receive;bridge.connect().catch(()=>{if(isDemo)appEl.replaceChildren(el("p","error","Unable to connect to the MCP App host."));});}else render();
+function renderComposition(){
+ const d=composition;const header=el("header","studio-header");const switcher=el("div","switcher");
+ switcher.append(button("Sketch",()=>{composition={...composition,style:"sketch"};render()},d.style==="sketch"?"selected":"quiet"),button("Clean",()=>{composition={...composition,style:"clean"};render()},d.style==="clean"?"selected":"quiet"));
+ if(isDemo)switcher.append(button("Engine gallery",()=>{composition=null;render()},"quiet"));
+ header.append(add(el("div","brand"),el("span","dot"),el("span",null,"WORLD2 / VISUAL")),switcher);
+ const hero=el("div","hero studio-hero");if(isDemo)hero.append(el("div","eyebrow","ILLUSTRATIVE DEMO"));hero.append(el("h1",null,d.title),el("p","summary",d.summary));appEl.append(header,hero);
+ const view=createCompositionView(d,{isDemo,bridge,onChange:doc=>{composition=doc}});appEl.append(view.element);playback.push(view.dispose);
+ if(d.sources.length){const sources=el("details","sources");sources.append(el("summary",null,d.language==="zh"?"全部来源":"All sources ("+d.sources.length+")"));for(const s of d.sources){let e=add(el("div","source"),el("strong",null,"["+s.id+"] "+s.label));if(s.excerpt)e.append(el("p",null,s.excerpt));sources.append(e)}appEl.append(sources)}
+ appEl.append(el("footer",null,"World2 Visual · Composed from caller-supplied information"));
+ }
+ function receive(result){try{const data=result?.structuredContent??result;const doc=data?.composition;if(doc){composition=validateComposition(doc);isDemo=false;render();return;}let brief=data?.brief;if(!brief)return;composition=null;current=validateBrief(brief);style=current.style;isDemo=false;render()}catch(e){appEl.replaceChildren(el("p","error","Invalid visual document: "+e.message));}}
+if(window.parent!==window){appEl.replaceChildren(el("p","loading","Preparing your visual explanation…"));bridge=new App({name:"World2 Visual",version:"0.3.0"});bridge.ontoolresult=receive;bridge.connect().catch(()=>{if(isDemo)appEl.replaceChildren(el("p","error","Unable to connect to the MCP App host."));});}else render();
 if(window.openai?.toolOutput)receive(window.openai.toolOutput);
 window.addEventListener("openai:set_globals",e=>{if(e.detail?.globals?.toolOutput)receive(e.detail.globals.toolOutput)});

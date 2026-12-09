@@ -9,7 +9,7 @@ const t=await r.text();if(!r.ok)throw Error(r.status+' '+t.slice(0,300));let j=J
 try{
 await new Promise((resolve,reject)=>{const t=setTimeout(()=>reject(Error('startup timeout')),7000);child.stdout.on('data',b=>{if(String(b).includes('4182')){clearTimeout(t);resolve()}});child.once('exit',c=>{clearTimeout(t);reject(Error('server exited '+c))});child.stderr.on('data',b=>process.stderr.write(b));});
 const init=await rpc('initialize',{protocolVersion:'2025-11-25',capabilities:{},clientInfo:{name:'visual-check',version:'1'}});console.log('initialize',init.protocolVersion,init.serverInfo);
-const list=await rpc('tools/list',{});console.log('tools',list.tools.map(t=>t.name));assert.equal(list.tools.length,2);
+const list=await rpc('tools/list',{});console.log('tools',list.tools.map(t=>t.name));assert.equal(list.tools.length,3);
 const resources=await rpc('resources/list',{});console.log('resources',resources.resources.map(r=>r.uri));
 const result=await rpc('tools/call',{name:'visualize_information',arguments:demo});assert.equal(result.structuredContent.brief.title,demo.title);console.log('visual result',result.structuredContent.brief.blocks.map(b=>b.type));
 const resource=await rpc('resources/read',{uri:resources.resources[0].uri});console.log('widget MIME',resource.contents[0].mimeType,resource.contents[0].text.length);assert.ok(resource.contents[0].text.includes('WORLD2 / VISUAL'));

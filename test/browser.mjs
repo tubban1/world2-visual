@@ -11,7 +11,7 @@ try {
  browser=await chromium.launch({executablePath:process.env.CHROME_PATH||"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",headless:true,args:["--enable-unsafe-swiftshader","--use-angle=swiftshader"]});
  const p=await browser.newPage({viewport:{width:1060,height:900},reducedMotion:"reduce"});
  const errors=[];p.on("pageerror",e=>errors.push(e.message));p.on("console",m=>{if(m.type()==="error")console.log("console:",m.text().slice(0,250))});p.on("requestfailed",r=>console.log("request failed:",r.url(),r.failure()?.errorText));
- await p.goto(base,{waitUntil:"networkidle"});
+ await p.goto(base+"/?gallery=engines",{waitUntil:"networkidle"});
  await p.waitForFunction(()=>!!document.querySelector(".scene-node"),null,{timeout:15000});
  assert.equal(await p.locator(".block-diagram .scene-node").count(),4);
  await p.locator(".block-diagram .scene-node").first().click({timeout:8000});
@@ -30,6 +30,6 @@ try {
  await p.getByRole("button",{name:"Sketch",exact:true}).click();
  await p.waitForFunction(()=>document.querySelectorAll(".engine-mount canvas").length>=4,null,{timeout:15000});
  await p.screenshot({path:process.env.VISUAL_SCREENSHOT||"/tmp/world2-visual-v020.png",fullPage:true});
- const mobile=await browser.newPage({viewport:{width:390,height:844},reducedMotion:"reduce"});mobile.on("pageerror",e=>errors.push(e.message));await mobile.goto(base,{waitUntil:"networkidle"});await mobile.waitForFunction(()=>document.querySelectorAll(".engine-mount canvas").length>=4,null,{timeout:15000});assert.ok(await mobile.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),"mobile horizontal overflow");await mobile.screenshot({path:"/tmp/world2-visual-v020-mobile.png",fullPage:true});
+ const mobile=await browser.newPage({viewport:{width:390,height:844},reducedMotion:"reduce"});mobile.on("pageerror",e=>errors.push(e.message));await mobile.goto(base+"/?gallery=engines",{waitUntil:"networkidle"});await mobile.waitForFunction(()=>document.querySelectorAll(".engine-mount canvas").length>=4,null,{timeout:15000});assert.ok(await mobile.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),"mobile horizontal overflow");await mobile.screenshot({path:"/tmp/world2-visual-v020-mobile.png",fullPage:true});
  assert.deepEqual(errors,[]);console.log("PASS all renderers, graph selection, story steps, board reset, style changes, mobile layout");
 } finally {if(browser)await browser.close();if(child)child.kill();}
