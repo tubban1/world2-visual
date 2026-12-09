@@ -1,0 +1,4 @@
+export const professional={title:"Professional visual test",summary:"Synthetic geometry and vector fixture.",style:"clean",canvas:{width:900,height:620},elements:[
+{id:"header",kind:"text",x:30,y:10,w:840,h:55,text:"Geometry and curves",role:"heading",weight:"bold"},
+{id:"curve",kind:"vector",x:30,y:85,w:260,h:220,commands:[{op:"M",to:[0,50]},{op:"C",control:[20,0],control2:[80,100],to:[100,50]},{op:"Q",control:[50,100],to:[0,50]},{op:"Z"}],fill:"dots",clip:"ellipse",tone:"blue"},
+{id:"space",kind:"engine",x:310,y:85,w:560,h:490,scene:{type:"space",title:"Synthetic solids",axes:true,section:{axis:"x",position:10},nodes:[{id:"a",label:"Cylinder",x:25,y:50,z:50,solid:"cylinder",dimensions:[1.5,2,1.5],material:"metal",motion:{to:[75,50,50]}},{id:"b",label:"Torus",x:70,y:65,z:50,solid:"torus",dimensions:[2,2,2],material:"glass"}],edges:[{from:"a",to:"b"}]}}]};
