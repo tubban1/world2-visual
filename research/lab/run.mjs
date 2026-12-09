@@ -45,13 +45,13 @@ try{
  await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
  const actualHeight=await page.locator(".canvas-viewport svg").getAttribute("viewBox").then(v=>Number(v.split(/\s+/).at(-1)));
  const chosen=p.layoutReview?.variants.find(v=>Math.round(doc.canvas.height*v.scale)===actualHeight);
- const actual=chosen?resizeSemantic(doc,chosen.scale):doc;
+ const actual=vp.width<=600&&p.portrait?p.portrait:(chosen?resizeSemantic(doc,chosen.scale):doc);
  const stages=[];
  if(mode==="story"){
- for(let i=0;i<doc.steps.length;i++){const step=doc.steps[i];stages.push(await inspect(page,actual,t.facts.filter(f=>step.show.includes(f.id))));if(i<doc.steps.length-1){await page.getByRole("button",{name:"Next",exact:true}).click();await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))))}}
+ for(let i=0;i<doc.steps.length;i++){const step=actual.steps[i];stages.push(await inspect(page,actual,t.facts.filter(f=>step.show.includes(f.id))));if(i<doc.steps.length-1){await page.getByRole("button",{name:"Next",exact:true}).click();await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))))}}
  }else stages.push(await inspect(page,actual,t.facts));
  const worst=k=>Math.max(...stages.map(s=>s[k]));
- const final=stages.at(-1),row={id:hash([version,revision,t.id,arm,vp.width]).slice(0,40),taskId:t.id,benchmarkVersion:version,revision,producer:"internal-deterministic",arm,mode,style:doc.style,layout:t.intent,viewport:vp.width,documentHash:hash(actual),selectedLayout:chosen?.name??"balanced",sourceHash:hash(t.source),elapsedMs:Math.round(performance.now()-start),stageCount:stages.length,factCount:t.facts.length,visibleFacts:final.visibleFacts,missing:worst("missing"),clipped:worst("clipped"),overlap:worst("overlap"),small:worst("small"),pageOverflow:stages.some(s=>s.pageOverflow),browserErrors:errors.length-startErrors,issues:[...new Set(stages.flatMap(s=>s.errors))].slice(0,64),measurement:"actual-dom-v1",humanAccuracy:null,agentAccuracy:null};
+ const final=stages.at(-1),row={id:hash([version,revision,t.id,arm,vp.width]).slice(0,40),taskId:t.id,benchmarkVersion:version,revision,producer:"internal-deterministic",arm,mode,style:doc.style,layout:t.intent,viewport:vp.width,documentHash:hash(actual),selectedLayout:vp.width<=600&&p.portrait?"portrait":chosen?.name??"balanced",sourceHash:hash(t.source),elapsedMs:Math.round(performance.now()-start),stageCount:stages.length,factCount:t.facts.length,visibleFacts:final.visibleFacts,missing:worst("missing"),clipped:worst("clipped"),overlap:worst("overlap"),small:worst("small"),pageOverflow:stages.some(s=>s.pageOverflow),browserErrors:errors.length-startErrors,issues:[...new Set(stages.flatMap(s=>s.errors))].slice(0,64),measurement:"actual-dom-v1",humanAccuracy:null,agentAccuracy:null};
  records.push(row);
  if(t.id.endsWith("-01")&&vp.width===1100){let path=out+"/"+t.id+"-"+arm+".png";await page.screenshot({path,fullPage:true});}
  }
