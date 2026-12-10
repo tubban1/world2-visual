@@ -90,6 +90,10 @@ curl -sS https://visual.world2.co/mcp \
   -d '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"get_visual_guide","arguments":{"topic":"plan"}}}'
 ```
 
+## Creative visual expression
+
+World2 Visual is developing an open-ended creative grammar rather than a gallery of fixed templates. Ask for a visual metaphor that fits your content and taste, not just another chart. The first CVA slice supports custom repeated glyphs, grid/radial/spiral/phyllotaxis/seeded scatter/path placement, color gradients, art-directed canvas paper/ink/font/texture and exact-count explorer bindings. These compose across brief, story and explorer. Start with `get_visual_guide(topic:"creative")`; read the focused sections only as needed. See [CVA research](docs/CREATIVE-VISUAL-ATLAS.md) and [implementation charter](docs/CVA-IMPLEMENTATION.md). Advanced procedural fields, hybrid stories and independent design evaluation are not yet delivered.
+
 ## Directed stories
 
 Ask your agent for a story with one of three motion directions. This is part of the native `create_story` work, not a separate video generation service.
@@ -124,7 +128,7 @@ See the local studio at http://127.0.0.1:4182. Run `node test/protocol.mjs`, `no
 
 ## Boundaries and project information
 
-- Server version: **0.13.0**. The 2025-11-25 and 2026-07-28 MCP paths are tested. Actual host compatibility is separate from SDK-level testing.
+- Server version: **0.14.0**. The 2025-11-25 and 2026-07-28 MCP paths are tested. Actual host compatibility is separate from SDK-level testing.
 - The service validates structured input and preserves supplied facts; it is not a fact-checking oracle or a guarantee of professional aesthetic quality.
 - The 180-second static-heavy story export is verified; fully dynamic 3D video performance and codec/device compatibility vary.
 - [Architecture and release history](docs/ARCHITECTURE-HISTORY.md) · [Acceptance register](docs/VIS-ROADMAP.md) · [Research protocol](research/lab/PROTOCOL.md)
