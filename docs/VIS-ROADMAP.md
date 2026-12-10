@@ -66,3 +66,6 @@ CVA-03/04/05 incremental: gradient vector paint and deterministic wave/orbit/con
 
 ## v0.16.0 — CVA expressive art
 CVA-03/04/05/07 incremental: integrated particles with trails, smooth pressure bristles, illustrative wash layers, adjustable cartoon figures and speech bubbles, native lettering and comparative concept guidance. Three independent compositions of the same input. See CVA-IMPLEMENTATION.md for capabilities, evidence and limits.
+
+## v0.21.0 — integrated CVA 0.17–0.21
+[Roadmap and capability boundaries](CVA-17-21.md): structured data-to-art, composable scene groups, four procedural surface materials, kinetic native lettering, and a brief-only heuristic creative director. No new runtime dependencies or MCP tools. Subjective creative quality, full character rig, physically based materials and autonomous prose concept generation remain open.
