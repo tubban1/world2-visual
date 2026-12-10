@@ -39,3 +39,9 @@ Professional evidence: test/professional.test.mjs, test/professional-browser.mjs
 | VIS-021 | 2026-07-28 SDK and 2025-11-25 path verified. Real AppBridge sandbox host tests across Chromium, Firefox, WebKit. Native ChatGPT/Claude review and ARE independent adjudication remain distinct acceptance steps. |
 
 Regression: npm test, npm run build, protocol.mjs, protocol-modern.mjs, next-visual-browser.mjs (VIS_AUDIO=1 VIS_MP4=1; VIS_LONG=1 VIS_MP4=1), host-bridge-browser.mjs, scripts/benchmark-contract.mjs. No additional paid TTS, video or model service.
+
+## v0.12.1 — public feedback and export performance
+
+Issue #5: Chinese-locale p5 external locale requests removed by bundling the production build without friendly-error translation loading; independent gallery navigation; play/pause ARIA state; executable topic examples and element schemas; reuse ECharts instance on bounded scenario updates; requestAnimationFrame resize coalescing; HiDPI p5 marks and demo labels. Explicit chart point tone is caller-selected, never inferred from data.
+
+Full 180-second static-heavy mathematical story: actual Chromium export, 5,400 frames, 30 FPS, 1,746,022 bytes, 117.678 seconds elapsed, 14 raster paints. Identical states and caption text reuse the painted frame; dynamic embedded panels remain on the conservative per-frame path. This is not an all-motion/3D performance guarantee. See test/next-visual-browser.mjs (VIS_MAX).
