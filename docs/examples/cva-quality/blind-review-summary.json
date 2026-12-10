@@ -1,0 +1,189 @@
+{
+  "scope": "one separate blinded AI evaluator; not a human panel or general model benchmark",
+  "weights": {
+    "novelty": 25,
+    "impact": 20,
+    "integration": 20,
+    "composition": 15,
+    "detail": 10,
+    "clarity": 10
+  },
+  "means": {
+    "expressive": 67.0,
+    "control": 56.0
+  },
+  "wins": {
+    "expressive": 11,
+    "control": 4,
+    "tie": 1
+  },
+  "rows": [
+    {
+      "theme": "pigment",
+      "scores": {
+        "expressive": 51.0,
+        "control": 65.0
+      },
+      "preferred": "control",
+      "reason": "B gives spreading ink a more distinctive flowing form, though the single ribbon reads more like a stroke than diffusion. A is clear but its three static blots barely explain spreading."
+    },
+    {
+      "theme": "silk",
+      "scores": {
+        "control": 55.0,
+        "expressive": 66.0
+      },
+      "preferred": "expressive",
+      "reason": "B’s textured, shifting highlights integrate with the fabric surface and make the light-following idea evocative. A’s smooth bands are clear but feel more like a gradient overlay than a highlight on illustrated fabric."
+    },
+    {
+      "theme": "dance",
+      "scores": {
+        "control": 53.0,
+        "expressive": 58.0
+      },
+      "preferred": "control",
+      "reason": "A reads immediately as a theatrical poster with an expressive gesture, while B’s compact, overlapping figure is harder to parse. Neither clearly demonstrates how parent-joint rotation changes child joints."
+    },
+    {
+      "theme": "glyph",
+      "scores": {
+        "control": 37.0,
+        "expressive": 33.0
+      },
+      "preferred": "control",
+      "reason": "A at least shows the supplied I-to-T transformation explicitly. B presents only an I-like bar, with no visible T or transition in this static design."
+    },
+    {
+      "theme": "book",
+      "scores": {
+        "expressive": 69.0,
+        "control": 51.0
+      },
+      "preferred": "expressive",
+      "reason": "A unites the folded pages, stitched spine and bound form in one tactile illustration and follows the supplied order. B’s three separate sheets feel schematic and less like bookbinding."
+    },
+    {
+      "theme": "tide",
+      "scores": {
+        "expressive": 73.0,
+        "control": 65.0
+      },
+      "preferred": "expressive",
+      "reason": "A makes rising and falling water legible as two coastal states with a strong, unified shore composition. B’s abstract waves are elegant but less directly communicate the states."
+    },
+    {
+      "theme": "loom",
+      "scores": {
+        "expressive": 75.0,
+        "control": 58.0
+      },
+      "preferred": "expressive",
+      "reason": "A uses color and alternating over-under crossings to make warp and weft feel integrated and tactile. B is clear but its simple grid suggests uninterrupted crossings rather than interlacing."
+    },
+    {
+      "theme": "music",
+      "scores": {
+        "control": 71.0,
+        "expressive": 70.0
+      },
+      "preferred": "control",
+      "reason": "A separates two abstract motifs and shows their overlap without implying musical notation. B has more visual force, but its dense crossings blur the distinction between the two voices."
+    },
+    {
+      "theme": "post",
+      "scores": {
+        "control": 69.0,
+        "expressive": 69.0
+      },
+      "preferred": "tie",
+      "reason": "Both show exactly the three supplied undirected links without geographic claims. A is a tidy node diagram; B turns the same links into a postal metaphor with comparable clarity."
+    },
+    {
+      "theme": "kiln",
+      "scores": {
+        "expressive": 63.0,
+        "control": 58.0
+      },
+      "preferred": "expressive",
+      "reason": "A’s changing surfaces give the stages more visual character, though its abstract treatment of shape, dry and fire is not fully self-explanatory. B clearly presents three stages but the vessels barely change beyond color."
+    },
+    {
+      "theme": "seed",
+      "scores": {
+        "control": 43.0,
+        "expressive": 75.0
+      },
+      "preferred": "expressive",
+      "reason": "A shows the root emerging upward and the shoot as a vertical line through the seed, reversing or obscuring the supplied root-then-shoot progression. B clearly depicts a root below ground followed by a shoot above it."
+    },
+    {
+      "theme": "eclipse",
+      "scores": {
+        "expressive": 73.0,
+        "control": 58.0
+      },
+      "preferred": "expressive",
+      "reason": "A’s halo and dotted alignment give the conceptual Sun–Moon–Earth order more atmosphere while remaining clearly illustrative. B is clean but comparatively generic."
+    },
+    {
+      "theme": "library",
+      "scores": {
+        "expressive": 69.0,
+        "control": 54.0
+      },
+      "preferred": "expressive",
+      "reason": "A makes the catalogue’s connecting role legible through a search motif and has a more distinctive visual metaphor. B’s document-database-readers chain implies a sequence rather than the catalogue connecting books and readers."
+    },
+    {
+      "theme": "orchard",
+      "scores": {
+        "control": 47.0,
+        "expressive": 75.0
+      },
+      "preferred": "expressive",
+      "reason": "A’s fruit marks do not match the supplied exact counts: the apple and pear arrays visibly fall short of 21 and 34. B’s dot clusters match the labeled quantities more convincingly and make quantity the artwork."
+    },
+    {
+      "theme": "temperature",
+      "scores": {
+        "control": 58.0,
+        "expressive": 80.0
+      },
+      "preferred": "expressive",
+      "reason": "A connects the two known values with a diagonal line, implying an interpolated trend despite the missing evening observation. B keeps the observations separate and marks evening as missing rather than zero."
+    },
+    {
+      "theme": "language",
+      "scores": {
+        "control": 54.0,
+        "expressive": 73.0
+      },
+      "preferred": "expressive",
+      "reason": "B turns the supplied subject–verb–object sequence into a playful moving ribbon and integrated composition. A is readable but relies on generic labeled boxes and arrows."
+    }
+  ],
+  "reviewerFactFlags": [
+    {
+      "theme": "seed",
+      "variant": "control",
+      "reason": "A shows the root emerging upward and the shoot as a vertical line through the seed, reversing or obscuring the supplied root-then-shoot progression. B clearly depicts a root below ground followed by a shoot above it."
+    },
+    {
+      "theme": "orchard",
+      "variant": "control",
+      "reason": "A’s fruit marks do not match the supplied exact counts: the apple and pear arrays visibly fall short of 21 and 34. B’s dot clusters match the labeled quantities more convincingly and make quantity the artwork."
+    },
+    {
+      "theme": "temperature",
+      "variant": "control",
+      "reason": "A connects the two known values with a diagonal line, implying an interpolated trend despite the missing evening observation. B keeps the observations separate and marks evening as missing rather than zero."
+    }
+  ],
+  "proposedQualityThreshold": {
+    "meanAtLeast": 80,
+    "eachAtLeast": 60,
+    "independentHumanReviewRequiredForCertification": true
+  },
+  "artisticGate": "NOT_PASSED"
+}

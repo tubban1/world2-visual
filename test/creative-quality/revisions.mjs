@@ -1,0 +1,10 @@
+import {advancedCases,ink,glyph,dancer} from "../fixtures/advanced-art.mjs";
+const t=(id,x,y,w,h,text,size=28,align="center",weight="medium")=>({id,kind:"text",x,y,w,h,text,size,weight,align});
+const base=(d,title,summary,elements)=>({...d,title,summary,elements,steps:[]});
+const header=(s)=>t("head",42,30,916,82,s,47,"left","bold");
+const stages=["Beginning","Intermediate","End"];
+const rows=(p)=>stages.map((v,i)=>t("stage"+i,45+i*310,530,290,45,v,25,"center","bold"));
+const revisedPigment=base(advancedCases.pigment,"Illustrative pigment study","Three states of the same deterministic numerical diffusion. Not a measured experiment.",[header("Ink / a slow expansion"),...stages.map((v,i)=>({...ink,id:"ink"+i,x:55+i*310,y:150,w:270,h:355,physics:{...ink.physics,animate:false,phase:i*.5,sources:[{at:[25,26],radius:7,amount:1},{at:[41,38],radius:6,amount:.8},{at:[56,55],radius:8,amount:.95},{at:[70,68],radius:7,amount:.6}]}})),...rows(),t("foot",42,599,916,40,"Pigment spreads · illustrative numerical diffusion",23)]);
+const revisedGlyph=base(advancedCases.glyph,"Custom letter transformation","Three exact interpolated contours, I to T.",[header("A letter unfolds"),...stages.map((s,i)=>({...glyph,id:"g"+i,x:72+i*310,y:155,w:236,h:350,animate:false,phase:i*.5})),...["I","Intermediate contour","T"].map((s,i)=>t("label"+i,50+i*310,527,286,52,s,28,"center","bold")),t("foot",42,599,916,40,"I → T   ·   corresponding vector outlines",23)]);
+const revisedDance=base(advancedCases.dance,"Articulated gesture","Three poses of the same hierarchy. Highlighted joints move their children.",[header("A gesture in three beats"),...stages.map((s,i)=>({...dancer,id:"pose"+i,x:44+i*310,y:140,w:290,h:375,animate:false,phase:i*.5,showJoints:true})),...rows(),t("foot",42,599,916,40,"Parent joint → child joint  ·  highlighted pivots",23)]);
+export const revisions={pigment:revisedPigment,glyph:revisedGlyph,dance:revisedDance};

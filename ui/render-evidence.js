@@ -3,7 +3,7 @@ import {fontProbe} from "./font-probe.js";
 export const rect=r=>({x:Math.round(r.x*100)/100,y:Math.round(r.y*100)/100,w:Math.round(r.width*100)/100,h:Math.round(r.height*100)/100});
 const finite=r=>[r.x,r.y,r.w,r.h].every(Number.isFinite)&&r.w>=0&&r.h>=0;
 
-const isVisible=e=>!!e.getClientRects().length&&getComputedStyle(e).visibility!=="hidden"&&!e.hidden;
+const isVisible=e=>!!e.getClientRects().length&&getComputedStyle(e).visibility!=="hidden"&&!e.hidden&&!e.closest("text[aria-hidden=true]")&&getComputedStyle(e.closest("[data-element]")??e).opacity!=="0";
 function intersect(a,b){return Math.max(0,Math.min(a.x+a.w,b.x+b.w)-Math.max(a.x,b.x))*Math.max(0,Math.min(a.y+a.h,b.y+b.h)-Math.max(a.y,b.y))}
 const outside=(a,b)=>a.x<b.x-2||a.y<b.y-2||a.x+a.w>b.x+b.w+2||a.y+a.h>b.y+b.h+2;
 function label(el,id){const r=rect(el.getBoundingClientRect()),style=getComputedStyle(el),size=parseFloat(style.fontSize);let scale=1;try{const m=el.getScreenCTM?.();if(m)scale=Math.min(Math.hypot(m.a,m.b),Math.hypot(m.c,m.d));else if(el.offsetHeight)scale=r.h/el.offsetHeight;}catch{}return{id,...r,fontPx:Number.isFinite(size*scale)?size*scale:null, fontState:document.fonts?.status??"unsupported",...fontProbe(style.fontFamily,size)};}
@@ -40,7 +40,7 @@ export function collectEvidence(root,doc,step=-1,animation=null){
    if(native?.issues)engineIssues.push(...native.issues);
    const actual=status==="error"||errors.length?"error":status==="ready"&&native?.painted===true&&canvases.some(c=>c.width>0&&c.height>0)?"rendered":status==="ready"?"unverified":status;
    entries.push({elementId:e.id,engine:name,status:actual,errors,canvases,bounds:panelBounds,labels,edges,issues:engineIssues,frame:native?.frame??null,interaction:native?.interaction??null});allIssues.push(...engineIssues.map(i=>({...i,elementId:e.id,engine:name})));
-  }else{const texts=Array.from(g.querySelectorAll("text")).filter(isVisible).map((t,i)=>label(t,e.id+":"+i));for(const l of texts)crossLabels.push({...l,owner:e.id});const issues=issuesFor(texts,bounds);if(g.dataset.textTruncated==="true")issues.push({id:e.id,reason:"text_truncated"});allIssues.push(...issues.map(i=>({...i,elementId:e.id,engine:"svg"})));}
+  }else{const texts=Array.from(g.querySelectorAll("text")).filter(isVisible).map((t,i)=>label(t,e.id+":"+i));for(const l of texts)crossLabels.push({...l,owner:e.id});const issues=issuesFor(texts,bounds);if(g.dataset.textTruncated==="true"||g.querySelector("[data-text-truncated=true]"))issues.push({id:e.id,reason:"text_truncated"});allIssues.push(...issues.map(i=>({...i,elementId:e.id,engine:"svg"})));}
  }
  const svgLabels=Array.from(svg.querySelectorAll("[data-element][data-visible='1'] text")).filter(isVisible).map((t,i)=>label(t,"svg:"+i));allIssues.push(...issuesFor(svgLabels,canvas).filter(i=>i.reason==="label_overlap").map(i=>({...i,engine:"svg"})));
  for(let i=0;i<crossLabels.length;i++)for(let j=i+1;j<crossLabels.length;j++){const a=crossLabels[i],b=crossLabels[j];if(a.owner===b.owner)continue;const area=intersect(a,b);if(area>6&&area>Math.min(a.w*a.h,b.w*b.h)*.18)allIssues.push({id:a.id,other:b.id,reason:"cross_element_label_overlap",elementId:a.owner,otherElementId:b.owner,engine:"mixed"});}

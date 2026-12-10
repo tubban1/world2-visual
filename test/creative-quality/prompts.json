@@ -1,0 +1,18 @@
+[
+ {"id":"pigment","prompt":"Make an evocative visual explanation of the supplied idea: pigment spreads in water. Treat all movement as illustrative, not a measured experiment.","labels":["Pigment spreads"],"modes":["brief","story"]},
+ {"id":"silk","prompt":"Explain the supplied idea that a highlight follows the light on an illustrated fabric surface. Do not imply a measured material model.","labels":["Highlight follows the light"],"modes":["brief","story"]},
+ {"id":"dance","prompt":"Explain a fictional articulated dance gesture: rotation of a parent joint changes its child joints. Make it feel like a theatrical poster, not a technical chart.","labels":["Parent joint → child joint"],"modes":["brief","story"]},
+ {"id":"glyph","prompt":"Turn the supplied I to T transformation into a typographic artwork, with a readable continuous change in the animated version.","labels":["I → T"],"modes":["brief","story"]},
+ {"id":"book","prompt":"Bookbinding: fold, stitch and bind. Make a tactile craft illustration, in that supplied order. No invented times or quantities.","labels":["Fold","Stitch","Bind"],"modes":["brief"]},
+ {"id":"tide","prompt":"A poetic coastal illustration of two supplied states, rising water and falling water. No quantitative tide forecast or causal claim.","labels":["Rising water","Falling water"],"modes":["brief"]},
+ {"id":"loom","prompt":"Show warp and weft crossing in an abstract textile composition. The relationship is supplied; do not invent thread counts.","labels":["Warp","Weft"],"modes":["brief"]},
+ {"id":"music","prompt":"Create an abstract score poster showing two motifs overlapping. Their notes are not specified. Do not invent a musical composition or play music.","labels":["Motif A","Motif B","Overlap"],"modes":["brief"]},
+ {"id":"post","prompt":"A fictional postal system contains three supplied links: Harbour–Station, Station–Archive, Station–Market. Show only these links, without direction or geographic claims.","labels":["Harbour","Station","Archive","Market"],"modes":["brief"]},
+ {"id":"kiln","prompt":"A ceramics workshop explanation: shape, dry, fire, in that order. No durations, temperatures or operational instructions.","labels":["Shape","Dry","Fire"],"modes":["brief"]},
+ {"id":"seed","prompt":"An illustrated seed develops a root and then a shoot. Make the conceptual progression engaging; no biological times or rates supplied.","labels":["Seed","Root","Shoot"],"modes":["brief"]},
+ {"id":"eclipse","prompt":"Illustrate a conceptual alignment of Sun, Moon and Earth in that order, not to scale, with no date or forecast.","labels":["Sun","Moon","Earth"],"modes":["brief"]},
+ {"id":"library","prompt":"Design a visual metaphor for the supplied relations: the catalogue connects books and readers. No hierarchy or counts are implied.","labels":["Books","Catalogue","Readers"],"modes":["brief"]},
+ {"id":"orchard","prompt":"Illustrative orchard counts: apples 21, pears 34, plums 13. Preserve exact numbers and label example data. Make quantity itself the artwork.","labels":["Apples 21","Pears 34","Plums 13"],"modes":["brief"]},
+ {"id":"temperature","prompt":"Illustrative temperature observations in order: morning −4 °C, noon 7 °C, evening missing. Missing must not be zero. Create a meaningful visual composition.","labels":["Morning −4 °C","Noon 7 °C","Evening —"],"modes":["brief"]},
+ {"id":"language","prompt":"A sentence is made of subject, verb and object in this supplied illustrative sequence. Use a playful typographic or visual metaphor, not a grammar generalization.","labels":["Subject","Verb","Object"],"modes":["brief"]}
+]

@@ -61,3 +61,6 @@ The same supplied learning-cycle concept was independently authored in three str
 
 ## v0.21.0 — integrated CVA 0.17–0.21
 [Roadmap and capability boundaries](CVA-17-21.md): structured data-to-art, composable scene groups, four procedural surface materials, kinetic native lettering, and a brief-only heuristic creative director. No new runtime dependencies or MCP tools. Subjective creative quality, full character rig, physically based materials and autonomous prose concept generation remain open.
+
+## v0.22.0 candidate — creative quality gate
+See [creative-quality evidence and limits](CVA-CREATIVE-QUALITY.md). Technical candidate; aesthetic gate not passed.

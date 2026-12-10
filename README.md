@@ -138,3 +138,6 @@ The repository is public for inspection and feedback. No open-source license has
 
 ### Data-driven art and creative director
 Use `get_visual_guide` with topic `creative` and section `data`, `mapping`, `scene`, `lettering`, `director` or `concepts`. Shared datasets preserve supplied values, intervals, explicit links and source references. Five mappings include exact-count particles. A bounded automatic director for structured-data briefs generates eligible alternatives and ranks mapping suitability, preference and geometry (not aesthetic taste). See [the integrated 0.17–0.21 roadmap](docs/CVA-17-21.md).
+
+### Creative quality candidate
+The v0.22.0 candidate is under review; see [creative quality assessment, actual videos and limitations](docs/CVA-CREATIVE-QUALITY.md). Production remains v0.21.0 until the candidate is accepted.
