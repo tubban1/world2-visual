@@ -128,10 +128,13 @@ See the local studio at http://127.0.0.1:4182. Run `node test/protocol.mjs`, `no
 
 ## Boundaries and project information
 
-- Server version: **0.16.0**. The 2025-11-25 and 2026-07-28 MCP paths are tested. Actual host compatibility is separate from SDK-level testing.
+- Server version: **0.21.0**. The 2025-11-25 and 2026-07-28 MCP paths are tested. Actual host compatibility is separate from SDK-level testing.
 - The service validates structured input and preserves supplied facts; it is not a fact-checking oracle or a guarantee of professional aesthetic quality.
 - The 180-second static-heavy story export is verified; fully dynamic 3D video performance and codec/device compatibility vary.
 - [Architecture and release history](docs/ARCHITECTURE-HISTORY.md) · [Acceptance register](docs/VIS-ROADMAP.md) · [Research protocol](research/lab/PROTOCOL.md)
 - [Privacy](https://visual.world2.co/privacy.html) · [Terms](https://visual.world2.co/terms.html) · [Support](https://visual.world2.co/support.html) · [Issues](https://github.com/tubban1/world2-visual/issues)
 
 The repository is public for inspection and feedback. No open-source license has been granted for the project code; third-party dependencies retain their own licenses. The package is marked private to prevent unintended npm publication. Contact the maintainer for reuse or contribution licensing questions.
+
+### Data-driven art and creative director
+Use `get_visual_guide` with topic `creative` and section `data`, `mapping`, `scene`, `lettering`, `director` or `concepts`. Shared datasets preserve supplied values, intervals, explicit links and source references. Five mappings include exact-count particles. A bounded automatic director for structured-data briefs generates eligible alternatives and ranks mapping suitability, preference and geometry (not aesthetic taste). See [the integrated 0.17–0.21 roadmap](docs/CVA-17-21.md).
