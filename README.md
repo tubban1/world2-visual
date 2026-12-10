@@ -66,7 +66,7 @@ Copy these into a connected agent. They specify data and intended visual behavio
 | Tool | Purpose |
 | --- | --- |
 | `create_brief` | Read and inspect a visual explanation. |
-| `create_story` | Animate a guided explanation with a shared timeline and captions. |
+| `create_story` | Animate a guided explanation with a shared timeline, three motion directions and captions. |
 | `create_explorer` | Explore changing assumptions with bounded variables and exact calculations. |
 | `get_visual_guide` | Read topic-specific grammar, validated examples and focused element schemas. |
 
@@ -90,6 +90,18 @@ curl -sS https://visual.world2.co/mcp \
   -d '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"get_visual_guide","arguments":{"topic":"plan"}}}'
 ```
 
+## Directed stories
+
+Ask your agent for a story with one of three motion directions. This is part of the native `create_story` work, not a separate video generation service.
+
+| Direction | Motion grammar |
+| --- | --- |
+| `editorial` | Restrained rise/fade, staggered entrances and eased movement. |
+| `whiteboard` | Progressive stroke drawing of eligible native paths and functions; wipe reveals for other SVG elements. |
+| `cinematic` | Layered reveals and temporary spotlight on explicitly declared focus. |
+
+For example, add `"story":{"direction":"whiteboard","voice":"silent"}` to valid `create_story` arguments. The service compiles bounded cues from the declared steps and their show order. Choose an explicit semantic timeline for custom timing, fades, wipes, stroke tracing, eased movement, spotlight and hide. Use `get_visual_guide(topic:"story")` for the compact overview and runnable example. For advanced work, request `section:"motion"` for the action index, `section:"motion:follow"` (or another action) for one exact event schema, `section:"timing"` for recording boundaries, `section:"timeline"` for keyframes, or `section:"full"` only when needed. The same clock supports seeking, replay and video export. Automatic choreography animates up to six changes per step and 40 events overall. The custom motion grammar also supports following a visible polyline, rotating and scaling geometry, morphing vectors with matched command topology, crossfading explicitly supplied formulas, native-only 2D pan/zoom and 3D orbital camera choreography. Native transforms and replacements are step-local; use subsequent step geometry/show lists to establish the next scene. Camera and orbit framing persist until changed. Embedded engine panels support fade, move and dimming, not SVG stroke tracing or wipe; Three.js additionally supports scripted orbital camera. Voice requires an explicitly local device voice; recording export remains a separate deliberate action.
+
 ## What you can do
 
 - Select elements and inspect the underlying values, source references and details.
@@ -112,7 +124,7 @@ See the local studio at http://127.0.0.1:4182. Run `node test/protocol.mjs`, `no
 
 ## Boundaries and project information
 
-- Server version: **0.12.1**. The 2025-11-25 and 2026-07-28 MCP paths are tested. Actual host compatibility is separate from SDK-level testing.
+- Server version: **0.13.0**. The 2025-11-25 and 2026-07-28 MCP paths are tested. Actual host compatibility is separate from SDK-level testing.
 - The service validates structured input and preserves supplied facts; it is not a fact-checking oracle or a guarantee of professional aesthetic quality.
 - The 180-second static-heavy story export is verified; fully dynamic 3D video performance and codec/device compatibility vary.
 - [Architecture and release history](docs/ARCHITECTURE-HISTORY.md) · [Acceptance register](docs/VIS-ROADMAP.md) · [Research protocol](research/lab/PROTOCOL.md)
