@@ -37,3 +37,6 @@
 .space-extra-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:4px 0;font:12px var(--theme-font,system-ui,sans-serif)}.space-extra-controls label{display:flex;align-items:center;gap:4px}.space-extra-controls input{width:88px;max-width:100%}
 
 #app[data-theme] .canvas-toolbar{gap:var(--visual-spacing,8px)}#app[data-theme] .studio-hero .summary{font-size:var(--visual-caption-size,14px);line-height:1.5}
+
+/* World2 Visual brand: original transparent artwork, without theme tint. */
+.brand-mark{display:block;width:30px;height:30px;object-fit:contain;flex:none}
