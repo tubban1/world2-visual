@@ -27,16 +27,15 @@ Additional evidence: test/timeline-browser.mjs, test/works-browser.mjs, test/sta
 
 Professional evidence: test/professional.test.mjs, test/professional-browser.mjs and test/fixtures/professional.mjs. Local Chromium/Firefox/WebKit desktop and 390px simulated mobile tests passed for geometry, controls, vector and static downloads; Chromium desktop additionally passed WebM and fresh-context editable-file restore.
 
-## v0.12.0 candidate — VIS-015–021
-
+## v0.12.0 — VIS-015–021
 | ID | Implementation and acceptance boundary |
 |---|---|
-| VIS-015 | Three creation tools plus read-only topical guide. Compact envelopes retain strict domain validation and full internal output parsing. Initial catalog ~14.45 KB versus ~162.5 KB; actual agent token/workflow cost and native tool selection need measurement. |
-| VIS-016 | Explicit phrase cues reveal, emphasize or move validated elements using the shared clock. Not automatic narrative understanding or unconstrained choreography. |
-| VIS-017 | Arrow-label geometry detection and optional independent-text-only safe repair with before/after evidence; no changes to data, sources or connected diagrams. Broader automatic repair remains open. |
-| VIS-018 | Lazy MathJax 4 SVG with restricted TeX, six bounded function families, explorer coefficient bindings; no arbitrary JS or proof verification. Unsupported formulas report errors. |
-| VIS-019 | Client-only 30 fps H.264 MP4 with captions, cancellation and 30-second cap; original silent recording option remains. Browser codec support varies; no audio track or native-host download verification. |
-| VIS-020 | Deterministic caption segments and local speech completion gates; fallback to captions if no local voice. Not phoneme/word-level forced alignment; real-device audible tests remain open. |
-| VIS-021 | Official v2 SDK 2026-07-28 discovery/list/call/resource path with header validation; preserve 2025-11-25 JSON path for current hosts. Not a claim of all protocol features or native Claude/ChatGPT certification. |
+| VIS-015 | Compact three creation tools + guide. Single-kind schemas and examples; full internal domain/output validation. Offline o200k_base: reconstructed full-schema reference 50,148 tokens versus compact 3,494, math+plot 4,416, full document guide 9,523; cl100k_base: 48,381 versus 3,392, 4,283, 9,214. Actual provider billing and autonomous model task selection not established. |
+| VIS-016 | Explicit phrase cues reveal, emphasize or move validated elements using shared clock. |
+| VIS-017 | Opt-in mixed-canvas label reposition and simple arrow obstacle routing, exact endpoints, no new measured warnings, unchanged values/sources; real mixed-engine label overlap observations. No guarantee of unrestricted layout repair, pixel-perfect typography or animation-wide collision avoidance. |
+| VIS-018 | Lazy MathJax SVG formulas and six bounded function families, exact explorer coefficient bindings. No arbitrary code or proof verification. |
+| VIS-019 | Local H.264/AAC MP4 fixed 30 fps with captions and cancellation, local audio up to 24 MB; 180-second bounded export. Synthetic audio test 6 seconds/180 frames/AAC, long silent test 36 seconds/1080 frames. Full 180-second maximum and all codec/device combinations not benchmarked. |
+| VIS-020 | Explicit cue boundaries or estimated captions; local recording playback is driven by media clock, VTT export, local-only device speech with completion gates. No automatic word/phoneme forced alignment; recorded audio is not persisted. |
+| VIS-021 | 2026-07-28 SDK and 2025-11-25 path verified. Real AppBridge sandbox host tests across Chromium, Firefox, WebKit. Native ChatGPT/Claude review and ARE independent adjudication remain distinct acceptance steps. |
 
-Regression commands: `npm test`, `npm run build`, `node test/protocol.mjs`, `node test/protocol-modern.mjs`, `node test/next-visual-browser.mjs`. Browser matrix uses VIS_BROWSER and VIS_WIDTH; VIS_MP4=1 checks actual encoded download on Chromium. Preview recorder disabled; production release requires host regression, ARE rerun, marketplace review decision and coordinated research Worker version update. No production deployment is implied by this branch.
+Regression: npm test, npm run build, protocol.mjs, protocol-modern.mjs, next-visual-browser.mjs (VIS_AUDIO=1 VIS_MP4=1; VIS_LONG=1 VIS_MP4=1), host-bridge-browser.mjs, scripts/benchmark-contract.mjs. No additional paid TTS, video or model service.

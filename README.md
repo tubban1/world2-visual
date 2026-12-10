@@ -1,9 +1,9 @@
-# World2 Visual v0.12.0 (development candidate)
+# World2 Visual v0.12.0
 A stateless MCP App for turning verified information into visual briefs, narrated visual stories and interactive explorers. The caller performs semantic understanding and supplies a validated visual composition. No separate paid model is required. Visual generation is stateless; optional encrypted artwork storage and bounded research telemetry use Cloudflare D1.
 
-**Production endpoint (v0.11.0 review candidate):** https://visual.world2.co/mcp
-**Candidate tools:** `create_brief`, `create_story`, `create_explorer`, `get_visual_guide`
-**MCP Apps UI resource:** `ui://world2-visual/studio-v10.html`
+**Production endpoint:** https://visual.world2.co/mcp
+**Public tools:** `create_brief`, `create_story`, `create_explorer`, `get_visual_guide`
+**MCP Apps UI resource:** `ui://world2-visual/studio-v12.html`
 
 ## Three modes, one composition model
 - Brief: a clickable visual composition with evidence, exact values, local edits and zoom.
@@ -14,7 +14,7 @@ A stateless MCP App for turning verified information into visual briefs, narrate
 Rough.js draws hand-sketch shapes and annotations; D3 handles data scales and SVG charts; GSAP controls visual transitions. The same free-position composition can include up to four embedded panels using ECharts (series), p5.js (exact quantities), Konva (draggable concepts) and Three.js (spatial scenes). Choose only meaningful engines; no remote CDN, arbitrary HTML/JS or invented data. The explicit scene model validates bounds, references, evidence and numeric values. Source data remains accessible in the inspector. A 3D layout is a diagram unless genuine measurements are supplied. SVG export is supported for SVG-only compositions; mixed canvas works export JSON to preserve the interactive specification.
 
 ## Narration and host limitations
-Narration uses browser/device speech synthesis when available, preferring local voices where offered. It does not capture or control native agent voice; no server TTS is used. Caption playback remains available. Host-specific voice permissions, embedded WebGL support and model-context handoff must be verified separately. The public endpoint uses bounded requests and no paid APIs; service-level quotas/rate limiting remain future work. Do not submit secrets; host, browser and infrastructure have their own data handling policies.
+Narration uses browser/device speech synthesis when available, requiring an explicitly local voice; otherwise captions are shown. It does not capture or control native agent voice; no server TTS is used. Caption playback remains available. Host-specific voice permissions, embedded WebGL support and model-context handoff must be verified separately. The public endpoint uses bounded requests and no paid APIs; service-level quotas/rate limiting remain future work. Do not submit secrets; host, browser and infrastructure have their own data handling policies.
 
 ## Develop and verify
 Node 22; `npm ci`, `npm test`, `npm run build`, `npm run dev`.
@@ -51,6 +51,6 @@ Konva boards support coordinate-free automatic and explicit swimlane layout, dir
 
 Freeform vector commands (M/L/Q/C/Z) support patterns and clipping; Three scenes support parametric solids, dimensions, rotation, material appearance, axes, adjustable clipping and spatial movement synchronized with continuous story time. Text roles share a typography scale. Export current mixed-engine frames to SVG (embedded raster panels) or PNG, or a silent timeline video up to 30 seconds on supported browsers. Editable work files preserve documents, modes, timelines and scenarios and can be reopened locally; they are unencrypted and carry no cloud access credentials. No automatic upload or public sharing. See docs/VIS-ROADMAP.md for tested limits.
 
-## v0.12.0 candidate (VIS-015–021)
+## v0.12.0 (VIS-015–021)
 
-Compact transport contracts with on-demand topic schemas and full server-side validation; semantic phrase cues with local-only speech and shared captions; conservative opt-in text repair; lazy MathJax SVG formulas and bounded function plots; client-only fixed-rate H.264 MP4 export; modern 2026-07-28 and existing 2025-11-25 MCP paths. Run `node test/protocol-modern.mjs` and `node test/next-visual-browser.mjs`; set `VIS_MP4=1` for encoder verification. See the acceptance register for scope. This development branch does not replace the marketplace review candidate.
+Compact transport contracts with on-demand topic schemas and full server-side validation; semantic phrase cues with local-only speech and shared captions; conservative opt-in text repair; lazy MathJax SVG formulas and bounded function plots; client-only fixed-rate H.264 MP4 export; modern 2026-07-28 and existing 2025-11-25 MCP paths. Run `node test/protocol-modern.mjs` and `node test/next-visual-browser.mjs`; set `VIS_MP4=1` for encoder verification. See the acceptance register for scope. Local media export is capped at 180 seconds and 24 MB audio input. Audio requires explicit timing for semantic stories and is never uploaded or included in saved works. Run `node scripts/benchmark-contract.mjs` for offline tokenizer measurements and `node test/host-bridge-browser.mjs` for sandboxed SDK host handshake. Native marketplace approval and actual provider model billing are not implied.

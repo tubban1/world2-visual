@@ -29,6 +29,7 @@
   },
   "devDependencies": {
     "esbuild": "0.25.12",
+    "js-tiktoken": "1.0.21",
     "playwright-core": "1.65.2"
   }
 }

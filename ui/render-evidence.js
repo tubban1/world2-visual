@@ -23,7 +23,7 @@ function convert(local,view,scaleX,scaleY){return {...local,x:view.x+local.x*sca
 export function collectEvidence(root,doc,step=-1,animation=null){
  const svg=root.querySelector(".canvas-viewport svg");if(!svg)return {version:1,status:"not-mounted"};
  const canvas=rect(svg.getBoundingClientRect()),entries=[],allIssues=[],elements=[];
- const used=new Set();const viewBox=svg.getAttribute("viewBox");
+ const used=new Set(),crossLabels=[];const viewBox=svg.getAttribute("viewBox");
  for(const e of doc.elements){const g=Array.from(svg.querySelectorAll("[data-element]")).find(n=>n.dataset.element===e.id);if(!g)continue;const visible=g.dataset.visible!=="0";let bounds=rect(g.getBoundingClientRect());elements.push({id:e.id,kind:e.kind,visible,bounds});
   if(!visible)continue;
   if(e.kind==="engine"){
@@ -34,18 +34,20 @@ export function collectEvidence(root,doc,step=-1,animation=null){
    const view=native?.viewport?rect(native.viewport.getBoundingClientRect()):canvases[0]?.bounds??panelBounds;
    let sx=native?.width?view.w/native.width:1,sy=native?.height?view.h/native.height:1;
    const labels=(native?.labels??[]).map(l=>convert(l,view,sx,sy)).filter(finite);
+   for(const l of labels)crossLabels.push({...l,id:e.id+":"+l.id,owner:e.id});
    const edges=(native?.edges??[]).map(x=>({...x,a:[view.x+x.a[0]*sx,view.y+x.a[1]*sy],b:[view.x+x.b[0]*sx,view.y+x.b[1]*sy]}));
    const engineIssues=issuesFor(labels,view,edges);for(const l of labels)if(outside(l,panelBounds))engineIssues.push({id:l.id,reason:"panel_clip"});
    if(native?.issues)engineIssues.push(...native.issues);
    const actual=status==="error"||errors.length?"error":status==="ready"&&native?.painted===true&&canvases.some(c=>c.width>0&&c.height>0)?"rendered":status==="ready"?"unverified":status;
    entries.push({elementId:e.id,engine:name,status:actual,errors,canvases,bounds:panelBounds,labels,edges,issues:engineIssues,frame:native?.frame??null,interaction:native?.interaction??null});allIssues.push(...engineIssues.map(i=>({...i,elementId:e.id,engine:name})));
-  }else{const texts=Array.from(g.querySelectorAll("text")).filter(isVisible).map((t,i)=>label(t,e.id+":"+i));const issues=issuesFor(texts,bounds);if(g.dataset.textTruncated==="true")issues.push({id:e.id,reason:"text_truncated"});allIssues.push(...issues.map(i=>({...i,elementId:e.id,engine:"svg"})));}
+  }else{const texts=Array.from(g.querySelectorAll("text")).filter(isVisible).map((t,i)=>label(t,e.id+":"+i));for(const l of texts)crossLabels.push({...l,owner:e.id});const issues=issuesFor(texts,bounds);if(g.dataset.textTruncated==="true")issues.push({id:e.id,reason:"text_truncated"});allIssues.push(...issues.map(i=>({...i,elementId:e.id,engine:"svg"})));}
  }
  const svgLabels=Array.from(svg.querySelectorAll("[data-element][data-visible='1'] text")).filter(isVisible).map((t,i)=>label(t,"svg:"+i));allIssues.push(...issuesFor(svgLabels,canvas).filter(i=>i.reason==="label_overlap").map(i=>({...i,engine:"svg"})));
+ for(let i=0;i<crossLabels.length;i++)for(let j=i+1;j<crossLabels.length;j++){const a=crossLabels[i],b=crossLabels[j];if(a.owner===b.owner)continue;const area=intersect(a,b);if(area>6&&area>Math.min(a.w*a.h,b.w*b.h)*.18)allIssues.push({id:a.id,other:b.id,reason:"cross_element_label_overlap",elementId:a.owner,otherElementId:b.owner,engine:"mixed"});}
  const prim=doc.elements.filter(e=>e.kind!=="engine"&&elements.some(x=>x.id===e.id&&x.visible));
  const roughCount=svg.querySelectorAll('[data-element][data-visible="1"] [data-renderer="rough"] path').length;
  const charts=Array.from(svg.querySelectorAll('[data-element][data-visible="1"][data-renderer="d3"]')).map(g=>({id:g.dataset.element,values:JSON.parse(g.dataset.renderValues??"[]")}));
  const chartCount=svg.querySelectorAll('[data-element][data-visible="1"][data-renderer="d3"]').length;
- const statuses=[...entries,{engine:"rough",status:roughCount?"rendered": "not-used",paths:roughCount},{engine:"d3",status:chartCount?"rendered":"not-used",charts:chartCount,values:charts},{engine:"gsap",status:doc.steps.length?"observed":"not-used",step,progress:animation?.progress?.()??null,active:animation?.isActive?.()??false}];
+ const math=prim.filter(e=>e.kind==="math").map(e=>({id:e.id,status:svg.querySelector('[data-element="'+e.id+'"]')?.dataset.mathState??"unknown"}));const statuses=[...entries,{engine:"mathjax",status:math.length?(math.every(e=>e.status==="ready")?"rendered":"unverified"):"not-used",elements:math},{engine:"function",status:svg.querySelector('[data-visible="1"] [data-renderer="function"]')?"rendered":"not-used"},{engine:"rough",status:roughCount?"rendered": "not-used",paths:roughCount},{engine:"d3",status:chartCount?"rendered":"not-used",charts:chartCount,values:charts},{engine:"gsap",status:doc.steps.length?"observed":"not-used",step,progress:animation?.progress?.()??null,active:animation?.isActive?.()??false}];
  return {version:1,scenarioRevision:root.dataset.scenarioRevision===undefined?null:Number(root.dataset.scenarioRevision),scope:"client-measured; canvas adapter geometry, not pixel-perfect or glyph-level proof",measuredAt:new Date().toISOString(),viewport:{width:innerWidth,height:innerHeight,dpr:devicePixelRatio},canvas:{model:doc.canvas,bounds:canvas,viewBox},step,elements,engines:statuses,issues:allIssues.slice(0,512),fontStatus:document.fonts?.status??"unsupported"};
 }
