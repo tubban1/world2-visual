@@ -1,3 +1,4 @@
+import brandLogo from "../public/brand/logo-256.webp";
 import {validatePortableWork} from "../lib/portable.mjs";
 import {worksPanel} from "./works-panel.js";
 import {createScenarioStore} from "../lib/presentation.mjs";
@@ -18,6 +19,7 @@ const appEl=document.getElementById("app");
 const NS="http://www.w3.org/2000/svg";
 let current=demo,composition=new URLSearchParams(location.search).get("gallery")==="engines"?null:new URLSearchParams(location.search).get("demo")==="story"?compositionDemo:composePlan(designDemo,"brief"),bridge=null,presentation=null,style="sketch",isDemo=true,playback=[],generation=0,activeView=null,feedbackCapability=null,layoutReport=null,workState={session:null};
 function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+function brandMark(){const image=el("img","brand-mark");image.src=brandLogo;image.alt="";image.width=30;image.height=30;return image}
 function svgEl(tag,attrs={},text){const e=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));if(text!=null)e.textContent=text;return e}
 function button(label,fn,cls){let b=el("button",cls,label);b.type="button";b.addEventListener("click",fn);return b}
 function add(parent,...children){parent.append(...children.filter(Boolean));return parent}
@@ -73,7 +75,7 @@ function blockView(b){const sec=el("section","block block-"+b.type);add(sec,add(
  return sec}
 function render(){playback.forEach(fn=>fn());playback=[];activeView=null;generation++;appEl.replaceChildren();appEl.dataset.style=style;
  if(composition){renderComposition();return;}delete appEl.dataset.theme;for(const k of Object.keys(themeVariables(browserDesign("sketch"))))appEl.style.removeProperty(k);
- const header=el("header");add(header,add(el("div","brand"),el("span","dot"),el("span",null,"WORLD2 / VISUAL")),add(el("div","switcher"),button("Sketch",()=>{style="sketch";render()},style==="sketch"?"selected":"quiet"),button("Clean",()=>{style="clean";render()},style==="clean"?"selected":"quiet")));
+ const header=el("header");add(header,add(el("div","brand"),brandMark(),el("span",null,"WORLD2 / VISUAL")),add(el("div","switcher"),button("Sketch",()=>{style="sketch";render()},style==="sketch"?"selected":"quiet"),button("Clean",()=>{style="clean";render()},style==="clean"?"selected":"quiet")));
  const hero=add(el("div","hero"),isDemo?el("div","eyebrow","ILLUSTRATIVE DEMO"):null,el("h1",null,current.title),el("p","summary",current.summary));if(current.audience)hero.append(el("div","audience","For "+current.audience));
  add(appEl,header,hero);const editorial=el("div","editorial");current.blocks.forEach(b=>editorial.append(blockView(b)));appEl.append(editorial);
  if(current.sources.length){const d=el("details","sources");d.append(el("summary",null,"Sources & evidence ("+current.sources.length+")"));for(const s of current.sources){let b=add(el("div","source"),el("strong",null,"["+s.id+"] "+s.label));if(s.excerpt)b.append(el("p",null,s.excerpt));d.append(b)}appEl.append(d)}
@@ -85,7 +87,7 @@ function renderComposition(){
  const selector=el("select","theme-select");selector.setAttribute("aria-label",d.language==="zh"?"视觉风格":"Visual style");for(const [i,key] of styles.entries()){let option=el("option",null,labels[i]);option.value=key;selector.append(option)}selector.value=d.style??"auto";const themeStatus=el("span","theme-status");function status(){themeStatus.textContent=selector.value==="auto"?labels[styles.indexOf(resolveStyle(composition,presentation?.mode??"brief"))]:"";}status();
  selector.onchange=()=>{composition={...composition,style:selector.value};if(presentation)presentation.document=composition;setDesign(selector.value);activeView?.setTheme(selector.value);status()};switcher.append(selector,themeStatus);
  if(isDemo){switcher.append(button("Brief",()=>{presentation=prepare("brief",{plan:designDemo});composition=presentation.document;render()},"quiet"),button("Story",()=>{presentation=prepare("story",{document:compositionDemo});composition=presentation.document;render()},"quiet"),button("Explorer",()=>{presentation=prepare("explorer",exampleExplorer);composition=presentation.document;render()},"quiet"),button("Mixed canvas",()=>{presentation=prepare("brief",{document:mixedDemo});composition=presentation.document;render()},"quiet"),button("Engine gallery",()=>{composition=null;presentation=null;render()},"quiet"));}
- header.append(add(el("div","brand"),el("span","dot"),el("span",null,"WORLD2 / VISUAL")),switcher);
+ header.append(add(el("div","brand"),brandMark(),el("span",null,"WORLD2 / VISUAL")),switcher);
  const hero=el("div","hero studio-hero");if(isDemo)hero.append(el("div","eyebrow","ILLUSTRATIVE DEMO"));hero.append(el("h1",null,d.title),el("p","summary",d.summary));appEl.append(header,hero);
  if(presentation?.mode==="explorer"){renderExplorer(d,presentation.explorer); }else{
  const view=createCompositionView(d,{isDemo,bridge,mode:presentation?.mode??(d.steps.length?"story":"brief"),story:presentation?.story??null,portrait:presentation?.portrait??null,onChange:doc=>{composition=doc;if(presentation)presentation.document=doc}});appEl.append(view.element);activeView=view;playback.push(view.dispose);
