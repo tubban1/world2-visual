@@ -42,3 +42,5 @@
 .brand-mark{display:block;width:30px;height:30px;object-fit:contain;flex:none}
 
 .semantic-emphasis{filter:drop-shadow(0 0 5px #6f9fce)}
+
+.demo-navigation{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.studio-header .switcher{flex-wrap:wrap}
