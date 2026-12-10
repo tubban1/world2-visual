@@ -26,3 +26,16 @@ test/visual-plan-browser.mjs, test/visual-plan.test.mjs, test/presentation.test.
 Additional evidence: test/timeline-browser.mjs, test/works-browser.mjs, test/statistics-browser.mjs, test/board-layout-browser.mjs and corresponding unit suites. Synthetic evidence only; no user artwork is silently persisted.
 
 Professional evidence: test/professional.test.mjs, test/professional-browser.mjs and test/fixtures/professional.mjs. Local Chromium/Firefox/WebKit desktop and 390px simulated mobile tests passed for geometry, controls, vector and static downloads; Chromium desktop additionally passed WebM and fresh-context editable-file restore.
+
+## v0.12.0 — VIS-015–021
+| ID | Implementation and acceptance boundary |
+|---|---|
+| VIS-015 | Compact three creation tools + guide. Single-kind schemas and examples; full internal domain/output validation. Offline o200k_base: reconstructed full-schema reference 50,148 tokens versus compact 3,494, math+plot 4,416, full document guide 9,523; cl100k_base: 48,381 versus 3,392, 4,283, 9,214. Actual provider billing and autonomous model task selection not established. |
+| VIS-016 | Explicit phrase cues reveal, emphasize or move validated elements using shared clock. |
+| VIS-017 | Opt-in mixed-canvas label reposition and simple arrow obstacle routing, exact endpoints, no new measured warnings, unchanged values/sources; real mixed-engine label overlap observations. No guarantee of unrestricted layout repair, pixel-perfect typography or animation-wide collision avoidance. |
+| VIS-018 | Lazy MathJax SVG formulas and six bounded function families, exact explorer coefficient bindings. No arbitrary code or proof verification. |
+| VIS-019 | Local H.264/AAC MP4 fixed 30 fps with captions and cancellation, local audio up to 24 MB; 180-second bounded export. Synthetic audio test 6 seconds/180 frames/AAC, long silent test 36 seconds/1080 frames. Full 180-second maximum and all codec/device combinations not benchmarked. |
+| VIS-020 | Explicit cue boundaries or estimated captions; local recording playback is driven by media clock, VTT export, local-only device speech with completion gates. No automatic word/phoneme forced alignment; recorded audio is not persisted. |
+| VIS-021 | 2026-07-28 SDK and 2025-11-25 path verified. Real AppBridge sandbox host tests across Chromium, Firefox, WebKit. Native ChatGPT/Claude review and ARE independent adjudication remain distinct acceptance steps. |
+
+Regression: npm test, npm run build, protocol.mjs, protocol-modern.mjs, next-visual-browser.mjs (VIS_AUDIO=1 VIS_MP4=1; VIS_LONG=1 VIS_MP4=1), host-bridge-browser.mjs, scripts/benchmark-contract.mjs. No additional paid TTS, video or model service.

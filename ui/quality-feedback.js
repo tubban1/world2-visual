@@ -1,3 +1,4 @@
+import {serviceOrigin} from "./service-origin.js";
 import {resizeSemantic} from "../lib/layout-loop.mjs";
 import {createCompositionView} from "./composition.js";
 const bound=(v,n)=>Math.max(0,Math.min(n,Math.round(v||0)));
@@ -55,7 +56,7 @@ const mk=(tag,txt)=>{let e=document.createElement(tag);if(txt!==undefined)e.text
 const button=(txt,fn)=>{let b=mk("button",txt);b.type="button";b.onclick=fn;return b};
 const option=(value,label)=>{let o=mk("option",label);o.value=value;return o};
 async function post(body){
- const r=await fetch("https://visual.world2.co/research",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body),credentials:"omit",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(10000)});
+ const r=await fetch(serviceOrigin()+"/research",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body),credentials:"omit",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(10000)});
  const j=await r.json();if(!r.ok||!j.ok)throw Error(j.error??"storage_unavailable");return j;
 }
 export function researchPanel({doc,capability,report,getView,bridge}){

@@ -40,3 +40,5 @@
 
 /* World2 Visual brand: original transparent artwork, without theme tint. */
 .brand-mark{display:block;width:30px;height:30px;object-fit:contain;flex:none}
+
+.semantic-emphasis{filter:drop-shadow(0 0 5px #6f9fce)}
