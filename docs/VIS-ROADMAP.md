@@ -60,3 +60,6 @@ Acceptance: test/next-visual.test.mjs, test/story-direction-browser.mjs, test/mo
 
 ## v0.14.0 — CVA implementation starts
 See [CVA charter](CVA-IMPLEMENTATION.md) for canonical CVA-01–07 / VIS-024–030 workstreams and boundaries. Initial slice: generic repeat glyphs, six spatial arrangements, custom palettes/rotation/stroke/opacity, explicit native canvas art, exact repeatCount binding. Full CVA, hybrid interaction, arbitrary group/field/shader art, cartoon/comic/ink quality and independent creative preference validation remain open. No dependency additions or new tools.
+
+## v0.15.0 — CVA art fields
+CVA-03/04/05 incremental: gradient vector paint and deterministic wave/orbit/contour fields, including Story phase animation and native export. Four new actual artworks in docs/examples/cva-fields. Not a particle or fluid simulation. See CVA-IMPLEMENTATION.md.
