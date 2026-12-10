@@ -63,3 +63,6 @@ See [CVA charter](CVA-IMPLEMENTATION.md) for canonical CVA-01–07 / VIS-024–0
 
 ## v0.15.0 — CVA art fields
 CVA-03/04/05 incremental: gradient vector paint and deterministic wave/orbit/contour fields, including Story phase animation and native export. Four new actual artworks in docs/examples/cva-fields. Not a particle or fluid simulation. See CVA-IMPLEMENTATION.md.
+
+## v0.16.0 — CVA expressive art
+CVA-03/04/05/07 incremental: integrated particles with trails, smooth pressure bristles, illustrative wash layers, adjustable cartoon figures and speech bubbles, native lettering and comparative concept guidance. Three independent compositions of the same input. See CVA-IMPLEMENTATION.md for capabilities, evidence and limits.
