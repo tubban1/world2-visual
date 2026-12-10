@@ -36,3 +36,15 @@ The four images below were captured from the working MCP-driven studio in Chromi
 | ![Actual threads](examples/cva/textile.png) | ![Actual ink-inspired landscape](examples/cva/ink.png) |
 
 Release candidate tests: 113/113 unit tests; actual MCP calls and browser rendering in Chromium, Firefox, WebKit and 390px Chromium; exact 100 marks in each example; repeatCount changes and unavailable projections; story forward/reverse seek; actual SVG exports; prior protocol, locale, motion and SDK AppBridge regressions passed. Offline o200k_base compact catalog 3,598 vs reconstructed full-schema 66,750 (94.6% smaller), creative overview 3,910, overview + arrangement schema 4,458. Not provider billed tokens. Native ChatGPT app refresh, independent creative preference and 12 held-out subjects remain unverified. No extra libraries introduced.
+
+## v0.15.0 — CVA-03/04/05: artistic fields and paint
+
+Two generic capabilities, not style templates: bounded linear/radial gradient paint on custom filled vectors, and a decorative parametric curve field (wave, orbit, lobed contour). Field geometry uses a deterministic seed and normalized coordinates; explicit color ramps, stroke, taper and phase. Optional motion.cycles uses the same Story clock for playback, seeking and exports. Brief/Explorer render phase zero; animated Story needs an explicit timeline or semantic/direction settings. No free-form shader execution, URLs or new dependencies. Field cannot carry evidence refs or factual detail, is non-focusable, and is not a physical or numerical model. Limits: 24,000 samples per document, 8,000 animated samples per frame. MP4 bypasses static frame reuse when fields animate. These are curve fields, not true simulated fluid, particles or ink diffusion.
+
+| Luminous signal | Editorial engraving |
+| --- | --- |
+| ![Actual signal](examples/cva-fields/signal.png) | ![Actual editorial](examples/cva-fields/editorial.png) |
+| Ink-inspired water cycle | Orbital learning |
+| ![Actual ink](examples/cva-fields/ink.png) | ![Actual orbit](examples/cva-fields/orbit.png) |
+
+Real MCP-driven local browser screenshots; author-supplied compositions, not autonomous aesthetic validation. The ink example remains simplified vector illustration. The curve field may be composed into many different art directions, but advanced texture, actual particle simulation, comic character grammar, typography outlines, hybrid events and independent preference evaluation remain open. Release gates: 116 unit tests; actual desktop Chromium/Firefox/WebKit and 390px viewport; four compositions, native SVG exports, phase reverse seek, explorer value updates; Chromium 6-second AVC MP4 with 180 fresh paints; prior CVA and MCP regression. New syntax via creative/field and creative/paint, plus document/field.
