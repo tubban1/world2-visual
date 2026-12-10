@@ -1,0 +1,94 @@
+{
+  "scope": "separate Codex session, paired original archived first-round expressive works and current revised works; six new themes singly rated; same author; not a human panel",
+  "weights": {
+    "novelty": 25,
+    "impact": 20,
+    "integration": 20,
+    "composition": 15,
+    "detail": 10,
+    "clarity": 10
+  },
+  "means": {
+    "prior": 52.75,
+    "revised": 77.0,
+    "unfamiliar": 72.83333333333333,
+    "all_new": 74.5
+  },
+  "wins": {
+    "prior": 0,
+    "revised": 4,
+    "tie": 0
+  },
+  "rows": [
+    {
+      "theme": "pigment",
+      "scores": {
+        "revised": 71.0,
+        "prior": 60.0
+      },
+      "preferred": "revised",
+      "reason": "A clearly stages the pigment from separate marks to a spread field across three labeled phases. B is simpler and evocative, but its three isolated spots do not communicate spreading as clearly."
+    },
+    {
+      "theme": "silk",
+      "scores": {
+        "revised": 77.0,
+        "prior": 64.0
+      },
+      "preferred": "revised",
+      "reason": "A makes the relationship legible with three positions of the same highlight across the fabric. B's single fabric image and caption state the idea, but do not visually show the highlight following a changed light position."
+    },
+    {
+      "theme": "dance",
+      "scores": {
+        "prior": 51.0,
+        "revised": 75.0
+      },
+      "preferred": "revised",
+      "reason": "B presents a theatrical three-part prepare, turn, release sequence with changing body and arm poses. A is sparse and its centered figure and triangle do little to explain a parent joint changing child joints."
+    },
+    {
+      "theme": "glyph",
+      "scores": {
+        "revised": 85.0,
+        "prior": 36.0
+      },
+      "preferred": "revised",
+      "reason": "A shows I, an intermediate form, and T in a coherent typographic sequence. B shows only a vertical bar, with no visible transformation toward T."
+    }
+  ],
+  "singles": [
+    {
+      "theme": "delta",
+      "score": 77.0,
+      "reason": "The branching form visibly connects one labeled source to two labeled outlets. The fine background lines add texture but are not necessary to the relationship."
+    },
+    {
+      "theme": "glass",
+      "score": 75.0,
+      "reason": "Three distinct forms are arranged in the supplied order and labeled molten glass, shaped bubble, and cooled vessel. The progression reads as illustrative, though the middle-to-final transformation is not explicitly depicted."
+    },
+    {
+      "theme": "sound",
+      "score": 78.0,
+      "reason": "Contrasting orange and cyan ribbons meet and cross before diverging, giving the abstract motifs a strong concert-poster feel. The relationship is visible, though the labels make the meeting and divergence easier to interpret."
+    },
+    {
+      "theme": "rain",
+      "score": 66.0,
+      "reason": "The roof, gutter, and tank are all present, and the caption states their order clearly. Rain marks reinforce the theme without suggesting a numerical capacity or rate."
+    },
+    {
+      "theme": "heat",
+      "score": 66.0,
+      "reason": "Each place is paired with its exact supplied temperature, and the color progression supports the values. The note identifies them as illustrative and avoids a causal claim."
+    },
+    {
+      "theme": "orbit",
+      "score": 75.0,
+      "reason": "A central body, a smaller orbiting body, and orbital paths communicate the supplied relationship in an evocative astronomical illustration. The caption appropriately disclaims scale, period, and prediction."
+    }
+  ],
+  "reviewerFactFlags": [],
+  "gate": "NOT_PASSED"
+}

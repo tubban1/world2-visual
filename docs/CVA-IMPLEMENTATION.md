@@ -64,3 +64,6 @@ The same supplied learning-cycle concept was independently authored in three str
 
 ## v0.22.0 candidate — creative quality gate
 See [creative-quality evidence and limits](CVA-CREATIVE-QUALITY.md). Technical candidate; aesthetic gate not passed.
+
+## v0.23.0 candidate — detail and actual creative comparison
+[Second-round quality assessment](CVA-CREATIVE-QUALITY-ROUND2.md): weighted silhouettes, resampled closed contours, directional pigment diffusion, richer lighting, 21 typed channels, cubic ribbon fields and interactive candidate comparison. Technical gate passed; aesthetic gate remains open.
