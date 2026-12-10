@@ -10,8 +10,8 @@ export function narrator({language="en",rate=1,onStatus=()=>{},speech=globalThis
  function speak(text,done,voice=true){cancel();let token=generation;active=true;
  if(!voice||!speech||!Utterance||!text){fallback(text,done,token);return}
  try{let u=new Utterance(text);u.lang=locale;u.rate=rate;current=u;
- // Prefer an explicitly local voice. Browser/device support varies; do not send narration to a separate TTS service.
- const voices=speech.getVoices?.()??[];const local=voices.find(v=>v.localService&&v.lang?.toLowerCase()===locale.toLowerCase())??voices.find(v=>v.localService&&v.lang?.startsWith(locale.split("-")[0]));if(local)u.voice=local;
+ // Require an explicitly local device voice. If none is available, retain captions; never choose a remote voice.
+ const voices=speech.getVoices?.()??[];const local=voices.find(v=>v.localService&&v.lang?.toLowerCase()===locale.toLowerCase())??voices.find(v=>v.localService&&v.lang?.startsWith(locale.split("-")[0]));if(!local){current=null;fallback(text,done,token);return}u.voice=local;
  u.onstart=()=>{if(generation!==token||!active)return;started=true;clear();action=null;onStatus(paused?"paused":"voice")};
  u.onend=()=>{if(generation!==token||!active)return;if(paused){current=null;schedule(()=>complete(done,token),1)}else complete(done,token)};
  u.onerror=()=>{if(generation!==token||!active)return;current=null;clear();fallback(text,done,token)};

@@ -1,3 +1,4 @@
+import {serviceOrigin} from "./service-origin.js";
 import {statisticalSeries} from "../lib/statistics.mjs";
 import rough from "roughjs";
 import {forceSimulation,forceLink,forceManyBody,forceCenter,forceCollide,randomLcg} from "d3";
@@ -52,7 +53,7 @@ export function lazyEngine(name,block,cleanup,theme="sketch"){
  let active=true,dispose=null;
  const load=()=>{
  if(window.World2VisualEngines?.[name])return Promise.resolve(window.World2VisualEngines[name]);
- if(!engines.has(name))engines.set(name,new Promise((resolve,reject)=>{let s=document.createElement("script");s.src=(location.hostname==="127.0.0.1"||location.hostname==="localhost"?location.origin:"https://visual.world2.co")+"/assets/v0110/"+name+".js";s.onload=()=>window.World2VisualEngines?.[name]?resolve(window.World2VisualEngines[name]):reject(Error("Engine registration missing"));s.onerror=()=>reject(Error("Engine could not load"));document.head.append(s)}).catch(e=>{engines.delete(name);throw e}));
+ if(!engines.has(name))engines.set(name,new Promise((resolve,reject)=>{let s=document.createElement("script");s.src=serviceOrigin()+"/assets/v0120/"+name+".js";s.onload=()=>window.World2VisualEngines?.[name]?resolve(window.World2VisualEngines[name]):reject(Error("Engine registration missing"));s.onerror=()=>reject(Error("Engine could not load"));document.head.append(s)}).catch(e=>{engines.delete(name);throw e}));
  return engines.get(name)};
  // Let the host commit the DOM before canvas/WebGL measurements.
  requestAnimationFrame(()=>load().then(fn=>{if(!active)return;mount.dataset.theme=theme;dispose=fn(mount,block,theme);box.dataset.renderState="ready";msg.remove();box.dispatchEvent(new Event("visual-engine-ready",{bubbles:true}))}).catch(err=>{if(!active)return;box.dataset.renderState="error";box.dataset.renderError=String(err?.message??err).slice(0,180);msg.textContent="Interactive renderer unavailable in this host. The source data below is still readable.";mount.remove()}));

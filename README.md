@@ -1,8 +1,8 @@
-# World2 Visual v0.11.0
+# World2 Visual v0.12.0 (development candidate)
 A stateless MCP App for turning verified information into visual briefs, narrated visual stories and interactive explorers. The caller performs semantic understanding and supplies a validated visual composition. No separate paid model is required. Visual generation is stateless; optional encrypted artwork storage and bounded research telemetry use Cloudflare D1.
 
-**MCP endpoint:** https://visual.world2.co/mcp
-**Public tools:** `create_brief`, `create_story`, `create_explorer`
+**Production endpoint (v0.11.0 review candidate):** https://visual.world2.co/mcp
+**Candidate tools:** `create_brief`, `create_story`, `create_explorer`, `get_visual_guide`
 **MCP Apps UI resource:** `ui://world2-visual/studio-v10.html`
 
 ## Three modes, one composition model
@@ -50,3 +50,7 @@ Konva boards support coordinate-free automatic and explicit swimlane layout, dir
 ## v0.11.0 — professional visual primitives and portable works
 
 Freeform vector commands (M/L/Q/C/Z) support patterns and clipping; Three scenes support parametric solids, dimensions, rotation, material appearance, axes, adjustable clipping and spatial movement synchronized with continuous story time. Text roles share a typography scale. Export current mixed-engine frames to SVG (embedded raster panels) or PNG, or a silent timeline video up to 30 seconds on supported browsers. Editable work files preserve documents, modes, timelines and scenarios and can be reopened locally; they are unencrypted and carry no cloud access credentials. No automatic upload or public sharing. See docs/VIS-ROADMAP.md for tested limits.
+
+## v0.12.0 candidate (VIS-015–021)
+
+Compact transport contracts with on-demand topic schemas and full server-side validation; semantic phrase cues with local-only speech and shared captions; conservative opt-in text repair; lazy MathJax SVG formulas and bounded function plots; client-only fixed-rate H.264 MP4 export; modern 2026-07-28 and existing 2025-11-25 MCP paths. Run `node test/protocol-modern.mjs` and `node test/next-visual-browser.mjs`; set `VIS_MP4=1` for encoder verification. See the acceptance register for scope. This development branch does not replace the marketplace review candidate.

@@ -26,3 +26,17 @@ test/visual-plan-browser.mjs, test/visual-plan.test.mjs, test/presentation.test.
 Additional evidence: test/timeline-browser.mjs, test/works-browser.mjs, test/statistics-browser.mjs, test/board-layout-browser.mjs and corresponding unit suites. Synthetic evidence only; no user artwork is silently persisted.
 
 Professional evidence: test/professional.test.mjs, test/professional-browser.mjs and test/fixtures/professional.mjs. Local Chromium/Firefox/WebKit desktop and 390px simulated mobile tests passed for geometry, controls, vector and static downloads; Chromium desktop additionally passed WebM and fresh-context editable-file restore.
+
+## v0.12.0 candidate — VIS-015–021
+
+| ID | Implementation and acceptance boundary |
+|---|---|
+| VIS-015 | Three creation tools plus read-only topical guide. Compact envelopes retain strict domain validation and full internal output parsing. Initial catalog ~14.45 KB versus ~162.5 KB; actual agent token/workflow cost and native tool selection need measurement. |
+| VIS-016 | Explicit phrase cues reveal, emphasize or move validated elements using the shared clock. Not automatic narrative understanding or unconstrained choreography. |
+| VIS-017 | Arrow-label geometry detection and optional independent-text-only safe repair with before/after evidence; no changes to data, sources or connected diagrams. Broader automatic repair remains open. |
+| VIS-018 | Lazy MathJax 4 SVG with restricted TeX, six bounded function families, explorer coefficient bindings; no arbitrary JS or proof verification. Unsupported formulas report errors. |
+| VIS-019 | Client-only 30 fps H.264 MP4 with captions, cancellation and 30-second cap; original silent recording option remains. Browser codec support varies; no audio track or native-host download verification. |
+| VIS-020 | Deterministic caption segments and local speech completion gates; fallback to captions if no local voice. Not phoneme/word-level forced alignment; real-device audible tests remain open. |
+| VIS-021 | Official v2 SDK 2026-07-28 discovery/list/call/resource path with header validation; preserve 2025-11-25 JSON path for current hosts. Not a claim of all protocol features or native Claude/ChatGPT certification. |
+
+Regression commands: `npm test`, `npm run build`, `node test/protocol.mjs`, `node test/protocol-modern.mjs`, `node test/next-visual-browser.mjs`. Browser matrix uses VIS_BROWSER and VIS_WIDTH; VIS_MP4=1 checks actual encoded download on Chromium. Preview recorder disabled; production release requires host regression, ARE rerun, marketplace review decision and coordinated research Worker version update. No production deployment is implied by this branch.
