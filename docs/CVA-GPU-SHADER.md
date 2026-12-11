@@ -52,7 +52,7 @@ Real GPU/mobile device performance, GPU memory, frame time and long-run stabilit
 
 ## render_work recommendation
 
-The fifth tool remains registered and unchanged. Separate follow-up: introduce an explicit default-off server flag for render_work; when off, ensure instructions, discovery and output delivery references no longer advertise it, and test exact four-tool modern/legacy catalogs and both flag states. Audit existing consumers first rather than silently remove a tool during shader work. This slice does not implement, call or depend on render_work; direct headless GPU shader support through that tool is not asserted.
+At the original GPU slice the fifth tool remained registered. In the separate v0.28.1 patch, render_work is disabled by default; VISUAL_ENABLE_RENDER_WORK=1 enables it. The public inventory contains four tools; portable create results are unchanged. See README and P0-EVOLUTION.md for local opt-in. This slice does not implement, call or depend on render_work; direct headless GPU shader support through that tool is not asserted.
 
 ## Local reproduction
 
