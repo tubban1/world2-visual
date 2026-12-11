@@ -1,0 +1,524 @@
+[
+  {
+    "id": "F1",
+    "mode": "brief",
+    "domain": "data",
+    "ok": true,
+    "prompt": "Show illustrative ordered values Period 1: 10, Period 2: 15, Period 3: 12, Period 4: 17. Label exact values and differences; no causal claim.",
+    "args": {
+      "artboard": {
+        "title": "An observed current",
+        "summary": "Illustrative observations; each change is calculated from adjacent values. Missing observations are not interpolated.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#101F2B",
+          "ink": "#F1E8D5",
+          "font": "serif"
+        },
+        "datasets": [
+          {
+            "id": "series",
+            "label": "Example observations",
+            "type": "series",
+            "ordered": true,
+            "status": "illustrative",
+            "unit": "units",
+            "rows": [
+              {
+                "id": "p0",
+                "label": "Period 1",
+                "value": 10
+              },
+              {
+                "id": "p1",
+                "label": "Period 2",
+                "value": 15
+              },
+              {
+                "id": "p2",
+                "label": "Period 3",
+                "value": 12
+              },
+              {
+                "id": "p3",
+                "label": "Period 4",
+                "value": 17
+              }
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "id": "heading",
+            "kind": "text",
+            "box": [
+              40,
+              22,
+              880,
+              58
+            ],
+            "text": "An observed current",
+            "size": 42,
+            "font": "serif"
+          },
+          {
+            "id": "flow",
+            "kind": "dataArt",
+            "box": [
+              30,
+              96,
+              900,
+              528
+            ],
+            "label": "Observed current",
+            "dataset": "series",
+            "mapping": "trend_flow",
+            "colors": [
+              "#69B9B5",
+              "#E7B37C",
+              "#A3B8DF"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "F2",
+    "mode": "brief",
+    "domain": "data",
+    "ok": true,
+    "prompt": "Show illustrative ordered values Period 1: 12, Period 2: 10, Period 3: 5, Period 4: 5. Label exact values and differences; no causal claim.",
+    "args": {
+      "artboard": {
+        "title": "Quiet descent",
+        "summary": "Illustrative observations; each change is calculated from adjacent values. Missing observations are not interpolated.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#EEE7DA",
+          "ink": "#26343B",
+          "font": "serif"
+        },
+        "datasets": [
+          {
+            "id": "series",
+            "label": "Example observations",
+            "type": "series",
+            "ordered": true,
+            "status": "illustrative",
+            "unit": "units",
+            "rows": [
+              {
+                "id": "p0",
+                "label": "Period 1",
+                "value": 12
+              },
+              {
+                "id": "p1",
+                "label": "Period 2",
+                "value": 10
+              },
+              {
+                "id": "p2",
+                "label": "Period 3",
+                "value": 5
+              },
+              {
+                "id": "p3",
+                "label": "Period 4",
+                "value": 5
+              }
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "id": "heading",
+            "kind": "text",
+            "box": [
+              40,
+              22,
+              880,
+              58
+            ],
+            "text": "Quiet descent",
+            "size": 42,
+            "font": "serif"
+          },
+          {
+            "id": "flow",
+            "kind": "dataArt",
+            "box": [
+              30,
+              96,
+              900,
+              528
+            ],
+            "label": "Observed current",
+            "dataset": "series",
+            "mapping": "trend_flow",
+            "colors": [
+              "#486E76",
+              "#B77C56",
+              "#697C8B"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "F3",
+    "mode": "brief",
+    "domain": "data",
+    "ok": true,
+    "prompt": "Show illustrative ordered values Period 1: 0, Period 2: 3, Period 3: 0, Period 4: 6. Label exact values and differences; no causal claim.",
+    "args": {
+      "artboard": {
+        "title": "Returning to zero",
+        "summary": "Illustrative observations; each change is calculated from adjacent values. Missing observations are not interpolated.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#101F2B",
+          "ink": "#F1E8D5",
+          "font": "serif"
+        },
+        "datasets": [
+          {
+            "id": "series",
+            "label": "Example observations",
+            "type": "series",
+            "ordered": true,
+            "status": "illustrative",
+            "unit": "units",
+            "rows": [
+              {
+                "id": "p0",
+                "label": "Period 1",
+                "value": 0
+              },
+              {
+                "id": "p1",
+                "label": "Period 2",
+                "value": 3
+              },
+              {
+                "id": "p2",
+                "label": "Period 3",
+                "value": 0
+              },
+              {
+                "id": "p3",
+                "label": "Period 4",
+                "value": 6
+              }
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "id": "heading",
+            "kind": "text",
+            "box": [
+              40,
+              22,
+              880,
+              58
+            ],
+            "text": "Returning to zero",
+            "size": 42,
+            "font": "serif"
+          },
+          {
+            "id": "flow",
+            "kind": "dataArt",
+            "box": [
+              30,
+              96,
+              900,
+              528
+            ],
+            "label": "Observed current",
+            "dataset": "series",
+            "mapping": "trend_flow",
+            "colors": [
+              "#69B9B5",
+              "#E7B37C",
+              "#A3B8DF"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "F4",
+    "mode": "brief",
+    "domain": "data",
+    "ok": true,
+    "prompt": "Show illustrative ordered values Period 1: 4, Period 2: 8, Period 3: 8, Period 4: 0. Label exact values and differences; no causal claim.",
+    "args": {
+      "artboard": {
+        "title": "A pause in the current",
+        "summary": "Illustrative observations; each change is calculated from adjacent values. Missing observations are not interpolated.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#EEE7DA",
+          "ink": "#26343B",
+          "font": "serif"
+        },
+        "datasets": [
+          {
+            "id": "series",
+            "label": "Example observations",
+            "type": "series",
+            "ordered": true,
+            "status": "illustrative",
+            "unit": "units",
+            "rows": [
+              {
+                "id": "p0",
+                "label": "Period 1",
+                "value": 4
+              },
+              {
+                "id": "p1",
+                "label": "Period 2",
+                "value": 8
+              },
+              {
+                "id": "p2",
+                "label": "Period 3",
+                "value": 8
+              },
+              {
+                "id": "p3",
+                "label": "Period 4",
+                "value": 0
+              }
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "id": "heading",
+            "kind": "text",
+            "box": [
+              40,
+              22,
+              880,
+              58
+            ],
+            "text": "A pause in the current",
+            "size": 42,
+            "font": "serif"
+          },
+          {
+            "id": "flow",
+            "kind": "dataArt",
+            "box": [
+              30,
+              96,
+              900,
+              528
+            ],
+            "label": "Observed current",
+            "dataset": "series",
+            "mapping": "trend_flow",
+            "colors": [
+              "#486E76",
+              "#B77C56",
+              "#697C8B"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "F5",
+    "mode": "brief",
+    "domain": "data",
+    "ok": true,
+    "prompt": "Show illustrative ordered values Period 1: -3, Period 2: 0, Period 3: 4, Period 4: 7. Label exact values and differences; no causal claim.",
+    "args": {
+      "artboard": {
+        "title": "Crossing the horizon",
+        "summary": "Illustrative observations; each change is calculated from adjacent values. Missing observations are not interpolated.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#101F2B",
+          "ink": "#F1E8D5",
+          "font": "serif"
+        },
+        "datasets": [
+          {
+            "id": "series",
+            "label": "Example observations",
+            "type": "series",
+            "ordered": true,
+            "status": "illustrative",
+            "unit": "units",
+            "rows": [
+              {
+                "id": "p0",
+                "label": "Period 1",
+                "value": -3
+              },
+              {
+                "id": "p1",
+                "label": "Period 2",
+                "value": 0
+              },
+              {
+                "id": "p2",
+                "label": "Period 3",
+                "value": 4
+              },
+              {
+                "id": "p3",
+                "label": "Period 4",
+                "value": 7
+              }
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "id": "heading",
+            "kind": "text",
+            "box": [
+              40,
+              22,
+              880,
+              58
+            ],
+            "text": "Crossing the horizon",
+            "size": 42,
+            "font": "serif"
+          },
+          {
+            "id": "flow",
+            "kind": "dataArt",
+            "box": [
+              30,
+              96,
+              900,
+              528
+            ],
+            "label": "Observed current",
+            "dataset": "series",
+            "mapping": "trend_flow",
+            "colors": [
+              "#69B9B5",
+              "#E7B37C",
+              "#A3B8DF"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "F6",
+    "mode": "brief",
+    "domain": "data",
+    "ok": true,
+    "prompt": "Show illustrative ordered values Period 1: 0.1, Period 2: 0.3, Period 3: missing, Period 4: 0.2. Label exact values and differences; no causal claim.",
+    "args": {
+      "artboard": {
+        "title": "The broken thread",
+        "summary": "Illustrative observations; each change is calculated from adjacent values. Missing observations are not interpolated.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#EEE7DA",
+          "ink": "#26343B",
+          "font": "serif"
+        },
+        "datasets": [
+          {
+            "id": "series",
+            "label": "Example observations",
+            "type": "series",
+            "ordered": true,
+            "status": "illustrative",
+            "unit": "units",
+            "rows": [
+              {
+                "id": "p0",
+                "label": "Period 1",
+                "value": 0.1
+              },
+              {
+                "id": "p1",
+                "label": "Period 2",
+                "value": 0.3
+              },
+              {
+                "id": "p2",
+                "label": "Period 3",
+                "value": null
+              },
+              {
+                "id": "p3",
+                "label": "Period 4",
+                "value": 0.2
+              }
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "id": "heading",
+            "kind": "text",
+            "box": [
+              40,
+              22,
+              880,
+              58
+            ],
+            "text": "The broken thread",
+            "size": 42,
+            "font": "serif"
+          },
+          {
+            "id": "flow",
+            "kind": "dataArt",
+            "box": [
+              30,
+              96,
+              900,
+              528
+            ],
+            "label": "Observed current",
+            "dataset": "series",
+            "mapping": "trend_flow",
+            "colors": [
+              "#486E76",
+              "#B77C56",
+              "#697C8B"
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

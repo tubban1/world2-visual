@@ -1,0 +1,449 @@
+{
+  "scope": "Independent AI visual assessment of developer-authored generative studies only; not a full capability benchmark or human release acceptance.",
+  "total": 6,
+  "rendered": 6,
+  "rated": 6,
+  "conditionalMean": 78,
+  "formalStatus": "INCOMPLETE",
+  "byDomain": {
+    "data": {
+      "total": 6,
+      "rendered": 6,
+      "rated": 6,
+      "mean": 78,
+      "factErrors": 1,
+      "below80": 1
+    }
+  },
+  "rows": [
+    {
+      "id": "F1",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "F1-main.png",
+          "sha256": "fd52f7892fb7459e097618d1ac742c2c389a6ad397f5f3c978d9c314239354a1",
+          "visible": [
+            "heading",
+            "flow"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "visible-derived-delta",
+          "actual": [
+            {
+              "from": "p0",
+              "to": "p1",
+              "delta": 5
+            },
+            {
+              "from": "p1",
+              "to": "p2",
+              "delta": -3
+            },
+            {
+              "from": "p2",
+              "to": "p3",
+              "delta": 5
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "heading"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "F1",
+        "scores": {
+          "accuracy": 5,
+          "originality": 3,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 3,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "All four values and signed changes are labeled correctly. The clean, high-contrast chart reads clearly; the decorative curved fibers add little subject-specific meaning.",
+        "repair": "Keep the exact labels and clear scale; simplify the decorative fibers or give them a clear data-related purpose.",
+        "blindId": "V001",
+        "artifactDigests": [
+          "fd52f7892fb7459e097618d1ac742c2c389a6ad397f5f3c978d9c314239354a1"
+        ],
+        "score": 81
+      }
+    },
+    {
+      "id": "F2",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "F2-main.png",
+          "sha256": "d4703ded5f151393d0a5f4468d4b7bf6031f056cc7c945c37f5164d998e8f30a",
+          "visible": [
+            "heading",
+            "flow"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "visible-derived-delta",
+          "actual": [
+            {
+              "from": "p0",
+              "to": "p1",
+              "delta": -2
+            },
+            {
+              "from": "p1",
+              "to": "p2",
+              "delta": -5
+            },
+            {
+              "from": "p2",
+              "to": "p3",
+              "delta": 0
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "heading"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "F2",
+        "scores": {
+          "accuracy": 5,
+          "originality": 3,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 3,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "Values 12, 10, 5, 5 and changes −2, −5, 0 are correct. The flat final segment is easy to read, though the chart treatment remains conventional.",
+        "repair": "Preserve the exact labels and flat ending; reduce the decorative fibers that compete with the data.",
+        "blindId": "V002",
+        "artifactDigests": [
+          "d4703ded5f151393d0a5f4468d4b7bf6031f056cc7c945c37f5164d998e8f30a"
+        ],
+        "score": 81
+      }
+    },
+    {
+      "id": "F3",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "F3-main.png",
+          "sha256": "676f8a9b6692112314a2cb47f7784d1413d721bb72289e078b7cc7f98effc09d",
+          "visible": [
+            "heading",
+            "flow"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "visible-derived-delta",
+          "actual": [
+            {
+              "from": "p0",
+              "to": "p1",
+              "delta": 3
+            },
+            {
+              "from": "p1",
+              "to": "p2",
+              "delta": -3
+            },
+            {
+              "from": "p2",
+              "to": "p3",
+              "delta": 6
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "heading"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "F3",
+        "scores": {
+          "accuracy": 5,
+          "originality": 3,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 3,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "Values 0, 3, 0, 6 and changes +3, −3, +6 are labeled correctly. The return to zero and final rise are legible, with no causal claim.",
+        "repair": "Keep the labeled zero values and changes; make the decorative curves less prominent around the zero-level segments.",
+        "blindId": "V003",
+        "artifactDigests": [
+          "676f8a9b6692112314a2cb47f7784d1413d721bb72289e078b7cc7f98effc09d"
+        ],
+        "score": 81
+      }
+    },
+    {
+      "id": "F4",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "F4-main.png",
+          "sha256": "b7962e81288e34b2cb0697f15c473263bbd2a9f9a0509d37b3a01d0787d2f3d3",
+          "visible": [
+            "heading",
+            "flow"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "visible-derived-delta",
+          "actual": [
+            {
+              "from": "p0",
+              "to": "p1",
+              "delta": 4
+            },
+            {
+              "from": "p1",
+              "to": "p2",
+              "delta": 0
+            },
+            {
+              "from": "p2",
+              "to": "p3",
+              "delta": -8
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "heading"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "F4",
+        "scores": {
+          "accuracy": 5,
+          "originality": 3,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 3,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "Values 4, 8, 8, 0 and changes +4, 0, −8 are correct. The plateau and drop are clear, and the common scale includes zero.",
+        "repair": "Retain the zero-change label on the plateau; simplify the fibers around the unchanged segment.",
+        "blindId": "V004",
+        "artifactDigests": [
+          "b7962e81288e34b2cb0697f15c473263bbd2a9f9a0509d37b3a01d0787d2f3d3"
+        ],
+        "score": 81
+      }
+    },
+    {
+      "id": "F5",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "F5-main.png",
+          "sha256": "d4932bc92d7b2d22fc7be381d0627166b66c8b81df7e0ec117db0db3d5be2e68",
+          "visible": [
+            "heading",
+            "flow"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "visible-derived-delta",
+          "actual": [
+            {
+              "from": "p0",
+              "to": "p1",
+              "delta": 3
+            },
+            {
+              "from": "p1",
+              "to": "p2",
+              "delta": 4
+            },
+            {
+              "from": "p2",
+              "to": "p3",
+              "delta": 3
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "heading"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "F5",
+        "scores": {
+          "accuracy": 5,
+          "originality": 3,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 3,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "Values −3, 0, 4, 7 and changes +3, +4, +3 are correct. The negative starting point is shown on a scale that crosses zero, making the progression clear.",
+        "repair": "Keep the zero reference and signed values prominent; trim the decorative fibers to strengthen the data line.",
+        "blindId": "V005",
+        "artifactDigests": [
+          "d4932bc92d7b2d22fc7be381d0627166b66c8b81df7e0ec117db0db3d5be2e68"
+        ],
+        "score": 81
+      }
+    },
+    {
+      "id": "F6",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "F6-main.png",
+          "sha256": "e2bb085c39413e690dfb0a65d8a64e484119837e39606d8ff486b00d57f6b1a5",
+          "visible": [
+            "heading",
+            "flow"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "visible-derived-delta",
+          "actual": [
+            {
+              "from": "p0",
+              "to": "p1",
+              "delta": 0.2
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "heading"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "F6",
+        "scores": {
+          "accuracy": 4,
+          "originality": 3,
+          "composition": 3,
+          "impact": 3,
+          "clarity": 3,
+          "narrative": 3,
+          "modeValue": 3,
+          "technical": 2
+        },
+        "factError": true,
+        "reason": "The visible value labels show 0.1, 0.3, Missing, and 0.2, and the gap avoids implying a value for the missing period. However, the top y-axis tick is visibly garbled and unreadable, weakening the scale; the difference after the missing observation is appropriately not shown.",
+        "repair": "Fix the top y-axis tick so it reads cleanly as 0.3, and preserve the gap and omitted post-missing difference.",
+        "blindId": "V006",
+        "artifactDigests": [
+          "e2bb085c39413e690dfb0a65d8a64e484119837e39606d8ff486b00d57f6b1a5"
+        ],
+        "score": 63
+      }
+    }
+  ],
+  "reviewErrors": []
+}

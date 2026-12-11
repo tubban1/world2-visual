@@ -1,0 +1,307 @@
+{
+  "scope": "Full frozen developer-authored 100-task suite; real MCP and browser, keyframes and scenario endpoints; not generalization or aesthetic acceptance",
+  "rows": [
+    {
+      "id": "F1",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "F1-main.png",
+          "sha256": "b0268adc7d4685fb690fd80d9cf6aeb2be37607cdbf7a7d3f1571c57e6c7bddd",
+          "visible": [
+            "heading",
+            "flow"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "visible-derived-delta",
+          "actual": [
+            {
+              "from": "p0",
+              "to": "p1",
+              "delta": 5
+            },
+            {
+              "from": "p1",
+              "to": "p2",
+              "delta": -3
+            },
+            {
+              "from": "p2",
+              "to": "p3",
+              "delta": 5
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "heading"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "F2",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "F2-main.png",
+          "sha256": "5c6a8e264ab840285c1b9d82bdcc66951bc71fcea839ee5eafc224dd534f4a74",
+          "visible": [
+            "heading",
+            "flow"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "visible-derived-delta",
+          "actual": [
+            {
+              "from": "p0",
+              "to": "p1",
+              "delta": -2
+            },
+            {
+              "from": "p1",
+              "to": "p2",
+              "delta": -5
+            },
+            {
+              "from": "p2",
+              "to": "p3",
+              "delta": 0
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "heading"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "F3",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "F3-main.png",
+          "sha256": "99b1db24951d68e49ee1968446be5de3c1f0d94f2787340f509ef8b69551702e",
+          "visible": [
+            "heading",
+            "flow"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "visible-derived-delta",
+          "actual": [
+            {
+              "from": "p0",
+              "to": "p1",
+              "delta": 3
+            },
+            {
+              "from": "p1",
+              "to": "p2",
+              "delta": -3
+            },
+            {
+              "from": "p2",
+              "to": "p3",
+              "delta": 6
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "heading"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "F4",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "F4-main.png",
+          "sha256": "773d9c52fc1379e9c31721dab78336240eaa82333d5ac6ad85f344d119327ac5",
+          "visible": [
+            "heading",
+            "flow"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "visible-derived-delta",
+          "actual": [
+            {
+              "from": "p0",
+              "to": "p1",
+              "delta": 4
+            },
+            {
+              "from": "p1",
+              "to": "p2",
+              "delta": 0
+            },
+            {
+              "from": "p2",
+              "to": "p3",
+              "delta": -8
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "heading"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "F5",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "F5-main.png",
+          "sha256": "ba44ccd22e91f3c638fa44f01a783ae9b0494299f4875558ba1af7928c7ba145",
+          "visible": [
+            "heading",
+            "flow"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "visible-derived-delta",
+          "actual": [
+            {
+              "from": "p0",
+              "to": "p1",
+              "delta": 3
+            },
+            {
+              "from": "p1",
+              "to": "p2",
+              "delta": 4
+            },
+            {
+              "from": "p2",
+              "to": "p3",
+              "delta": 3
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "heading"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "F6",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "F6-main.png",
+          "sha256": "c3bd0c4457a4061b967af03482e635e39956b92b129dd3ab567778b02ee50c3a",
+          "visible": [
+            "heading",
+            "flow"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "visible-derived-delta",
+          "actual": [
+            {
+              "from": "p0",
+              "to": "p1",
+              "delta": 0.2
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "heading"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    }
+  ]
+}

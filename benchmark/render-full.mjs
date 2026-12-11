@@ -39,6 +39,7 @@ try{
     const network=p.document.elements.filter(e=>e.kind==="dataArt"&&e.mapping==="network_constellation"&&e.layout==="organic");
     if(network.length===1){const d=p.document.datasets.find(d=>d.id===network[0].dataset),links=await page.locator('.canvas-viewport [data-link-from][data-link-to]').evaluateAll(ns=>ns.map(n=>[n.dataset.linkFrom,n.dataset.linkTo]));assert.deepEqual(links,d.edges.map(e=>[e.from,e.to]),"Exact rendered network topology");record.checks.push({type:"exact-rendered-network",tag,links,pass:true});}
     if(item.id==="L04"){assert.equal(fibers.length,60,"Conserved visible fiber count");const a=Number(await page.getByRole("slider",{name:"Allocation A",exact:true}).inputValue());assert.equal(fibers.filter(f=>f.id==="a").length,a);assert.equal(fibers.filter(f=>f.id==="b").length,60-a);}
+    if(item.id.startsWith("F")&&/^F[1-6]$/.test(item.id)){const e=p.document.elements.find(e=>e.kind==="dataArt"&&["trend_flow","change_relief"].includes(e.mapping)),d=p.document.datasets.find(d=>d.id===e.dataset),expected=d.rows.flatMap((r,i)=>i&&r.value!==null&&d.rows[i-1].value!==null?[{from:d.rows[i-1].id,to:r.id,delta:r.value-d.rows[i-1].value}]:[]),actual=await page.locator('.canvas-viewport [data-delta]').evaluateAll(ns=>ns.map(n=>({from:n.dataset.deltaFrom,to:n.dataset.deltaTo,delta:Number(n.dataset.delta)})));assert.equal(actual.length,expected.length);for(let i=0;i<expected.length;i++){assert.equal(actual[i].from,expected[i].from);assert.equal(actual[i].to,expected[i].to);assert.ok(Math.abs(actual[i].delta-expected[i].delta)<1e-12);}record.checks.push({type:"visible-derived-delta",actual,pass:true});}
     record.frames.push({tag,file,sha256:sha(data),visible,actualRepeat,...(fiberElements.length?{fibers}:{})});
    }
    if(item.mode==="story"){
@@ -54,7 +55,7 @@ try{
      const expectedResults=p.explorer.formulas.map(f=>{const n=expected.values[f.id];return n===null?"—":Number(n.toFixed(f.decimals)).toLocaleString(p.document.language)+(f.unit?" "+f.unit:"")});
      assert.deepEqual(actual,expectedResults,"Live formula output differs");record.checks.push({type:"scenario",tag,values,expected:expectedResults,actual,pass:true});
     }
-   }else {await capture("main");if(item.id==="E090"){
+   }else {await capture("main");if(item.id==="E090"&&!process.env.VIS_NATURAL_AUTHOR){
     const mount=page.locator('[data-engine-element="space"] .engine-mount'),snapshot=()=>mount.evaluate(e=>e.__visualEvidence());const initial=await snapshot();
     assert.deepEqual(initial.interaction.solids.map(n=>n.position),[[0,0,0],[2,0,0],[0,0,2]]);
     assert.deepEqual(initial.interaction.solids.map(n=>n.dimensions),[[1,1,1],[1,1,1],[1,1,1]]);

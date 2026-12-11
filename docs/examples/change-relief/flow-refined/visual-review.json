@@ -1,0 +1,449 @@
+{
+  "scope": "Independent AI visual assessment of developer-authored generative studies only; not a full capability benchmark or human release acceptance.",
+  "total": 6,
+  "rendered": 6,
+  "rated": 6,
+  "conditionalMean": 82,
+  "formalStatus": "INCOMPLETE",
+  "byDomain": {
+    "data": {
+      "total": 6,
+      "rendered": 6,
+      "rated": 6,
+      "mean": 82,
+      "factErrors": 0,
+      "below80": 0
+    }
+  },
+  "rows": [
+    {
+      "id": "F1",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "F1-main.png",
+          "sha256": "b0268adc7d4685fb690fd80d9cf6aeb2be37607cdbf7a7d3f1571c57e6c7bddd",
+          "visible": [
+            "heading",
+            "flow"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "visible-derived-delta",
+          "actual": [
+            {
+              "from": "p0",
+              "to": "p1",
+              "delta": 5
+            },
+            {
+              "from": "p1",
+              "to": "p2",
+              "delta": -3
+            },
+            {
+              "from": "p2",
+              "to": "p3",
+              "delta": 5
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "heading"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "F1",
+        "scores": {
+          "accuracy": 5,
+          "originality": 3,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 4,
+          "technical": 5
+        },
+        "factError": false,
+        "reason": "All four values and signed changes (+5, −3, +5) are clearly labeled and match the brief. The restrained color shifts and title support the movement without implying a cause.",
+        "repair": "No required repair; consider a more subject-specific visual treatment if greater originality is desired.",
+        "blindId": "V001",
+        "artifactDigests": [
+          "b0268adc7d4685fb690fd80d9cf6aeb2be37607cdbf7a7d3f1571c57e6c7bddd"
+        ],
+        "score": 83
+      }
+    },
+    {
+      "id": "F2",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "F2-main.png",
+          "sha256": "5c6a8e264ab840285c1b9d82bdcc66951bc71fcea839ee5eafc224dd534f4a74",
+          "visible": [
+            "heading",
+            "flow"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "visible-derived-delta",
+          "actual": [
+            {
+              "from": "p0",
+              "to": "p1",
+              "delta": -2
+            },
+            {
+              "from": "p1",
+              "to": "p2",
+              "delta": -5
+            },
+            {
+              "from": "p2",
+              "to": "p3",
+              "delta": 0
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "heading"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "F2",
+        "scores": {
+          "accuracy": 5,
+          "originality": 3,
+          "composition": 4,
+          "impact": 3,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 4,
+          "technical": 5
+        },
+        "factError": false,
+        "reason": "Values and changes (−2, −5, 0) are correct, and the flat final segment reads clearly. The restrained composition is polished but conventional.",
+        "repair": "No required repair; a more distinctive visual motif could make the descent more memorable.",
+        "blindId": "V002",
+        "artifactDigests": [
+          "5c6a8e264ab840285c1b9d82bdcc66951bc71fcea839ee5eafc224dd534f4a74"
+        ],
+        "score": 80
+      }
+    },
+    {
+      "id": "F3",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "F3-main.png",
+          "sha256": "99b1db24951d68e49ee1968446be5de3c1f0d94f2787340f509ef8b69551702e",
+          "visible": [
+            "heading",
+            "flow"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "visible-derived-delta",
+          "actual": [
+            {
+              "from": "p0",
+              "to": "p1",
+              "delta": 3
+            },
+            {
+              "from": "p1",
+              "to": "p2",
+              "delta": -3
+            },
+            {
+              "from": "p2",
+              "to": "p3",
+              "delta": 6
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "heading"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "F3",
+        "scores": {
+          "accuracy": 5,
+          "originality": 3,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 4,
+          "technical": 5
+        },
+        "factError": false,
+        "reason": "Values 0, 3, 0, 6 and changes +3, −3, +6 are shown accurately. The return to zero is easy to read, with no causal claim.",
+        "repair": "No required repair; consider a more specific visual idea to distinguish the zero-return pattern from a standard line chart.",
+        "blindId": "V003",
+        "artifactDigests": [
+          "99b1db24951d68e49ee1968446be5de3c1f0d94f2787340f509ef8b69551702e"
+        ],
+        "score": 83
+      }
+    },
+    {
+      "id": "F4",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "F4-main.png",
+          "sha256": "773d9c52fc1379e9c31721dab78336240eaa82333d5ac6ad85f344d119327ac5",
+          "visible": [
+            "heading",
+            "flow"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "visible-derived-delta",
+          "actual": [
+            {
+              "from": "p0",
+              "to": "p1",
+              "delta": 4
+            },
+            {
+              "from": "p1",
+              "to": "p2",
+              "delta": 0
+            },
+            {
+              "from": "p2",
+              "to": "p3",
+              "delta": -8
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "heading"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "F4",
+        "scores": {
+          "accuracy": 5,
+          "originality": 3,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 4,
+          "technical": 5
+        },
+        "factError": false,
+        "reason": "The values 4, 8, 8, 0 and changes +4, 0, −8 are accurately labeled. The plateau and drop are visually legible and the chart makes no causal claim.",
+        "repair": "No required repair; a more distinctive treatment of the pause could add originality.",
+        "blindId": "V004",
+        "artifactDigests": [
+          "773d9c52fc1379e9c31721dab78336240eaa82333d5ac6ad85f344d119327ac5"
+        ],
+        "score": 83
+      }
+    },
+    {
+      "id": "F5",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "F5-main.png",
+          "sha256": "ba44ccd22e91f3c638fa44f01a783ae9b0494299f4875558ba1af7928c7ba145",
+          "visible": [
+            "heading",
+            "flow"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "visible-derived-delta",
+          "actual": [
+            {
+              "from": "p0",
+              "to": "p1",
+              "delta": 3
+            },
+            {
+              "from": "p1",
+              "to": "p2",
+              "delta": 4
+            },
+            {
+              "from": "p2",
+              "to": "p3",
+              "delta": 3
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "heading"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "F5",
+        "scores": {
+          "accuracy": 5,
+          "originality": 3,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 4,
+          "technical": 5
+        },
+        "factError": false,
+        "reason": "The negative starting value, zero crossing, later values, and changes (+3, +4, +3) are all correct and legible. The zero baseline and negative ticks preserve scale context.",
+        "repair": "No required repair; consider a subject-specific visual treatment beyond the standard line chart.",
+        "blindId": "V005",
+        "artifactDigests": [
+          "ba44ccd22e91f3c638fa44f01a783ae9b0494299f4875558ba1af7928c7ba145"
+        ],
+        "score": 83
+      }
+    },
+    {
+      "id": "F6",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "F6-main.png",
+          "sha256": "c3bd0c4457a4061b967af03482e635e39956b92b129dd3ab567778b02ee50c3a",
+          "visible": [
+            "heading",
+            "flow"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "visible-derived-delta",
+          "actual": [
+            {
+              "from": "p0",
+              "to": "p1",
+              "delta": 0.2
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "heading"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "F6",
+        "scores": {
+          "accuracy": 5,
+          "originality": 3,
+          "composition": 4,
+          "impact": 3,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 4,
+          "technical": 5
+        },
+        "factError": false,
+        "reason": "The observed values 0.1 and 0.3 are labeled, Period 3 is marked missing, and the line does not bridge the gap. The visual avoids assigning a change across the missing observation.",
+        "repair": "No required repair; optionally add a small note that the Period 3 to Period 4 difference is unavailable.",
+        "blindId": "V006",
+        "artifactDigests": [
+          "c3bd0c4457a4061b967af03482e635e39956b92b129dd3ab567778b02ee50c3a"
+        ],
+        "score": 80
+      }
+    }
+  ],
+  "reviewErrors": []
+}
