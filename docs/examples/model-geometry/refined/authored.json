@@ -1,0 +1,438 @@
+[
+  {
+    "id": "M01",
+    "domain": "science",
+    "mode": "explorer",
+    "ok": true,
+    "prompt": "Hypothetical rectangle with exact proportional dimensions. Width 0–12 m and height 0–8 m; area = width × height.",
+    "args": {
+      "artboard": {
+        "title": "A measured surface",
+        "summary": "Hypothetical rectangle with exact proportional dimensions. Width 0–12 m and height 0–8 m; area = width × height.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#10232C",
+          "ink": "#F3E8D4",
+          "font": "serif"
+        },
+        "datasets": [
+          {
+            "id": "model-data",
+            "type": "series",
+            "label": "A measured surface",
+            "status": "scenario",
+            "unit": "m",
+            "rows": [
+              {
+                "id": "w",
+                "label": "Width",
+                "value": 6
+              },
+              {
+                "id": "h",
+                "label": "Height",
+                "value": 3
+              }
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "id": "head",
+            "kind": "text",
+            "box": [
+              40,
+              20,
+              880,
+              64
+            ],
+            "text": "A measured surface",
+            "size": 42,
+            "font": "serif"
+          },
+          {
+            "id": "equation",
+            "kind": "text",
+            "box": [
+              42,
+              72,
+              876,
+              28
+            ],
+            "text": "Area = width × height",
+            "size": 19,
+            "weight": "regular"
+          },
+          {
+            "id": "model",
+            "kind": "dataArt",
+            "box": [
+              30,
+              104,
+              900,
+              518
+            ],
+            "label": "A measured surface",
+            "dataset": "model-data",
+            "mapping": "model_geometry",
+            "model": {
+              "type": "rectangle",
+              "width": "w",
+              "height": "h",
+              "maxWidth": 12,
+              "maxHeight": 8
+            },
+            "colors": [
+              "#6EBAB6",
+              "#E5B77F"
+            ]
+          }
+        ]
+      },
+      "explorer": {
+        "variables": [
+          {
+            "id": "w",
+            "label": "Width",
+            "min": 0,
+            "max": 12,
+            "initial": 6,
+            "step": 1,
+            "unit": "m"
+          },
+          {
+            "id": "h",
+            "label": "Height",
+            "min": 0,
+            "max": 8,
+            "initial": 3,
+            "step": 1,
+            "unit": "m"
+          }
+        ],
+        "formulas": [
+          {
+            "id": "area",
+            "label": "Area",
+            "op": "multiply",
+            "a": {
+              "kind": "variable",
+              "id": "w"
+            },
+            "b": {
+              "kind": "variable",
+              "id": "h"
+            },
+            "unit": "m²",
+            "decimals": 2
+          }
+        ],
+        "bindings": [
+          {
+            "element": "model",
+            "field": "datasetValue",
+            "index": 0,
+            "value": "w"
+          },
+          {
+            "element": "model",
+            "field": "datasetValue",
+            "index": 1,
+            "value": "h"
+          }
+        ],
+        "assumptions": [
+          "Rectangle area = width × height."
+        ]
+      }
+    }
+  },
+  {
+    "id": "M02",
+    "domain": "simulation",
+    "mode": "explorer",
+    "ok": true,
+    "prompt": "Hypothetical constant speed 2 m/s for 0–20 seconds. Marker position and distance = 2 × time.",
+    "args": {
+      "artboard": {
+        "title": "Distance in time",
+        "summary": "Hypothetical constant speed 2 m/s for 0–20 seconds. Marker position and distance = 2 × time.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#10232C",
+          "ink": "#F3E8D4",
+          "font": "serif"
+        },
+        "datasets": [
+          {
+            "id": "model-data",
+            "type": "series",
+            "label": "Distance in time",
+            "status": "scenario",
+            "unit": "m",
+            "rows": [
+              {
+                "id": "d",
+                "label": "Distance",
+                "value": 20
+              }
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "id": "head",
+            "kind": "text",
+            "box": [
+              40,
+              20,
+              880,
+              64
+            ],
+            "text": "Distance in time",
+            "size": 42,
+            "font": "serif"
+          },
+          {
+            "id": "equation",
+            "kind": "text",
+            "box": [
+              42,
+              72,
+              876,
+              28
+            ],
+            "text": "2 m/s  ·  Distance = speed × time",
+            "size": 19,
+            "weight": "regular"
+          },
+          {
+            "id": "model",
+            "kind": "dataArt",
+            "box": [
+              30,
+              104,
+              900,
+              518
+            ],
+            "label": "Distance in time",
+            "dataset": "model-data",
+            "mapping": "model_geometry",
+            "model": {
+              "type": "track",
+              "distance": "d",
+              "maxDistance": 40
+            },
+            "colors": [
+              "#6EBAB6",
+              "#E5B77F"
+            ]
+          }
+        ]
+      },
+      "explorer": {
+        "variables": [
+          {
+            "id": "t",
+            "label": "Time",
+            "min": 0,
+            "max": 20,
+            "initial": 10,
+            "step": 1,
+            "unit": "s"
+          }
+        ],
+        "formulas": [
+          {
+            "id": "d",
+            "label": "Distance",
+            "op": "multiply",
+            "a": {
+              "kind": "variable",
+              "id": "t"
+            },
+            "b": {
+              "kind": "value",
+              "value": 2
+            },
+            "unit": "m",
+            "decimals": 2
+          }
+        ],
+        "bindings": [
+          {
+            "element": "model",
+            "field": "datasetValue",
+            "index": 0,
+            "value": "d"
+          }
+        ],
+        "assumptions": [
+          "Constant hypothetical speed 2 m/s."
+        ]
+      }
+    }
+  },
+  {
+    "id": "M03",
+    "domain": "interaction",
+    "mode": "explorer",
+    "ok": true,
+    "prompt": "Hypothetical allocation of 30 units between identical vessels. Transfer 0–30; visible fill heights correspond to values, total remains 30.",
+    "args": {
+      "artboard": {
+        "title": "A conserved transfer",
+        "summary": "Hypothetical allocation of 30 units between identical vessels. Transfer 0–30; visible fill heights correspond to values, total remains 30.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#10232C",
+          "ink": "#F3E8D4",
+          "font": "serif"
+        },
+        "datasets": [
+          {
+            "id": "model-data",
+            "type": "series",
+            "label": "A conserved transfer",
+            "status": "scenario",
+            "unit": "units",
+            "rows": [
+              {
+                "id": "a",
+                "label": "Source",
+                "value": 20
+              },
+              {
+                "id": "b",
+                "label": "Destination",
+                "value": 10
+              }
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "id": "head",
+            "kind": "text",
+            "box": [
+              40,
+              20,
+              880,
+              64
+            ],
+            "text": "A conserved transfer",
+            "size": 42,
+            "font": "serif"
+          },
+          {
+            "id": "equation",
+            "kind": "text",
+            "box": [
+              42,
+              72,
+              876,
+              28
+            ],
+            "text": "Source + destination = 30 units",
+            "size": 19,
+            "weight": "regular"
+          },
+          {
+            "id": "model",
+            "kind": "dataArt",
+            "box": [
+              30,
+              104,
+              900,
+              518
+            ],
+            "label": "A conserved transfer",
+            "dataset": "model-data",
+            "mapping": "model_geometry",
+            "model": {
+              "type": "reservoirs",
+              "left": "a",
+              "right": "b",
+              "capacity": 30
+            },
+            "colors": [
+              "#6EBAB6",
+              "#E5B77F"
+            ]
+          }
+        ]
+      },
+      "explorer": {
+        "variables": [
+          {
+            "id": "b",
+            "label": "Transferred units",
+            "min": 0,
+            "max": 30,
+            "initial": 10,
+            "step": 1,
+            "unit": "units"
+          }
+        ],
+        "formulas": [
+          {
+            "id": "a",
+            "label": "Source",
+            "op": "subtract",
+            "a": {
+              "kind": "value",
+              "value": 30
+            },
+            "b": {
+              "kind": "variable",
+              "id": "b"
+            },
+            "unit": "units",
+            "decimals": 2
+          },
+          {
+            "id": "sum",
+            "label": "Total",
+            "op": "add",
+            "a": {
+              "kind": "variable",
+              "id": "a"
+            },
+            "b": {
+              "kind": "variable",
+              "id": "b"
+            },
+            "unit": "units",
+            "decimals": 2
+          }
+        ],
+        "bindings": [
+          {
+            "element": "model",
+            "field": "datasetValue",
+            "index": 0,
+            "value": "a"
+          },
+          {
+            "element": "model",
+            "field": "datasetValue",
+            "index": 1,
+            "value": "b"
+          }
+        ],
+        "assumptions": [
+          "Total 30 units; identical schematic vessels."
+        ]
+      }
+    }
+  }
+]

@@ -6,7 +6,7 @@ async function rpc(name,args){const res=await fetch(base+"/mcp",{method:"POST",h
 try{
  await new Promise((r,j)=>{const t=setTimeout(()=>j(Error("Server startup")),10000);child.stdout.on("data",b=>{if(String(b).includes("4182")){clearTimeout(t);r()}});child.once("exit",j)});child.stderr.resume();
  browser=await chromium.launch({executablePath:process.env.CHROME_PATH||"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",headless:true,args:["--enable-unsafe-swiftshader","--use-angle=swiftshader"]});
- const ctx=await browser.newContext({viewport:{width:1120,height:960},reducedMotion:"reduce",serviceWorkers:"block"});await ctx.route("**/*",r=>r.request().url().startsWith(base+"/")?r.continue():r.abort());
+ const ctx=await browser.newContext({viewport:{width:1120,height:2400},reducedMotion:"reduce",serviceWorkers:"block"});await ctx.route("**/*",r=>r.request().url().startsWith(base+"/")?r.continue():r.abort());
  const page=await ctx.newPage();page.setDefaultTimeout(5500);
  let pageErrors=[];page.on("pageerror",e=>pageErrors.push(e.message));await page.goto(base);
  await mkdir(join(out,"render"),{recursive:true});await mkdir(join(out,"evidence"),{recursive:true});
@@ -29,6 +29,7 @@ try{
     else{
       const clip=await page.evaluate(mode=>{const selectors=mode==="story"?[".timeline-controls",".canvas-viewport",".canvas-narration"]:[".explorer-controls",".explorer-results",".canvas-viewport"];const rs=selectors.flatMap(s=>[...document.querySelectorAll(s)].map(e=>e.getBoundingClientRect())).filter(r=>r.width&&r.height);const x=Math.max(0,Math.floor(Math.min(...rs.map(r=>r.left))+scrollX)),y=Math.max(0,Math.floor(Math.min(...rs.map(r=>r.top))+scrollY));return {x,y,width:Math.ceil(Math.max(...rs.map(r=>r.right))+scrollX-x),height:Math.ceil(Math.max(...rs.map(r=>r.bottom))+scrollY-y)}} ,item.mode);
       data=await page.screenshot({path:join(out,"render",file),clip,animations:"disabled",timeout:6000});
+      assert.equal(data.readUInt32BE(16),clip.width,"Full dynamic screenshot width");assert.equal(data.readUInt32BE(20),clip.height,"Full dynamic screenshot height");
     }
     const visible=await page.locator('.canvas-viewport [data-element][data-visible="1"]').evaluateAll(ns=>ns.map(e=>e.getAttribute("data-element")));
     const actualRepeat=await page.locator('.canvas-viewport [data-repeat-role="count"][data-visible="1"]').evaluateAll(ns=>ns.map(g=>({id:g.getAttribute("data-element"),expected:g.dataset.repeatCount,actual:g.querySelectorAll("[data-repeat-mark]").length})));
@@ -54,6 +55,14 @@ try{
      await capture(tag);const expected=project(p.document,p.explorer,values),actual=await page.locator(".explorer-result strong").allTextContents();
      const expectedResults=p.explorer.formulas.map(f=>{const n=expected.values[f.id];return n===null?"—":Number(n.toFixed(f.decimals)).toLocaleString(p.document.language)+(f.unit?" "+f.unit:"")});
      assert.deepEqual(actual,expectedResults,"Live formula output differs");record.checks.push({type:"scenario",tag,values,expected:expectedResults,actual,pass:true});
+     if(/^M0[1-3]$/.test(item.id)){
+      const geometry=await page.locator('.canvas-viewport [data-data-role^="model-"]').evaluateAll(ns=>ns.map(n=>({role:n.dataset.dataRole,width:Number(n.dataset.modelWidth),height:Number(n.dataset.modelHeight),scale:Number(n.dataset.modelScale),value:Number(n.dataset.modelValue),max:Number(n.dataset.modelMax),body:n.querySelector("[data-model-body]")?.getAttribute("width"),bodyH:n.querySelector("[data-model-body]")?.getAttribute("height"),position:n.querySelector("[data-model-position]")?.getAttribute("cx"),fill:n.querySelector("[data-model-fill]")?.getAttribute("height")})));
+      const row=expected.document.datasets[0].rows;
+      if(item.id==="M01"){const m=geometry[0];assert.equal(m.width,row[0].value);assert.equal(m.height,row[1].value);if(m.width&&m.height){assert.ok(Math.abs(Number(m.body)/Number(m.bodyH)-m.width/m.height)<1e-9);}}
+      if(item.id==="M02"){const m=geometry[0];assert.equal(m.value,row[0].value);assert.ok(Math.abs(Number(m.position)-(58+784*m.value/40))<1e-9);}
+      if(item.id==="M03"){assert.equal(geometry.reduce((n,m)=>n+m.value,0),30);assert.ok(Math.abs(geometry.reduce((n,m)=>n+Number(m.fill),0)-356)<1e-9);}
+      record.checks.push({type:"actual-bound-geometry",tag,geometry,pass:true});
+     }
     }
    }else {await capture("main");if(item.id==="E090"&&!process.env.VIS_NATURAL_AUTHOR){
     const mount=page.locator('[data-engine-element="space"] .engine-mount'),snapshot=()=>mount.evaluate(e=>e.__visualEvidence());const initial=await snapshot();

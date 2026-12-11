@@ -1,0 +1,20 @@
+[
+  {
+    "id": "M01",
+    "domain": "science",
+    "mode": "explorer",
+    "prompt": "Hypothetical rectangle with exact proportional dimensions. Width 0–12 m and height 0–8 m; area = width × height."
+  },
+  {
+    "id": "M02",
+    "domain": "simulation",
+    "mode": "explorer",
+    "prompt": "Hypothetical constant speed 2 m/s for 0–20 seconds. Marker position and distance = 2 × time."
+  },
+  {
+    "id": "M03",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Hypothetical allocation of 30 units between identical vessels. Transfer 0–30; visible fill heights correspond to values, total remains 30."
+  }
+]

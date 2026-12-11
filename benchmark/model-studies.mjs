@@ -1,0 +1,14 @@
+import {prepare} from "../lib/presentation.mjs";import {mkdirSync,writeFileSync} from "node:fs";
+const out=process.argv[2]||".model-studies";mkdirSync(out,{recursive:true});const rows=[];
+const v=(id,label,min,max,initial,unit)=>({id,label,min,max,initial,step:1,unit});
+const operand=(id)=>({kind:"variable",id}),value=n=>({kind:"value",value:n});
+const formula=(id,label,op,a,b,unit)=>({id,label,op,a,b,unit,decimals:2});
+function make(id,title,unit,values,model,variables,formulas,bindings,assumptions,prompt){
+ const dataset={id:"model-data",type:"series",label:title,status:"scenario",unit,rows:values.map(([id,label,value])=>({id,label,value}))};
+ const args={artboard:{title,summary:prompt,canvas:{width:960,height:640},art:{paper:"#10232C",ink:"#F3E8D4",font:"serif"},datasets:[dataset],marks:[{id:"head",kind:"text",box:[40,20,880,64],text:title,size:42,font:"serif"},{id:"equation",kind:"text",box:[42,72,876,28],text:id==="M01"?"Area = width × height":id==="M02"?"2 m/s  ·  Distance = speed × time":"Source + destination = 30 units",size:19,weight:"regular"},{id:"model",kind:"dataArt",box:[30,104,900,518],label:title,dataset:"model-data",mapping:"model_geometry",model,colors:["#6EBAB6","#E5B77F"]}]},explorer:{variables,formulas,bindings:bindings.map(([index,value])=>({element:"model",field:"datasetValue",index,value})),assumptions}};
+ prepare("explorer",args);rows.push({id,domain:id==="M01"?"science":id==="M02"?"simulation":"interaction",mode:"explorer",ok:true,prompt,args});
+}
+make("M01","A measured surface","m",[["w","Width",6],["h","Height",3]],{type:"rectangle",width:"w",height:"h",maxWidth:12,maxHeight:8},[v("w","Width",0,12,6,"m"),v("h","Height",0,8,3,"m")],[formula("area","Area","multiply",operand("w"),operand("h"),"m²")],[[0,"w"],[1,"h"]],["Rectangle area = width × height."],"Hypothetical rectangle with exact proportional dimensions. Width 0–12 m and height 0–8 m; area = width × height.");
+make("M02","Distance in time","m",[["d","Distance",20]],{type:"track",distance:"d",maxDistance:40},[v("t","Time",0,20,10,"s")],[formula("d","Distance","multiply",operand("t"),value(2),"m")],[[0,"d"]],["Constant hypothetical speed 2 m/s."],"Hypothetical constant speed 2 m/s for 0–20 seconds. Marker position and distance = 2 × time.");
+make("M03","A conserved transfer","units",[["a","Source",20],["b","Destination",10]],{type:"reservoirs",left:"a",right:"b",capacity:30},[v("b","Transferred units",0,30,10,"units")],[formula("a","Source","subtract",value(30),operand("b"),"units"),formula("sum","Total","add",operand("a"),operand("b"),"units")],[[0,"a"],[1,"b"]],["Total 30 units; identical schematic vessels."],"Hypothetical allocation of 30 units between identical vessels. Transfer 0–30; visible fill heights correspond to values, total remains 30.");
+writeFileSync(out+"/authored.json",JSON.stringify(rows,null,2));writeFileSync(out+"/tasks.json",JSON.stringify(rows.map(({id,domain,mode,prompt})=>({id,domain,mode,prompt})),null,2));

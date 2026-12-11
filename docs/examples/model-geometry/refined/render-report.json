@@ -1,0 +1,521 @@
+{
+  "scope": "Full frozen developer-authored 100-task suite; real MCP and browser, keyframes and scenario endpoints; not generalization or aesthetic acceptance",
+  "rows": [
+    {
+      "id": "M01",
+      "domain": "science",
+      "mode": "explorer",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "initial",
+          "file": "M01-initial.png",
+          "sha256": "ed97bdc18beec8fb42dfc51b5dcca02dfe98648c7c827c2dcbcae601245c0252",
+          "visible": [
+            "head",
+            "equation",
+            "model"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "min",
+          "file": "M01-min.png",
+          "sha256": "d3e102fd15ccdcddcb9e10aa5bafa0b7c1b212590abbbd5ec362e13f3eecf491",
+          "visible": [
+            "head",
+            "equation",
+            "model"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "max",
+          "file": "M01-max.png",
+          "sha256": "84f42286c88cde0588ae5546e0527e00ae879719033009d16a8f4f08ec916456",
+          "visible": [
+            "head",
+            "equation",
+            "model"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "scenario",
+          "tag": "initial",
+          "values": {
+            "w": 6,
+            "h": 3
+          },
+          "expected": [
+            "18 m²"
+          ],
+          "actual": [
+            "18 m²"
+          ],
+          "pass": true
+        },
+        {
+          "type": "actual-bound-geometry",
+          "tag": "initial",
+          "geometry": [
+            {
+              "role": "model-rect",
+              "width": 6,
+              "height": 3,
+              "scale": 43.5,
+              "value": null,
+              "max": null,
+              "body": "261",
+              "bodyH": "130.5"
+            }
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "min",
+          "values": {
+            "w": 0,
+            "h": 0
+          },
+          "expected": [
+            "0 m²"
+          ],
+          "actual": [
+            "0 m²"
+          ],
+          "pass": true
+        },
+        {
+          "type": "actual-bound-geometry",
+          "tag": "min",
+          "geometry": [
+            {
+              "role": "model-rect",
+              "width": 0,
+              "height": 0,
+              "scale": 43.5,
+              "value": null,
+              "max": null,
+              "body": null,
+              "bodyH": null
+            }
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "max",
+          "values": {
+            "w": 12,
+            "h": 8
+          },
+          "expected": [
+            "96 m²"
+          ],
+          "actual": [
+            "96 m²"
+          ],
+          "pass": true
+        },
+        {
+          "type": "actual-bound-geometry",
+          "tag": "max",
+          "geometry": [
+            {
+              "role": "model-rect",
+              "width": 12,
+              "height": 8,
+              "scale": 43.5,
+              "value": null,
+              "max": null,
+              "body": "522",
+              "bodyH": "348"
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "equation"
+          ],
+          "message": "Small label at normal reading width: equation"
+        },
+        {
+          "code": "overlap",
+          "ids": [
+            "head",
+            "equation"
+          ],
+          "message": "Check overlapping content: head / equation"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "head"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "domain": "simulation",
+      "mode": "explorer",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "initial",
+          "file": "M02-initial.png",
+          "sha256": "33dd2916ea6f0b9632fd4d1350f5d5f85323ad97ca761b9651f2f0255b2bfe08",
+          "visible": [
+            "head",
+            "equation",
+            "model"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "min",
+          "file": "M02-min.png",
+          "sha256": "938dc5b448ea331c433514184eddf3fa1d0a8166802f995d218bbcb6fe62fe7f",
+          "visible": [
+            "head",
+            "equation",
+            "model"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "max",
+          "file": "M02-max.png",
+          "sha256": "3453a59c402a580b6c3d8e014ffd0b8c45831509f639f98db2185102812b333f",
+          "visible": [
+            "head",
+            "equation",
+            "model"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "scenario",
+          "tag": "initial",
+          "values": {
+            "t": 10
+          },
+          "expected": [
+            "20 m"
+          ],
+          "actual": [
+            "20 m"
+          ],
+          "pass": true
+        },
+        {
+          "type": "actual-bound-geometry",
+          "tag": "initial",
+          "geometry": [
+            {
+              "role": "model-track",
+              "width": null,
+              "height": null,
+              "scale": null,
+              "value": 20,
+              "max": null,
+              "position": "450"
+            }
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "min",
+          "values": {
+            "t": 0
+          },
+          "expected": [
+            "0 m"
+          ],
+          "actual": [
+            "0 m"
+          ],
+          "pass": true
+        },
+        {
+          "type": "actual-bound-geometry",
+          "tag": "min",
+          "geometry": [
+            {
+              "role": "model-track",
+              "width": null,
+              "height": null,
+              "scale": null,
+              "value": 0,
+              "max": null,
+              "position": "58"
+            }
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "max",
+          "values": {
+            "t": 20
+          },
+          "expected": [
+            "40 m"
+          ],
+          "actual": [
+            "40 m"
+          ],
+          "pass": true
+        },
+        {
+          "type": "actual-bound-geometry",
+          "tag": "max",
+          "geometry": [
+            {
+              "role": "model-track",
+              "width": null,
+              "height": null,
+              "scale": null,
+              "value": 40,
+              "max": null,
+              "position": "842"
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "equation"
+          ],
+          "message": "Small label at normal reading width: equation"
+        },
+        {
+          "code": "overlap",
+          "ids": [
+            "head",
+            "equation"
+          ],
+          "message": "Check overlapping content: head / equation"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "head"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "initial",
+          "file": "M03-initial.png",
+          "sha256": "3b7964c1468107909da586da61a4b74cb7730c408d2b2e90cf0331b399288ad3",
+          "visible": [
+            "head",
+            "equation",
+            "model"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "min",
+          "file": "M03-min.png",
+          "sha256": "6f9bacfdf1bb215181c5393879750d07de40ee70064e51a9b9bbcb4ff62a53d3",
+          "visible": [
+            "head",
+            "equation",
+            "model"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "max",
+          "file": "M03-max.png",
+          "sha256": "40bf5b89c6db6289f145eef335a177999fede70a91aa75ae46449df931f52f79",
+          "visible": [
+            "head",
+            "equation",
+            "model"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "scenario",
+          "tag": "initial",
+          "values": {
+            "b": 10
+          },
+          "expected": [
+            "20 units",
+            "30 units"
+          ],
+          "actual": [
+            "20 units",
+            "30 units"
+          ],
+          "pass": true
+        },
+        {
+          "type": "actual-bound-geometry",
+          "tag": "initial",
+          "geometry": [
+            {
+              "role": "model-reservoir",
+              "width": null,
+              "height": null,
+              "scale": null,
+              "value": 20,
+              "max": 30,
+              "fill": "237.33333333333334"
+            },
+            {
+              "role": "model-reservoir",
+              "width": null,
+              "height": null,
+              "scale": null,
+              "value": 10,
+              "max": 30,
+              "fill": "118.66666666666667"
+            }
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "min",
+          "values": {
+            "b": 0
+          },
+          "expected": [
+            "30 units",
+            "30 units"
+          ],
+          "actual": [
+            "30 units",
+            "30 units"
+          ],
+          "pass": true
+        },
+        {
+          "type": "actual-bound-geometry",
+          "tag": "min",
+          "geometry": [
+            {
+              "role": "model-reservoir",
+              "width": null,
+              "height": null,
+              "scale": null,
+              "value": 30,
+              "max": 30,
+              "fill": "356"
+            },
+            {
+              "role": "model-reservoir",
+              "width": null,
+              "height": null,
+              "scale": null,
+              "value": 0,
+              "max": 30,
+              "fill": "0"
+            }
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "max",
+          "values": {
+            "b": 30
+          },
+          "expected": [
+            "0 units",
+            "30 units"
+          ],
+          "actual": [
+            "0 units",
+            "30 units"
+          ],
+          "pass": true
+        },
+        {
+          "type": "actual-bound-geometry",
+          "tag": "max",
+          "geometry": [
+            {
+              "role": "model-reservoir",
+              "width": null,
+              "height": null,
+              "scale": null,
+              "value": 0,
+              "max": 30,
+              "fill": "0"
+            },
+            {
+              "role": "model-reservoir",
+              "width": null,
+              "height": null,
+              "scale": null,
+              "value": 30,
+              "max": 30,
+              "fill": "356"
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "equation"
+          ],
+          "message": "Small label at normal reading width: equation"
+        },
+        {
+          "code": "overlap",
+          "ids": [
+            "head",
+            "equation"
+          ],
+          "message": "Check overlapping content: head / equation"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "head"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    }
+  ]
+}

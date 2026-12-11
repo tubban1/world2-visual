@@ -1,0 +1,568 @@
+{
+  "scope": "Independent AI visual assessment of developer-authored generative studies only; not a full capability benchmark or human release acceptance.",
+  "total": 3,
+  "rendered": 3,
+  "rated": 3,
+  "conditionalMean": 69,
+  "formalStatus": "INCOMPLETE",
+  "byDomain": {
+    "science": {
+      "total": 1,
+      "rendered": 1,
+      "rated": 1,
+      "mean": 68,
+      "factErrors": 0,
+      "below80": 1
+    },
+    "simulation": {
+      "total": 1,
+      "rendered": 1,
+      "rated": 1,
+      "mean": 70,
+      "factErrors": 0,
+      "below80": 1
+    },
+    "interaction": {
+      "total": 1,
+      "rendered": 1,
+      "rated": 1,
+      "mean": 69,
+      "factErrors": 0,
+      "below80": 1
+    }
+  },
+  "rows": [
+    {
+      "id": "M01",
+      "domain": "science",
+      "mode": "explorer",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "initial",
+          "file": "M01-initial.png",
+          "sha256": "c0ba1c6f4148287c7f787759bd2929a7b792d96ebfae4b52799b13401620c454",
+          "visible": [
+            "head",
+            "model"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "min",
+          "file": "M01-min.png",
+          "sha256": "f2778456c44fb079ad14966f4a347e896799d6ba18f07e5a86a0933a4b9ad29d",
+          "visible": [
+            "head",
+            "model"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "max",
+          "file": "M01-max.png",
+          "sha256": "83224e2f74d33327f121f8910893e092fcb3e0f048e920e9300c90d33b0044ed",
+          "visible": [
+            "head",
+            "model"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "scenario",
+          "tag": "initial",
+          "values": {
+            "w": 6,
+            "h": 3
+          },
+          "expected": [
+            "18 m²"
+          ],
+          "actual": [
+            "18 m²"
+          ],
+          "pass": true
+        },
+        {
+          "type": "actual-bound-geometry",
+          "tag": "initial",
+          "geometry": [
+            {
+              "role": "model-rect",
+              "width": 6,
+              "height": 3,
+              "scale": 44.5,
+              "value": null,
+              "max": null,
+              "body": "267",
+              "bodyH": "133.5"
+            }
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "min",
+          "values": {
+            "w": 0,
+            "h": 0
+          },
+          "expected": [
+            "0 m²"
+          ],
+          "actual": [
+            "0 m²"
+          ],
+          "pass": true
+        },
+        {
+          "type": "actual-bound-geometry",
+          "tag": "min",
+          "geometry": [
+            {
+              "role": "model-rect",
+              "width": 0,
+              "height": 0,
+              "scale": 44.5,
+              "value": null,
+              "max": null,
+              "body": null,
+              "bodyH": null
+            }
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "max",
+          "values": {
+            "w": 12,
+            "h": 8
+          },
+          "expected": [
+            "96 m²"
+          ],
+          "actual": [
+            "96 m²"
+          ],
+          "pass": true
+        },
+        {
+          "type": "actual-bound-geometry",
+          "tag": "max",
+          "geometry": [
+            {
+              "role": "model-rect",
+              "width": 12,
+              "height": 8,
+              "scale": 44.5,
+              "value": null,
+              "max": null,
+              "body": "534",
+              "bodyH": "356"
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "head"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "M01",
+        "scores": {
+          "accuracy": 5,
+          "originality": 2,
+          "composition": 3,
+          "impact": 3,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The three states visibly match the brief: 6 × 3 = 18 m² initially, 0 × 0 = 0 m² at minimum, and 12 × 8 = 96 m² at maximum. Controls and dimensions are legible. The repeated panels and generic rectangle treatment communicate the concept clearly but feel conventional.",
+        "repair": "Make the rectangle’s area more visually legible, for example by showing a subtle grid of square metres, and use the three panels to show a more deliberate progression from zero to the initial example to the maximum.",
+        "blindId": "V001",
+        "artifactDigests": [
+          "c0ba1c6f4148287c7f787759bd2929a7b792d96ebfae4b52799b13401620c454",
+          "f2778456c44fb079ad14966f4a347e896799d6ba18f07e5a86a0933a4b9ad29d",
+          "83224e2f74d33327f121f8910893e092fcb3e0f048e920e9300c90d33b0044ed"
+        ],
+        "score": 68
+      }
+    },
+    {
+      "id": "M02",
+      "domain": "simulation",
+      "mode": "explorer",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "initial",
+          "file": "M02-initial.png",
+          "sha256": "06dd247ea9ba6fcff2bd9b4d601a7f979c9532ed93e2745bf15eae29908653ba",
+          "visible": [
+            "head",
+            "model"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "min",
+          "file": "M02-min.png",
+          "sha256": "f2c95687b24129f032a360fbc5c70b0570c65fa628eacf4c8172ebc36932bdbc",
+          "visible": [
+            "head",
+            "model"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "max",
+          "file": "M02-max.png",
+          "sha256": "bf214eef04fbcc36cbf4f99517db56683600b19a9487209ae5e15e1e105af0d2",
+          "visible": [
+            "head",
+            "model"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "scenario",
+          "tag": "initial",
+          "values": {
+            "t": 10
+          },
+          "expected": [
+            "20 m"
+          ],
+          "actual": [
+            "20 m"
+          ],
+          "pass": true
+        },
+        {
+          "type": "actual-bound-geometry",
+          "tag": "initial",
+          "geometry": [
+            {
+              "role": "model-track",
+              "width": null,
+              "height": null,
+              "scale": null,
+              "value": 20,
+              "max": null,
+              "position": "450"
+            }
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "min",
+          "values": {
+            "t": 0
+          },
+          "expected": [
+            "0 m"
+          ],
+          "actual": [
+            "0 m"
+          ],
+          "pass": true
+        },
+        {
+          "type": "actual-bound-geometry",
+          "tag": "min",
+          "geometry": [
+            {
+              "role": "model-track",
+              "width": null,
+              "height": null,
+              "scale": null,
+              "value": 0,
+              "max": null,
+              "position": "58"
+            }
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "max",
+          "values": {
+            "t": 20
+          },
+          "expected": [
+            "40 m"
+          ],
+          "actual": [
+            "40 m"
+          ],
+          "pass": true
+        },
+        {
+          "type": "actual-bound-geometry",
+          "tag": "max",
+          "geometry": [
+            {
+              "role": "model-track",
+              "width": null,
+              "height": null,
+              "scale": null,
+              "value": 40,
+              "max": null,
+              "position": "842"
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "head"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "M02",
+        "scores": {
+          "accuracy": 5,
+          "originality": 3,
+          "composition": 3,
+          "impact": 3,
+          "clarity": 4,
+          "narrative": 2,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "All three visible states match the brief: at 0, 10, and 20 seconds the distance is 0, 20, and 40 m, with the marker aligned to the 0–40 m scale. The dark chart is legible and consistent, though the layout feels like a competent generic diagram and offers little visual storytelling.",
+        "repair": "Make the relationship between time and distance more visually specific: add a clear 2 m/s rate cue and a compact time-to-distance mapping alongside the marker, while keeping the scale and values easy to read.",
+        "blindId": "V002",
+        "artifactDigests": [
+          "06dd247ea9ba6fcff2bd9b4d601a7f979c9532ed93e2745bf15eae29908653ba",
+          "f2c95687b24129f032a360fbc5c70b0570c65fa628eacf4c8172ebc36932bdbc",
+          "bf214eef04fbcc36cbf4f99517db56683600b19a9487209ae5e15e1e105af0d2"
+        ],
+        "score": 70
+      }
+    },
+    {
+      "id": "M03",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "initial",
+          "file": "M03-initial.png",
+          "sha256": "a4ac16eff5c147ef975d80e5a914701f29946118381cae27aa29c9cb8e171397",
+          "visible": [
+            "head",
+            "model"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "min",
+          "file": "M03-min.png",
+          "sha256": "68e878800bc0910172b953646b88bc8abbdfd56927d4f86542daa9c2af5c871c",
+          "visible": [
+            "head",
+            "model"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "max",
+          "file": "M03-max.png",
+          "sha256": "cfbbf00ece333eb6b68aec3a7e8b91d3913d5da08e2eeeda912a68227b4980ca",
+          "visible": [
+            "head",
+            "model"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "scenario",
+          "tag": "initial",
+          "values": {
+            "b": 10
+          },
+          "expected": [
+            "20 units",
+            "30 units"
+          ],
+          "actual": [
+            "20 units",
+            "30 units"
+          ],
+          "pass": true
+        },
+        {
+          "type": "actual-bound-geometry",
+          "tag": "initial",
+          "geometry": [
+            {
+              "role": "model-reservoir",
+              "width": null,
+              "height": null,
+              "scale": null,
+              "value": 20,
+              "max": 30,
+              "fill": "242.66666666666666"
+            },
+            {
+              "role": "model-reservoir",
+              "width": null,
+              "height": null,
+              "scale": null,
+              "value": 10,
+              "max": 30,
+              "fill": "121.33333333333333"
+            }
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "min",
+          "values": {
+            "b": 0
+          },
+          "expected": [
+            "30 units",
+            "30 units"
+          ],
+          "actual": [
+            "30 units",
+            "30 units"
+          ],
+          "pass": true
+        },
+        {
+          "type": "actual-bound-geometry",
+          "tag": "min",
+          "geometry": [
+            {
+              "role": "model-reservoir",
+              "width": null,
+              "height": null,
+              "scale": null,
+              "value": 30,
+              "max": 30,
+              "fill": "364"
+            },
+            {
+              "role": "model-reservoir",
+              "width": null,
+              "height": null,
+              "scale": null,
+              "value": 0,
+              "max": 30,
+              "fill": "0"
+            }
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "max",
+          "values": {
+            "b": 30
+          },
+          "expected": [
+            "0 units",
+            "30 units"
+          ],
+          "actual": [
+            "0 units",
+            "30 units"
+          ],
+          "pass": true
+        },
+        {
+          "type": "actual-bound-geometry",
+          "tag": "max",
+          "geometry": [
+            {
+              "role": "model-reservoir",
+              "width": null,
+              "height": null,
+              "scale": null,
+              "value": 0,
+              "max": 30,
+              "fill": "0"
+            },
+            {
+              "role": "model-reservoir",
+              "width": null,
+              "height": null,
+              "scale": null,
+              "value": 30,
+              "max": 30,
+              "fill": "364"
+            }
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "head"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "M03",
+        "scores": {
+          "accuracy": 5,
+          "originality": 3,
+          "composition": 3,
+          "impact": 3,
+          "clarity": 3,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 3
+        },
+        "factError": false,
+        "reason": "All three states show a conserved total of 30 units: the initial 20/10 split, the 30/0 minimum, and the 0/30 maximum. The paired vessel graphic fits the transfer concept, though the overall layout is sparse and the vessel captions are visibly clipped at the bottom, making their values harder to read.",
+        "repair": "Give the visualization more vertical space so the vessel labels and values are fully visible; enlarge the small chart annotations and align the three panels consistently.",
+        "blindId": "V003",
+        "artifactDigests": [
+          "a4ac16eff5c147ef975d80e5a914701f29946118381cae27aa29c9cb8e171397",
+          "68e878800bc0910172b953646b88bc8abbdfd56927d4f86542daa9c2af5c871c",
+          "cfbbf00ece333eb6b68aec3a7e8b91d3913d5da08e2eeeda912a68227b4980ca"
+        ],
+        "score": 69
+      }
+    }
+  ],
+  "reviewErrors": []
+}
