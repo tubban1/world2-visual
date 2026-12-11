@@ -1,0 +1,486 @@
+{
+  "mode": "brief",
+  "document": {
+    "title": "Distant imaginary planet",
+    "summary": "Imaginary atmospheric world. No real astronomical claim.",
+    "language": "en",
+    "style": "clean",
+    "art": {
+      "paper": "#080F20",
+      "ink": "#EDE6D8",
+      "font": "serif",
+      "texture": "none",
+      "textureStrength": 0.035,
+      "seed": 1
+    },
+    "datasets": [],
+    "channels": [],
+    "canvas": {
+      "width": 960,
+      "height": 640
+    },
+    "elements": [
+      {
+        "id": "sky",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 640,
+        "tone": "ink",
+        "refs": [],
+        "kind": "field",
+        "role": "decorative",
+        "label": "Decorative procedural material",
+        "field": {
+          "type": "gpu-noise",
+          "scale": 2.1,
+          "warp": 0.7,
+          "contrast": 1.45,
+          "speed": 0
+        },
+        "lines": 2,
+        "samples": 80,
+        "seed": 76,
+        "colors": [
+          "#080F20",
+          "#192C46",
+          "#345064"
+        ],
+        "stroke": 1,
+        "opacity": 1,
+        "taper": 0,
+        "phase": 0
+      },
+      {
+        "id": "haze",
+        "x": 165,
+        "y": 85,
+        "w": 655,
+        "h": 505,
+        "tone": "ink",
+        "refs": [],
+        "kind": "field",
+        "silhouette": {
+          "commands": [
+            {
+              "op": "M",
+              "to": [
+                50,
+                1
+              ]
+            },
+            {
+              "op": "C",
+              "control": [
+                77,
+                1
+              ],
+              "control2": [
+                99,
+                23
+              ],
+              "to": [
+                99,
+                50
+              ]
+            },
+            {
+              "op": "C",
+              "control": [
+                99,
+                77
+              ],
+              "control2": [
+                77,
+                99
+              ],
+              "to": [
+                50,
+                99
+              ]
+            },
+            {
+              "op": "C",
+              "control": [
+                23,
+                99
+              ],
+              "control2": [
+                1,
+                77
+              ],
+              "to": [
+                1,
+                50
+              ]
+            },
+            {
+              "op": "C",
+              "control": [
+                1,
+                23
+              ],
+              "control2": [
+                23,
+                1
+              ],
+              "to": [
+                50,
+                1
+              ]
+            },
+            {
+              "op": "Z"
+            }
+          ],
+          "flow": "clip"
+        },
+        "role": "decorative",
+        "label": "Decorative procedural material",
+        "field": {
+          "type": "gpu-noise",
+          "scale": 1.3,
+          "warp": 0.6,
+          "contrast": 1.2,
+          "speed": 0
+        },
+        "lines": 2,
+        "samples": 80,
+        "seed": 22,
+        "colors": [
+          "#182B42",
+          "#526C77",
+          "#CEB18A"
+        ],
+        "stroke": 1,
+        "opacity": 0.33,
+        "taper": 0,
+        "phase": 0
+      },
+      {
+        "id": "world",
+        "x": 310,
+        "y": 112,
+        "w": 405,
+        "h": 405,
+        "tone": "ink",
+        "refs": [],
+        "kind": "field",
+        "silhouette": {
+          "commands": [
+            {
+              "op": "M",
+              "to": [
+                50,
+                1
+              ]
+            },
+            {
+              "op": "C",
+              "control": [
+                77,
+                1
+              ],
+              "control2": [
+                99,
+                23
+              ],
+              "to": [
+                99,
+                50
+              ]
+            },
+            {
+              "op": "C",
+              "control": [
+                99,
+                77
+              ],
+              "control2": [
+                77,
+                99
+              ],
+              "to": [
+                50,
+                99
+              ]
+            },
+            {
+              "op": "C",
+              "control": [
+                23,
+                99
+              ],
+              "control2": [
+                1,
+                77
+              ],
+              "to": [
+                1,
+                50
+              ]
+            },
+            {
+              "op": "C",
+              "control": [
+                1,
+                23
+              ],
+              "control2": [
+                23,
+                1
+              ],
+              "to": [
+                50,
+                1
+              ]
+            },
+            {
+              "op": "Z"
+            }
+          ],
+          "flow": "clip"
+        },
+        "role": "decorative",
+        "label": "Decorative procedural material",
+        "field": {
+          "type": "gpu-flow",
+          "scale": 3.7,
+          "strength": 0.86,
+          "curl": 0.8,
+          "speed": 0
+        },
+        "lines": 2,
+        "samples": 80,
+        "seed": 16,
+        "colors": [
+          "#13263D",
+          "#527B80",
+          "#DFC18B"
+        ],
+        "stroke": 1,
+        "opacity": 1,
+        "taper": 0,
+        "phase": 0
+      },
+      {
+        "id": "terminator",
+        "x": 291,
+        "y": 114,
+        "w": 220,
+        "h": 401,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "paint": {
+          "type": "linear",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            100,
+            0
+          ],
+          "stops": [
+            {
+              "at": 0,
+              "color": "#091526",
+              "opacity": 1
+            },
+            {
+              "at": 1,
+              "color": "#091526",
+              "opacity": 1
+            }
+          ]
+        },
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              100,
+              0
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              0,
+              11.72069825436409
+            ],
+            "control2": [
+              15.454545454545455,
+              81.29675810473816
+            ],
+            "to": [
+              100,
+              100
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              43.63636363636363,
+              99.25187032418953
+            ],
+            "control2": [
+              9.090909090909092,
+              77.55610972568579
+            ],
+            "to": [
+              9.090909090909092,
+              50.12468827930174
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              9.090909090909092,
+              23.44139650872818
+            ],
+            "control2": [
+              41.81818181818182,
+              2.9925187032418954
+            ],
+            "to": [
+              100,
+              0
+            ]
+          },
+          {
+            "op": "Z"
+          }
+        ],
+        "fill": "solid",
+        "stroke": 0,
+        "strokeOpacity": 1,
+        "opacity": 0.65,
+        "clip": "none"
+      },
+      {
+        "id": "ring",
+        "x": 151.5,
+        "y": 240.5,
+        "w": 701,
+        "h": 221,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              0.21398002853067047,
+              61.76470588235294
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              18.33095577746077,
+              24.660633484162897
+            ],
+            "control2": [
+              74.96433666191156,
+              0.6787330316742082
+            ],
+            "to": [
+              99.78601997146933,
+              29.638009049773757
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              96.21968616262482,
+              49.09502262443439
+            ],
+            "control2": [
+              33.024251069900146,
+              99.32126696832579
+            ],
+            "to": [
+              0.21398002853067047,
+              61.76470588235294
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 3,
+        "strokeColor": "#E4C698",
+        "strokeOpacity": 1,
+        "opacity": 0.62,
+        "clip": "none"
+      },
+      {
+        "id": "title",
+        "x": 45,
+        "y": 27,
+        "w": 870,
+        "h": 58,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "serif",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0
+        },
+        "text": "Distant imaginary planet",
+        "size": 42,
+        "weight": "medium",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "note",
+        "x": 48,
+        "y": 585,
+        "w": 870,
+        "h": 27,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "serif",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0
+        },
+        "text": "Atmospheric study · imagined world",
+        "size": 18,
+        "weight": "medium",
+        "align": "left",
+        "accent": "none"
+      }
+    ],
+    "steps": [],
+    "sources": []
+  },
+  "quality": {
+    "peakVisibleLabels": 2,
+    "peakWeightedCharacters": 58,
+    "warnings": [
+      {
+        "code": "small_text",
+        "ids": [
+          "note"
+        ],
+        "message": "Small label at normal reading width: note"
+      },
+      {
+        "code": "duplicate_title",
+        "ids": [
+          "title"
+        ],
+        "message": "Title repeats in the canvas; use the space for the takeaway."
+      }
+    ]
+  }
+}

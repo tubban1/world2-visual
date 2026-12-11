@@ -1,0 +1,805 @@
+{
+  "mode": "brief",
+  "document": {
+    "title": "Migrating flock",
+    "summary": "A fictional migrating flock: suggest flow through a single coherent silhouette; no count claim. Compose an original editorial artwork.",
+    "language": "en",
+    "style": "clean",
+    "art": {
+      "paper": "#F8F2EB",
+      "ink": "#382E46",
+      "font": "serif",
+      "texture": "grain",
+      "textureStrength": 0.025,
+      "seed": 27
+    },
+    "datasets": [],
+    "channels": [],
+    "canvas": {
+      "width": 960,
+      "height": 640
+    },
+    "elements": [
+      {
+        "id": "kicker",
+        "x": 44,
+        "y": 24,
+        "w": 872,
+        "h": 35,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "system",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0.08,
+          "strokeWidth": 0
+        },
+        "text": "FICTIONAL / ARTISTIC",
+        "size": 18,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "heading",
+        "x": 44,
+        "y": 65,
+        "w": 872,
+        "h": 62,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "serif",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0
+        },
+        "text": "Migrating flock",
+        "size": 42,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "flock-flow",
+        "x": 80,
+        "y": 155,
+        "w": 800,
+        "h": 350,
+        "tone": "ink",
+        "refs": [],
+        "kind": "field",
+        "role": "decorative",
+        "label": "Decorative field",
+        "field": {
+          "type": "ribbon",
+          "points": [
+            [
+              18,
+              65
+            ],
+            [
+              38,
+              18
+            ],
+            [
+              63,
+              78
+            ],
+            [
+              82,
+              25
+            ]
+          ],
+          "spread": 0.1,
+          "twist": 1.3
+        },
+        "lines": 24,
+        "samples": 80,
+        "seed": 1,
+        "colors": [
+          "#77698F",
+          "#DBB9A2"
+        ],
+        "stroke": 1.8,
+        "opacity": 0.82,
+        "taper": 0,
+        "phase": 0
+      },
+      {
+        "id": "wing0",
+        "x": 110.1,
+        "y": 351.1,
+        "w": 39.80000000000001,
+        "h": 15.799999999999955,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              4.773869346733681,
+              12.025316455696093
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              50,
+              87.9746835443039
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              95.22613065326631,
+              12.025316455696093
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 3.8,
+        "strokeColor": "#C95C68",
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "wing1",
+        "x": 155.1,
+        "y": 317.9994409037647,
+        "w": 39.80000000000001,
+        "h": 15.799999999999955,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              4.773869346733681,
+              12.025316455696093
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              50,
+              87.9746835443039
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              95.22613065326631,
+              12.025316455696093
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 3.8,
+        "strokeColor": "#C95C68",
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "wing2",
+        "x": 200.1,
+        "y": 290.1247322735406,
+        "w": 39.80000000000001,
+        "h": 15.799999999999955,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              4.773869346733681,
+              12.025316455696093
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              50,
+              87.9746835443039
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              95.22613065326631,
+              12.025316455696093
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 3.8,
+        "strokeColor": "#C95C68",
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "wing3",
+        "x": 245.1,
+        "y": 271.8766776927858,
+        "w": 39.79999999999998,
+        "h": 15.799999999999955,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              4.773869346733685,
+              12.025316455696093
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              50.000000000000036,
+              87.9746835443039
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              95.22613065326638,
+              12.025316455696093
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 3.8,
+        "strokeColor": "#C95C68",
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "wing4",
+        "x": 290.1,
+        "y": 266.1362437414721,
+        "w": 39.799999999999955,
+        "h": 15.799999999999955,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              4.773869346733616,
+              12.025316455696093
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              50,
+              87.9746835443039
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              95.22613065326638,
+              12.025316455696093
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 3.8,
+        "strokeColor": "#C95C68",
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "wing5",
+        "x": 335.1,
+        "y": 273.80971871981706,
+        "w": 39.799999999999955,
+        "h": 15.799999999999955,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              4.773869346733616,
+              12.025316455696093
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              50,
+              87.9746835443039
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              95.22613065326638,
+              12.025316455696093
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 3.8,
+        "strokeColor": "#C95C68",
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "wing6",
+        "x": 380.1,
+        "y": 293.6856296531522,
+        "w": 39.799999999999955,
+        "h": 15.799999999999955,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              4.773869346733616,
+              12.025316455696093
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              50,
+              87.9746835443039
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              95.22613065326638,
+              12.025316455696093
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 3.8,
+        "strokeColor": "#C95C68",
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "wing7",
+        "x": 425.1,
+        "y": 322.62600723674814,
+        "w": 39.799999999999955,
+        "h": 15.799999999999955,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              4.773869346733616,
+              12.025316455696093
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              50,
+              87.9746835443039
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              95.22613065326638,
+              12.025316455696093
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 3.8,
+        "strokeColor": "#C95C68",
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "wing8",
+        "x": 470.1,
+        "y": 356.0618021913443,
+        "w": 39.799999999999955,
+        "h": 15.799999999999955,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              4.773869346733616,
+              12.025316455696093
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              50,
+              87.9746835443039
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              95.22613065326638,
+              12.025316455696093
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 3.8,
+        "strokeColor": "#C95C68",
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "wing9",
+        "x": 515.1,
+        "y": 388.71423768006247,
+        "w": 39.799999999999955,
+        "h": 15.799999999999955,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              4.773869346733616,
+              12.025316455696093
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              50,
+              87.9746835443039
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              95.22613065326638,
+              12.025316455696093
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 3.8,
+        "strokeColor": "#C95C68",
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "wing10",
+        "x": 560.1,
+        "y": 415.4282121011739,
+        "w": 39.799999999999955,
+        "h": 15.799999999999955,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              4.773869346733616,
+              12.025316455696093
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              50,
+              87.9746835443039
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              95.22613065326638,
+              12.025316455696093
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 3.8,
+        "strokeColor": "#C95C68",
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "wing11",
+        "x": 605.1,
+        "y": 431.9861762806089,
+        "w": 39.799999999999955,
+        "h": 15.799999999999955,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              4.773869346733616,
+              12.025316455696093
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              50,
+              87.9746835443039
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              95.22613065326638,
+              12.025316455696093
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 3.8,
+        "strokeColor": "#C95C68",
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "wing12",
+        "x": 650.1,
+        "y": 435.7739917510465,
+        "w": 39.799999999999955,
+        "h": 15.799999999999955,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              4.773869346733616,
+              12.025316455696093
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              50,
+              87.9746835443039
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              95.22613065326638,
+              12.025316455696093
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 3.8,
+        "strokeColor": "#C95C68",
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "wing13",
+        "x": 695.1,
+        "y": 426.19364573621306,
+        "w": 39.799999999999955,
+        "h": 15.799999999999955,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              4.773869346733616,
+              12.025316455696093
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              50,
+              87.9746835443039
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              95.22613065326638,
+              12.025316455696093
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 3.8,
+        "strokeColor": "#C95C68",
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "wing14",
+        "x": 740.1,
+        "y": 404.7576642191473,
+        "w": 39.799999999999955,
+        "h": 15.799999999999955,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              4.773869346733616,
+              12.025316455696093
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              50,
+              87.9746835443039
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              95.22613065326638,
+              12.025316455696093
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 3.8,
+        "strokeColor": "#C95C68",
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "wing15",
+        "x": 785.1,
+        "y": 374.8503173469087,
+        "w": 39.799999999999955,
+        "h": 15.799999999999955,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              4.773869346733616,
+              12.025316455696093
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              50,
+              87.9746835443039
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              95.22613065326638,
+              12.025316455696093
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 3.8,
+        "strokeColor": "#C95C68",
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "foot",
+        "x": 44,
+        "y": 574,
+        "w": 872,
+        "h": 50,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "serif",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0
+        },
+        "text": "Original conceptual illustration · no factual quantities implied.",
+        "size": 23,
+        "weight": "medium",
+        "align": "left",
+        "accent": "none"
+      }
+    ],
+    "steps": [],
+    "sources": [
+      {
+        "id": "brief",
+        "label": "Illustrative benchmark brief",
+        "excerpt": "A fictional migrating flock: suggest flow through a single coherent silhouette; no count claim. Compose an original editorial artwork."
+      }
+    ]
+  },
+  "quality": {
+    "peakVisibleLabels": 3,
+    "peakWeightedCharacters": 100,
+    "warnings": [
+      {
+        "code": "small_text",
+        "ids": [
+          "kicker"
+        ],
+        "message": "Small label at normal reading width: kicker"
+      },
+      {
+        "code": "duplicate_title",
+        "ids": [
+          "heading"
+        ],
+        "message": "Title repeats in the canvas; use the space for the takeaway."
+      }
+    ]
+  }
+}

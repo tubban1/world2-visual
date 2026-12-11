@@ -1,0 +1,987 @@
+[
+  {
+    "id": "E024",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Winter light on folded paper: use original layered planar forms and a single focal light source. Compose an original editorial artwork.",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "Winter light on folded paper",
+        "summary": "Winter light on folded paper: use original layered planar forms and a single focal light source. Compose an original editorial artwork.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#EDECE4",
+          "ink": "#263C4B",
+          "font": "serif",
+          "texture": "grain",
+          "textureStrength": 0.025,
+          "seed": 24
+        },
+        "marks": [
+          {
+            "id": "kicker",
+            "kind": "text",
+            "box": [
+              44,
+              24,
+              872,
+              35
+            ],
+            "text": "FICTIONAL / ARTISTIC",
+            "size": 18,
+            "font": "system",
+            "weight": "bold",
+            "tracking": 0.08
+          },
+          {
+            "id": "heading",
+            "kind": "text",
+            "box": [
+              44,
+              65,
+              872,
+              62
+            ],
+            "text": "Winter light on folded paper",
+            "size": 42,
+            "font": "serif",
+            "weight": "bold"
+          },
+          {
+            "id": "paper1",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  130,
+                  200
+                ]
+              ],
+              [
+                "L",
+                [
+                  475,
+                  165
+                ]
+              ],
+              [
+                "L",
+                [
+                  790,
+                  320
+                ]
+              ],
+              [
+                "L",
+                [
+                  540,
+                  520
+                ]
+              ],
+              [
+                "L",
+                [
+                  150,
+                  460
+                ]
+              ],
+              [
+                "Z"
+              ]
+            ],
+            "fill": "#9EBDC3"
+          },
+          {
+            "id": "paper2",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  130,
+                  200
+                ]
+              ],
+              [
+                "L",
+                [
+                  475,
+                  165
+                ]
+              ],
+              [
+                "L",
+                [
+                  540,
+                  520
+                ]
+              ],
+              [
+                "Z"
+              ]
+            ],
+            "fill": "#EDECE4",
+            "stroke": "#627F8D",
+            "strokeWidth": 1
+          },
+          {
+            "id": "fold",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  475,
+                  165
+                ]
+              ],
+              [
+                "L",
+                [
+                  790,
+                  320
+                ]
+              ],
+              [
+                "L",
+                [
+                  540,
+                  520
+                ]
+              ],
+              [
+                "Z"
+              ]
+            ],
+            "fill": "#D38E32",
+            "opacity": 0.73
+          },
+          {
+            "id": "shade",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  540,
+                  520
+                ]
+              ],
+              [
+                "L",
+                [
+                  790,
+                  320
+                ]
+              ],
+              [
+                "L",
+                [
+                  855,
+                  491
+                ]
+              ],
+              [
+                "Z"
+              ]
+            ],
+            "fill": "#263C4B",
+            "opacity": 0.3
+          },
+          {
+            "id": "light",
+            "kind": "ellipse",
+            "center": [
+              760,
+              190
+            ],
+            "radii": [
+              42,
+              42
+            ],
+            "fill": "#D38E32"
+          },
+          {
+            "id": "foot",
+            "kind": "text",
+            "box": [
+              44,
+              574,
+              872,
+              50
+            ],
+            "text": "Original conceptual illustration · no factual quantities implied.",
+            "size": 23,
+            "font": "serif"
+          }
+        ],
+        "sources": [
+          {
+            "id": "brief",
+            "label": "Illustrative benchmark brief",
+            "excerpt": "Winter light on folded paper: use original layered planar forms and a single focal light source. Compose an original editorial artwork."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "E027",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "A fictional migrating flock: suggest flow through a single coherent silhouette; no count claim. Compose an original editorial artwork.",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "Migrating flock",
+        "summary": "A fictional migrating flock: suggest flow through a single coherent silhouette; no count claim. Compose an original editorial artwork.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#F8F2EB",
+          "ink": "#382E46",
+          "font": "serif",
+          "texture": "grain",
+          "textureStrength": 0.025,
+          "seed": 27
+        },
+        "marks": [
+          {
+            "id": "kicker",
+            "kind": "text",
+            "box": [
+              44,
+              24,
+              872,
+              35
+            ],
+            "text": "FICTIONAL / ARTISTIC",
+            "size": 18,
+            "font": "system",
+            "weight": "bold",
+            "tracking": 0.08
+          },
+          {
+            "id": "heading",
+            "kind": "text",
+            "box": [
+              44,
+              65,
+              872,
+              62
+            ],
+            "text": "Migrating flock",
+            "size": 42,
+            "font": "serif",
+            "weight": "bold"
+          },
+          {
+            "kind": "native",
+            "element": {
+              "id": "flock-flow",
+              "kind": "field",
+              "x": 80,
+              "y": 155,
+              "w": 800,
+              "h": 350,
+              "label": "Decorative field",
+              "field": {
+                "type": "ribbon",
+                "points": [
+                  [
+                    18,
+                    65
+                  ],
+                  [
+                    38,
+                    18
+                  ],
+                  [
+                    63,
+                    78
+                  ],
+                  [
+                    82,
+                    25
+                  ]
+                ],
+                "spread": 0.1,
+                "twist": 1.3
+              },
+              "lines": 24,
+              "colors": [
+                "#77698F",
+                "#DBB9A2"
+              ],
+              "stroke": 1.8,
+              "opacity": 0.82
+            }
+          },
+          {
+            "id": "wing0",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  112,
+                  353
+                ]
+              ],
+              [
+                "L",
+                [
+                  130,
+                  365
+                ]
+              ],
+              [
+                "L",
+                [
+                  148,
+                  353
+                ]
+              ]
+            ],
+            "stroke": "#C95C68",
+            "strokeWidth": 3.8
+          },
+          {
+            "id": "wing1",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  157,
+                  319.8994409037647
+                ]
+              ],
+              [
+                "L",
+                [
+                  175,
+                  331.8994409037647
+                ]
+              ],
+              [
+                "L",
+                [
+                  193,
+                  319.8994409037647
+                ]
+              ]
+            ],
+            "stroke": "#C95C68",
+            "strokeWidth": 3.8
+          },
+          {
+            "id": "wing2",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  202,
+                  292.02473227354056
+                ]
+              ],
+              [
+                "L",
+                [
+                  220,
+                  304.02473227354056
+                ]
+              ],
+              [
+                "L",
+                [
+                  238,
+                  292.02473227354056
+                ]
+              ]
+            ],
+            "stroke": "#C95C68",
+            "strokeWidth": 3.8
+          },
+          {
+            "id": "wing3",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  247,
+                  273.77667769278577
+                ]
+              ],
+              [
+                "L",
+                [
+                  265,
+                  285.77667769278577
+                ]
+              ],
+              [
+                "L",
+                [
+                  283,
+                  273.77667769278577
+                ]
+              ]
+            ],
+            "stroke": "#C95C68",
+            "strokeWidth": 3.8
+          },
+          {
+            "id": "wing4",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  292,
+                  268.03624374147205
+                ]
+              ],
+              [
+                "L",
+                [
+                  310,
+                  280.03624374147205
+                ]
+              ],
+              [
+                "L",
+                [
+                  328,
+                  268.03624374147205
+                ]
+              ]
+            ],
+            "stroke": "#C95C68",
+            "strokeWidth": 3.8
+          },
+          {
+            "id": "wing5",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  337,
+                  275.70971871981703
+                ]
+              ],
+              [
+                "L",
+                [
+                  355,
+                  287.70971871981703
+                ]
+              ],
+              [
+                "L",
+                [
+                  373,
+                  275.70971871981703
+                ]
+              ]
+            ],
+            "stroke": "#C95C68",
+            "strokeWidth": 3.8
+          },
+          {
+            "id": "wing6",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  382,
+                  295.5856296531522
+                ]
+              ],
+              [
+                "L",
+                [
+                  400,
+                  307.5856296531522
+                ]
+              ],
+              [
+                "L",
+                [
+                  418,
+                  295.5856296531522
+                ]
+              ]
+            ],
+            "stroke": "#C95C68",
+            "strokeWidth": 3.8
+          },
+          {
+            "id": "wing7",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  427,
+                  324.5260072367481
+                ]
+              ],
+              [
+                "L",
+                [
+                  445,
+                  336.5260072367481
+                ]
+              ],
+              [
+                "L",
+                [
+                  463,
+                  324.5260072367481
+                ]
+              ]
+            ],
+            "stroke": "#C95C68",
+            "strokeWidth": 3.8
+          },
+          {
+            "id": "wing8",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  472,
+                  357.9618021913443
+                ]
+              ],
+              [
+                "L",
+                [
+                  490,
+                  369.9618021913443
+                ]
+              ],
+              [
+                "L",
+                [
+                  508,
+                  357.9618021913443
+                ]
+              ]
+            ],
+            "stroke": "#C95C68",
+            "strokeWidth": 3.8
+          },
+          {
+            "id": "wing9",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  517,
+                  390.61423768006244
+                ]
+              ],
+              [
+                "L",
+                [
+                  535,
+                  402.61423768006244
+                ]
+              ],
+              [
+                "L",
+                [
+                  553,
+                  390.61423768006244
+                ]
+              ]
+            ],
+            "stroke": "#C95C68",
+            "strokeWidth": 3.8
+          },
+          {
+            "id": "wing10",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  562,
+                  417.3282121011739
+                ]
+              ],
+              [
+                "L",
+                [
+                  580,
+                  429.3282121011739
+                ]
+              ],
+              [
+                "L",
+                [
+                  598,
+                  417.3282121011739
+                ]
+              ]
+            ],
+            "stroke": "#C95C68",
+            "strokeWidth": 3.8
+          },
+          {
+            "id": "wing11",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  607,
+                  433.8861762806089
+                ]
+              ],
+              [
+                "L",
+                [
+                  625,
+                  445.8861762806089
+                ]
+              ],
+              [
+                "L",
+                [
+                  643,
+                  433.8861762806089
+                ]
+              ]
+            ],
+            "stroke": "#C95C68",
+            "strokeWidth": 3.8
+          },
+          {
+            "id": "wing12",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  652,
+                  437.67399175104646
+                ]
+              ],
+              [
+                "L",
+                [
+                  670,
+                  449.67399175104646
+                ]
+              ],
+              [
+                "L",
+                [
+                  688,
+                  437.67399175104646
+                ]
+              ]
+            ],
+            "stroke": "#C95C68",
+            "strokeWidth": 3.8
+          },
+          {
+            "id": "wing13",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  697,
+                  428.09364573621303
+                ]
+              ],
+              [
+                "L",
+                [
+                  715,
+                  440.09364573621303
+                ]
+              ],
+              [
+                "L",
+                [
+                  733,
+                  428.09364573621303
+                ]
+              ]
+            ],
+            "stroke": "#C95C68",
+            "strokeWidth": 3.8
+          },
+          {
+            "id": "wing14",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  742,
+                  406.65766421914725
+                ]
+              ],
+              [
+                "L",
+                [
+                  760,
+                  418.65766421914725
+                ]
+              ],
+              [
+                "L",
+                [
+                  778,
+                  406.65766421914725
+                ]
+              ]
+            ],
+            "stroke": "#C95C68",
+            "strokeWidth": 3.8
+          },
+          {
+            "id": "wing15",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  787,
+                  376.7503173469087
+                ]
+              ],
+              [
+                "L",
+                [
+                  805,
+                  388.7503173469087
+                ]
+              ],
+              [
+                "L",
+                [
+                  823,
+                  376.7503173469087
+                ]
+              ]
+            ],
+            "stroke": "#C95C68",
+            "strokeWidth": 3.8
+          },
+          {
+            "id": "foot",
+            "kind": "text",
+            "box": [
+              44,
+              574,
+              872,
+              50
+            ],
+            "text": "Original conceptual illustration · no factual quantities implied.",
+            "size": 23,
+            "font": "serif"
+          }
+        ],
+        "sources": [
+          {
+            "id": "brief",
+            "label": "Illustrative benchmark brief",
+            "excerpt": "A fictional migrating flock: suggest flow through a single coherent silhouette; no count claim. Compose an original editorial artwork."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "E029",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "A distant imaginary planet: create atmospheric depth, no real astronomical claims. Compose an original editorial artwork.",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "Distant imaginary planet",
+        "summary": "A distant imaginary planet: create atmospheric depth, no real astronomical claims. Compose an original editorial artwork.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#F3EDE0",
+          "ink": "#233F39",
+          "font": "serif",
+          "texture": "grain",
+          "textureStrength": 0.025,
+          "seed": 29
+        },
+        "marks": [
+          {
+            "id": "kicker",
+            "kind": "text",
+            "box": [
+              44,
+              24,
+              872,
+              35
+            ],
+            "text": "FICTIONAL / ARTISTIC",
+            "size": 18,
+            "font": "system",
+            "weight": "bold",
+            "tracking": 0.08
+          },
+          {
+            "id": "heading",
+            "kind": "text",
+            "box": [
+              44,
+              65,
+              872,
+              62
+            ],
+            "text": "Distant imaginary planet",
+            "size": 42,
+            "font": "serif",
+            "weight": "bold"
+          },
+          {
+            "id": "sky",
+            "kind": "rect",
+            "box": [
+              55,
+              150,
+              850,
+              390
+            ],
+            "fill": "#233F39"
+          },
+          {
+            "id": "planet",
+            "kind": "ellipse",
+            "center": [
+              545,
+              345
+            ],
+            "radii": [
+              181,
+              181
+            ],
+            "fill": "#7F8C73"
+          },
+          {
+            "id": "glow",
+            "kind": "ellipse",
+            "center": [
+              510,
+              315
+            ],
+            "radii": [
+              166,
+              166
+            ],
+            "fill": "#B3C5B3",
+            "opacity": 0.3
+          },
+          {
+            "id": "ring",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  170,
+                  420
+                ]
+              ],
+              [
+                "C",
+                [
+                  320,
+                  240
+                ],
+                [
+                  760,
+                  250
+                ],
+                [
+                  870,
+                  365
+                ]
+              ],
+              [
+                "C",
+                [
+                  770,
+                  450
+                ],
+                [
+                  320,
+                  485
+                ],
+                [
+                  170,
+                  420
+                ]
+              ]
+            ],
+            "stroke": "#B46B46",
+            "strokeWidth": 16
+          },
+          {
+            "id": "star",
+            "kind": "ellipse",
+            "center": [
+              180,
+              210
+            ],
+            "radii": [
+              9,
+              9
+            ],
+            "fill": "#F3EDE0"
+          },
+          {
+            "id": "foot",
+            "kind": "text",
+            "box": [
+              44,
+              574,
+              872,
+              50
+            ],
+            "text": "Original conceptual illustration · no factual quantities implied.",
+            "size": 23,
+            "font": "serif"
+          }
+        ],
+        "sources": [
+          {
+            "id": "brief",
+            "label": "Illustrative benchmark brief",
+            "excerpt": "A distant imaginary planet: create atmospheric depth, no real astronomical claims. Compose an original editorial artwork."
+          }
+        ]
+      }
+    }
+  }
+]

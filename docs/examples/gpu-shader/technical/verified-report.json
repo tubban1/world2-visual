@@ -1,0 +1,520 @@
+[
+  {
+    "browser": "chromium",
+    "width": 1120,
+    "status": "passed",
+    "checks": {
+      "sameSeedTime": true,
+      "sharedContext": true,
+      "visibleTimeChange": [
+        {
+          "meanAbsoluteRGB": 22.908988907074015,
+          "fractionPixelsChangedAtLeast8": 0.8845008183306056
+        },
+        {
+          "meanAbsoluteRGB": 21.552437666424595,
+          "fractionPixelsChangedAtLeast8": 0.8788671023965141
+        }
+      ],
+      "seekOrder": true,
+      "actualPlaybackSeek": true,
+      "svgRasterAndVector": true,
+      "png": true,
+      "differentSeed": true,
+      "contextLoss": [
+        "cpu-wash",
+        "cpu-stream"
+      ],
+      "mp4": {
+        "bytes": 51833,
+        "paintCount": "6",
+        "preEncodingFrames": [
+          {
+            "t": 0,
+            "hash": "22b8ca642f39e1cdc74e7b1822543a599b8776a803ae9c69d7afbe60d1d24c62"
+          },
+          {
+            "t": 0.03333333333333333,
+            "hash": "536c95f2e967016086999de34a20c14423c993c57d91e5127bf0e738d898f75f"
+          },
+          {
+            "t": 0.06666666666666667,
+            "hash": "f40857dcaba503225cb181b1a54d275061d1bc671cc323b8e4b46963dbd42ff7"
+          },
+          {
+            "t": 0.1,
+            "hash": "2b9b8917db926b1359c861341e47040127524e3b1afc8f28fde4ac14b26471d4"
+          },
+          {
+            "t": 0.13333333333333333,
+            "hash": "67be7c2d10ddd8ff25a198658e03752644a14586db28bfe8d23cd8a352037a32"
+          },
+          {
+            "t": 0.16666666666666666,
+            "hash": "822b2545e5b42a8945366a3f62d5ce8d151618c275737b7f915ceab5310b104b"
+          }
+        ]
+      },
+      "unavailable": [
+        {
+          "renderer": "cpu-wash",
+          "reason": "WebGL2 unavailable"
+        },
+        {
+          "renderer": "cpu-stream",
+          "reason": "WebGL2 unavailable"
+        }
+      ],
+      "compile-error": [
+        {
+          "renderer": "cpu-wash",
+          "reason": "Shader compile: "
+        },
+        {
+          "renderer": "cpu-stream",
+          "reason": "Shader compile: "
+        }
+      ]
+    },
+    "frames": {
+      "start": [
+        {
+          "family": "gpu-noise",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 0,
+          "w": 470,
+          "h": 390,
+          "hash": "fd37dd6eaa59af8fcdd0cf271c83112d7ee636a646576280bf6e79ce6d4a3def",
+          "mean": 88.68909983633388
+        },
+        {
+          "family": "gpu-flow",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 0,
+          "w": 255,
+          "h": 270,
+          "hash": "9f8b4cd9f838d0b27727dbd88bfe01fe0380e07b1d20c28d3dff4ac55144236c",
+          "mean": 118.03843137254901
+        }
+      ],
+      "half": [
+        {
+          "family": "gpu-noise",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 5,
+          "w": 470,
+          "h": 390,
+          "hash": "2afa3e0f6d083e7bd5799a99d8dec1ff41eb59fe51a8265a36efe1b8a2820633",
+          "mean": 87.47528096017457
+        },
+        {
+          "family": "gpu-flow",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 5,
+          "w": 255,
+          "h": 270,
+          "hash": "de26e080a5a2971a600d7bc62fedc587d2e167b0dae12e014f566677465d0008",
+          "mean": 117.84564996368918
+        }
+      ]
+    },
+    "renderer": [
+      "webgl2",
+      "webgl2"
+    ]
+  },
+  {
+    "browser": "chromium",
+    "width": 390,
+    "status": "passed",
+    "checks": {
+      "sameSeedTime": true,
+      "sharedContext": true,
+      "visibleTimeChange": [
+        {
+          "meanAbsoluteRGB": 22.908988907074015,
+          "fractionPixelsChangedAtLeast8": 0.8845008183306056
+        },
+        {
+          "meanAbsoluteRGB": 21.552437666424595,
+          "fractionPixelsChangedAtLeast8": 0.8788671023965141
+        }
+      ],
+      "seekOrder": true,
+      "actualPlaybackSeek": true,
+      "svgRasterAndVector": true,
+      "png": true,
+      "differentSeed": true,
+      "contextLoss": [
+        "cpu-wash",
+        "cpu-stream"
+      ]
+    },
+    "frames": {
+      "start": [
+        {
+          "family": "gpu-noise",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 0,
+          "w": 470,
+          "h": 390,
+          "hash": "fd37dd6eaa59af8fcdd0cf271c83112d7ee636a646576280bf6e79ce6d4a3def",
+          "mean": 88.68909983633388
+        },
+        {
+          "family": "gpu-flow",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 0,
+          "w": 255,
+          "h": 270,
+          "hash": "9f8b4cd9f838d0b27727dbd88bfe01fe0380e07b1d20c28d3dff4ac55144236c",
+          "mean": 118.03843137254901
+        }
+      ],
+      "half": [
+        {
+          "family": "gpu-noise",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 5,
+          "w": 470,
+          "h": 390,
+          "hash": "2afa3e0f6d083e7bd5799a99d8dec1ff41eb59fe51a8265a36efe1b8a2820633",
+          "mean": 87.47528096017457
+        },
+        {
+          "family": "gpu-flow",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 5,
+          "w": 255,
+          "h": 270,
+          "hash": "de26e080a5a2971a600d7bc62fedc587d2e167b0dae12e014f566677465d0008",
+          "mean": 117.84564996368918
+        }
+      ]
+    },
+    "renderer": [
+      "webgl2",
+      "webgl2"
+    ]
+  },
+  {
+    "browser": "firefox",
+    "width": 1120,
+    "status": "passed",
+    "checks": {
+      "sameSeedTime": true,
+      "sharedContext": true,
+      "visibleTimeChange": [
+        {
+          "meanAbsoluteRGB": 22.91029096199309,
+          "fractionPixelsChangedAtLeast8": 0.8845171849427168
+        },
+        {
+          "meanAbsoluteRGB": 21.553347857661585,
+          "fractionPixelsChangedAtLeast8": 0.8788235294117647
+        }
+      ],
+      "seekOrder": true,
+      "actualPlaybackSeek": true,
+      "svgRasterAndVector": true,
+      "png": true,
+      "differentSeed": true,
+      "contextLoss": [
+        "cpu-wash",
+        "cpu-stream"
+      ]
+    },
+    "frames": {
+      "start": [
+        {
+          "family": "gpu-noise",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 0,
+          "w": 470,
+          "h": 390,
+          "hash": "e8a7c4f2ad02e769dc45c51119310f07f15f9c981b2727b82bdebf4e34603073",
+          "mean": 88.68959083469721
+        },
+        {
+          "family": "gpu-flow",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 0,
+          "w": 255,
+          "h": 270,
+          "hash": "56455092e074b3614485fabf469fbb31ef257f6b2c6b4763a51ad09a5bf656b7",
+          "mean": 118.04065359477124
+        }
+      ],
+      "half": [
+        {
+          "family": "gpu-noise",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 5,
+          "w": 470,
+          "h": 390,
+          "hash": "f17009c02f88642354f81d5df1216c874f8e51aae11e8678af8fa4c1dd61612b",
+          "mean": 87.47398799781779
+        },
+        {
+          "family": "gpu-flow",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 5,
+          "w": 255,
+          "h": 270,
+          "hash": "def2b1b12b00984c2dd67019366358d588619e1a35f5187b16f6428a66ab0402",
+          "mean": 117.84438634713145
+        }
+      ]
+    },
+    "renderer": [
+      "webgl2",
+      "webgl2"
+    ]
+  },
+  {
+    "browser": "firefox",
+    "width": 390,
+    "status": "passed",
+    "checks": {
+      "sameSeedTime": true,
+      "sharedContext": true,
+      "visibleTimeChange": [
+        {
+          "meanAbsoluteRGB": 22.91029096199309,
+          "fractionPixelsChangedAtLeast8": 0.8845171849427168
+        },
+        {
+          "meanAbsoluteRGB": 21.553347857661585,
+          "fractionPixelsChangedAtLeast8": 0.8788235294117647
+        }
+      ],
+      "seekOrder": true,
+      "actualPlaybackSeek": true,
+      "svgRasterAndVector": true,
+      "png": true,
+      "differentSeed": true,
+      "contextLoss": [
+        "cpu-wash",
+        "cpu-stream"
+      ]
+    },
+    "frames": {
+      "start": [
+        {
+          "family": "gpu-noise",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 0,
+          "w": 470,
+          "h": 390,
+          "hash": "e8a7c4f2ad02e769dc45c51119310f07f15f9c981b2727b82bdebf4e34603073",
+          "mean": 88.68959083469721
+        },
+        {
+          "family": "gpu-flow",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 0,
+          "w": 255,
+          "h": 270,
+          "hash": "56455092e074b3614485fabf469fbb31ef257f6b2c6b4763a51ad09a5bf656b7",
+          "mean": 118.04065359477124
+        }
+      ],
+      "half": [
+        {
+          "family": "gpu-noise",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 5,
+          "w": 470,
+          "h": 390,
+          "hash": "f17009c02f88642354f81d5df1216c874f8e51aae11e8678af8fa4c1dd61612b",
+          "mean": 87.47398799781779
+        },
+        {
+          "family": "gpu-flow",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 5,
+          "w": 255,
+          "h": 270,
+          "hash": "def2b1b12b00984c2dd67019366358d588619e1a35f5187b16f6428a66ab0402",
+          "mean": 117.84438634713145
+        }
+      ]
+    },
+    "renderer": [
+      "webgl2",
+      "webgl2"
+    ]
+  },
+  {
+    "browser": "webkit",
+    "width": 1120,
+    "status": "passed",
+    "checks": {
+      "sameSeedTime": true,
+      "sharedContext": true,
+      "visibleTimeChange": [
+        {
+          "meanAbsoluteRGB": 22.91029096199309,
+          "fractionPixelsChangedAtLeast8": 0.8845171849427168
+        },
+        {
+          "meanAbsoluteRGB": 21.553347857661585,
+          "fractionPixelsChangedAtLeast8": 0.8788235294117647
+        }
+      ],
+      "seekOrder": true,
+      "actualPlaybackSeek": true,
+      "svgRasterAndVector": true,
+      "png": true,
+      "differentSeed": true,
+      "contextLoss": [
+        "cpu-wash",
+        "cpu-stream"
+      ]
+    },
+    "frames": {
+      "start": [
+        {
+          "family": "gpu-noise",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 0,
+          "w": 470,
+          "h": 390,
+          "hash": "e8a7c4f2ad02e769dc45c51119310f07f15f9c981b2727b82bdebf4e34603073",
+          "mean": 88.68959083469721
+        },
+        {
+          "family": "gpu-flow",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 0,
+          "w": 255,
+          "h": 270,
+          "hash": "56455092e074b3614485fabf469fbb31ef257f6b2c6b4763a51ad09a5bf656b7",
+          "mean": 118.04065359477124
+        }
+      ],
+      "half": [
+        {
+          "family": "gpu-noise",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 5,
+          "w": 470,
+          "h": 390,
+          "hash": "f17009c02f88642354f81d5df1216c874f8e51aae11e8678af8fa4c1dd61612b",
+          "mean": 87.47398799781779
+        },
+        {
+          "family": "gpu-flow",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 5,
+          "w": 255,
+          "h": 270,
+          "hash": "def2b1b12b00984c2dd67019366358d588619e1a35f5187b16f6428a66ab0402",
+          "mean": 117.84438634713145
+        }
+      ]
+    },
+    "renderer": [
+      "webgl2",
+      "webgl2"
+    ]
+  },
+  {
+    "browser": "webkit",
+    "width": 390,
+    "status": "passed",
+    "checks": {
+      "sameSeedTime": true,
+      "sharedContext": true,
+      "visibleTimeChange": [
+        {
+          "meanAbsoluteRGB": 22.91029096199309,
+          "fractionPixelsChangedAtLeast8": 0.8845171849427168
+        },
+        {
+          "meanAbsoluteRGB": 21.553347857661585,
+          "fractionPixelsChangedAtLeast8": 0.8788235294117647
+        }
+      ],
+      "seekOrder": true,
+      "actualPlaybackSeek": true,
+      "svgRasterAndVector": true,
+      "png": true,
+      "differentSeed": true,
+      "contextLoss": [
+        "cpu-wash",
+        "cpu-stream"
+      ]
+    },
+    "frames": {
+      "start": [
+        {
+          "family": "gpu-noise",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 0,
+          "w": 470,
+          "h": 390,
+          "hash": "e8a7c4f2ad02e769dc45c51119310f07f15f9c981b2727b82bdebf4e34603073",
+          "mean": 88.68959083469721
+        },
+        {
+          "family": "gpu-flow",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 0,
+          "w": 255,
+          "h": 270,
+          "hash": "56455092e074b3614485fabf469fbb31ef257f6b2c6b4763a51ad09a5bf656b7",
+          "mean": 118.04065359477124
+        }
+      ],
+      "half": [
+        {
+          "family": "gpu-noise",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 5,
+          "w": 470,
+          "h": 390,
+          "hash": "f17009c02f88642354f81d5df1216c874f8e51aae11e8678af8fa4c1dd61612b",
+          "mean": 87.47398799781779
+        },
+        {
+          "family": "gpu-flow",
+          "renderer": "webgl2",
+          "reason": "",
+          "time": 5,
+          "w": 255,
+          "h": 270,
+          "hash": "def2b1b12b00984c2dd67019366358d588619e1a35f5187b16f6428a66ab0402",
+          "mean": 117.84438634713145
+        }
+      ]
+    },
+    "renderer": [
+      "webgl2",
+      "webgl2"
+    ]
+  }
+]

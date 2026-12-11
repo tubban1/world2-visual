@@ -1,0 +1,580 @@
+{
+  "mode": "brief",
+  "document": {
+    "title": "Distant imaginary planet",
+    "summary": "A distant imaginary planet: create atmospheric depth, no real astronomical claims. Compose an original editorial artwork.",
+    "language": "en",
+    "style": "clean",
+    "art": {
+      "paper": "#F3EDE0",
+      "ink": "#233F39",
+      "font": "serif",
+      "texture": "grain",
+      "textureStrength": 0.025,
+      "seed": 29
+    },
+    "datasets": [],
+    "channels": [],
+    "canvas": {
+      "width": 960,
+      "height": 640
+    },
+    "elements": [
+      {
+        "id": "kicker",
+        "x": 44,
+        "y": 24,
+        "w": 872,
+        "h": 35,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "system",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0.08,
+          "strokeWidth": 0
+        },
+        "text": "FICTIONAL / ARTISTIC",
+        "size": 18,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "heading",
+        "x": 44,
+        "y": 65,
+        "w": 872,
+        "h": 62,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "serif",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0
+        },
+        "text": "Distant imaginary planet",
+        "size": 42,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "sky",
+        "x": 55,
+        "y": 150,
+        "w": 850,
+        "h": 390,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "paint": {
+          "type": "linear",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            100,
+            0
+          ],
+          "stops": [
+            {
+              "at": 0,
+              "color": "#233F39",
+              "opacity": 1
+            },
+            {
+              "at": 1,
+              "color": "#233F39",
+              "opacity": 1
+            }
+          ]
+        },
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              0,
+              0
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              100,
+              0
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              100,
+              100
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              0,
+              100
+            ]
+          },
+          {
+            "op": "Z"
+          }
+        ],
+        "fill": "solid",
+        "stroke": 0,
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "planet",
+        "x": 364,
+        "y": 164,
+        "w": 362,
+        "h": 362,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "paint": {
+          "type": "linear",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            100,
+            0
+          ],
+          "stops": [
+            {
+              "at": 0,
+              "color": "#7F8C73",
+              "opacity": 1
+            },
+            {
+              "at": 1,
+              "color": "#7F8C73",
+              "opacity": 1
+            }
+          ]
+        },
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              100,
+              50
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              100,
+              77.61423749153967
+            ],
+            "control2": [
+              77.61423749153968,
+              100
+            ],
+            "to": [
+              50,
+              100
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              22.385762508460328,
+              100
+            ],
+            "control2": [
+              0,
+              77.61423749153967
+            ],
+            "to": [
+              0,
+              50
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              0,
+              22.385762508460328
+            ],
+            "control2": [
+              22.385762508460328,
+              0
+            ],
+            "to": [
+              50,
+              0
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              77.61423749153968,
+              0
+            ],
+            "control2": [
+              100,
+              22.385762508460328
+            ],
+            "to": [
+              100,
+              50
+            ]
+          },
+          {
+            "op": "Z"
+          }
+        ],
+        "fill": "solid",
+        "stroke": 0,
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "glow",
+        "x": 344,
+        "y": 149,
+        "w": 332,
+        "h": 332,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "paint": {
+          "type": "linear",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            100,
+            0
+          ],
+          "stops": [
+            {
+              "at": 0,
+              "color": "#B3C5B3",
+              "opacity": 1
+            },
+            {
+              "at": 1,
+              "color": "#B3C5B3",
+              "opacity": 1
+            }
+          ]
+        },
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              100,
+              50
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              100,
+              77.61423749153967
+            ],
+            "control2": [
+              77.6142374915397,
+              100
+            ],
+            "to": [
+              50,
+              100
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              22.385762508460328,
+              100
+            ],
+            "control2": [
+              0,
+              77.61423749153967
+            ],
+            "to": [
+              0,
+              50
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              0,
+              22.385762508460328
+            ],
+            "control2": [
+              22.385762508460328,
+              0
+            ],
+            "to": [
+              50,
+              0
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              77.6142374915397,
+              0
+            ],
+            "control2": [
+              100,
+              22.385762508460328
+            ],
+            "to": [
+              100,
+              50
+            ]
+          },
+          {
+            "op": "Z"
+          }
+        ],
+        "fill": "solid",
+        "stroke": 0,
+        "strokeOpacity": 1,
+        "opacity": 0.3,
+        "clip": "none"
+      },
+      {
+        "id": "ring",
+        "x": 162,
+        "y": 232,
+        "w": 716,
+        "h": 261,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              1.1173184357541899,
+              72.03065134099617
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              22.067039106145252,
+              3.0651340996168583
+            ],
+            "control2": [
+              83.5195530726257,
+              6.896551724137931
+            ],
+            "to": [
+              98.88268156424581,
+              50.95785440613027
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              84.91620111731844,
+              83.52490421455938
+            ],
+            "control2": [
+              22.067039106145252,
+              96.93486590038314
+            ],
+            "to": [
+              1.1173184357541899,
+              72.03065134099617
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 16,
+        "strokeColor": "#B46B46",
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "star",
+        "x": 171,
+        "y": 201,
+        "w": 18,
+        "h": 18,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "paint": {
+          "type": "linear",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            100,
+            0
+          ],
+          "stops": [
+            {
+              "at": 0,
+              "color": "#F3EDE0",
+              "opacity": 1
+            },
+            {
+              "at": 1,
+              "color": "#F3EDE0",
+              "opacity": 1
+            }
+          ]
+        },
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              100,
+              50
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              100,
+              77.61423749153965
+            ],
+            "control2": [
+              77.61423749153965,
+              100
+            ],
+            "to": [
+              50,
+              100
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              22.38576250846036,
+              100
+            ],
+            "control2": [
+              0,
+              77.61423749153965
+            ],
+            "to": [
+              0,
+              50
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              0,
+              22.38576250846036
+            ],
+            "control2": [
+              22.38576250846036,
+              0
+            ],
+            "to": [
+              50,
+              0
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              77.61423749153965,
+              0
+            ],
+            "control2": [
+              100,
+              22.38576250846036
+            ],
+            "to": [
+              100,
+              50
+            ]
+          },
+          {
+            "op": "Z"
+          }
+        ],
+        "fill": "solid",
+        "stroke": 0,
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "foot",
+        "x": 44,
+        "y": 574,
+        "w": 872,
+        "h": 50,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "serif",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0
+        },
+        "text": "Original conceptual illustration · no factual quantities implied.",
+        "size": 23,
+        "weight": "medium",
+        "align": "left",
+        "accent": "none"
+      }
+    ],
+    "steps": [],
+    "sources": [
+      {
+        "id": "brief",
+        "label": "Illustrative benchmark brief",
+        "excerpt": "A distant imaginary planet: create atmospheric depth, no real astronomical claims. Compose an original editorial artwork."
+      }
+    ]
+  },
+  "quality": {
+    "peakVisibleLabels": 3,
+    "peakWeightedCharacters": 109,
+    "warnings": [
+      {
+        "code": "small_text",
+        "ids": [
+          "kicker"
+        ],
+        "message": "Small label at normal reading width: kicker"
+      },
+      {
+        "code": "duplicate_title",
+        "ids": [
+          "heading"
+        ],
+        "message": "Title repeats in the canvas; use the space for the takeaway."
+      }
+    ]
+  }
+}

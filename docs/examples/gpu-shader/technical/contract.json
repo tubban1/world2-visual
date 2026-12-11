@@ -1,0 +1,43 @@
+{
+  "encoding": "o200k_base",
+  "scope": "Serialized actual tools/list and guide structuredContent; excludes envelopes and model output",
+  "before": {
+    "tools": [
+      "get_visual_guide",
+      "create_brief",
+      "create_story",
+      "create_explorer",
+      "render_work"
+    ],
+    "catalog": 5273,
+    "guides": {
+      "creative": 546,
+      "field": 2562,
+      "generative": 2829,
+      "shader": null,
+      "shader:noise-field": null,
+      "shader:flow-advection": null
+    },
+    "widgetBytes": 1117185
+  },
+  "after": {
+    "tools": [
+      "get_visual_guide",
+      "create_brief",
+      "create_story",
+      "create_explorer",
+      "render_work"
+    ],
+    "catalog": 5279,
+    "guides": {
+      "creative": 546,
+      "field": 2803,
+      "generative": 3070,
+      "shader": 140,
+      "shader:noise-field": 262,
+      "shader:flow-advection": 256
+    },
+    "widgetBytes": 1121342
+  },
+  "shaderAssetBytes": 4751
+}

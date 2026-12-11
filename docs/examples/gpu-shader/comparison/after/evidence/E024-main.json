@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "scenarioRevision": null,
+  "scope": "client-measured; canvas adapter geometry, not pixel-perfect or glyph-level proof",
+  "measuredAt": "2026-12-11T18:10:15.934Z",
+  "viewport": {
+    "width": 1120,
+    "height": 2400,
+    "dpr": 1
+  },
+  "canvas": {
+    "model": {
+      "width": 960,
+      "height": 640
+    },
+    "bounds": {
+      "x": 70,
+      "y": 248.16,
+      "w": 980,
+      "h": 653.33
+    },
+    "viewBox": "0 0 960 640"
+  },
+  "step": -1,
+  "elements": [
+    {
+      "id": "shadow",
+      "kind": "vector",
+      "visible": true,
+      "bounds": {
+        "x": 294.59,
+        "y": 610.55,
+        "w": 638.02,
+        "h": 169.46
+      }
+    },
+    {
+      "id": "paper-left",
+      "kind": "field",
+      "visible": true,
+      "bounds": {
+        "x": 202.71,
+        "y": 452.32,
+        "w": 449.16,
+        "h": 312.37
+      }
+    },
+    {
+      "id": "paper-right",
+      "kind": "field",
+      "visible": true,
+      "bounds": {
+        "x": 651.87,
+        "y": 405.36,
+        "w": 265.41,
+        "h": 359.33
+      }
+    },
+    {
+      "id": "fold-edge",
+      "kind": "vector",
+      "visible": true,
+      "bounds": {
+        "x": 552.14,
+        "y": 451.4,
+        "w": 100.65,
+        "h": 314.21
+      }
+    },
+    {
+      "id": "beam",
+      "kind": "vector",
+      "visible": true,
+      "bounds": {
+        "x": 621.25,
+        "y": 368.61,
+        "w": 316.46,
+        "h": 114.33
+      }
+    },
+    {
+      "id": "title",
+      "kind": "text",
+      "visible": true,
+      "bounds": {
+        "x": 119,
+        "y": 276.74,
+        "w": 888.12,
+        "h": 57.17
+      }
+    },
+    {
+      "id": "note",
+      "kind": "text",
+      "visible": true,
+      "bounds": {
+        "x": 119,
+        "y": 829.99,
+        "w": 888.12,
+        "h": 30.66
+      }
+    }
+  ],
+  "engines": [
+    {
+      "elementId": "paper-left",
+      "engine": "webgl2",
+      "status": "rendered",
+      "family": "gpu-noise",
+      "reason": ""
+    },
+    {
+      "elementId": "paper-right",
+      "engine": "webgl2",
+      "status": "rendered",
+      "family": "gpu-noise",
+      "reason": ""
+    },
+    {
+      "engine": "mathjax",
+      "status": "not-used",
+      "elements": []
+    },
+    {
+      "engine": "function",
+      "status": "not-used"
+    },
+    {
+      "engine": "rough",
+      "status": "not-used",
+      "paths": 0
+    },
+    {
+      "engine": "d3",
+      "status": "not-used",
+      "charts": 0,
+      "values": []
+    },
+    {
+      "engine": "gsap",
+      "status": "not-used",
+      "step": -1,
+      "progress": 0,
+      "active": false
+    }
+  ],
+  "issues": [],
+  "fontStatus": "loaded"
+}

@@ -1,0 +1,156 @@
+[
+  {
+    "file": "advanced-art-browser.mjs",
+    "exit": 1,
+    "timedOut": false,
+    "error": "node:internal/modules/run_main:123\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n5 !== 4\n\n    at file:///Users/wahaha/Documents/Me/Project/cursor/world2-visual-gpu-shader/test/advanced-art-browser.mjs:5:9\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: 5,\n  expected: 4,\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v22.23.3\n"
+  },
+  {
+    "file": "art-fields-browser.mjs",
+    "exit": 1,
+    "timedOut": false,
+    "error": "node:internal/modules/run_main:123\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n5 !== 4\n\n    at file:///Users/wahaha/Documents/Me/Project/cursor/world2-visual-gpu-shader/test/art-fields-browser.mjs:6:8\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: 5,\n  expected: 4,\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v22.23.3\n"
+  },
+  {
+    "file": "artboard-browser.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "board-layout-browser.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "browser.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "creative-browser.mjs",
+    "exit": 1,
+    "timedOut": false,
+    "error": "node:internal/modules/run_main:123\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n5 !== 4\n\n    at file:///Users/wahaha/Documents/Me/Project/cursor/world2-visual-gpu-shader/test/creative-browser.mjs:6:43\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: 5,\n  expected: 4,\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v22.23.3\n"
+  },
+  {
+    "file": "data-art-browser.mjs",
+    "exit": 1,
+    "timedOut": false,
+    "error": "node:internal/modules/run_main:123\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n5 !== 4\n\n    at file:///Users/wahaha/Documents/Me/Project/cursor/world2-visual-gpu-shader/test/data-art-browser.mjs:6:9\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: 5,\n  expected: 4,\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v22.23.3\n"
+  },
+  {
+    "file": "expressive-browser.mjs",
+    "exit": 1,
+    "timedOut": false,
+    "error": "node:internal/modules/run_main:123\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n5 !== 4\n\n    at file:///Users/wahaha/Documents/Me/Project/cursor/world2-visual-gpu-shader/test/expressive-browser.mjs:6:9\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: 5,\n  expected: 4,\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v22.23.3\n"
+  },
+  {
+    "file": "headless-mcp-browser.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "host-bridge-browser.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "issue5-browser.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "motion-primitives-browser.mjs",
+    "exit": 1,
+    "timedOut": false,
+    "error": "node:internal/modules/run_main:123\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n5 !== 4\n\n    at file:///Users/wahaha/Documents/Me/Project/cursor/world2-visual-gpu-shader/test/motion-primitives-browser.mjs:27:44\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: 5,\n  expected: 4,\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v22.23.3\n"
+  },
+  {
+    "file": "next-visual-browser.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "planner-browser.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "presentation-browser.mjs",
+    "exit": 1,
+    "timedOut": false,
+    "error": "node:internal/modules/run_main:123\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n2 !== 1\n\n    at file:///Users/wahaha/Documents/Me/Project/cursor/world2-visual-gpu-shader/test/presentation-browser.mjs:12:8 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: 2,\n  expected: 1,\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v22.23.3\n"
+  },
+  {
+    "file": "professional-browser.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "protocol-modern.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "protocol.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "reference-benchmark-browser.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "research-browser.mjs",
+    "exit": 1,
+    "timedOut": false,
+    "error": "node:internal/modules/run_main:123\n    triggerUncaughtException(\n    ^\n\npage.waitForFunction: Timeout 30000ms exceeded.\n    at /Users/wahaha/Documents/Me/Project/cursor/world2-visual-gpu-shader/test/research-browser.mjs:12:204 {\n  log: [],\n  name: 'TimeoutError'\n}\n\nNode.js v22.23.3\n"
+  },
+  {
+    "file": "statistics-browser.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "story-direction-browser.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "studio-browser.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "timeline-browser.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "visual-evidence-browser.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "visual-linkage-browser.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "visual-plan-browser.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "visual-quality-browser.mjs",
+    "exit": 1,
+    "timedOut": false,
+    "error": "node:internal/modules/run_main:123\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'rendered'\n- 'error'\n\n    at file:///Users/wahaha/Documents/Me/Project/cursor/world2-visual-gpu-shader/test/visual-quality-browser.mjs:17:263 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: 'rendered',\n  expected: 'error',\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n\nNode.js v22.23.3\n"
+  },
+  {
+    "file": "works-browser.mjs",
+    "exit": 0,
+    "timedOut": false
+  }
+]

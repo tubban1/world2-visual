@@ -1,0 +1,720 @@
+{
+  "scope": "Two separate AI sessions per domain; actual digest-verified stills/keyframes. Not human, full motion, independent holdout or native baseline acceptance. All tasks retained.",
+  "total": 3,
+  "pass": 0,
+  "complete": 3,
+  "formalStatus": "INCOMPLETE",
+  "byDomain": {
+    "art": {
+      "total": 3,
+      "rated": 3,
+      "pass": 0,
+      "mean": 73.83
+    }
+  },
+  "rows": [
+    {
+      "id": "E024",
+      "domain": "art",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "E024",
+          "origin": "current",
+          "digest": "3c6e4676ab2579c73da1d631ffc87ba28cab97ef1d4cd0c3a8e348b9e872d038",
+          "status": "REVISE",
+          "mean": 69,
+          "min": 68,
+          "weak": [
+            "material"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "3c6e4676ab2579c73da1d631ffc87ba28cab97ef1d4cd0c3a8e348b9e872d038",
+              "scores": {
+                "accuracy": 3,
+                "originality": 4,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 3,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 3,
+                "depth": 3,
+                "rhythm": 4,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "The angular layered forms and warm winter palette make a thoughtful editorial composition, but several translucent wedges and light paths compete. The single focal source is suggested rather than unmistakably established, and some facets read as a landscape or crystalline structure rather than folded paper.",
+              "repair": "Clarify the paper object’s fold edges and plane overlaps, then align the highlights and cast shadows to one visible light source."
+            },
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "3c6e4676ab2579c73da1d631ffc87ba28cab97ef1d4cd0c3a8e348b9e872d038",
+              "scores": {
+                "accuracy": 3,
+                "originality": 4,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 3,
+                "depth": 3,
+                "rhythm": 4,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "The overlapping angular planes suggest folded paper, with translucent warm facets creating a more original arrangement than a simple folded-sheet diagram. The single focal light source is not clearly depicted, and the faint texture inside the planes muddies their material and edges.",
+              "repair": "Make the light source visible and let it cast consistent, directional highlights and shadows across the folds; simplify the internal texture so the layered planes stay crisp."
+            }
+          ]
+        },
+        {
+          "id": "E024",
+          "origin": "prior",
+          "digest": "1e7937974ea259e2699101cb6d709cf15f611f3fdc2bd79d1807e65c58885b94",
+          "status": "REVISE",
+          "mean": 73,
+          "min": 73,
+          "weak": [
+            "originality",
+            "material"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "1e7937974ea259e2699101cb6d709cf15f611f3fdc2bd79d1807e65c58885b94",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 3,
+                "depth": 3,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The folded planar forms and single orange light read clearly, with a restrained winter palette and strong title hierarchy. The geometry feels more like a conventional abstract paper study than a distinct editorial image, and the light does not visibly shape the planes.",
+              "repair": "Make the planes overlap with clearer fold lines and cast shadows that converge from the single light source; refine the silhouette to feel more paper-like."
+            },
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "1e7937974ea259e2699101cb6d709cf15f611f3fdc2bd79d1807e65c58885b94",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 3,
+                "depth": 3,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The folded planes read clearly, and the warm circle provides a distinct focal light. The restrained palette and generous title space suit an editorial piece, though the geometry and paper surface feel familiar and the light has little effect on the forms.",
+              "repair": "Add sharper light-to-shadow transitions across the folds and subtle paper texture; adjust the planar shapes into a more distinctive, interlocking arrangement."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "E024",
+        "origin": "prior",
+        "digest": "1e7937974ea259e2699101cb6d709cf15f611f3fdc2bd79d1807e65c58885b94",
+        "status": "REVISE",
+        "mean": 73,
+        "min": 73,
+        "weak": [
+          "originality",
+          "material"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality",
+          "material"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "art-critic-1",
+            "digest": "1e7937974ea259e2699101cb6d709cf15f611f3fdc2bd79d1807e65c58885b94",
+            "scores": {
+              "accuracy": 4,
+              "originality": 3,
+              "composition": 4,
+              "impact": 3,
+              "clarity": 5,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 4,
+              "material": 3,
+              "depth": 3,
+              "rhythm": 3,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The folded planar forms and single orange light read clearly, with a restrained winter palette and strong title hierarchy. The geometry feels more like a conventional abstract paper study than a distinct editorial image, and the light does not visibly shape the planes.",
+            "repair": "Make the planes overlap with clearer fold lines and cast shadows that converge from the single light source; refine the silhouette to feel more paper-like."
+          },
+          {
+            "reviewerId": "art-critic-2",
+            "digest": "1e7937974ea259e2699101cb6d709cf15f611f3fdc2bd79d1807e65c58885b94",
+            "scores": {
+              "accuracy": 4,
+              "originality": 3,
+              "composition": 4,
+              "impact": 3,
+              "clarity": 5,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 4,
+              "material": 3,
+              "depth": 3,
+              "rhythm": 3,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The folded planes read clearly, and the warm circle provides a distinct focal light. The restrained palette and generous title space suit an editorial piece, though the geometry and paper surface feel familiar and the light has little effect on the forms.",
+            "repair": "Add sharper light-to-shadow transitions across the folds and subtle paper texture; adjust the planar shapes into a more distinctive, interlocking arrangement."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "E027",
+      "domain": "art",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "E027",
+          "origin": "current",
+          "digest": "db3c414e344fde8969031afe1111b9f48efe2e501a245d48cffb3ce1be15b812",
+          "status": "REVISE",
+          "mean": 69,
+          "min": 62,
+          "weak": [
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "db3c414e344fde8969031afe1111b9f48efe2e501a245d48cffb3ce1be15b812",
+              "scores": {
+                "accuracy": 2,
+                "originality": 3,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 3,
+                "narrative": 3,
+                "modeValue": 3,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 3,
+                "material": 4,
+                "depth": 3,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "A sweeping, textured ribbon suggests migration and has a strong diagonal flow on a dark field. However, it reads as a single abstract band rather than a flock silhouette, so the central subject is unclear despite the caption.",
+              "repair": "Shape the continuous silhouette with subtle bird-like contours or directional notches while keeping it unified and avoiding countable individual birds."
+            },
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "db3c414e344fde8969031afe1111b9f48efe2e501a245d48cffb3ce1be15b812",
+              "scores": {
+                "accuracy": 4,
+                "originality": 4,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 3,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 4,
+                "depth": 4,
+                "rhythm": 4,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "A continuous, sweeping silhouette conveys migration without implying a count, and its textured surface gives it atmosphere. Its broad, ribbon-like shape could read as a cloud or fabric rather than a flock, so the subject is not fully clear.",
+              "repair": "Keep the unified flow, but shape the silhouette with a few subtle, integrated bird-like cues so it reads as a flock without becoming a countable collection."
+            }
+          ]
+        },
+        {
+          "id": "E027",
+          "origin": "prior",
+          "digest": "3f545a70f3fd6c9298b50b1cc32a1cad6506428ecff3cc031140a13d391842d8",
+          "status": "REVISE",
+          "mean": 66.5,
+          "min": 64,
+          "weak": [
+            "form",
+            "material"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "3f545a70f3fd6c9298b50b1cc32a1cad6506428ecff3cc031140a13d391842d8",
+              "scores": {
+                "accuracy": 3,
+                "originality": 4,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 3,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 3,
+                "material": 3,
+                "depth": 2,
+                "rhythm": 4,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "The curved parallel lines create a flowing migration path, and the small repeated chevrons add direction. But those marks read as individually countable birds outside the main band, while the band itself does not resolve into one coherent flock silhouette.",
+              "repair": "Integrate the directional marks into one continuous bird-like mass, reduce their separateness, and give the silhouette a clearer head-to-trail flow."
+            },
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "3f545a70f3fd6c9298b50b1cc32a1cad6506428ecff3cc031140a13d391842d8",
+              "scores": {
+                "accuracy": 2,
+                "originality": 4,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 3,
+                "narrative": 3,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 3,
+                "depth": 2,
+                "rhythm": 5,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "The fine parallel curves and red chevrons create a lively sense of direction, but the separate bird marks around the curves do not form the requested single coherent flock silhouette. The pale background also leaves the scene with little depth.",
+              "repair": "Unify the bird cues and flowing lines into one continuous flock shape, using density or overlap to suggest motion while avoiding countable birds."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "E027",
+        "origin": "prior",
+        "digest": "3f545a70f3fd6c9298b50b1cc32a1cad6506428ecff3cc031140a13d391842d8",
+        "status": "REVISE",
+        "mean": 66.5,
+        "min": 64,
+        "weak": [
+          "form",
+          "material"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality",
+          "material"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "art-critic-1",
+            "digest": "3f545a70f3fd6c9298b50b1cc32a1cad6506428ecff3cc031140a13d391842d8",
+            "scores": {
+              "accuracy": 3,
+              "originality": 4,
+              "composition": 4,
+              "impact": 3,
+              "clarity": 3,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 3,
+              "material": 3,
+              "depth": 2,
+              "rhythm": 4,
+              "originality": 4
+            },
+            "factError": false,
+            "reason": "The curved parallel lines create a flowing migration path, and the small repeated chevrons add direction. But those marks read as individually countable birds outside the main band, while the band itself does not resolve into one coherent flock silhouette.",
+            "repair": "Integrate the directional marks into one continuous bird-like mass, reduce their separateness, and give the silhouette a clearer head-to-trail flow."
+          },
+          {
+            "reviewerId": "art-critic-2",
+            "digest": "3f545a70f3fd6c9298b50b1cc32a1cad6506428ecff3cc031140a13d391842d8",
+            "scores": {
+              "accuracy": 2,
+              "originality": 4,
+              "composition": 4,
+              "impact": 3,
+              "clarity": 3,
+              "narrative": 3,
+              "modeValue": 3,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 4,
+              "material": 3,
+              "depth": 2,
+              "rhythm": 5,
+              "originality": 4
+            },
+            "factError": false,
+            "reason": "The fine parallel curves and red chevrons create a lively sense of direction, but the separate bird marks around the curves do not form the requested single coherent flock silhouette. The pale background also leaves the scene with little depth.",
+            "repair": "Unify the bird cues and flowing lines into one continuous flock shape, using density or overlap to suggest motion while avoiding countable birds."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "E029",
+      "domain": "art",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "E029",
+          "origin": "current",
+          "digest": "dec5a0e510861d86c87aaf2fdaf2748ef74fda59c34c04a4e62265b9a5fb24ad",
+          "status": "REVISE",
+          "mean": 82,
+          "min": 80,
+          "weak": [],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "dec5a0e510861d86c87aaf2fdaf2748ef74fda59c34c04a4e62265b9a5fb24ad",
+              "scores": {
+                "accuracy": 4,
+                "originality": 4,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 4,
+                "narrative": 4,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 4,
+                "depth": 4,
+                "rhythm": 4,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "The textured planet, atmospheric halo, orbital line, and layered dark backdrop establish a convincing imagined world with good depth. The thin ring crosses the planet clearly, though the large translucent halo slightly competes with the sphere.",
+              "repair": "Strengthen separation between the halo and planet edge, and tune the ring’s overlap so its depth around the sphere reads more deliberately."
+            },
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "dec5a0e510861d86c87aaf2fdaf2748ef74fda59c34c04a4e62265b9a5fb24ad",
+              "scores": {
+                "accuracy": 4,
+                "originality": 4,
+                "composition": 4,
+                "impact": 5,
+                "clarity": 4,
+                "narrative": 4,
+                "modeValue": 5,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 5,
+                "form": 4,
+                "material": 5,
+                "depth": 5,
+                "rhythm": 4,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "Rich surface detail, atmospheric layers, and the luminous planet create convincing depth and a strong sense of an imagined world. The title and ring remain readable, though the conventional ringed-planet silhouette makes the subject less distinctive.",
+              "repair": "Give the planet or its atmosphere a more unusual silhouette or visual feature to make this fictional world feel less familiar."
+            }
+          ]
+        },
+        {
+          "id": "E029",
+          "origin": "prior",
+          "digest": "fc3ae5e4e203a09226d6a7b5d569b9b80974f34d5610233e7646ba61397a6a73",
+          "status": "REVISE",
+          "mean": 67.5,
+          "min": 62,
+          "weak": [
+            "form",
+            "originality",
+            "material"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "fc3ae5e4e203a09226d6a7b5d569b9b80974f34d5610233e7646ba61397a6a73",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 3,
+                "material": 3,
+                "depth": 3,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The simple planet and elliptical ring are immediately legible and the limited palette is cohesive. The flat circles and uniform ring feel diagrammatic, with little atmospheric depth or distinctive subject-specific detail.",
+              "repair": "Add restrained atmospheric gradients or textured edge light, and vary ring thickness or occlusion to create depth while keeping the planet clearly fictional."
+            },
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "fc3ae5e4e203a09226d6a7b5d569b9b80974f34d5610233e7646ba61397a6a73",
+              "scores": {
+                "accuracy": 3,
+                "originality": 2,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 3,
+                "material": 2,
+                "depth": 2,
+                "rhythm": 3,
+                "originality": 2
+              },
+              "factError": false,
+              "reason": "The planet and ring are immediately legible, but the flat circles and uniform dark field give little atmospheric depth. The familiar ringed-planet motif and simple geometry make the image feel more like a basic diagram than a specific imagined world.",
+              "repair": "Build depth with layered haze, varied light across the planet, and a more distinctive planetary silhouette or surrounding atmosphere."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "E029",
+        "origin": "current",
+        "digest": "dec5a0e510861d86c87aaf2fdaf2748ef74fda59c34c04a4e62265b9a5fb24ad",
+        "status": "REVISE",
+        "mean": 82,
+        "min": 80,
+        "weak": [],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality",
+          "material"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "art-critic-1",
+            "digest": "dec5a0e510861d86c87aaf2fdaf2748ef74fda59c34c04a4e62265b9a5fb24ad",
+            "scores": {
+              "accuracy": 4,
+              "originality": 4,
+              "composition": 4,
+              "impact": 4,
+              "clarity": 4,
+              "narrative": 4,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 4,
+              "material": 4,
+              "depth": 4,
+              "rhythm": 4,
+              "originality": 4
+            },
+            "factError": false,
+            "reason": "The textured planet, atmospheric halo, orbital line, and layered dark backdrop establish a convincing imagined world with good depth. The thin ring crosses the planet clearly, though the large translucent halo slightly competes with the sphere.",
+            "repair": "Strengthen separation between the halo and planet edge, and tune the ring’s overlap so its depth around the sphere reads more deliberately."
+          },
+          {
+            "reviewerId": "art-critic-2",
+            "digest": "dec5a0e510861d86c87aaf2fdaf2748ef74fda59c34c04a4e62265b9a5fb24ad",
+            "scores": {
+              "accuracy": 4,
+              "originality": 4,
+              "composition": 4,
+              "impact": 5,
+              "clarity": 4,
+              "narrative": 4,
+              "modeValue": 5,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 5,
+              "form": 4,
+              "material": 5,
+              "depth": 5,
+              "rhythm": 4,
+              "originality": 4
+            },
+            "factError": false,
+            "reason": "Rich surface detail, atmospheric layers, and the luminous planet create convincing depth and a strong sense of an imagined world. The title and ring remain readable, though the conventional ringed-planet silhouette makes the subject less distinctive.",
+            "repair": "Give the planet or its atmosphere a more unusual silhouette or visual feature to make this fictional world feel less familiar."
+          }
+        ]
+      },
+      "status": "REVISE"
+    }
+  ],
+  "reviewErrors": []
+}

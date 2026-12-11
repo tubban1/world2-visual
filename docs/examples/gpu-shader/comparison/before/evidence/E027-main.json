@@ -1,0 +1,278 @@
+{
+  "version": 1,
+  "scenarioRevision": null,
+  "scope": "client-measured; canvas adapter geometry, not pixel-perfect or glyph-level proof",
+  "measuredAt": "2026-12-11T18:10:05.159Z",
+  "viewport": {
+    "width": 1120,
+    "height": 2400,
+    "dpr": 1
+  },
+  "canvas": {
+    "model": {
+      "width": 960,
+      "height": 640
+    },
+    "bounds": {
+      "x": 70,
+      "y": 269.16,
+      "w": 980,
+      "h": 653.33
+    },
+    "viewBox": "0 0 960 640"
+  },
+  "step": -1,
+  "elements": [
+    {
+      "id": "kicker",
+      "kind": "text",
+      "visible": true,
+      "bounds": {
+        "x": 114.92,
+        "y": 292.56,
+        "w": 890.16,
+        "h": 36.82
+      }
+    },
+    {
+      "id": "heading",
+      "kind": "text",
+      "visible": true,
+      "bounds": {
+        "x": 114.92,
+        "y": 335.51,
+        "w": 890.16,
+        "h": 63.29
+      }
+    },
+    {
+      "id": "flock-flow",
+      "kind": "field",
+      "visible": true,
+      "bounds": {
+        "x": 151.67,
+        "y": 427.38,
+        "w": 816.66,
+        "h": 357.29
+      }
+    },
+    {
+      "id": "wing0",
+      "kind": "vector",
+      "visible": true,
+      "bounds": {
+        "x": 182.4,
+        "y": 627.57,
+        "w": 40.63,
+        "h": 16.13
+      }
+    },
+    {
+      "id": "wing1",
+      "kind": "vector",
+      "visible": true,
+      "bounds": {
+        "x": 228.33,
+        "y": 593.78,
+        "w": 40.63,
+        "h": 16.13
+      }
+    },
+    {
+      "id": "wing2",
+      "kind": "vector",
+      "visible": true,
+      "bounds": {
+        "x": 274.27,
+        "y": 565.32,
+        "w": 40.63,
+        "h": 16.13
+      }
+    },
+    {
+      "id": "wing3",
+      "kind": "vector",
+      "visible": true,
+      "bounds": {
+        "x": 320.21,
+        "y": 546.69,
+        "w": 40.63,
+        "h": 16.13
+      }
+    },
+    {
+      "id": "wing4",
+      "kind": "vector",
+      "visible": true,
+      "bounds": {
+        "x": 366.15,
+        "y": 540.83,
+        "w": 40.63,
+        "h": 16.13
+      }
+    },
+    {
+      "id": "wing5",
+      "kind": "vector",
+      "visible": true,
+      "bounds": {
+        "x": 412.08,
+        "y": 548.67,
+        "w": 40.63,
+        "h": 16.13
+      }
+    },
+    {
+      "id": "wing6",
+      "kind": "vector",
+      "visible": true,
+      "bounds": {
+        "x": 458.02,
+        "y": 568.96,
+        "w": 40.63,
+        "h": 16.13
+      }
+    },
+    {
+      "id": "wing7",
+      "kind": "vector",
+      "visible": true,
+      "bounds": {
+        "x": 503.96,
+        "y": 598.5,
+        "w": 40.63,
+        "h": 16.13
+      }
+    },
+    {
+      "id": "wing8",
+      "kind": "vector",
+      "visible": true,
+      "bounds": {
+        "x": 549.89,
+        "y": 632.63,
+        "w": 40.63,
+        "h": 16.13
+      }
+    },
+    {
+      "id": "wing9",
+      "kind": "vector",
+      "visible": true,
+      "bounds": {
+        "x": 595.83,
+        "y": 665.97,
+        "w": 40.63,
+        "h": 16.13
+      }
+    },
+    {
+      "id": "wing10",
+      "kind": "vector",
+      "visible": true,
+      "bounds": {
+        "x": 641.77,
+        "y": 693.24,
+        "w": 40.63,
+        "h": 16.13
+      }
+    },
+    {
+      "id": "wing11",
+      "kind": "vector",
+      "visible": true,
+      "bounds": {
+        "x": 687.71,
+        "y": 710.14,
+        "w": 40.63,
+        "h": 16.13
+      }
+    },
+    {
+      "id": "wing12",
+      "kind": "vector",
+      "visible": true,
+      "bounds": {
+        "x": 733.64,
+        "y": 714.01,
+        "w": 40.63,
+        "h": 16.13
+      }
+    },
+    {
+      "id": "wing13",
+      "kind": "vector",
+      "visible": true,
+      "bounds": {
+        "x": 779.58,
+        "y": 704.23,
+        "w": 40.63,
+        "h": 16.13
+      }
+    },
+    {
+      "id": "wing14",
+      "kind": "vector",
+      "visible": true,
+      "bounds": {
+        "x": 825.52,
+        "y": 682.34,
+        "w": 40.63,
+        "h": 16.13
+      }
+    },
+    {
+      "id": "wing15",
+      "kind": "vector",
+      "visible": true,
+      "bounds": {
+        "x": 871.45,
+        "y": 651.81,
+        "w": 40.63,
+        "h": 16.13
+      }
+    },
+    {
+      "id": "foot",
+      "kind": "text",
+      "visible": true,
+      "bounds": {
+        "x": 114.92,
+        "y": 854.71,
+        "w": 890.16,
+        "h": 51.44
+      }
+    }
+  ],
+  "engines": [
+    {
+      "engine": "mathjax",
+      "status": "not-used",
+      "elements": []
+    },
+    {
+      "engine": "function",
+      "status": "not-used"
+    },
+    {
+      "engine": "rough",
+      "status": "not-used",
+      "paths": 0
+    },
+    {
+      "engine": "d3",
+      "status": "not-used",
+      "charts": 0,
+      "values": []
+    },
+    {
+      "engine": "gsap",
+      "status": "not-used",
+      "step": -1,
+      "progress": 0,
+      "active": false
+    }
+  ],
+  "issues": [],
+  "fontStatus": "loaded"
+}

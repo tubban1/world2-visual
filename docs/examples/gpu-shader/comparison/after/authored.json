@@ -1,0 +1,881 @@
+[
+  {
+    "id": "E024",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Winter light on folded paper: use original layered planar forms and a single focal light source. Compose an original editorial artwork.",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "Winter light on folded paper",
+        "summary": "Original layered planar forms with one implied focal light; artistic, not measured lighting.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#E7DDC8",
+          "ink": "#24383E",
+          "font": "serif"
+        },
+        "marks": [
+          {
+            "kind": "path",
+            "id": "shadow",
+            "commands": [
+              [
+                "M",
+                [
+                  220,
+                  465
+                ]
+              ],
+              [
+                "L",
+                [
+                  590,
+                  521
+                ]
+              ],
+              [
+                "L",
+                [
+                  845,
+                  462
+                ]
+              ],
+              [
+                "L",
+                [
+                  750,
+                  355
+                ]
+              ],
+              [
+                "Z"
+              ]
+            ],
+            "fill": "#B0A38D"
+          },
+          {
+            "kind": "field",
+            "id": "paper-left",
+            "box": [
+              130,
+              200,
+              440,
+              306
+            ],
+            "label": "Decorative procedural material",
+            "role": "decorative",
+            "field": {
+              "type": "gpu-noise",
+              "speed": 0,
+              "scale": 1.2,
+              "warp": 0.32,
+              "contrast": 1.15
+            },
+            "lines": 2,
+            "colors": [
+              "#96856B",
+              "#DDD3BA",
+              "#FAF0D9"
+            ],
+            "opacity": 1,
+            "seed": 4,
+            "silhouette": {
+              "commands": [
+                {
+                  "op": "M",
+                  "to": [
+                    0,
+                    15
+                  ]
+                },
+                {
+                  "op": "L",
+                  "to": [
+                    100,
+                    0
+                  ]
+                },
+                {
+                  "op": "L",
+                  "to": [
+                    78,
+                    100
+                  ]
+                },
+                {
+                  "op": "Z"
+                }
+              ]
+            }
+          },
+          {
+            "kind": "field",
+            "id": "paper-right",
+            "box": [
+              570,
+              154,
+              260,
+              352
+            ],
+            "label": "Decorative procedural material",
+            "role": "decorative",
+            "field": {
+              "type": "gpu-noise",
+              "speed": 0,
+              "scale": 1.4,
+              "warp": 0.25,
+              "contrast": 1.3
+            },
+            "lines": 2,
+            "colors": [
+              "#807058",
+              "#CAB38F",
+              "#F9E7BA"
+            ],
+            "opacity": 1,
+            "seed": 4,
+            "silhouette": {
+              "commands": [
+                {
+                  "op": "M",
+                  "to": [
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "op": "L",
+                  "to": [
+                    100,
+                    30
+                  ]
+                },
+                {
+                  "op": "L",
+                  "to": [
+                    22,
+                    100
+                  ]
+                },
+                {
+                  "op": "Z"
+                }
+              ]
+            }
+          },
+          {
+            "kind": "path",
+            "id": "fold-edge",
+            "commands": [
+              [
+                "M",
+                [
+                  570,
+                  200
+                ]
+              ],
+              [
+                "L",
+                [
+                  473.2,
+                  506
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#F6EDD8",
+            "strokeWidth": 1.8
+          },
+          {
+            "kind": "path",
+            "id": "beam",
+            "commands": [
+              [
+                "M",
+                [
+                  850,
+                  118
+                ]
+              ],
+              [
+                "L",
+                [
+                  540,
+                  201
+                ]
+              ],
+              [
+                "L",
+                [
+                  567,
+                  230
+                ]
+              ],
+              [
+                "Z"
+              ]
+            ],
+            "fill": "#F8EBC9",
+            "opacity": 0.37
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "box": [
+              48,
+              28,
+              870,
+              56
+            ],
+            "text": "Winter light on folded paper",
+            "size": 43,
+            "font": "serif"
+          },
+          {
+            "kind": "text",
+            "id": "note",
+            "box": [
+              48,
+              570,
+              870,
+              30
+            ],
+            "text": "A single light · an original material study",
+            "size": 17,
+            "font": "serif"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "E027",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "A fictional migrating flock: suggest flow through a single coherent silhouette; no count claim. Compose an original editorial artwork.",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "Migrating flock",
+        "summary": "Fictional flock expressed as a single coherent silhouette; no count or measured migration.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#101F2A",
+          "ink": "#F0E8D6",
+          "font": "serif"
+        },
+        "marks": [
+          {
+            "kind": "field",
+            "id": "flock",
+            "box": [
+              33,
+              113,
+              893,
+              451
+            ],
+            "label": "Decorative procedural material",
+            "role": "decorative",
+            "field": {
+              "type": "gpu-flow",
+              "speed": 0,
+              "scale": 3.2,
+              "strength": 0.8,
+              "curl": 1.5
+            },
+            "lines": 2,
+            "colors": [
+              "#132B39",
+              "#487D85",
+              "#E8CEA4"
+            ],
+            "opacity": 1,
+            "seed": 81,
+            "silhouette": {
+              "commands": [
+                {
+                  "op": "M",
+                  "to": [
+                    1,
+                    62
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    18,
+                    25
+                  ],
+                  "control2": [
+                    32,
+                    26
+                  ],
+                  "to": [
+                    47,
+                    43
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    65,
+                    60
+                  ],
+                  "control2": [
+                    76,
+                    18
+                  ],
+                  "to": [
+                    99,
+                    2
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    88,
+                    32
+                  ],
+                  "control2": [
+                    83,
+                    54
+                  ],
+                  "to": [
+                    66,
+                    67
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    48,
+                    84
+                  ],
+                  "control2": [
+                    34,
+                    78
+                  ],
+                  "to": [
+                    22,
+                    88
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    13,
+                    98
+                  ],
+                  "control2": [
+                    8,
+                    91
+                  ],
+                  "to": [
+                    1,
+                    62
+                  ]
+                },
+                {
+                  "op": "Z"
+                }
+              ]
+            }
+          },
+          {
+            "kind": "field",
+            "id": "inner-current",
+            "box": [
+              170,
+              160,
+              660,
+              280
+            ],
+            "label": "Decorative procedural material",
+            "role": "decorative",
+            "field": {
+              "type": "gpu-flow",
+              "speed": 0,
+              "scale": 3.7,
+              "strength": 0.95,
+              "curl": 1.3
+            },
+            "lines": 2,
+            "colors": [
+              "#172F3B",
+              "#578D91",
+              "#FAE0AD"
+            ],
+            "opacity": 0.55,
+            "seed": 81,
+            "silhouette": {
+              "commands": [
+                {
+                  "op": "M",
+                  "to": [
+                    0,
+                    85
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    24,
+                    30
+                  ],
+                  "control2": [
+                    55,
+                    58
+                  ],
+                  "to": [
+                    100,
+                    0
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    68,
+                    83
+                  ],
+                  "control2": [
+                    29,
+                    72
+                  ],
+                  "to": [
+                    0,
+                    100
+                  ]
+                },
+                {
+                  "op": "Z"
+                }
+              ]
+            }
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "box": [
+              48,
+              30,
+              864,
+              65
+            ],
+            "text": "Migrating flock",
+            "size": 49,
+            "font": "serif"
+          },
+          {
+            "kind": "text",
+            "id": "note",
+            "box": [
+              48,
+              585,
+              864,
+              28
+            ],
+            "text": "Fictional · continuous form, not a count",
+            "size": 18,
+            "font": "serif"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "E029",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "A distant imaginary planet: create atmospheric depth, no real astronomical claims. Compose an original editorial artwork.",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "Distant imaginary planet",
+        "summary": "Imaginary atmospheric world. No real astronomical claim.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#080F20",
+          "ink": "#EDE6D8",
+          "font": "serif"
+        },
+        "marks": [
+          {
+            "kind": "field",
+            "id": "sky",
+            "box": [
+              0,
+              0,
+              960,
+              640
+            ],
+            "label": "Decorative procedural material",
+            "role": "decorative",
+            "field": {
+              "type": "gpu-noise",
+              "speed": 0,
+              "scale": 2.1,
+              "warp": 0.7,
+              "contrast": 1.45
+            },
+            "lines": 2,
+            "colors": [
+              "#080F20",
+              "#192C46",
+              "#345064"
+            ],
+            "opacity": 1,
+            "seed": 76
+          },
+          {
+            "kind": "field",
+            "id": "haze",
+            "box": [
+              165,
+              85,
+              655,
+              505
+            ],
+            "label": "Decorative procedural material",
+            "role": "decorative",
+            "field": {
+              "type": "gpu-noise",
+              "speed": 0,
+              "scale": 1.3,
+              "warp": 0.6,
+              "contrast": 1.2
+            },
+            "lines": 2,
+            "colors": [
+              "#182B42",
+              "#526C77",
+              "#CEB18A"
+            ],
+            "opacity": 0.33,
+            "seed": 22,
+            "silhouette": {
+              "commands": [
+                {
+                  "op": "M",
+                  "to": [
+                    50,
+                    1
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    77,
+                    1
+                  ],
+                  "control2": [
+                    99,
+                    23
+                  ],
+                  "to": [
+                    99,
+                    50
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    99,
+                    77
+                  ],
+                  "control2": [
+                    77,
+                    99
+                  ],
+                  "to": [
+                    50,
+                    99
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    23,
+                    99
+                  ],
+                  "control2": [
+                    1,
+                    77
+                  ],
+                  "to": [
+                    1,
+                    50
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    1,
+                    23
+                  ],
+                  "control2": [
+                    23,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    1
+                  ]
+                },
+                {
+                  "op": "Z"
+                }
+              ]
+            }
+          },
+          {
+            "kind": "field",
+            "id": "world",
+            "box": [
+              310,
+              112,
+              405,
+              405
+            ],
+            "label": "Decorative procedural material",
+            "role": "decorative",
+            "field": {
+              "type": "gpu-flow",
+              "speed": 0,
+              "scale": 3.7,
+              "strength": 0.86,
+              "curl": 0.8
+            },
+            "lines": 2,
+            "colors": [
+              "#13263D",
+              "#527B80",
+              "#DFC18B"
+            ],
+            "opacity": 1,
+            "seed": 16,
+            "silhouette": {
+              "commands": [
+                {
+                  "op": "M",
+                  "to": [
+                    50,
+                    1
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    77,
+                    1
+                  ],
+                  "control2": [
+                    99,
+                    23
+                  ],
+                  "to": [
+                    99,
+                    50
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    99,
+                    77
+                  ],
+                  "control2": [
+                    77,
+                    99
+                  ],
+                  "to": [
+                    50,
+                    99
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    23,
+                    99
+                  ],
+                  "control2": [
+                    1,
+                    77
+                  ],
+                  "to": [
+                    1,
+                    50
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    1,
+                    23
+                  ],
+                  "control2": [
+                    23,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    1
+                  ]
+                },
+                {
+                  "op": "Z"
+                }
+              ]
+            }
+          },
+          {
+            "kind": "path",
+            "id": "terminator",
+            "commands": [
+              [
+                "M",
+                [
+                  511,
+                  114
+                ]
+              ],
+              [
+                "C",
+                [
+                  291,
+                  161
+                ],
+                [
+                  325,
+                  440
+                ],
+                [
+                  511,
+                  515
+                ]
+              ],
+              [
+                "C",
+                [
+                  387,
+                  512
+                ],
+                [
+                  311,
+                  425
+                ],
+                [
+                  311,
+                  315
+                ]
+              ],
+              [
+                "C",
+                [
+                  311,
+                  208
+                ],
+                [
+                  383,
+                  126
+                ],
+                [
+                  511,
+                  114
+                ]
+              ],
+              [
+                "Z"
+              ]
+            ],
+            "fill": "#091526",
+            "opacity": 0.65
+          },
+          {
+            "kind": "path",
+            "id": "ring",
+            "commands": [
+              [
+                "M",
+                [
+                  153,
+                  377
+                ]
+              ],
+              [
+                "C",
+                [
+                  280,
+                  295
+                ],
+                [
+                  677,
+                  242
+                ],
+                [
+                  851,
+                  306
+                ]
+              ],
+              [
+                "C",
+                [
+                  826,
+                  349
+                ],
+                [
+                  383,
+                  460
+                ],
+                [
+                  153,
+                  377
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#E4C698",
+            "strokeWidth": 3,
+            "opacity": 0.62
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "box": [
+              45,
+              27,
+              870,
+              58
+            ],
+            "text": "Distant imaginary planet",
+            "size": 42,
+            "font": "serif"
+          },
+          {
+            "kind": "text",
+            "id": "note",
+            "box": [
+              48,
+              585,
+              870,
+              27
+            ],
+            "text": "Atmospheric study · imagined world",
+            "size": 18,
+            "font": "serif"
+          }
+        ]
+      }
+    }
+  }
+]

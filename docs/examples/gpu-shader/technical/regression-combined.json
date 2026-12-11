@@ -1,0 +1,181 @@
+{
+  "total": 29,
+  "passed": 29,
+  "method": "Original run plus retests with corrected baseline test contracts; all runs local.",
+  "rows": [
+    {
+      "file": "advanced-art-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "regression-retry.json"
+    },
+    {
+      "file": "art-fields-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "regression-retry.json"
+    },
+    {
+      "file": "artboard-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "original-regression.json"
+    },
+    {
+      "file": "board-layout-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "original-regression.json"
+    },
+    {
+      "file": "browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "original-regression.json"
+    },
+    {
+      "file": "creative-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "regression-retry.json"
+    },
+    {
+      "file": "data-art-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "regression-final-two.json"
+    },
+    {
+      "file": "expressive-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "regression-retry.json"
+    },
+    {
+      "file": "headless-mcp-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "original-regression.json"
+    },
+    {
+      "file": "host-bridge-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "original-regression.json"
+    },
+    {
+      "file": "issue5-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "original-regression.json"
+    },
+    {
+      "file": "motion-primitives-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "regression-retry.json"
+    },
+    {
+      "file": "next-visual-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "original-regression.json"
+    },
+    {
+      "file": "planner-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "original-regression.json"
+    },
+    {
+      "file": "presentation-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "regression-final-two.json"
+    },
+    {
+      "file": "professional-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "original-regression.json"
+    },
+    {
+      "file": "protocol-modern.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "original-regression.json"
+    },
+    {
+      "file": "protocol.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "original-regression.json"
+    },
+    {
+      "file": "reference-benchmark-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "original-regression.json"
+    },
+    {
+      "file": "research-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "regression-retry.json"
+    },
+    {
+      "file": "statistics-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "original-regression.json"
+    },
+    {
+      "file": "story-direction-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "original-regression.json"
+    },
+    {
+      "file": "studio-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "original-regression.json"
+    },
+    {
+      "file": "timeline-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "original-regression.json"
+    },
+    {
+      "file": "visual-evidence-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "original-regression.json"
+    },
+    {
+      "file": "visual-linkage-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "original-regression.json"
+    },
+    {
+      "file": "visual-plan-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "original-regression.json"
+    },
+    {
+      "file": "visual-quality-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "regression-retry.json"
+    },
+    {
+      "file": "works-browser.mjs",
+      "exit": 0,
+      "timedOut": false,
+      "source": "original-regression.json"
+    }
+  ]
+}

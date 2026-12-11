@@ -1,0 +1,381 @@
+{
+  "mode": "brief",
+  "document": {
+    "title": "Winter light on folded paper",
+    "summary": "Original layered planar forms with one implied focal light; artistic, not measured lighting.",
+    "language": "en",
+    "style": "clean",
+    "art": {
+      "paper": "#E7DDC8",
+      "ink": "#24383E",
+      "font": "serif",
+      "texture": "none",
+      "textureStrength": 0.035,
+      "seed": 1
+    },
+    "datasets": [],
+    "channels": [],
+    "canvas": {
+      "width": 960,
+      "height": 640
+    },
+    "elements": [
+      {
+        "id": "shadow",
+        "x": 220,
+        "y": 355,
+        "w": 625,
+        "h": 166,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "paint": {
+          "type": "linear",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            100,
+            0
+          ],
+          "stops": [
+            {
+              "at": 0,
+              "color": "#B0A38D",
+              "opacity": 1
+            },
+            {
+              "at": 1,
+              "color": "#B0A38D",
+              "opacity": 1
+            }
+          ]
+        },
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              0,
+              66.26506024096386
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              59.2,
+              100
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              100,
+              64.4578313253012
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              84.8,
+              0
+            ]
+          },
+          {
+            "op": "Z"
+          }
+        ],
+        "fill": "solid",
+        "stroke": 0,
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "paper-left",
+        "x": 130,
+        "y": 200,
+        "w": 440,
+        "h": 306,
+        "tone": "ink",
+        "refs": [],
+        "kind": "field",
+        "silhouette": {
+          "commands": [
+            {
+              "op": "M",
+              "to": [
+                0,
+                15
+              ]
+            },
+            {
+              "op": "L",
+              "to": [
+                100,
+                0
+              ]
+            },
+            {
+              "op": "L",
+              "to": [
+                78,
+                100
+              ]
+            },
+            {
+              "op": "Z"
+            }
+          ],
+          "flow": "clip"
+        },
+        "role": "decorative",
+        "label": "Decorative procedural material",
+        "field": {
+          "type": "gpu-noise",
+          "scale": 1.2,
+          "warp": 0.32,
+          "contrast": 1.15,
+          "speed": 0
+        },
+        "lines": 2,
+        "samples": 80,
+        "seed": 4,
+        "colors": [
+          "#96856B",
+          "#DDD3BA",
+          "#FAF0D9"
+        ],
+        "stroke": 1,
+        "opacity": 1,
+        "taper": 0,
+        "phase": 0
+      },
+      {
+        "id": "paper-right",
+        "x": 570,
+        "y": 154,
+        "w": 260,
+        "h": 352,
+        "tone": "ink",
+        "refs": [],
+        "kind": "field",
+        "silhouette": {
+          "commands": [
+            {
+              "op": "M",
+              "to": [
+                0,
+                0
+              ]
+            },
+            {
+              "op": "L",
+              "to": [
+                100,
+                30
+              ]
+            },
+            {
+              "op": "L",
+              "to": [
+                22,
+                100
+              ]
+            },
+            {
+              "op": "Z"
+            }
+          ],
+          "flow": "clip"
+        },
+        "role": "decorative",
+        "label": "Decorative procedural material",
+        "field": {
+          "type": "gpu-noise",
+          "scale": 1.4,
+          "warp": 0.25,
+          "contrast": 1.3,
+          "speed": 0
+        },
+        "lines": 2,
+        "samples": 80,
+        "seed": 4,
+        "colors": [
+          "#807058",
+          "#CAB38F",
+          "#F9E7BA"
+        ],
+        "stroke": 1,
+        "opacity": 1,
+        "taper": 0,
+        "phase": 0
+      },
+      {
+        "id": "fold-edge",
+        "x": 472.3,
+        "y": 199.1,
+        "w": 98.59999999999997,
+        "h": 307.79999999999995,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              99.0872210953347,
+              0.2923976608187153
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              0.9127789046652917,
+              99.70760233918129
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 1.8,
+        "strokeColor": "#F6EDD8",
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "beam",
+        "x": 540,
+        "y": 118,
+        "w": 310,
+        "h": 112,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "paint": {
+          "type": "linear",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            100,
+            0
+          ],
+          "stops": [
+            {
+              "at": 0,
+              "color": "#F8EBC9",
+              "opacity": 1
+            },
+            {
+              "at": 1,
+              "color": "#F8EBC9",
+              "opacity": 1
+            }
+          ]
+        },
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              100,
+              0
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              0,
+              74.10714285714286
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              8.709677419354838,
+              100
+            ]
+          },
+          {
+            "op": "Z"
+          }
+        ],
+        "fill": "solid",
+        "stroke": 0,
+        "strokeOpacity": 1,
+        "opacity": 0.37,
+        "clip": "none"
+      },
+      {
+        "id": "title",
+        "x": 48,
+        "y": 28,
+        "w": 870,
+        "h": 56,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "serif",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0
+        },
+        "text": "Winter light on folded paper",
+        "size": 43,
+        "weight": "medium",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "note",
+        "x": 48,
+        "y": 570,
+        "w": 870,
+        "h": 30,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "serif",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0
+        },
+        "text": "A single light · an original material study",
+        "size": 17,
+        "weight": "medium",
+        "align": "left",
+        "accent": "none"
+      }
+    ],
+    "steps": [],
+    "sources": []
+  },
+  "quality": {
+    "peakVisibleLabels": 2,
+    "peakWeightedCharacters": 71,
+    "warnings": [
+      {
+        "code": "small_text",
+        "ids": [
+          "note"
+        ],
+        "message": "Small label at normal reading width: note"
+      },
+      {
+        "code": "duplicate_title",
+        "ids": [
+          "title"
+        ],
+        "message": "Title repeats in the canvas; use the space for the takeaway."
+      }
+    ]
+  }
+}

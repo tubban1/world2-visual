@@ -1,0 +1,44 @@
+[
+  {
+    "id": "E024",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Winter light on folded paper: use original layered planar forms and a single focal light source. Compose an original editorial artwork.",
+    "invariants": [
+      "fictional or artistic",
+      "no invented measured facts",
+      "original forms",
+      "use original layered planar forms and a single focal light source"
+    ],
+    "authorId": "world2-development",
+    "partition": "development"
+  },
+  {
+    "id": "E027",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "A fictional migrating flock: suggest flow through a single coherent silhouette; no count claim. Compose an original editorial artwork.",
+    "invariants": [
+      "fictional or artistic",
+      "no invented measured facts",
+      "original forms",
+      "suggest flow through a single coherent silhouette; no count claim"
+    ],
+    "authorId": "world2-development",
+    "partition": "development"
+  },
+  {
+    "id": "E029",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "A distant imaginary planet: create atmospheric depth, no real astronomical claims. Compose an original editorial artwork.",
+    "invariants": [
+      "fictional or artistic",
+      "no invented measured facts",
+      "original forms",
+      "create atmospheric depth, no real astronomical claims"
+    ],
+    "authorId": "world2-development",
+    "partition": "development"
+  }
+]

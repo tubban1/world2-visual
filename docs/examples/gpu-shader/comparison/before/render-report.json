@@ -1,0 +1,146 @@
+{
+  "scope": "Full frozen developer-authored 100-task suite; real MCP and browser, keyframes and scenario endpoints; not generalization or aesthetic acceptance",
+  "rows": [
+    {
+      "id": "E024",
+      "domain": "art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "E024-main.png",
+          "sha256": "89b46899dc02236111394a311c6d38dcc1721693ba66d64e5e0a047bebcbb59a",
+          "visible": [
+            "kicker",
+            "heading",
+            "paper1",
+            "paper2",
+            "fold",
+            "shade",
+            "light",
+            "foot"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "kicker"
+          ],
+          "message": "Small label at normal reading width: kicker"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "heading"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "E027",
+      "domain": "art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "E027-main.png",
+          "sha256": "49fac76fcd9931558129e136ca0ec3f42942e7dc345a408c5779ae4dfffe5852",
+          "visible": [
+            "kicker",
+            "heading",
+            "flock-flow",
+            "wing0",
+            "wing1",
+            "wing2",
+            "wing3",
+            "wing4",
+            "wing5",
+            "wing6",
+            "wing7",
+            "wing8",
+            "wing9",
+            "wing10",
+            "wing11",
+            "wing12",
+            "wing13",
+            "wing14",
+            "wing15",
+            "foot"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "kicker"
+          ],
+          "message": "Small label at normal reading width: kicker"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "heading"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "E029",
+      "domain": "art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "E029-main.png",
+          "sha256": "775663a07bf14baea45cce5d847fb8f8296d94d461d7cdc9b39d77d2fcae796e",
+          "visible": [
+            "kicker",
+            "heading",
+            "sky",
+            "planet",
+            "glow",
+            "ring",
+            "star",
+            "foot"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "kicker"
+          ],
+          "message": "Small label at normal reading width: kicker"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "heading"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    }
+  ]
+}
