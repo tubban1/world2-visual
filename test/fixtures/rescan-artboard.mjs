@@ -1,0 +1,22 @@
+// Exact reconstruction of the preceding user-visible MCP artboard submission.
+export const rescan={title:"一次部署，两条更新路径",summary:"MCP Rescan 会刷新开发者平台草稿中的工具元数据，不等于立即更新已发布插件或强制清除画布缓存。依据 OpenAI 官方 MCP server review requirements。",language:"zh",canvas:{width:900,height:1080},art:{paper:"#101D29",ink:"#F4EDE0",font:"system",texture:"none"},sources:[{id:"official",label:"OpenAI · Remote MCP server review requirements",excerpt:"https://developers.openai.com/plugins/deploy/app-review — 工具元数据与 UI 资源引用经持续审核；同一 URI 的兼容内容更新部署后生效，ChatGPT 可能缓存最长一小时；已提交插件信息或导入 skills 变化需新草稿及重新审核。"}],marks:[]};
+const m=rescan.marks,tx=(id,box,text,size,color="#F4EDE0",weight="regular",refs=[])=>m.push({id,kind:"text",box,text,size,color,weight,refs}),path=(id,commands,opts={})=>m.push({kind:"path",id,commands,...opts}),dot=(id,x,y,r,fill)=>m.push({kind:"ellipse",id,center:[x,y],radii:[r,r],fill});
+tx("kicker",[42,24,816,30],"WORLD2 / VISUAL     ·     MCP 发布机制",20,"#9DB4C1","medium");
+tx("headline",[42,64,816,68],"Rescan ≠ 立即更新",56,"#F4EDE0","bold");
+tx("sub",[42,142,816,38],"一次部署，两条不同的生效路径",25,"#B8CDD3");
+m.push({kind:"field",id:"silk",box:[248,188,404,220],label:"装饰性光流，象征分流，不表示时间或数量",field:{type:"gpu-flow",scale:3.1,strength:.78,curl:1.2,speed:0},lines:2,colors:["#101D29","#205464","#C89B61"],opacity:.7,seed:27,silhouette:{commands:[{op:"M",to:[45,0]},{op:"C",control:[22,27],control2:[6,45],to:[0,98]},{op:"C",control:[37,64],control2:[66,65],to:[100,98]},{op:"C",control:[95,44],control2:[75,27],to:[55,0]},{op:"Z"}]}});
+path("left-band",[["M",[430,215]],["C",[428,300],[210,285],[210,410]],["L",[242,410]],["C",[242,318],[463,312],[462,215]],["Z"]],{paint:{type:"linear",from:[90,0],to:[10,100],stops:[{at:0,color:"#D5BB88"},{at:.45,color:"#806842"},{at:1,color:"#F0CC86"}]}});
+path("right-band",[["M",[438,215]],["C",[438,315],[662,310],[662,410]],["L",[694,410]],["C",[694,285],[470,295],[470,215]],["Z"]],{paint:{type:"linear",from:[0,0],to:[100,100],stops:[{at:0,color:"#D5BB88"},{at:.45,color:"#317D83"},{at:1,color:"#80D9CF"}]}});
+dot("origin",450,215,17,"#F4EDE0");tx("endpoint",[284,186,332,28],"MCP 服务端部署",22,"#F4EDE0","bold");
+path("left-rail",[["M",[55,417]],["L",[55,817]]],{stroke:"#D9B16F",strokeWidth:2});path("right-rail",[["M",[476,417]],["L",[476,817]]],{stroke:"#74CFC4",strokeWidth:2});
+for(const [id,x,y,c] of [["l1",55,435,"#E8C78B"],["l2",55,571,"#E8C78B"],["l3",55,713,"#E8C78B"],["r1",476,435,"#80D9CF"],["r2",476,571,"#80D9CF"],["r3",476,713,"#80D9CF"]])dot(id,x,y,5,c);
+tx("left-title",[74,415,340,42],"01  工具元数据",30,"#F0CC86","bold");tx("right-title",[495,415,350,42],"02  画布与运行结果",30,"#80D9CF","bold");
+tx("left-a",[74,465,344,91],"点击 MCP Rescan\n重新读取工具、Schema、说明及资源引用。",24,"#F4EDE0","regular",["official"]);
+tx("left-b",[74,562,344,120],"持续审核\n新工具定义与 instructions 通过自动检查后才生效。",24,"#F4EDE0","regular",["official"]);
+tx("left-c",[74,704,344,108],"插件资料或导入 Skills 变更\n新建草稿 → 提交审核 → 批准后发布。",23,"#F4EDE0","regular",["official"]);
+tx("right-a",[495,465,354,91],"同一 URI 的兼容画布更新\n只需部署，不必重新提交。",24,"#F4EDE0","regular",["official"]);
+tx("right-b",[495,560,350,67],"最长 1 小时",43,"#80D9CF","bold",["official"]);tx("right-b-note",[495,633,354,55],"画布内容可能仍由缓存提供。",23,"#B8CDD3","regular",["official"]);
+tx("right-c",[495,704,354,108],"服务端修复\n保持已发布契约时，运行结果直接由线上端点提供。",23,"#F4EDE0","regular",["official"]);
+path("rule",[["M",[42,852]],["L",[858,852]]],{stroke:"#526E78",strokeWidth:1});
+tx("action-title",[42,870,816,36],"现在怎样验证 World2 Visual？",29,"#F4EDE0","bold");tx("action",[42,925,816,86],"Rescan → 核对 4 个工具及新 Schema → 查看审核状态 → 新对话实测画布。",27,"#F4EDE0","medium");
+tx("foot",[42,1030,816,32],"资料：OpenAI 官方 MCP 审核要求 · 光流为装饰性示意",18,"#9DB4C1","regular",["official"]);

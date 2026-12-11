@@ -9,7 +9,7 @@ const hex=bytes=>Array.from(bytes,x=>x.toString(16).padStart(2,"0")).join("");
 const digest=async v=>hex(new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(v))));
 const random=()=>hex(crypto.getRandomValues(new Uint8Array(32)));
 const only=(b,keys)=>b&&typeof b==="object"&&!Array.isArray(b)&&Object.keys(b).every(k=>keys.includes(k));
-const version="0.29.2";
+const version="0.29.3";
 const eventKeys=["id","stage","mode","outcome","input_kind","layout","style","language","latency_ms","warnings","candidates","overflow_before","overflow_after","small_labels","corrections","rating","version"];
 const insertEvent=(db,b)=>db.prepare("INSERT OR IGNORE INTO usage_events(id,day,stage,mode,outcome,input_kind,layout,style,language,latency_ms,warnings,candidates,overflow_before,overflow_after,small_labels,corrections,rating,version) VALUES(?,date('now'),?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)").bind(...eventKeys.map(k=>b[k]));
 function metric(b){return only(b,eventKeys)&&id(b.id)&&one(b.stage,["call","render","rating"])&&one(b.mode,modes)&&one(b.outcome,["ok","error"])&&one(b.input_kind,["plan","document","unknown"])&&one(b.layout,layouts)&&one(b.style,styles)&&one(b.language,langs)&&integer(b.latency_ms,120000)&&integer(b.warnings,64)&&integer(b.candidates,3)&&integer(b.overflow_before,64)&&integer(b.overflow_after,64)&&integer(b.small_labels,64)&&integer(b.corrections,64)&&integer(b.rating,5)&&["0.9.1","0.10.0","0.11.0","0.12.0","0.12.1","0.13.0","0.14.0","0.15.0","0.16.0","0.21.0","0.22.0","0.23.0","0.24.0","0.25.0","0.26.0","0.27.0",version].includes(b.version)}

@@ -8,7 +8,7 @@ try{
  browser=await chromium.launch({executablePath:process.env.CHROME_PATH||"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",headless:true,args:["--enable-unsafe-swiftshader","--use-angle=swiftshader"]});
  const ctx=await browser.newContext({viewport:{width:1120,height:2400},reducedMotion:"reduce",serviceWorkers:"block"});await ctx.route("**/*",r=>r.request().url().startsWith(base+"/")?r.continue():r.abort());
  const page=await ctx.newPage();page.setDefaultTimeout(5500);
- let pageErrors=[];page.on("pageerror",e=>pageErrors.push(e.message));await page.goto(base);
+ let pageErrors=[];page.on("pageerror",e=>pageErrors.push(e.message));await page.goto(base+"/?diagnostics=1");
  await mkdir(join(out,"render"),{recursive:true});await mkdir(join(out,"evidence"),{recursive:true});
  for(const item of rows){
   const record={id:item.id,domain:item.domain,mode:item.mode,status:"failed",frames:[],issues:[],checks:[],errors:[]};

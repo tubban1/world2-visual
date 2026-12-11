@@ -34,6 +34,7 @@ export async function renderWork(raw,{executablePath=process.env.CHROME_PATH,tim
  await page.evaluate(()=>document.fonts.ready);
  await page.waitForFunction(()=>[...document.querySelectorAll('.canvas-viewport [data-visible="1"][data-math-state]')].every(e=>e.dataset.mathState==="ready")&&[...document.querySelectorAll('.canvas-viewport .engine-shell')].every(e=>["ready","error"].includes(e.dataset.renderState)));
  const labels=request.work.document.language==="zh"?{png:"导出 PNG",svg:"导出 SVG"}:{png:"Export PNG",svg:"Export SVG"};
+ await page.locator(".composition-editor > summary").click();await page.locator(".export-menu > summary").click();
  const [download]=await Promise.all([page.waitForEvent("download",{timeout}),page.getByRole("button",{name:labels[request.format],exact:true}).click()]);
  const path=join(dir,"frame."+request.format);await download.saveAs(path);data=await readFile(path);
  if(errors.length)throw Error("Renderer page errors: "+errors.join("; ").slice(0,400));

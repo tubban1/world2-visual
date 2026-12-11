@@ -1,0 +1,14 @@
+[
+  {
+    "width": 1120,
+    "file": "before-1120.png",
+    "sha256": "d4df4733e6a730c93ebdff939e6e927baf8f993b73448e2636046743852140a2",
+    "shader": "webgl2"
+  },
+  {
+    "width": 390,
+    "file": "before-390.png",
+    "sha256": "f595e545a04379ad667adbea7f309ebc579430f06151e65351795a0e11048f3a",
+    "shader": "webgl2"
+  }
+]

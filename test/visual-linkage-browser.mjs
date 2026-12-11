@@ -6,7 +6,7 @@ if(child)await new Promise((res,rej)=>{let t=setTimeout(()=>rej(Error("startup")
 browser=await chromium.launch({executablePath:process.env.CHROME_PATH||"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",headless:true,args:["--enable-unsafe-swiftshader","--use-angle=swiftshader"]});
 const page=await browser.newPage({viewport:{width:1120,height:900},reducedMotion:"reduce"}),errors=[];page.on("pageerror",e=>errors.push(e.message));
 const res=await fetch(base+"/mcp",{method:"POST",headers:{"content-type":"application/json",accept:"application/json, text/event-stream"},body:JSON.stringify({jsonrpc:"2.0",id:1,method:"tools/call",params:{name:"create_explorer",arguments:chartFixtureArgs("create_explorer",linkedExplorer)}})}),j=await res.json();assert.ok(!j.result?.isError,JSON.stringify(j));
-await page.goto(base,{waitUntil:"networkidle"});await page.evaluate(result=>window.dispatchEvent(new CustomEvent("openai:set_globals",{detail:{globals:{toolOutput:result}}})),j.result);
+await page.goto(base+"/?diagnostics=1",{waitUntil:"networkidle"});await page.evaluate(result=>window.dispatchEvent(new CustomEvent("openai:set_globals",{detail:{globals:{toolOutput:result}}})),j.result);
 const reports=[];
 for(const [revision,value] of [[0,4],[1,11],[2,0],[3,4]]){
  if(revision===3)await page.getByRole("button",{name:"Reset inputs",exact:true}).click();else if(revision>0)await page.getByRole("slider",{name:"Count",exact:true}).fill(String(value));

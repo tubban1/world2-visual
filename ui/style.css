@@ -52,3 +52,12 @@
 
 /* Artwork-first viewer; no theme picker and no imposed frame. */
 #app[data-theme="authored"] .studio-header{margin-bottom:8px}#app[data-theme="authored"] .studio-hero{margin:16px 0 8px;padding:0}#app[data-theme="authored"] .studio-hero h1{font-size:clamp(18px,2.8vw,26px);letter-spacing:-.02em}#app[data-theme="authored"] .canvas-viewport{border:0;border-radius:0;background:transparent}#app[data-theme="authored"] .brand{letter-spacing:.1em}#app[data-theme="authored"] .canvas-toolbar{margin:4px 0 8px}
+
+/* Presentation: explicit editing/diagnostics, no hidden layout gaps. */
+[hidden]{display:none!important}.sr-content{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important;display:block!important}.sr-content:focus-within:not(.studio-hero):not(.profile-reading){position:static!important;width:auto!important;height:auto!important;margin:8px 0!important;clip:auto!important;clip-path:none!important;white-space:normal!important}.composition-editor{margin:8px 0;font-size:13px}.composition-editor>summary{width:max-content;cursor:pointer;color:var(--muted);font-size:13px}.editor-body{margin-top:10px;display:grid;gap:8px}.export-menu>summary{cursor:pointer}.export-menu[open]>button{margin:5px 6px 4px 0}.canvas-status:empty{display:none}.composition-element:not([role=button]){cursor:default}.canvas-inspector[hidden],.canvas-toolbar[hidden]{display:none!important}
+
+.sr-content[hidden]{display:none!important}
+
+/* Keep dense native static artwork readable without introducing controls. */
+.canvas-viewport[data-reading-pan="true"]{overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain}
+.canvas-viewport[data-reading-pan="true"]>svg{width:max(100%,var(--readable-width));max-width:none;height:auto;touch-action:pan-x pan-y}

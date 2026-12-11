@@ -1,0 +1,1551 @@
+{
+  "title": "一次部署，两条更新路径",
+  "summary": "MCP Rescan 会刷新开发者平台草稿中的工具元数据，不等于立即更新已发布插件或强制清除画布缓存。依据 OpenAI 官方 MCP server review requirements。",
+  "language": "zh",
+  "style": "clean",
+  "art": {
+    "paper": "#101D29",
+    "ink": "#F4EDE0",
+    "font": "system",
+    "texture": "none",
+    "textureStrength": 0.035,
+    "seed": 1
+  },
+  "datasets": [],
+  "channels": [],
+  "canvas": {
+    "width": 900,
+    "height": 1080
+  },
+  "elements": [
+    {
+      "id": "kicker",
+      "x": 42,
+      "y": 24,
+      "w": 816,
+      "h": 30,
+      "tone": "ink",
+      "refs": [],
+      "kind": "text",
+      "lettering": {
+        "leading": 1.18,
+        "italic": false,
+        "tracking": 0,
+        "strokeWidth": 0,
+        "fill": "#9DB4C1"
+      },
+      "text": "WORLD2 / VISUAL     ·     MCP 发布机制",
+      "size": 20,
+      "weight": "medium",
+      "align": "left",
+      "accent": "none"
+    },
+    {
+      "id": "headline",
+      "x": 42,
+      "y": 64,
+      "w": 816,
+      "h": 68,
+      "tone": "ink",
+      "refs": [],
+      "kind": "text",
+      "lettering": {
+        "leading": 1.18,
+        "italic": false,
+        "tracking": 0,
+        "strokeWidth": 0,
+        "fill": "#F4EDE0"
+      },
+      "text": "Rescan ≠ 立即更新",
+      "size": 56,
+      "weight": "bold",
+      "align": "left",
+      "accent": "none"
+    },
+    {
+      "id": "sub",
+      "x": 42,
+      "y": 142,
+      "w": 816,
+      "h": 38,
+      "tone": "ink",
+      "refs": [],
+      "kind": "text",
+      "lettering": {
+        "leading": 1.18,
+        "italic": false,
+        "tracking": 0,
+        "strokeWidth": 0,
+        "fill": "#B8CDD3"
+      },
+      "text": "一次部署，两条不同的生效路径",
+      "size": 25,
+      "weight": "regular",
+      "align": "left",
+      "accent": "none"
+    },
+    {
+      "id": "silk",
+      "x": 248,
+      "y": 188,
+      "w": 404,
+      "h": 220,
+      "tone": "ink",
+      "refs": [],
+      "kind": "field",
+      "silhouette": {
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              45,
+              0
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              22,
+              27
+            ],
+            "control2": [
+              6,
+              45
+            ],
+            "to": [
+              0,
+              98
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              37,
+              64
+            ],
+            "control2": [
+              66,
+              65
+            ],
+            "to": [
+              100,
+              98
+            ]
+          },
+          {
+            "op": "C",
+            "control": [
+              95,
+              44
+            ],
+            "control2": [
+              75,
+              27
+            ],
+            "to": [
+              55,
+              0
+            ]
+          },
+          {
+            "op": "Z"
+          }
+        ],
+        "flow": "clip"
+      },
+      "role": "decorative",
+      "label": "装饰性光流，象征分流，不表示时间或数量",
+      "field": {
+        "type": "gpu-flow",
+        "scale": 3.1,
+        "strength": 0.78,
+        "curl": 1.2,
+        "speed": 0
+      },
+      "lines": 2,
+      "samples": 80,
+      "seed": 27,
+      "colors": [
+        "#101D29",
+        "#205464",
+        "#C89B61"
+      ],
+      "stroke": 1,
+      "opacity": 0.7,
+      "taper": 0,
+      "phase": 0
+    },
+    {
+      "id": "left-band",
+      "x": 210,
+      "y": 215,
+      "w": 253,
+      "h": 195,
+      "tone": "ink",
+      "refs": [],
+      "kind": "vector",
+      "coordinates": "percent",
+      "paint": {
+        "type": "linear",
+        "from": [
+          90,
+          0
+        ],
+        "to": [
+          10,
+          100
+        ],
+        "stops": [
+          {
+            "at": 0,
+            "color": "#D5BB88",
+            "opacity": 1
+          },
+          {
+            "at": 0.45,
+            "color": "#806842",
+            "opacity": 1
+          },
+          {
+            "at": 1,
+            "color": "#F0CC86",
+            "opacity": 1
+          }
+        ]
+      },
+      "commands": [
+        {
+          "op": "M",
+          "to": [
+            86.95652173913044,
+            0
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            86.16600790513834,
+            43.58974358974359
+          ],
+          "control2": [
+            0,
+            35.8974358974359
+          ],
+          "to": [
+            0,
+            100
+          ]
+        },
+        {
+          "op": "L",
+          "to": [
+            12.648221343873518,
+            100
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            12.648221343873518,
+            52.82051282051282
+          ],
+          "control2": [
+            100,
+            49.743589743589745
+          ],
+          "to": [
+            99.60474308300395,
+            0
+          ]
+        },
+        {
+          "op": "Z"
+        }
+      ],
+      "fill": "solid",
+      "stroke": 0,
+      "strokeOpacity": 1,
+      "opacity": 1,
+      "clip": "none"
+    },
+    {
+      "id": "right-band",
+      "x": 438,
+      "y": 215,
+      "w": 256,
+      "h": 195,
+      "tone": "ink",
+      "refs": [],
+      "kind": "vector",
+      "coordinates": "percent",
+      "paint": {
+        "type": "linear",
+        "from": [
+          0,
+          0
+        ],
+        "to": [
+          100,
+          100
+        ],
+        "stops": [
+          {
+            "at": 0,
+            "color": "#D5BB88",
+            "opacity": 1
+          },
+          {
+            "at": 0.45,
+            "color": "#317D83",
+            "opacity": 1
+          },
+          {
+            "at": 1,
+            "color": "#80D9CF",
+            "opacity": 1
+          }
+        ]
+      },
+      "commands": [
+        {
+          "op": "M",
+          "to": [
+            0,
+            0
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            0,
+            51.282051282051285
+          ],
+          "control2": [
+            87.5,
+            48.717948717948715
+          ],
+          "to": [
+            87.5,
+            100
+          ]
+        },
+        {
+          "op": "L",
+          "to": [
+            100,
+            100
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            100,
+            35.8974358974359
+          ],
+          "control2": [
+            12.5,
+            41.02564102564103
+          ],
+          "to": [
+            12.5,
+            0
+          ]
+        },
+        {
+          "op": "Z"
+        }
+      ],
+      "fill": "solid",
+      "stroke": 0,
+      "strokeOpacity": 1,
+      "opacity": 1,
+      "clip": "none"
+    },
+    {
+      "id": "origin",
+      "x": 433,
+      "y": 198,
+      "w": 34,
+      "h": 34,
+      "tone": "ink",
+      "refs": [],
+      "kind": "vector",
+      "coordinates": "percent",
+      "paint": {
+        "type": "linear",
+        "from": [
+          0,
+          0
+        ],
+        "to": [
+          100,
+          0
+        ],
+        "stops": [
+          {
+            "at": 0,
+            "color": "#F4EDE0",
+            "opacity": 1
+          },
+          {
+            "at": 1,
+            "color": "#F4EDE0",
+            "opacity": 1
+          }
+        ]
+      },
+      "commands": [
+        {
+          "op": "M",
+          "to": [
+            100,
+            50
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            100,
+            77.61423749153965
+          ],
+          "control2": [
+            77.61423749153965,
+            100
+          ],
+          "to": [
+            50,
+            100
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            22.38576250846035,
+            100
+          ],
+          "control2": [
+            0,
+            77.61423749153965
+          ],
+          "to": [
+            0,
+            50
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            0,
+            22.38576250846035
+          ],
+          "control2": [
+            22.38576250846035,
+            0
+          ],
+          "to": [
+            50,
+            0
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            77.61423749153965,
+            0
+          ],
+          "control2": [
+            100,
+            22.38576250846035
+          ],
+          "to": [
+            100,
+            50
+          ]
+        },
+        {
+          "op": "Z"
+        }
+      ],
+      "fill": "solid",
+      "stroke": 0,
+      "strokeOpacity": 1,
+      "opacity": 1,
+      "clip": "none"
+    },
+    {
+      "id": "endpoint",
+      "x": 284,
+      "y": 186,
+      "w": 332,
+      "h": 28,
+      "tone": "ink",
+      "refs": [],
+      "kind": "text",
+      "lettering": {
+        "leading": 1.18,
+        "italic": false,
+        "tracking": 0,
+        "strokeWidth": 0,
+        "fill": "#F4EDE0"
+      },
+      "text": "MCP 服务端部署",
+      "size": 22,
+      "weight": "bold",
+      "align": "left",
+      "accent": "none"
+    },
+    {
+      "id": "left-rail",
+      "x": 51,
+      "y": 416,
+      "w": 8,
+      "h": 402,
+      "tone": "ink",
+      "refs": [],
+      "kind": "vector",
+      "coordinates": "percent",
+      "commands": [
+        {
+          "op": "M",
+          "to": [
+            50,
+            0.24875621890547264
+          ]
+        },
+        {
+          "op": "L",
+          "to": [
+            50,
+            99.75124378109453
+          ]
+        }
+      ],
+      "fill": "none",
+      "stroke": 2,
+      "strokeColor": "#D9B16F",
+      "strokeOpacity": 1,
+      "opacity": 1,
+      "clip": "none"
+    },
+    {
+      "id": "right-rail",
+      "x": 472,
+      "y": 416,
+      "w": 8,
+      "h": 402,
+      "tone": "ink",
+      "refs": [],
+      "kind": "vector",
+      "coordinates": "percent",
+      "commands": [
+        {
+          "op": "M",
+          "to": [
+            50,
+            0.24875621890547264
+          ]
+        },
+        {
+          "op": "L",
+          "to": [
+            50,
+            99.75124378109453
+          ]
+        }
+      ],
+      "fill": "none",
+      "stroke": 2,
+      "strokeColor": "#74CFC4",
+      "strokeOpacity": 1,
+      "opacity": 1,
+      "clip": "none"
+    },
+    {
+      "id": "l1",
+      "x": 50,
+      "y": 430,
+      "w": 10,
+      "h": 10,
+      "tone": "ink",
+      "refs": [],
+      "kind": "vector",
+      "coordinates": "percent",
+      "paint": {
+        "type": "linear",
+        "from": [
+          0,
+          0
+        ],
+        "to": [
+          100,
+          0
+        ],
+        "stops": [
+          {
+            "at": 0,
+            "color": "#E8C78B",
+            "opacity": 1
+          },
+          {
+            "at": 1,
+            "color": "#E8C78B",
+            "opacity": 1
+          }
+        ]
+      },
+      "commands": [
+        {
+          "op": "M",
+          "to": [
+            100,
+            50
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            100,
+            77.61423749153948
+          ],
+          "control2": [
+            77.6142374915397,
+            100
+          ],
+          "to": [
+            50,
+            100
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            22.385762508460303,
+            100
+          ],
+          "control2": [
+            0,
+            77.61423749153948
+          ],
+          "to": [
+            0,
+            50
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            0,
+            22.385762508460516
+          ],
+          "control2": [
+            22.385762508460303,
+            0
+          ],
+          "to": [
+            50,
+            0
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            77.6142374915397,
+            0
+          ],
+          "control2": [
+            100,
+            22.385762508460516
+          ],
+          "to": [
+            100,
+            50
+          ]
+        },
+        {
+          "op": "Z"
+        }
+      ],
+      "fill": "solid",
+      "stroke": 0,
+      "strokeOpacity": 1,
+      "opacity": 1,
+      "clip": "none"
+    },
+    {
+      "id": "l2",
+      "x": 50,
+      "y": 566,
+      "w": 10,
+      "h": 10,
+      "tone": "ink",
+      "refs": [],
+      "kind": "vector",
+      "coordinates": "percent",
+      "paint": {
+        "type": "linear",
+        "from": [
+          0,
+          0
+        ],
+        "to": [
+          100,
+          0
+        ],
+        "stops": [
+          {
+            "at": 0,
+            "color": "#E8C78B",
+            "opacity": 1
+          },
+          {
+            "at": 1,
+            "color": "#E8C78B",
+            "opacity": 1
+          }
+        ]
+      },
+      "commands": [
+        {
+          "op": "M",
+          "to": [
+            100,
+            50
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            100,
+            77.61423749154005
+          ],
+          "control2": [
+            77.6142374915397,
+            100
+          ],
+          "to": [
+            50,
+            100
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            22.385762508460303,
+            100
+          ],
+          "control2": [
+            0,
+            77.61423749154005
+          ],
+          "to": [
+            0,
+            50
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            0,
+            22.385762508459948
+          ],
+          "control2": [
+            22.385762508460303,
+            0
+          ],
+          "to": [
+            50,
+            0
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            77.6142374915397,
+            0
+          ],
+          "control2": [
+            100,
+            22.385762508459948
+          ],
+          "to": [
+            100,
+            50
+          ]
+        },
+        {
+          "op": "Z"
+        }
+      ],
+      "fill": "solid",
+      "stroke": 0,
+      "strokeOpacity": 1,
+      "opacity": 1,
+      "clip": "none"
+    },
+    {
+      "id": "l3",
+      "x": 50,
+      "y": 708,
+      "w": 10,
+      "h": 10,
+      "tone": "ink",
+      "refs": [],
+      "kind": "vector",
+      "coordinates": "percent",
+      "paint": {
+        "type": "linear",
+        "from": [
+          0,
+          0
+        ],
+        "to": [
+          100,
+          0
+        ],
+        "stops": [
+          {
+            "at": 0,
+            "color": "#E8C78B",
+            "opacity": 1
+          },
+          {
+            "at": 1,
+            "color": "#E8C78B",
+            "opacity": 1
+          }
+        ]
+      },
+      "commands": [
+        {
+          "op": "M",
+          "to": [
+            100,
+            50
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            100,
+            77.61423749154005
+          ],
+          "control2": [
+            77.6142374915397,
+            100
+          ],
+          "to": [
+            50,
+            100
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            22.385762508460303,
+            100
+          ],
+          "control2": [
+            0,
+            77.61423749154005
+          ],
+          "to": [
+            0,
+            50
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            0,
+            22.385762508459948
+          ],
+          "control2": [
+            22.385762508460303,
+            0
+          ],
+          "to": [
+            50,
+            0
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            77.6142374915397,
+            0
+          ],
+          "control2": [
+            100,
+            22.385762508459948
+          ],
+          "to": [
+            100,
+            50
+          ]
+        },
+        {
+          "op": "Z"
+        }
+      ],
+      "fill": "solid",
+      "stroke": 0,
+      "strokeOpacity": 1,
+      "opacity": 1,
+      "clip": "none"
+    },
+    {
+      "id": "r1",
+      "x": 471,
+      "y": 430,
+      "w": 10,
+      "h": 10,
+      "tone": "ink",
+      "refs": [],
+      "kind": "vector",
+      "coordinates": "percent",
+      "paint": {
+        "type": "linear",
+        "from": [
+          0,
+          0
+        ],
+        "to": [
+          100,
+          0
+        ],
+        "stops": [
+          {
+            "at": 0,
+            "color": "#80D9CF",
+            "opacity": 1
+          },
+          {
+            "at": 1,
+            "color": "#80D9CF",
+            "opacity": 1
+          }
+        ]
+      },
+      "commands": [
+        {
+          "op": "M",
+          "to": [
+            100,
+            50
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            100,
+            77.61423749153948
+          ],
+          "control2": [
+            77.61423749153948,
+            100
+          ],
+          "to": [
+            50,
+            100
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            22.385762508460516,
+            100
+          ],
+          "control2": [
+            0,
+            77.61423749153948
+          ],
+          "to": [
+            0,
+            50
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            0,
+            22.385762508460516
+          ],
+          "control2": [
+            22.385762508460516,
+            0
+          ],
+          "to": [
+            50,
+            0
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            77.61423749153948,
+            0
+          ],
+          "control2": [
+            100,
+            22.385762508460516
+          ],
+          "to": [
+            100,
+            50
+          ]
+        },
+        {
+          "op": "Z"
+        }
+      ],
+      "fill": "solid",
+      "stroke": 0,
+      "strokeOpacity": 1,
+      "opacity": 1,
+      "clip": "none"
+    },
+    {
+      "id": "r2",
+      "x": 471,
+      "y": 566,
+      "w": 10,
+      "h": 10,
+      "tone": "ink",
+      "refs": [],
+      "kind": "vector",
+      "coordinates": "percent",
+      "paint": {
+        "type": "linear",
+        "from": [
+          0,
+          0
+        ],
+        "to": [
+          100,
+          0
+        ],
+        "stops": [
+          {
+            "at": 0,
+            "color": "#80D9CF",
+            "opacity": 1
+          },
+          {
+            "at": 1,
+            "color": "#80D9CF",
+            "opacity": 1
+          }
+        ]
+      },
+      "commands": [
+        {
+          "op": "M",
+          "to": [
+            100,
+            50
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            100,
+            77.61423749154005
+          ],
+          "control2": [
+            77.61423749153948,
+            100
+          ],
+          "to": [
+            50,
+            100
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            22.385762508460516,
+            100
+          ],
+          "control2": [
+            0,
+            77.61423749154005
+          ],
+          "to": [
+            0,
+            50
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            0,
+            22.385762508459948
+          ],
+          "control2": [
+            22.385762508460516,
+            0
+          ],
+          "to": [
+            50,
+            0
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            77.61423749153948,
+            0
+          ],
+          "control2": [
+            100,
+            22.385762508459948
+          ],
+          "to": [
+            100,
+            50
+          ]
+        },
+        {
+          "op": "Z"
+        }
+      ],
+      "fill": "solid",
+      "stroke": 0,
+      "strokeOpacity": 1,
+      "opacity": 1,
+      "clip": "none"
+    },
+    {
+      "id": "r3",
+      "x": 471,
+      "y": 708,
+      "w": 10,
+      "h": 10,
+      "tone": "ink",
+      "refs": [],
+      "kind": "vector",
+      "coordinates": "percent",
+      "paint": {
+        "type": "linear",
+        "from": [
+          0,
+          0
+        ],
+        "to": [
+          100,
+          0
+        ],
+        "stops": [
+          {
+            "at": 0,
+            "color": "#80D9CF",
+            "opacity": 1
+          },
+          {
+            "at": 1,
+            "color": "#80D9CF",
+            "opacity": 1
+          }
+        ]
+      },
+      "commands": [
+        {
+          "op": "M",
+          "to": [
+            100,
+            50
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            100,
+            77.61423749154005
+          ],
+          "control2": [
+            77.61423749153948,
+            100
+          ],
+          "to": [
+            50,
+            100
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            22.385762508460516,
+            100
+          ],
+          "control2": [
+            0,
+            77.61423749154005
+          ],
+          "to": [
+            0,
+            50
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            0,
+            22.385762508459948
+          ],
+          "control2": [
+            22.385762508460516,
+            0
+          ],
+          "to": [
+            50,
+            0
+          ]
+        },
+        {
+          "op": "C",
+          "control": [
+            77.61423749153948,
+            0
+          ],
+          "control2": [
+            100,
+            22.385762508459948
+          ],
+          "to": [
+            100,
+            50
+          ]
+        },
+        {
+          "op": "Z"
+        }
+      ],
+      "fill": "solid",
+      "stroke": 0,
+      "strokeOpacity": 1,
+      "opacity": 1,
+      "clip": "none"
+    },
+    {
+      "id": "left-title",
+      "x": 74,
+      "y": 415,
+      "w": 340,
+      "h": 42,
+      "tone": "ink",
+      "refs": [],
+      "kind": "text",
+      "lettering": {
+        "leading": 1.18,
+        "italic": false,
+        "tracking": 0,
+        "strokeWidth": 0,
+        "fill": "#F0CC86"
+      },
+      "text": "01  工具元数据",
+      "size": 30,
+      "weight": "bold",
+      "align": "left",
+      "accent": "none"
+    },
+    {
+      "id": "right-title",
+      "x": 495,
+      "y": 415,
+      "w": 350,
+      "h": 42,
+      "tone": "ink",
+      "refs": [],
+      "kind": "text",
+      "lettering": {
+        "leading": 1.18,
+        "italic": false,
+        "tracking": 0,
+        "strokeWidth": 0,
+        "fill": "#80D9CF"
+      },
+      "text": "02  画布与运行结果",
+      "size": 30,
+      "weight": "bold",
+      "align": "left",
+      "accent": "none"
+    },
+    {
+      "id": "left-a",
+      "x": 74,
+      "y": 465,
+      "w": 344,
+      "h": 91,
+      "tone": "ink",
+      "refs": [
+        "official"
+      ],
+      "kind": "text",
+      "lettering": {
+        "leading": 1.18,
+        "italic": false,
+        "tracking": 0,
+        "strokeWidth": 0,
+        "fill": "#F4EDE0"
+      },
+      "text": "点击 MCP Rescan\n重新读取工具、Schema、说明及资源引用。",
+      "size": 24,
+      "weight": "regular",
+      "align": "left",
+      "accent": "none"
+    },
+    {
+      "id": "left-b",
+      "x": 74,
+      "y": 562,
+      "w": 344,
+      "h": 120,
+      "tone": "ink",
+      "refs": [
+        "official"
+      ],
+      "kind": "text",
+      "lettering": {
+        "leading": 1.18,
+        "italic": false,
+        "tracking": 0,
+        "strokeWidth": 0,
+        "fill": "#F4EDE0"
+      },
+      "text": "持续审核\n新工具定义与 instructions 通过自动检查后才生效。",
+      "size": 24,
+      "weight": "regular",
+      "align": "left",
+      "accent": "none"
+    },
+    {
+      "id": "left-c",
+      "x": 74,
+      "y": 704,
+      "w": 344,
+      "h": 108,
+      "tone": "ink",
+      "refs": [
+        "official"
+      ],
+      "kind": "text",
+      "lettering": {
+        "leading": 1.18,
+        "italic": false,
+        "tracking": 0,
+        "strokeWidth": 0,
+        "fill": "#F4EDE0"
+      },
+      "text": "插件资料或导入 Skills 变更\n新建草稿 → 提交审核 → 批准后发布。",
+      "size": 23,
+      "weight": "regular",
+      "align": "left",
+      "accent": "none"
+    },
+    {
+      "id": "right-a",
+      "x": 495,
+      "y": 465,
+      "w": 354,
+      "h": 91,
+      "tone": "ink",
+      "refs": [
+        "official"
+      ],
+      "kind": "text",
+      "lettering": {
+        "leading": 1.18,
+        "italic": false,
+        "tracking": 0,
+        "strokeWidth": 0,
+        "fill": "#F4EDE0"
+      },
+      "text": "同一 URI 的兼容画布更新\n只需部署，不必重新提交。",
+      "size": 24,
+      "weight": "regular",
+      "align": "left",
+      "accent": "none"
+    },
+    {
+      "id": "right-b",
+      "x": 495,
+      "y": 560,
+      "w": 350,
+      "h": 67,
+      "tone": "ink",
+      "refs": [
+        "official"
+      ],
+      "kind": "text",
+      "lettering": {
+        "leading": 1.18,
+        "italic": false,
+        "tracking": 0,
+        "strokeWidth": 0,
+        "fill": "#80D9CF"
+      },
+      "text": "最长 1 小时",
+      "size": 43,
+      "weight": "bold",
+      "align": "left",
+      "accent": "none"
+    },
+    {
+      "id": "right-b-note",
+      "x": 495,
+      "y": 633,
+      "w": 354,
+      "h": 55,
+      "tone": "ink",
+      "refs": [
+        "official"
+      ],
+      "kind": "text",
+      "lettering": {
+        "leading": 1.18,
+        "italic": false,
+        "tracking": 0,
+        "strokeWidth": 0,
+        "fill": "#B8CDD3"
+      },
+      "text": "画布内容可能仍由缓存提供。",
+      "size": 23,
+      "weight": "regular",
+      "align": "left",
+      "accent": "none"
+    },
+    {
+      "id": "right-c",
+      "x": 495,
+      "y": 704,
+      "w": 354,
+      "h": 108,
+      "tone": "ink",
+      "refs": [
+        "official"
+      ],
+      "kind": "text",
+      "lettering": {
+        "leading": 1.18,
+        "italic": false,
+        "tracking": 0,
+        "strokeWidth": 0,
+        "fill": "#F4EDE0"
+      },
+      "text": "服务端修复\n保持已发布契约时，运行结果直接由线上端点提供。",
+      "size": 23,
+      "weight": "regular",
+      "align": "left",
+      "accent": "none"
+    },
+    {
+      "id": "rule",
+      "x": 41.5,
+      "y": 848,
+      "w": 817,
+      "h": 8,
+      "tone": "ink",
+      "refs": [],
+      "kind": "vector",
+      "coordinates": "percent",
+      "commands": [
+        {
+          "op": "M",
+          "to": [
+            0.06119951040391677,
+            50
+          ]
+        },
+        {
+          "op": "L",
+          "to": [
+            99.93880048959608,
+            50
+          ]
+        }
+      ],
+      "fill": "none",
+      "stroke": 1,
+      "strokeColor": "#526E78",
+      "strokeOpacity": 1,
+      "opacity": 1,
+      "clip": "none"
+    },
+    {
+      "id": "action-title",
+      "x": 42,
+      "y": 870,
+      "w": 816,
+      "h": 36,
+      "tone": "ink",
+      "refs": [],
+      "kind": "text",
+      "lettering": {
+        "leading": 1.18,
+        "italic": false,
+        "tracking": 0,
+        "strokeWidth": 0,
+        "fill": "#F4EDE0"
+      },
+      "text": "现在怎样验证 World2 Visual？",
+      "size": 29,
+      "weight": "bold",
+      "align": "left",
+      "accent": "none"
+    },
+    {
+      "id": "action",
+      "x": 42,
+      "y": 925,
+      "w": 816,
+      "h": 86,
+      "tone": "ink",
+      "refs": [],
+      "kind": "text",
+      "lettering": {
+        "leading": 1.18,
+        "italic": false,
+        "tracking": 0,
+        "strokeWidth": 0,
+        "fill": "#F4EDE0"
+      },
+      "text": "Rescan → 核对 4 个工具及新 Schema → 查看审核状态 → 新对话实测画布。",
+      "size": 27,
+      "weight": "medium",
+      "align": "left",
+      "accent": "none"
+    },
+    {
+      "id": "foot",
+      "x": 42,
+      "y": 1030,
+      "w": 816,
+      "h": 32,
+      "tone": "ink",
+      "refs": [
+        "official"
+      ],
+      "kind": "text",
+      "lettering": {
+        "leading": 1.18,
+        "italic": false,
+        "tracking": 0,
+        "strokeWidth": 0,
+        "fill": "#9DB4C1"
+      },
+      "text": "资料：OpenAI 官方 MCP 审核要求 · 光流为装饰性示意",
+      "size": 18,
+      "weight": "regular",
+      "align": "left",
+      "accent": "none"
+    }
+  ],
+  "steps": [],
+  "sources": [
+    {
+      "id": "official",
+      "label": "OpenAI · Remote MCP server review requirements",
+      "excerpt": "https://developers.openai.com/plugins/deploy/app-review — 工具元数据与 UI 资源引用经持续审核；同一 URI 的兼容内容更新部署后生效，ChatGPT 可能缓存最长一小时；已提交插件信息或导入 skills 变化需新草稿及重新审核。"
+    }
+  ]
+}

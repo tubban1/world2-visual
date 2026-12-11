@@ -4,7 +4,7 @@ try{if(child)await new Promise((res,rej)=>{let t=setTimeout(()=>rej(Error("start
 browser=await chromium.launch({executablePath:process.env.CHROME_PATH||"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",headless:true,args:["--enable-unsafe-swiftshader","--use-angle=swiftshader"]});
 const page=await browser.newPage({viewport:{width:1120,height:900},reducedMotion:"reduce"}),errors=[];page.on("pageerror",e=>errors.push(e.message));
 const res=await fetch(base+"/mcp",{method:"POST",headers:{"content-type":"application/json",accept:"application/json, text/event-stream"},body:JSON.stringify({jsonrpc:"2.0",id:1,method:"tools/call",params:{name:"create_explorer",arguments:explicitFixture}})}),j=await res.json();assert.ok(!j.result?.isError,JSON.stringify(j));assert.equal(j.result.structuredContent.presentation.portrait.canvas.width,600);
-await page.goto(base,{waitUntil:"networkidle"});await page.evaluate(result=>window.dispatchEvent(new CustomEvent("openai:set_globals",{detail:{globals:{toolOutput:result}}})),j.result);
+await page.goto(base+"/?diagnostics=1",{waitUntil:"networkidle"});await page.evaluate(result=>window.dispatchEvent(new CustomEvent("openai:set_globals",{detail:{globals:{toolOutput:result}}})),j.result);
 const reports=[];
 for(const [width,expected,revision,value] of [[1120,900,0,4],[390,600,1,11],[1120,900,1,11]]){
 await page.setViewportSize({width,height:844});if(revision===1&&width===390)await page.getByRole("slider",{name:"Count",exact:true}).fill("11");

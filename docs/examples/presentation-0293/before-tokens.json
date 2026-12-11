@@ -1,0 +1,10 @@
+{
+  "encoding": "o200k_base",
+  "scope": "JSON serialized actual MCP structuredContent",
+  "sections": {
+    "route": 424,
+    "art-direction": 393,
+    "brief-direction": 842,
+    "authoring-kit": 9154
+  }
+}
