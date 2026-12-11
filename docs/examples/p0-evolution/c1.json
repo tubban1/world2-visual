@@ -1,0 +1,334 @@
+{
+  "format": "world2-work-1",
+  "mode": "brief",
+  "document": {
+    "title": "Illustrative library lending",
+    "summary": "A comparison of illustrative lending counts. Science is largest; no cause is shown.",
+    "language": "en",
+    "style": "clean",
+    "art": {
+      "paper": "#F6F0E5",
+      "ink": "#252A28",
+      "font": "serif",
+      "texture": "none",
+      "textureStrength": 0.035,
+      "seed": 11
+    },
+    "datasets": [],
+    "channels": [],
+    "canvas": {
+      "width": 900,
+      "height": 600
+    },
+    "elements": [
+      {
+        "id": "title",
+        "x": 60,
+        "y": 36,
+        "w": 780,
+        "h": 72,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "serif",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0,
+          "fill": "#252A28"
+        },
+        "text": "Illustrative library lending",
+        "size": 38,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "subtitle",
+        "x": 60,
+        "y": 105,
+        "w": 780,
+        "h": 34,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "system",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0,
+          "fill": "#62645B"
+        },
+        "text": "Borrowed volumes · illustrative",
+        "size": 19,
+        "weight": "regular",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "poetry-label",
+        "x": 60,
+        "y": 205,
+        "w": 145,
+        "h": 34,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "serif",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0,
+          "fill": "#252A28"
+        },
+        "text": "Poetry",
+        "size": 23,
+        "weight": "medium",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "poetry-line",
+        "x": 213,
+        "y": 215,
+        "w": 248,
+        "h": 14,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              2.8225806451612905,
+              50
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              97.1774193548387,
+              50
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 14,
+        "strokeColor": "#54766D",
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "poetry-value",
+        "x": 476,
+        "y": 202,
+        "w": 70,
+        "h": 38,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "mono",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0,
+          "fill": "#252A28"
+        },
+        "text": "18",
+        "size": 25,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "science-label",
+        "x": 60,
+        "y": 300,
+        "w": 145,
+        "h": 34,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "serif",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0,
+          "fill": "#252A28"
+        },
+        "text": "Science",
+        "size": 23,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "science-line",
+        "x": 213,
+        "y": 310,
+        "w": 417,
+        "h": 14,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              1.6786570743405276,
+              50
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              98.32134292565948,
+              50
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 14,
+        "strokeColor": "#C56B43",
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "science-value",
+        "x": 645,
+        "y": 297,
+        "w": 70,
+        "h": 38,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "mono",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0,
+          "fill": "#252A28"
+        },
+        "text": "31",
+        "size": 25,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "history-label",
+        "x": 60,
+        "y": 395,
+        "w": 145,
+        "h": 34,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "serif",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0,
+          "fill": "#252A28"
+        },
+        "text": "History",
+        "size": 23,
+        "weight": "medium",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "history-line",
+        "x": 213,
+        "y": 405,
+        "w": 326,
+        "h": 14,
+        "tone": "ink",
+        "refs": [],
+        "kind": "vector",
+        "coordinates": "percent",
+        "commands": [
+          {
+            "op": "M",
+            "to": [
+              2.147239263803681,
+              50
+            ]
+          },
+          {
+            "op": "L",
+            "to": [
+              97.85276073619632,
+              50
+            ]
+          }
+        ],
+        "fill": "none",
+        "stroke": 14,
+        "strokeColor": "#8B7958",
+        "strokeOpacity": 1,
+        "opacity": 1,
+        "clip": "none"
+      },
+      {
+        "id": "history-value",
+        "x": 554,
+        "y": 392,
+        "w": 70,
+        "h": 38,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "mono",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0,
+          "fill": "#252A28"
+        },
+        "text": "24",
+        "size": 25,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "axis-note",
+        "x": 220,
+        "y": 465,
+        "w": 430,
+        "h": 30,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "system",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0,
+          "fill": "#62645B"
+        },
+        "text": "Length encodes the stated count",
+        "size": 16,
+        "weight": "regular",
+        "align": "left",
+        "accent": "none"
+      }
+    ],
+    "steps": [],
+    "sources": []
+  }
+}

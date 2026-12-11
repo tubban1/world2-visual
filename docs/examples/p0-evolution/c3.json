@@ -1,0 +1,337 @@
+{
+  "format": "world2-work-1",
+  "mode": "brief",
+  "document": {
+    "title": "Illustrative library lending",
+    "summary": "Three independent subject tallies compare illustrative counts. Science is largest; no cause is shown.",
+    "language": "en",
+    "style": "clean",
+    "art": {
+      "paper": "#EFE9DE",
+      "ink": "#272B29",
+      "font": "serif",
+      "texture": "none",
+      "textureStrength": 0.035,
+      "seed": 37
+    },
+    "datasets": [],
+    "channels": [],
+    "canvas": {
+      "width": 900,
+      "height": 620
+    },
+    "elements": [
+      {
+        "id": "title",
+        "x": 58,
+        "y": 34,
+        "w": 780,
+        "h": 62,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "serif",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0,
+          "fill": "#272B29"
+        },
+        "text": "Illustrative library lending",
+        "size": 36,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "subtitle",
+        "x": 58,
+        "y": 98,
+        "w": 780,
+        "h": 32,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "system",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0,
+          "fill": "#66645C"
+        },
+        "text": "Three subject tallies · illustrative",
+        "size": 18,
+        "weight": "regular",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "poetry-name",
+        "x": 100,
+        "y": 160,
+        "w": 180,
+        "h": 36,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "serif",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0,
+          "fill": "#272B29"
+        },
+        "text": "Poetry",
+        "size": 24,
+        "weight": "medium",
+        "align": "center",
+        "accent": "none"
+      },
+      {
+        "id": "poetry-tally",
+        "x": 105,
+        "y": 218,
+        "w": 170,
+        "h": 270,
+        "tone": "ink",
+        "refs": [],
+        "kind": "repeat",
+        "label": "Poetry",
+        "role": "count",
+        "unit": "count",
+        "count": 18,
+        "glyph": {
+          "shape": "ellipse",
+          "aspect": 0.18
+        },
+        "arrangement": {
+          "type": "grid",
+          "stagger": 0
+        },
+        "appearance": {
+          "colors": [
+            "#587C73"
+          ],
+          "colorMode": "cycle",
+          "size": 0.07058823529411765,
+          "opacity": 1,
+          "rotation": "fixed",
+          "angle": 0,
+          "strokeWidth": 0,
+          "fill": "solid"
+        }
+      },
+      {
+        "id": "poetry-value",
+        "x": 100,
+        "y": 510,
+        "w": 180,
+        "h": 50,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "mono",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0,
+          "fill": "#272B29"
+        },
+        "text": "18",
+        "size": 30,
+        "weight": "bold",
+        "align": "center",
+        "accent": "none"
+      },
+      {
+        "id": "science-name",
+        "x": 360,
+        "y": 160,
+        "w": 180,
+        "h": 36,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "serif",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0,
+          "fill": "#272B29"
+        },
+        "text": "Science",
+        "size": 24,
+        "weight": "bold",
+        "align": "center",
+        "accent": "none"
+      },
+      {
+        "id": "science-tally",
+        "x": 365,
+        "y": 218,
+        "w": 170,
+        "h": 270,
+        "tone": "ink",
+        "refs": [],
+        "kind": "repeat",
+        "label": "Science",
+        "role": "count",
+        "unit": "count",
+        "count": 31,
+        "glyph": {
+          "shape": "ellipse",
+          "aspect": 0.18
+        },
+        "arrangement": {
+          "type": "grid",
+          "stagger": 0
+        },
+        "appearance": {
+          "colors": [
+            "#C46C49"
+          ],
+          "colorMode": "cycle",
+          "size": 0.07058823529411765,
+          "opacity": 1,
+          "rotation": "fixed",
+          "angle": 0,
+          "strokeWidth": 0,
+          "fill": "solid"
+        }
+      },
+      {
+        "id": "science-value",
+        "x": 360,
+        "y": 510,
+        "w": 180,
+        "h": 50,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "mono",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0,
+          "fill": "#272B29"
+        },
+        "text": "31",
+        "size": 30,
+        "weight": "bold",
+        "align": "center",
+        "accent": "none"
+      },
+      {
+        "id": "history-name",
+        "x": 620,
+        "y": 160,
+        "w": 180,
+        "h": 36,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "serif",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0,
+          "fill": "#272B29"
+        },
+        "text": "History",
+        "size": 24,
+        "weight": "medium",
+        "align": "center",
+        "accent": "none"
+      },
+      {
+        "id": "history-tally",
+        "x": 625,
+        "y": 218,
+        "w": 170,
+        "h": 270,
+        "tone": "ink",
+        "refs": [],
+        "kind": "repeat",
+        "label": "History",
+        "role": "count",
+        "unit": "count",
+        "count": 24,
+        "glyph": {
+          "shape": "ellipse",
+          "aspect": 0.18
+        },
+        "arrangement": {
+          "type": "grid",
+          "stagger": 0
+        },
+        "appearance": {
+          "colors": [
+            "#94805A"
+          ],
+          "colorMode": "cycle",
+          "size": 0.07058823529411765,
+          "opacity": 1,
+          "rotation": "fixed",
+          "angle": 0,
+          "strokeWidth": 0,
+          "fill": "solid"
+        }
+      },
+      {
+        "id": "history-value",
+        "x": 620,
+        "y": 510,
+        "w": 180,
+        "h": 50,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "mono",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0,
+          "fill": "#272B29"
+        },
+        "text": "24",
+        "size": 30,
+        "weight": "bold",
+        "align": "center",
+        "accent": "none"
+      },
+      {
+        "id": "note",
+        "x": 58,
+        "y": 575,
+        "w": 780,
+        "h": 28,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "system",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0,
+          "fill": "#66645C"
+        },
+        "text": "Science largest",
+        "size": 16,
+        "weight": "medium",
+        "align": "left",
+        "accent": "none"
+      }
+    ],
+    "steps": [],
+    "sources": []
+  }
+}
