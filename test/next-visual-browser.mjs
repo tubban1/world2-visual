@@ -1,3 +1,4 @@
+import {chartFixtureArgs} from "./fixtures/public-chart-decision.mjs";
 import {chromium,firefox,webkit} from "playwright-core";
 import {spawn} from "node:child_process";
 import {mkdir,readFile} from "node:fs/promises";
@@ -9,7 +10,7 @@ let browser;const fixture={title:"Integral and curve",summary:"Illustrative math
 try{
  if(child)await new Promise((r,j)=>{const t=setTimeout(()=>j(Error("startup")),10000);child.stdout.on("data",b=>{if(String(b).includes("4182")){clearTimeout(t);r()}});child.once("exit",j)});
  const story={voice:"silent",semantic:{events:[{step:1,at:"reveal",id:"curve",action:"reveal"}],...(process.env.VIS_AUDIO==="1"?{timings:[0,1.4,2.5,6]}:process.env.VIS_MAX==="1"?{timings:[0,50,80,180]}:process.env.VIS_LONG==="1"?{timings:[0,10,15,36]}:{})}};
- const response=await fetch(base+"/mcp",{method:"POST",headers:{"content-type":"application/json",accept:"application/json, text/event-stream"},body:JSON.stringify({jsonrpc:"2.0",id:1,method:"tools/call",params:{name:"create_story",arguments:{document:fixture,story}}})});
+ const response=await fetch(base+"/mcp",{method:"POST",headers:{"content-type":"application/json",accept:"application/json, text/event-stream"},body:JSON.stringify({jsonrpc:"2.0",id:1,method:"tools/call",params:{name:"create_story",arguments:chartFixtureArgs("create_story",{document:fixture,story})}})});
  const result=(await response.json()).result;assert.ok(result&&!result.isError,JSON.stringify(result));
  const timeline=compileSemantic(story.semantic,result.structuredContent.presentation.document);
  const name=process.env.VIS_BROWSER||"chromium",width=Number(process.env.VIS_WIDTH||1120);

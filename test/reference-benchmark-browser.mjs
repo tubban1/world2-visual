@@ -1,3 +1,4 @@
+import {chartFixtureArgs} from "./fixtures/public-chart-decision.mjs";
 import {chromium} from "playwright-core";
 import {spawn} from "node:child_process";
 import {mkdir,writeFile,readFile} from "node:fs/promises";
@@ -10,7 +11,7 @@ const rect=(id,box,fill)=>({id,kind:"rect",box,fill});
 const count=(id,x,y,w,h,label,n,color,unit,columns=4,rows=3)=>({kind:"native",element:{id,kind:"repeat",x,y,w,h,label,unit,role:"count",count:n,glyph:{shape:"rect",aspect:.42,radius:.06},arrangement:{type:"lattice",columns,rows},appearance:{colors:[color],size:.25}}});
 const art={paper:"#F6F0DF",ink:"#263E36",font:"serif",texture:"grain",textureStrength:.025};
 const board=(title,summary,marks)=>({title,summary,canvas:{width:960,height:640},art,marks});
-async function call(name,args){const r=await fetch(base+"/mcp",{method:"POST",headers:{"content-type":"application/json",accept:"application/json, text/event-stream"},body:JSON.stringify({jsonrpc:"2.0",id:1,method:"tools/call",params:{name,arguments:args}})});const j=(await r.json()).result;assert.ok(j&&!j.isError,JSON.stringify(j));return j;}
+async function call(name,args){const r=await fetch(base+"/mcp",{method:"POST",headers:{"content-type":"application/json",accept:"application/json, text/event-stream"},body:JSON.stringify({jsonrpc:"2.0",id:1,method:"tools/call",params:{name,arguments:chartFixtureArgs(name,args)}})});const j=(await r.json()).result;assert.ok(j&&!j.isError,JSON.stringify(j));return j;}
 try{
  await mkdir(out,{recursive:true});await new Promise((resolve,reject)=>{const t=setTimeout(()=>reject(Error("startup")),10000);child.stdout.on("data",b=>{if(String(b).includes("4182")){clearTimeout(t);resolve()}});child.once("exit",reject)});
  browser=await chromium.launch({executablePath:"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",headless:true});

@@ -1,3 +1,4 @@
+import {chartFixtureArgs} from "./fixtures/public-chart-decision.mjs";
 import {chromium,firefox,webkit} from "playwright-core";
 import {spawn} from "node:child_process";
 import {writeFile,mkdir} from "node:fs/promises";
@@ -7,7 +8,7 @@ import {compositionDemo} from "../lib/composition.mjs";
 const remote=process.env.VISUAL_TEST_URL,base=remote||"http://127.0.0.1:4182",child=remote?null:spawn(process.execPath,["scripts/dev.mjs"],{stdio:["ignore","pipe","pipe"]});
 const dest=process.env.VIS_EVIDENCE_DIR||"/tmp/world2-vis-p0";await mkdir(dest,{recursive:true});
 const results=[];
-async function call(name,args){const r=await fetch(base+"/mcp",{method:"POST",headers:{"content-type":"application/json",accept:"application/json, text/event-stream"},body:JSON.stringify({jsonrpc:"2.0",id:1,method:"tools/call",params:{name,arguments:args}})});assert.equal(r.status,200);const j=await r.json();assert.ok(!j.error&&!j.result?.isError,JSON.stringify(j.error??j.result?.content));return j.result}
+async function call(name,args){const r=await fetch(base+"/mcp",{method:"POST",headers:{"content-type":"application/json",accept:"application/json, text/event-stream"},body:JSON.stringify({jsonrpc:"2.0",id:1,method:"tools/call",params:{name,arguments:chartFixtureArgs(name,args)}})});assert.equal(r.status,200);const j=await r.json();assert.ok(!j.error&&!j.result?.isError,JSON.stringify(j.error??j.result?.content));return j.result}
 async function present(p,name,args){const r=await call(name,args);await p.evaluate(result=>window.dispatchEvent(new CustomEvent("openai:set_globals",{detail:{globals:{toolOutput:result}}})),r);await p.locator(".composition").waitFor();}
 async function evidence(p){await p.locator(".render-evidence summary").scrollIntoViewIfNeeded();if(!await p.locator(".render-evidence").getAttribute("open").then(x=>x!==null))await p.locator(".render-evidence summary").click();await p.getByRole("button",{name:"Measure current render",exact:true}).click();return JSON.parse(await p.locator(".render-evidence-json").textContent());}
 const engines=["echarts","p5","konva","three"];

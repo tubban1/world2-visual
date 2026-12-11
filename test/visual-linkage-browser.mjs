@@ -1,10 +1,11 @@
+import {chartFixtureArgs} from "./fixtures/public-chart-decision.mjs";
 import {chromium} from "playwright-core";import {spawn} from "node:child_process";import {writeFile,mkdir} from "node:fs/promises";import assert from "node:assert/strict";import {linkedExplorer} from "./fixtures/linked-explorer.mjs";
 const remote=process.env.VISUAL_TEST_URL,base=remote||"http://127.0.0.1:4182",child=remote?null:spawn(process.execPath,["scripts/dev.mjs"],{stdio:["ignore","pipe","pipe"]});let browser;const dest=process.env.VIS_EVIDENCE_DIR||"/tmp/world2-vis005";await mkdir(dest,{recursive:true});
 try{
 if(child)await new Promise((res,rej)=>{let t=setTimeout(()=>rej(Error("startup")),12000);child.stdout.on("data",b=>{if(String(b).includes("4182")){clearTimeout(t);res()}});child.once("exit",rej)});
 browser=await chromium.launch({executablePath:process.env.CHROME_PATH||"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",headless:true,args:["--enable-unsafe-swiftshader","--use-angle=swiftshader"]});
 const page=await browser.newPage({viewport:{width:1120,height:900},reducedMotion:"reduce"}),errors=[];page.on("pageerror",e=>errors.push(e.message));
-const res=await fetch(base+"/mcp",{method:"POST",headers:{"content-type":"application/json",accept:"application/json, text/event-stream"},body:JSON.stringify({jsonrpc:"2.0",id:1,method:"tools/call",params:{name:"create_explorer",arguments:linkedExplorer}})}),j=await res.json();assert.ok(!j.result?.isError,JSON.stringify(j));
+const res=await fetch(base+"/mcp",{method:"POST",headers:{"content-type":"application/json",accept:"application/json, text/event-stream"},body:JSON.stringify({jsonrpc:"2.0",id:1,method:"tools/call",params:{name:"create_explorer",arguments:chartFixtureArgs("create_explorer",linkedExplorer)}})}),j=await res.json();assert.ok(!j.result?.isError,JSON.stringify(j));
 await page.goto(base,{waitUntil:"networkidle"});await page.evaluate(result=>window.dispatchEvent(new CustomEvent("openai:set_globals",{detail:{globals:{toolOutput:result}}})),j.result);
 const reports=[];
 for(const [revision,value] of [[0,4],[1,11],[2,0],[3,4]]){
