@@ -43,3 +43,5 @@ Final technical gate: 134/134 unit tests; Chromium, Firefox, WebKit, 390px viewp
 - [v0.26.0 aesthetic study and evidence](CVA-AESTHETIC-STUDY.md) — candidate only; creative gate not passed.
 
 - [v0.27.0 free-axis multivariate engraving](CVA-ENGRAVING.md) — candidate only; creative gate not passed.
+
+- [v0.28.0 content direction and curved narrative motion](CVA-CONTENT-DIRECTION.md) — candidate only; aesthetic revisions not accepted.

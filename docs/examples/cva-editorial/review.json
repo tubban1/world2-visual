@@ -1,0 +1,87 @@
+{
+  "weights": {
+    "novelty": 25,
+    "impact": 20,
+    "integration": 20,
+    "composition": 15,
+    "detail": 10,
+    "clarity": 10
+  },
+  "scope": "Two separate independent AI sessions reviewing four sampled frames per variant; not full video playback, human assessment or an independent author holdout. Both preferred initial. Keep all results.",
+  "pairs": [
+    {
+      "round": 1,
+      "works": [
+        {
+          "side": "A",
+          "scores": {
+            "novelty": 3,
+            "impact": 3,
+            "integration": 4,
+            "composition": 4,
+            "detail": 4,
+            "clarity": 3
+          },
+          "factError": false,
+          "reason": "The layered river landscape, warm paper texture, restrained palette, and editorial typography form a cohesive illustrated story. Across the four samples, the boat moves from the upper left through the bend toward the lower right, with the bend marker appearing mid-journey and arrival labeled at the end. The river\u2019s broad, open shape feels integrated into the landscape, though its edges are less distinct and the boat\u2019s route is harder to read against the water. Repeated framing and small changes between samples limit the sense of narrative surprise.",
+          "variant": "revised",
+          "weightedScore": 69.0
+        },
+        {
+          "side": "B",
+          "scores": {
+            "novelty": 3,
+            "impact": 4,
+            "integration": 4,
+            "composition": 4,
+            "detail": 4,
+            "clarity": 4
+          },
+          "factError": false,
+          "reason": "The same textured landscape and editorial treatment are paired with a clearly defined, winding river channel. The boat\u2019s positions progress from departure through the bend to arrival, while the route markers reinforce the sequence. Strong channel outlines make the journey especially legible, though they give the water a diagram-like, enclosed quality that fits the brief less naturally than A\u2019s open river. The four samples share nearly identical framing, so the visual storytelling relies mostly on the boat\u2019s changing position.",
+          "variant": "initial",
+          "weightedScore": 75.0
+        }
+      ],
+      "preferred": "initial",
+      "reason": "B makes the boat\u2019s passage and the bend easier to follow across the sampled frames, with a consistent sequence of route markers. A\u2019s open river integrates more naturally into the landscape, but its path reads less clearly."
+    },
+    {
+      "round": 2,
+      "works": [
+        {
+          "side": "A",
+          "scores": {
+            "novelty": 3,
+            "impact": 3,
+            "integration": 3,
+            "composition": 4,
+            "detail": 4,
+            "clarity": 3
+          },
+          "factError": false,
+          "reason": "The layered river landscape, paper texture, restrained palette, and editorial typography feel coherent and carefully finished. The boat moves from the departure toward the bend and arrival across the samples, with a gold trail gradually marking its path. However, the waterway reads as a broad open river rather than a clearly bank-to-bank crossing, and the boat\u2019s motion is not consistently aligned with the trail. The repeated labels and path make the sequence understandable, though it feels closer to an illustrated route diagram than a short narrative.",
+          "variant": "final",
+          "weightedScore": 65.0
+        },
+        {
+          "side": "B",
+          "scores": {
+            "novelty": 3,
+            "impact": 3,
+            "integration": 4,
+            "composition": 4,
+            "detail": 4,
+            "clarity": 4
+          },
+          "factError": false,
+          "reason": "The continuous winding channel, dashed centerline, and two marked points give the journey a clear visual structure. Across the samples, the same boat progresses from departure through the bend to arrival, and the illustrated shoreline, texture, and typography are well integrated. The composition is balanced and the story is easy to follow, though the outlined channel and milestone circles make it read more like a map than a memorable narrative illustration; the imagery is polished but not especially surprising.",
+          "variant": "initial",
+          "weightedScore": 71.0
+        }
+      ],
+      "preferred": "initial",
+      "reason": "B presents one continuous route and makes the boat\u2019s progression from departure to arrival easier to read across the sampled frames. A has a more open landscape, but its path and boat alignment are less coherent."
+    }
+  ]
+}
