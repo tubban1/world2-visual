@@ -1,0 +1,297 @@
+{
+  "scope": "Actual MCP and Chromium state interpolation; schematic, not physics or aesthetic acceptance",
+  "args": {
+    "artboard": {
+      "title": "A pivot in motion",
+      "summary": "Schematic kinematic illustration, no inferred forces or speeds.",
+      "canvas": {
+        "width": 960,
+        "height": 640
+      },
+      "art": {
+        "paper": "#EAE3D6",
+        "ink": "#23373D",
+        "font": "serif"
+      },
+      "marks": [
+        {
+          "id": "title",
+          "kind": "text",
+          "box": [
+            42,
+            20,
+            876,
+            60
+          ],
+          "text": "A pivot in motion",
+          "size": 42
+        },
+        {
+          "id": "subtitle",
+          "kind": "text",
+          "box": [
+            44,
+            85,
+            872,
+            38
+          ],
+          "text": "Schematic · fixed center, changing angle",
+          "size": 22
+        },
+        {
+          "id": "pivot",
+          "kind": "path",
+          "commands": [
+            [
+              "M",
+              [
+                480,
+                326
+              ]
+            ],
+            [
+              "L",
+              [
+                424,
+                440
+              ]
+            ],
+            [
+              "L",
+              [
+                536,
+                440
+              ]
+            ],
+            [
+              "Z"
+            ]
+          ],
+          "fill": "#395960"
+        },
+        {
+          "id": "ground",
+          "kind": "path",
+          "commands": [
+            [
+              "M",
+              [
+                205,
+                441
+              ]
+            ],
+            [
+              "L",
+              [
+                755,
+                441
+              ]
+            ]
+          ],
+          "stroke": "#395960",
+          "strokeWidth": 2
+        },
+        {
+          "id": "beam",
+          "kind": "rect",
+          "box": [
+            248,
+            308,
+            464,
+            36
+          ],
+          "paint": {
+            "type": "linear",
+            "from": [
+              0,
+              0
+            ],
+            "to": [
+              0,
+              100
+            ],
+            "stops": [
+              {
+                "at": 0,
+                "color": "#D7B48C"
+              },
+              {
+                "at": 0.42,
+                "color": "#A87C4D"
+              },
+              {
+                "at": 1,
+                "color": "#614931"
+              }
+            ]
+          }
+        },
+        {
+          "id": "pin",
+          "kind": "ellipse",
+          "center": [
+            480,
+            326
+          ],
+          "radii": [
+            13,
+            13
+          ],
+          "fill": "#EEE3D2",
+          "stroke": "#23373D",
+          "strokeWidth": 2
+        },
+        {
+          "id": "label0",
+          "kind": "text",
+          "box": [
+            180,
+            494,
+            600,
+            48
+          ],
+          "text": "Initial orientation",
+          "size": 27,
+          "align": "center"
+        },
+        {
+          "id": "label1",
+          "kind": "text",
+          "box": [
+            180,
+            494,
+            600,
+            48
+          ],
+          "text": "Rotates about the same pivot",
+          "size": 27,
+          "align": "center"
+        },
+        {
+          "id": "label2",
+          "kind": "text",
+          "box": [
+            180,
+            494,
+            600,
+            48
+          ],
+          "text": "The new orientation persists",
+          "size": 27,
+          "align": "center"
+        }
+      ],
+      "steps": [
+        {
+          "title": "Start",
+          "note": "The beam begins level about the central pin.",
+          "show": [
+            "title",
+            "subtitle",
+            "pivot",
+            "ground",
+            "beam",
+            "pin",
+            "label0"
+          ],
+          "poses": [
+            {
+              "id": "beam",
+              "rotation": 0
+            }
+          ]
+        },
+        {
+          "title": "Rotation",
+          "note": "The same beam rotates about its fixed center.",
+          "show": [
+            "title",
+            "subtitle",
+            "pivot",
+            "ground",
+            "beam",
+            "pin",
+            "label1"
+          ],
+          "poses": [
+            {
+              "id": "beam",
+              "rotation": 24
+            }
+          ]
+        },
+        {
+          "title": "Hold",
+          "note": "The beam remains in its new orientation.",
+          "show": [
+            "title",
+            "subtitle",
+            "pivot",
+            "ground",
+            "beam",
+            "pin",
+            "label2"
+          ],
+          "poses": [
+            {
+              "id": "beam",
+              "rotation": 24
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "frames": [
+    {
+      "tag": "start",
+      "time": 4.033333333333334,
+      "beam": {
+        "rotation": 0,
+        "transform": "translate(248 308) translate(232 18) rotate(0) scale(1) translate(-232 -18)"
+      },
+      "sha256": "e6f31a67e049fb861db4fbee20b6ea06b97d0bd8d473e893f199f099a4449816"
+    },
+    {
+      "tag": "mid",
+      "time": 4.558333333333334,
+      "beam": {
+        "rotation": 12.070587873442307,
+        "transform": "translate(248 308) translate(232 18) rotate(12.070587873442307) scale(1) translate(-232 -18)"
+      },
+      "sha256": "6da05d3a3b9d378fcbb7a05ac2e75f88cc402902f0803d0ba2a295412bb8a503"
+    },
+    {
+      "tag": "end",
+      "time": 5.333333333333334,
+      "beam": {
+        "rotation": 24,
+        "transform": "translate(248 308) translate(232 18) rotate(24) scale(1) translate(-232 -18)"
+      },
+      "sha256": "22935d90e443f457594d1b763143cfabd3a5ded38f26e8a7a5c7812d5af2dfee"
+    },
+    {
+      "tag": "hold",
+      "time": 9.466666666666667,
+      "beam": {
+        "rotation": 24,
+        "transform": "translate(248 308) translate(232 18) rotate(24) scale(1) translate(-232 -18)"
+      },
+      "sha256": "68a69df51b42dd5d65bea8bbe7a5429ea19092af2bf0335b1381983e4585a581"
+    },
+    {
+      "tag": "return",
+      "time": 4.033333333333334,
+      "beam": {
+        "rotation": 0,
+        "transform": "translate(248 308) translate(232 18) rotate(0) scale(1) translate(-232 -18)"
+      },
+      "sha256": "e6f31a67e049fb861db4fbee20b6ea06b97d0bd8d473e893f199f099a4449816"
+    }
+  ],
+  "restored": {
+    "id": "E099",
+    "duration": 10.350000000000001,
+    "sha256": "f7443ff64d1dfffc6c1b873483745748f6ac513ec3f560751b801b47bafca0aa"
+  }
+}
