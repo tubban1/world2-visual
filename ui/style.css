@@ -10,18 +10,17 @@
 /* v0.5 coherent visual design system */
 #app[data-theme]{background:var(--surface);color:var(--ink);font-family:var(--theme-font);padding:clamp(12px,2.8vw,30px);border-radius:var(--theme-radius)}
 #app[data-theme] .hero{margin-bottom:14px}#app[data-theme] .studio-hero h1{font-family:var(--heading-font);color:var(--ink);letter-spacing:-.035em}
-#app[data-theme] .summary,#app[data-theme] .canvas-narration p,#app[data-theme] .theme-status,#app[data-theme] .story-count,#app[data-theme] .eyebrow,#app[data-theme] footer{color:var(--muted)}
+#app[data-theme] .summary,#app[data-theme] .canvas-narration p,#app[data-theme] .story-count,#app[data-theme] .eyebrow,#app[data-theme] footer{color:var(--muted)}
 #app[data-theme] .canvas-viewport{background:var(--paper);border:1px solid var(--grid);border-radius:var(--theme-radius);box-shadow:none}
-#app[data-theme] button,#app[data-theme] .theme-select{background:var(--paper);color:var(--ink);border:1px solid var(--grid);border-radius:var(--theme-radius);font-family:var(--theme-font)}
+#app[data-theme] button{background:var(--paper);color:var(--ink);border:1px solid var(--grid);border-radius:var(--theme-radius);font-family:var(--theme-font)}
 #app[data-theme] button:focus-visible,#app[data-theme] select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 #app[data-theme] .canvas-toolbar button:hover{border-color:var(--accent)}#app[data-theme] .canvas-narration,#app[data-theme] .canvas-source{border-left-color:var(--accent)}
 #app[data-theme] .canvas-inspector,#app[data-theme] .canvas-actions,#app[data-theme] .explorer-controls{border-color:var(--grid)}
 #app[data-theme] .space-labels span{background:var(--paper);color:var(--ink)}#app[data-theme] .scene-focus{background:var(--paper);border-left-color:var(--accent)}
 #app[data-theme] .explorer-input input{accent-color:var(--accent)}#app[data-theme] .canvas-status{color:var(--accent)}
-.theme-switcher{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.theme-select{padding:7px 25px 7px 10px;font-size:12px;max-width:150px}.theme-status{font-size:11px}
 #app[data-theme="clean"] .studio-hero h1{font-weight:650}#app[data-theme="clean"] .canvas-viewport{border-left:0;border-right:0}#app[data-theme="technical"] .studio-hero h1{font-size:clamp(22px,3.6vw,34px);letter-spacing:-.045em}
 #app[data-theme="technical"] .brand{letter-spacing:.17em}#app[data-theme="illustrative"] .studio-hero h1{font-weight:800;letter-spacing:-.045em}#app[data-theme="illustrative"] .canvas-viewport{border-width:2px}
-@media(max-width:500px){#app[data-theme] .studio-header{align-items:flex-start;flex-wrap:wrap}.theme-switcher{max-width:100%}}
+@media(max-width:500px){#app[data-theme] .studio-header{align-items:flex-start;flex-wrap:wrap}}
 
 .canvas-reading-index{margin:10px 0 14px}.reading-index-items{display:grid;gap:5px;margin-top:8px}.reading-index-items button{text-align:left;white-space:normal;overflow-wrap:anywhere;font-size:14px!important;padding:8px 12px;line-height:1.4}.canvas-reading-index{display:none}@media(max-width:600px){.canvas-reading-index{display:block}}.canvas-viewport svg{max-height:none}
 
@@ -50,3 +49,6 @@
 .candidate-choices button{max-width:100%;white-space:normal;text-align:left}
 
 .profile-reading{display:none}.profile-reading[hidden]{display:none!important}@media(max-width:600px){.profile-reading:not([hidden]){display:block;padding:8px 0}.profile-reading .exact-data{width:100%;font-size:14px;line-height:1.45;table-layout:fixed;overflow-wrap:anywhere}.profile-reading .exact-data caption{text-align:left;font-weight:650;padding:0 0 8px}.profile-reading th,.profile-reading td{padding:7px 4px;text-align:left;vertical-align:top}.profile-reading thead th{font-size:12px}}
+
+/* Artwork-first viewer; no theme picker and no imposed frame. */
+#app[data-theme="authored"] .studio-header{margin-bottom:8px}#app[data-theme="authored"] .studio-hero{margin:16px 0 8px;padding:0}#app[data-theme="authored"] .studio-hero h1{font-size:clamp(18px,2.8vw,26px);letter-spacing:-.02em}#app[data-theme="authored"] .canvas-viewport{border:0;border-radius:0;background:transparent}#app[data-theme="authored"] .brand{letter-spacing:.1em}#app[data-theme="authored"] .canvas-toolbar{margin:4px 0 8px}

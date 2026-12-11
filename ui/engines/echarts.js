@@ -16,7 +16,7 @@ window.World2VisualEngines.echarts=(mount,b,style)=>{
  const axisExtent=(axis)=>{const values=reference.filter(r=>r.axis===axis).map(r=>r.value);return values.length?{min:v=>Math.min(v.min,...values),max:v=>Math.max(v.max,...values)}:{}};
  const names=series.map(s=>s.label+(s.transform&&s.transform.op!=="none"?" ("+s.transform.op+")":""));
  const base=series.map((s,i)=>({name:names[i],type:scatter?"scatter":b.chart==="combo"?s.kind:b.chart==="line"?"line":"bar",stack:b.chart==="stacked"?"total":undefined,
- data:scatter?s.displayValues.map((v,j)=>({name:b.categories[j],value:[b.xValues[j],v]})).filter(q=>q.value.every(Number.isFinite)):s.displayValues,connectNulls:false,emphasis:{focus:"series"},showSymbol:true,barMaxWidth:50,itemStyle:{borderRadius:style==="illustrative"?5:0,color:t.series[i%t.series.length]}}));
+ data:scatter?s.displayValues.map((v,j)=>({name:b.categories[j],value:[b.xValues[j],v]})).filter(q=>q.value.every(Number.isFinite)):s.displayValues,connectNulls:false,emphasis:{focus:"series"},showSymbol:true,barMaxWidth:50,itemStyle:{borderRadius:t.radius??0,color:t.series[i%t.series.length]}}));
  if(reference.length)base[0].markLine={silent:true,symbol:"none",animation:false,lineStyle:{type:"dashed",color:fg,width:1.5},label:{show:true,formatter:"{b}",color:fg,position:"insideEndTop"},data:reference.map(r=>({name:r.label,...(r.axis==="x"?{xAxis:r.value}:{yAxis:r.value})}))};
  const errorSeries=[];
  for(const [i,s] of series.entries())if(s.intervals){
