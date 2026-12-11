@@ -69,6 +69,9 @@ Copy these into a connected agent. They specify data and intended visual behavio
 | `create_story` | Animate a guided explanation with a shared timeline, three motion directions and captions. |
 | `create_explorer` | Explore changing assumptions with bounded variables and exact calculations. |
 | `get_visual_guide` | Read topic-specific grammar, validated examples and focused element schemas. |
+| `render_work` (optional, disabled by default) | Development/self-hosted export: editable JSON; PNG/SVG if a local renderer is enabled. |
+
+The public MCP inventory contains four tools by default. All creation results retain the portable `world2-work-1` contract. To enable the optional export tool on a self-hosted service set `VISUAL_ENABLE_RENDER_WORK=1`. Local development with `VISUAL_ENABLE_LOCAL_RENDER=1` enables it by default unless `VISUAL_ENABLE_RENDER_WORK` is explicitly set to a value other than `1`. An enabled export tool without a renderer supports JSON only. Example: `VISUAL_ENABLE_RENDER_WORK=1 VISUAL_ENABLE_LOCAL_RENDER=1 npm run dev`. Existing clients should refresh discovery (cache TTL 300 seconds) or reconnect after the inventory changes.
 
 The creation tools accept exactly one of `plan` (automatic layout) or `document` (precise canvas composition). For advanced work, ask for the appropriate guide topic. The guide includes complete example arguments for all eight topics, plus individual examples for ten element types.
 
