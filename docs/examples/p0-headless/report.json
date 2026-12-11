@@ -1,0 +1,47 @@
+{
+  "scope": "Plain MCP client sends no UI capability, actual shared browser export, no UI host; local opt-in renderer only",
+  "rows": [
+    {
+      "id": "brief",
+      "format": "json",
+      "modern": false,
+      "bytes": 6887,
+      "sha256": "a74cc6f8fe9e75644da968ded1d4ed88af420d3a91709c4b18e7206739ecc5eb"
+    },
+    {
+      "id": "brief",
+      "format": "png",
+      "modern": false,
+      "bytes": 238954,
+      "sha256": "51eaece419283f025b601df8d7c648a2171a200bb8b0660459f5a985eb8650e6"
+    },
+    {
+      "id": "brief",
+      "format": "svg",
+      "modern": true,
+      "bytes": 48159,
+      "sha256": "696bfd54b2c1f5f21d386577e5dfa2ed6f27476fadca35787ce6454067f20471"
+    },
+    {
+      "id": "story-start",
+      "format": "png",
+      "modern": true,
+      "bytes": 47805,
+      "sha256": "69e7d3eec7f6eca9149738cac78df306820145e881739bdd06c694831a440ec9"
+    },
+    {
+      "id": "story-next",
+      "format": "png",
+      "modern": true,
+      "bytes": 90171,
+      "sha256": "252baa2aa2c0d07427310b689551610c1f9a632e359387e4901bd5e542fd630d"
+    },
+    {
+      "id": "explorer-change",
+      "format": "png",
+      "modern": false,
+      "bytes": 202024,
+      "sha256": "a43d1a5b5af71a0569620a63e3a3aaeabc580aceca9aa05437645d2e1b2e7421"
+    }
+  ]
+}

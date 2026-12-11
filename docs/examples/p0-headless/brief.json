@@ -1,0 +1,336 @@
+{
+  "format": "world2-work-1",
+  "mode": "brief",
+  "document": {
+    "title": "From information overload to one clear decision",
+    "summary": "An illustrated example of visual reasoning. Example numbers are synthetic; click a visual element for its explanation and evidence, or play the story.",
+    "language": "en",
+    "style": "sketch",
+    "datasets": [],
+    "channels": [],
+    "canvas": {
+      "width": 900,
+      "height": 620
+    },
+    "elements": [
+      {
+        "id": "kicker",
+        "x": 36,
+        "y": 19,
+        "w": 828,
+        "h": 34,
+        "tone": "muted",
+        "refs": [],
+        "kind": "text",
+        "text": "THE READING PROBLEM",
+        "size": 19,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "headline",
+        "x": 36,
+        "y": 62,
+        "w": 828,
+        "h": 60,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "See the signal. Keep the evidence.",
+        "size": 40,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "paper1",
+        "x": 48,
+        "y": 173,
+        "w": 125,
+        "h": 118,
+        "tone": "blue",
+        "refs": [],
+        "kind": "shape",
+        "shape": "rect",
+        "fill": "wash",
+        "stroke": 2
+      },
+      {
+        "id": "paper2",
+        "x": 69,
+        "y": 151,
+        "w": 125,
+        "h": 118,
+        "tone": "blue",
+        "refs": [],
+        "kind": "shape",
+        "shape": "rect",
+        "fill": "wash",
+        "stroke": 2
+      },
+      {
+        "id": "report",
+        "x": 93,
+        "y": 168,
+        "w": 76,
+        "h": 78,
+        "tone": "blue",
+        "refs": [],
+        "kind": "symbol",
+        "symbol": "document"
+      },
+      {
+        "id": "twelve",
+        "x": 49,
+        "y": 297,
+        "w": 171,
+        "h": 54,
+        "tone": "blue",
+        "refs": [
+          "example"
+        ],
+        "kind": "text",
+        "text": "12 findings",
+        "size": 31,
+        "weight": "bold",
+        "align": "center",
+        "accent": "none"
+      },
+      {
+        "id": "into",
+        "x": 215,
+        "y": 218,
+        "w": 104,
+        "h": 38,
+        "tone": "muted",
+        "refs": [],
+        "kind": "path",
+        "points": [
+          [
+            0,
+            50
+          ],
+          [
+            100,
+            50
+          ]
+        ],
+        "arrow": true,
+        "closed": false,
+        "dashed": false,
+        "fill": "none"
+      },
+      {
+        "id": "lens",
+        "x": 326,
+        "y": 149,
+        "w": 245,
+        "h": 160,
+        "tone": "green",
+        "refs": [],
+        "kind": "shape",
+        "shape": "trapezoid",
+        "fill": "hachure",
+        "stroke": 2
+      },
+      {
+        "id": "filter",
+        "x": 401,
+        "y": 169,
+        "w": 90,
+        "h": 74,
+        "tone": "green",
+        "refs": [],
+        "kind": "symbol",
+        "symbol": "magnifier"
+      },
+      {
+        "id": "questions",
+        "x": 339,
+        "y": 251,
+        "w": 218,
+        "h": 52,
+        "tone": "green",
+        "refs": [
+          "example"
+        ],
+        "kind": "text",
+        "text": "3 questions",
+        "size": 30,
+        "weight": "bold",
+        "align": "center",
+        "accent": "none"
+      },
+      {
+        "id": "out",
+        "x": 577,
+        "y": 218,
+        "w": 102,
+        "h": 38,
+        "tone": "muted",
+        "refs": [],
+        "kind": "path",
+        "points": [
+          [
+            0,
+            50
+          ],
+          [
+            100,
+            50
+          ]
+        ],
+        "arrow": true,
+        "closed": false,
+        "dashed": false,
+        "fill": "none"
+      },
+      {
+        "id": "decision",
+        "x": 686,
+        "y": 163,
+        "w": 164,
+        "h": 138,
+        "tone": "amber",
+        "refs": [],
+        "kind": "shape",
+        "shape": "ellipse",
+        "fill": "wash",
+        "stroke": 2
+      },
+      {
+        "id": "target",
+        "x": 735,
+        "y": 174,
+        "w": 66,
+        "h": 63,
+        "tone": "amber",
+        "refs": [],
+        "kind": "symbol",
+        "symbol": "target"
+      },
+      {
+        "id": "one",
+        "x": 687,
+        "y": 242,
+        "w": 162,
+        "h": 54,
+        "tone": "amber",
+        "refs": [
+          "example"
+        ],
+        "kind": "text",
+        "text": "1 decision",
+        "size": 27,
+        "weight": "bold",
+        "align": "center",
+        "accent": "none"
+      },
+      {
+        "id": "down",
+        "x": 435,
+        "y": 316,
+        "w": 20,
+        "h": 65,
+        "tone": "green",
+        "refs": [],
+        "kind": "path",
+        "points": [
+          [
+            50,
+            0
+          ],
+          [
+            50,
+            100
+          ]
+        ],
+        "arrow": true,
+        "closed": false,
+        "dashed": false,
+        "fill": "none"
+      },
+      {
+        "id": "note",
+        "x": 54,
+        "y": 389,
+        "w": 790,
+        "h": 38,
+        "tone": "muted",
+        "refs": [],
+        "kind": "text",
+        "text": "Behind the picture: three questions that retain context",
+        "size": 23,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "q1",
+        "x": 43,
+        "y": 444,
+        "w": 254,
+        "h": 96,
+        "tone": "green",
+        "refs": [],
+        "kind": "shape",
+        "shape": "rect",
+        "fill": "wash",
+        "label": "What happened?",
+        "stroke": 2
+      },
+      {
+        "id": "q2",
+        "x": 323,
+        "y": 444,
+        "w": 254,
+        "h": 96,
+        "tone": "blue",
+        "refs": [],
+        "kind": "shape",
+        "shape": "rect",
+        "fill": "wash",
+        "label": "What is verified?",
+        "stroke": 2
+      },
+      {
+        "id": "q3",
+        "x": 603,
+        "y": 444,
+        "w": 254,
+        "h": 96,
+        "tone": "amber",
+        "refs": [],
+        "kind": "shape",
+        "shape": "rect",
+        "fill": "wash",
+        "label": "What remains uncertain?",
+        "stroke": 2
+      },
+      {
+        "id": "end",
+        "x": 45,
+        "y": 564,
+        "w": 810,
+        "h": 40,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "Fewer words ≠ fewer facts. Follow the evidence when it matters.",
+        "size": 21,
+        "weight": "medium",
+        "align": "center",
+        "accent": "none"
+      }
+    ],
+    "steps": [],
+    "sources": [
+      {
+        "id": "example",
+        "label": "Illustrative example, not measured performance",
+        "excerpt": "Example: a 12-item report is organized into 3 questions, leading to one review decision. No real usage or outcome is claimed."
+      }
+    ]
+  }
+}

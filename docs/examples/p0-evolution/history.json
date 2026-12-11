@@ -1,0 +1,111 @@
+[
+  {
+    "round": 1,
+    "scope": "One independent AI still-image review per round, no human or formal benchmark acceptance",
+    "requested": 3,
+    "rendered": 2,
+    "failed": [
+      {
+        "id": "c2",
+        "status": "failed",
+        "error": "Count area requires at least 100 x 100: poetry"
+      }
+    ],
+    "scores": [
+      {
+        "id": "c3",
+        "score": 76,
+        "sha256": "e79fcc81040d03751b7d38cd4095c58657452b0c60858b73b60c69a5ed7bee41",
+        "review": {
+          "id": "e4988450001fe9d7",
+          "scores": {
+            "accuracy": 5,
+            "originality": 4,
+            "composition": 3,
+            "impact": 3,
+            "clarity": 3,
+            "narrative": 4,
+            "modeValue": 4,
+            "technical": 4
+          },
+          "factError": false,
+          "reason": "All three tallies match 18, 31, and 24; “Science largest” is supported. The repeated totals below each tally add clutter, and the dots are small relative to the large headings and labels.",
+          "repair": "Remove the extra standalone totals at the bottom and enlarge the dots slightly while keeping the category counts and “Science largest” statement."
+        },
+        "concept": "Three independent specimen columns: each category gets a vertical engraved tally, with repeated strokes grouped in fives and its exact total beneath. The distinct columns avoid a ranked list while making science’s larger amount visible by its taller tally.",
+        "blindId": "e4988450001fe9d7"
+      },
+      {
+        "id": "c1",
+        "score": 87,
+        "sha256": "da27558f491b892ba20f2527a04406fe5f2303fc236e1be05f934092ff278a3b",
+        "review": {
+          "id": "8a8dc8395afe4d75",
+          "scores": {
+            "accuracy": 5,
+            "originality": 3,
+            "composition": 5,
+            "impact": 4,
+            "clarity": 5,
+            "narrative": 4,
+            "modeValue": 5,
+            "technical": 5
+          },
+          "factError": false,
+          "reason": "The exact values are visible, and the bar lengths consistently encode them, with Science largest. The comparison is easy to scan; the chart relies on viewers reading the subtitle to understand what the bars represent.",
+          "repair": "Add a brief axis or scale cue if there is room; retain the explicit values and the note that length encodes count."
+        },
+        "concept": "Aligned magnitude: three horizontal ruled lengths share one baseline, with exact values at their ends. Science is longest, making the comparison immediate while preserving the illustrative framing and adding no cause.",
+        "blindId": "8a8dc8395afe4d75"
+      }
+    ],
+    "best": {
+      "score": 87,
+      "sha256": "da27558f491b892ba20f2527a04406fe5f2303fc236e1be05f934092ff278a3b",
+      "id": "c1"
+    }
+  },
+  {
+    "round": 2,
+    "scope": "One independent AI still-image review per round, no human or formal benchmark acceptance",
+    "requested": 1,
+    "rendered": 0,
+    "failed": [
+      {
+        "id": "c1",
+        "status": "failed",
+        "error": "[\n  {\n    \"code\": \"unrecognized_keys\",\n    \"keys\": [\n      \"font\",\n      \"color\"\n    ],\n    \"path\": [\n      \"elements\",\n      0\n    ],\n    \"message\": \"Unrecognized keys: \\\"font\\\", \\\"color\\\"\"\n  },\n  {\n    \"code\": \"unrecognized_keys\",\n    \"keys\": [\n      \"color\"\n    ],\n    \"path\": [\n      \"elements\",\n      1\n    ],\n    \"message\": \"Unrecognized key: \\\"color\\\"\"\n  },\n  {\n    \"expected\": \"number\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"elements\",\n      2,\n      \"count\"\n    ],\n    \"message\": \"Invalid input: expected number, received undefined\"\n  },\n  {\n    \"expected\": \"string\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"elements\",\n      2,\n      \"label\"\n    ],\n    \"message\": \"Invalid input: expected string, received undefined\"\n  },\n  {\n    \"code\": \"unrecognized_keys\",\n    \"keys\": [\n      \"items\"\n    ],\n    \"path\": [\n      \"elements\",\n      2\n    ],\n    \"message\": \"Unrecognized key: \\\"items\\\"\"\n  },\n  {\n    \"expected\": \"number\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"elements\",\n      3,\n      \"count\"\n    ],\n    \"message\": \"Invalid input: expected number, received undefined\"\n  },\n  {\n    \"expected\": \"string\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"elements\",\n      3,\n      \"label\"\n    ],\n    \"message\": \"Invalid input: expected string, received undefined\"\n  },\n  {\n    \"code\": \"unrecognized_keys\",\n    \"keys\": [\n      \"items\"\n    ],\n    \"path\": [\n      \"elements\",\n      3\n    ],\n    \"message\": \"Unrecognized key: \\\"items\\\"\"\n  },\n  {\n    \"expected\": \"number\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"elements\",\n      4,\n      \"count\"\n    ],\n    \"message\": \"Invalid input: expected number, received undefined\"\n  },\n  {\n    \"expected\": \"string\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"elements\",\n      4,\n      \"label\"\n    ],\n    \"message"
+      }
+    ],
+    "scores": [
+      {
+        "id": "prior",
+        "score": 88,
+        "sha256": "da27558f491b892ba20f2527a04406fe5f2303fc236e1be05f934092ff278a3b",
+        "review": {
+          "id": "6f0004159b0dade6",
+          "scores": {
+            "accuracy": 5,
+            "originality": 4,
+            "composition": 4,
+            "impact": 4,
+            "clarity": 5,
+            "narrative": 4,
+            "modeValue": 5,
+            "technical": 5
+          },
+          "factError": false,
+          "reason": "Shows all three stated values, marks the data as illustrative, and makes Science visibly the largest. Bar lengths closely match the counts. The typography and restrained palette are polished and the chart reads clearly.",
+          "repair": "No material repair needed; optionally tighten the Poetry and History bar lengths slightly to match their ratios more exactly."
+        },
+        "concept": "Aligned magnitude: three horizontal ruled lengths share one baseline, with exact values at their ends. Science is longest, making the comparison immediate while preserving the illustrative framing and adding no cause.",
+        "blindId": "6f0004159b0dade6"
+      }
+    ],
+    "best": {
+      "score": 88,
+      "sha256": "da27558f491b892ba20f2527a04406fe5f2303fc236e1be05f934092ff278a3b",
+      "id": "prior"
+    }
+  }
+]

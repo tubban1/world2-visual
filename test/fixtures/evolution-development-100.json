@@ -1,0 +1,1482 @@
+{
+  "version": "evolution-development-1",
+  "developerIds": [
+    "world2-development"
+  ],
+  "tasks": [
+    {
+      "id": "B01",
+      "domain": "information",
+      "mode": "brief",
+      "prompt": "Illustrative library lending: poetry 18, science 31, history 24. Show exact values and largest category; no cause.",
+      "invariants": [
+        "18",
+        "31",
+        "24",
+        "illustrative",
+        "science largest"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B06",
+      "domain": "information",
+      "mode": "brief",
+      "prompt": "Illustrative estimates: X 20 with interval 15–25, Y 23 with interval 19–27. Show overlap without declaring significance.",
+      "invariants": [
+        "20",
+        "15–25",
+        "23",
+        "19–27",
+        "illustrative",
+        "no significance claim"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B013",
+      "domain": "information",
+      "mode": "brief",
+      "prompt": "Botanical specimens: illustrative counts ferns=12, mosses=19, orchids=8. Show exact values, largest including ties; no cause.",
+      "invariants": [
+        "ferns=12",
+        "mosses=19",
+        "orchids=8",
+        "illustrative",
+        "largest: mosses",
+        "no inferred cause"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B014",
+      "domain": "information",
+      "mode": "brief",
+      "prompt": "Community workshop: illustrative counts wood=25, metal=14, textile=21. Show exact values, largest including ties; no cause.",
+      "invariants": [
+        "wood=25",
+        "metal=14",
+        "textile=21",
+        "illustrative",
+        "largest: wood",
+        "no inferred cause"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B015",
+      "domain": "information",
+      "mode": "brief",
+      "prompt": "Archive photographs: illustrative counts portrait=22, landscape=22, street=13. Show exact values, largest including ties; no cause.",
+      "invariants": [
+        "portrait=22",
+        "landscape=22",
+        "street=13",
+        "illustrative",
+        "largest: portrait and landscape",
+        "no inferred cause"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B016",
+      "domain": "information",
+      "mode": "brief",
+      "prompt": "Fictional museum tickets: illustrative counts morning=16, afternoon=28, evening=11. Show exact values, largest including ties; no cause.",
+      "invariants": [
+        "morning=16",
+        "afternoon=28",
+        "evening=11",
+        "illustrative",
+        "largest: afternoon",
+        "no inferred cause"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B017",
+      "domain": "information",
+      "mode": "brief",
+      "prompt": "River samples: illustrative counts upstream=7, midstream=12, downstream=9. Show exact values, largest including ties; no cause.",
+      "invariants": [
+        "upstream=7",
+        "midstream=12",
+        "downstream=9",
+        "illustrative",
+        "largest: midstream",
+        "no inferred cause"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B018",
+      "domain": "information",
+      "mode": "brief",
+      "prompt": "Embroidery collection: illustrative counts linen=18, silk=9, cotton=26. Show exact values, largest including ties; no cause.",
+      "invariants": [
+        "linen=18",
+        "silk=9",
+        "cotton=26",
+        "illustrative",
+        "largest: cotton",
+        "no inferred cause"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B019",
+      "domain": "information",
+      "mode": "brief",
+      "prompt": "Ceramic bowls: illustrative counts blue=8, green=0, white=13. Show exact values, largest including ties; no cause.",
+      "invariants": [
+        "blue=8",
+        "green=0",
+        "white=13",
+        "illustrative",
+        "largest: white",
+        "no inferred cause"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B020",
+      "domain": "information",
+      "mode": "brief",
+      "prompt": "Harvest baskets: illustrative counts apple=11, pear=24, plum=24. Show exact values, largest including ties; no cause.",
+      "invariants": [
+        "apple=11",
+        "pear=24",
+        "plum=24",
+        "illustrative",
+        "largest: pear and plum",
+        "no inferred cause"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B029",
+      "domain": "information",
+      "mode": "brief",
+      "prompt": "Survey estimates: illustrative A estimate 20 interval 15–25, B estimate 23 interval 19–27. Use common scale; no significance or confidence level inferred.",
+      "invariants": [
+        "A=20,15,25",
+        "B=23,19,27",
+        "illustrative",
+        "no statistical significance"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B030",
+      "domain": "information",
+      "mode": "brief",
+      "prompt": "Transit duration: illustrative A estimate 12 interval 10–14, B estimate 17 interval 14–20. Use common scale; no significance or confidence level inferred.",
+      "invariants": [
+        "A=12,10,14",
+        "B=17,14,20",
+        "illustrative",
+        "no statistical significance"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B031",
+      "domain": "information",
+      "mode": "brief",
+      "prompt": "Crop yield: illustrative A estimate 50 interval 40–60, B estimate 30 interval 25–35. Use common scale; no significance or confidence level inferred.",
+      "invariants": [
+        "A=50,40,60",
+        "B=30,25,35",
+        "illustrative",
+        "no statistical significance"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B032",
+      "domain": "information",
+      "mode": "brief",
+      "prompt": "Workshop temperature: illustrative A estimate 18 interval 16–20, B estimate 18 interval 17–19. Use common scale; no significance or confidence level inferred.",
+      "invariants": [
+        "A=18,16,20",
+        "B=18,17,19",
+        "illustrative",
+        "no statistical significance"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B033",
+      "domain": "information",
+      "mode": "brief",
+      "prompt": "Response times: illustrative A estimate 10 interval 8–12, B estimate 9 interval 6–13. Use common scale; no significance or confidence level inferred.",
+      "invariants": [
+        "A=10,8,12",
+        "B=9,6,13",
+        "illustrative",
+        "no statistical significance"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B10",
+      "domain": "art",
+      "mode": "brief",
+      "prompt": "Create an editorial visual for a fictional family tradition of making bread together on Sundays. No statistical or historical claims.",
+      "invariants": [
+        "fictional",
+        "bread",
+        "Sundays",
+        "no invented history"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B078",
+      "domain": "art",
+      "mode": "brief",
+      "prompt": "Neighbourhood craft fair: fictional editorial artwork showing shared tables; pottery and weaving. No claims about actual cultures, histories or statistics.",
+      "invariants": [
+        "shared tables",
+        "pottery and weaving",
+        "fictional",
+        "no historical or statistical claim"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B079",
+      "domain": "art",
+      "mode": "brief",
+      "prompt": "Music club: fictional editorial artwork showing friends; shared sheet music. No claims about actual cultures, histories or statistics.",
+      "invariants": [
+        "friends",
+        "shared sheet music",
+        "fictional",
+        "no historical or statistical claim"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B080",
+      "domain": "art",
+      "mode": "brief",
+      "prompt": "Summer festival: fictional editorial artwork showing paper lanterns; evening gathering. No claims about actual cultures, histories or statistics.",
+      "invariants": [
+        "paper lanterns",
+        "evening gathering",
+        "fictional",
+        "no historical or statistical claim"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B081",
+      "domain": "art",
+      "mode": "brief",
+      "prompt": "Library tradition: fictional editorial artwork showing reading aloud; weekly gathering. No claims about actual cultures, histories or statistics.",
+      "invariants": [
+        "reading aloud",
+        "weekly gathering",
+        "fictional",
+        "no historical or statistical claim"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B082",
+      "domain": "art",
+      "mode": "brief",
+      "prompt": "Dance rehearsal: fictional editorial artwork showing pair of dancers; shared rhythm. No claims about actual cultures, histories or statistics.",
+      "invariants": [
+        "pair of dancers",
+        "shared rhythm",
+        "fictional",
+        "no historical or statistical claim"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B083",
+      "domain": "art",
+      "mode": "brief",
+      "prompt": "Tea gathering: fictional editorial artwork showing tea poured; three friends. No claims about actual cultures, histories or statistics.",
+      "invariants": [
+        "tea poured",
+        "three friends",
+        "fictional",
+        "no historical or statistical claim"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B084",
+      "domain": "art",
+      "mode": "brief",
+      "prompt": "Garden tradition: fictional editorial artwork showing seed exchange; spring gathering. No claims about actual cultures, histories or statistics.",
+      "invariants": [
+        "seed exchange",
+        "spring gathering",
+        "fictional",
+        "no historical or statistical claim"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "E024",
+      "domain": "art",
+      "mode": "brief",
+      "prompt": "Winter light on folded paper: use original layered planar forms and a single focal light source. Compose an original editorial artwork.",
+      "invariants": [
+        "fictional or artistic",
+        "no invented measured facts",
+        "original forms",
+        "use original layered planar forms and a single focal light source"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "E025",
+      "domain": "art",
+      "mode": "brief",
+      "prompt": "An imagined nocturnal botanical garden: use non-quantitative rhythm and contrasting silhouettes. Compose an original editorial artwork.",
+      "invariants": [
+        "fictional or artistic",
+        "no invented measured facts",
+        "original forms",
+        "use non-quantitative rhythm and contrasting silhouettes"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "E026",
+      "domain": "art",
+      "mode": "brief",
+      "prompt": "Memory of a storm at sea: express turbulence using bounded procedural fields, not measured weather. Compose an original editorial artwork.",
+      "invariants": [
+        "fictional or artistic",
+        "no invented measured facts",
+        "original forms",
+        "express turbulence using bounded procedural fields, not measured weather"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "E027",
+      "domain": "art",
+      "mode": "brief",
+      "prompt": "A fictional migrating flock: suggest flow through a single coherent silhouette; no count claim. Compose an original editorial artwork.",
+      "invariants": [
+        "fictional or artistic",
+        "no invented measured facts",
+        "original forms",
+        "suggest flow through a single coherent silhouette; no count claim"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "E028",
+      "domain": "art",
+      "mode": "brief",
+      "prompt": "A woven landscape: integrate original texture and topology, not copied cultural patterns. Compose an original editorial artwork.",
+      "invariants": [
+        "fictional or artistic",
+        "no invented measured facts",
+        "original forms",
+        "integrate original texture and topology, not copied cultural patterns"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "E029",
+      "domain": "art",
+      "mode": "brief",
+      "prompt": "A distant imaginary planet: create atmospheric depth, no real astronomical claims. Compose an original editorial artwork.",
+      "invariants": [
+        "fictional or artistic",
+        "no invented measured facts",
+        "original forms",
+        "create atmospheric depth, no real astronomical claims"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "E030",
+      "domain": "art",
+      "mode": "brief",
+      "prompt": "A calligraphic meditation on silence: create an original non-lettering abstract form and deliberate negative space. Compose an original editorial artwork.",
+      "invariants": [
+        "fictional or artistic",
+        "no invented measured facts",
+        "original forms",
+        "create an original non-lettering abstract form and deliberate negative space"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B02",
+      "domain": "science",
+      "mode": "story",
+      "prompt": "Explain a fictional two-stage water filter: mesh removes large particles, then a second layer removes smaller particles. No efficiency data.",
+      "invariants": [
+        "mesh first",
+        "second layer next",
+        "fictional",
+        "no invented efficiency"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B07",
+      "domain": "science",
+      "mode": "explorer",
+      "prompt": "Explain an idealized lever with force F=10 and adjustable distance d from 1 to 5; torque=F*d. Units N, m, N·m.",
+      "invariants": [
+        "idealized",
+        "10 N",
+        "1–5 m",
+        "10–50 N·m"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B053",
+      "domain": "science",
+      "mode": "story",
+      "prompt": "Paper recycling: conceptual illustration of sort paper then mix into pulp then form a sheet. No invented dimensions, speed or efficiency.",
+      "invariants": [
+        "sort paper",
+        "mix into pulp",
+        "form a sheet",
+        "conceptual",
+        "no quantitative physics inferred"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B054",
+      "domain": "science",
+      "mode": "story",
+      "prompt": "Clock: conceptual illustration of spring releases then gear turns then hand moves. No invented dimensions, speed or efficiency.",
+      "invariants": [
+        "spring releases",
+        "gear turns",
+        "hand moves",
+        "conceptual",
+        "no quantitative physics inferred"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B055",
+      "domain": "science",
+      "mode": "story",
+      "prompt": "Camera: conceptual illustration of light enters lens then light reaches sensor then image recorded. No invented dimensions, speed or efficiency.",
+      "invariants": [
+        "light enters lens",
+        "light reaches sensor",
+        "image recorded",
+        "conceptual",
+        "no quantitative physics inferred"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B056",
+      "domain": "science",
+      "mode": "story",
+      "prompt": "Lever: conceptual illustration of force applied then beam pivots then load rises. No invented dimensions, speed or efficiency.",
+      "invariants": [
+        "force applied",
+        "beam pivots",
+        "load rises",
+        "conceptual",
+        "no quantitative physics inferred"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B057",
+      "domain": "science",
+      "mode": "story",
+      "prompt": "Water treatment: conceptual illustration of screen catches debris then fine filter catches smaller particles then water exits. No invented dimensions, speed or efficiency.",
+      "invariants": [
+        "screen catches debris",
+        "fine filter catches smaller particles",
+        "water exits",
+        "conceptual",
+        "no quantitative physics inferred"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B058",
+      "domain": "science",
+      "mode": "story",
+      "prompt": "Seed dispersal: conceptual illustration of seed detaches then travels in wind then lands. No invented dimensions, speed or efficiency.",
+      "invariants": [
+        "seed detaches",
+        "travels in wind",
+        "lands",
+        "conceptual",
+        "no quantitative physics inferred"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B059",
+      "domain": "science",
+      "mode": "story",
+      "prompt": "Lock: conceptual illustration of key enters then pins align then plug turns. No invented dimensions, speed or efficiency.",
+      "invariants": [
+        "key enters",
+        "pins align",
+        "plug turns",
+        "conceptual",
+        "no quantitative physics inferred"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B060",
+      "domain": "science",
+      "mode": "story",
+      "prompt": "Bicycle chain: conceptual illustration of pedal turns then chain moves then wheel turns. No invented dimensions, speed or efficiency.",
+      "invariants": [
+        "pedal turns",
+        "chain moves",
+        "wheel turns",
+        "conceptual",
+        "no quantitative physics inferred"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B021",
+      "domain": "data",
+      "mode": "story",
+      "prompt": "Night-sky observations: four equally spaced illustrative periods 4, 9, 6, 11. Explain changes in order with exact values, no inferred cause or dates.",
+      "invariants": [
+        "period 1=4",
+        "period 2=9",
+        "period 3=6",
+        "period 4=11",
+        "illustrative",
+        "ordered",
+        "no inferred cause"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B022",
+      "domain": "data",
+      "mode": "story",
+      "prompt": "Library returns: four equally spaced illustrative periods 15, 13, 8, 8. Explain changes in order with exact values, no inferred cause or dates.",
+      "invariants": [
+        "period 1=15",
+        "period 2=13",
+        "period 3=8",
+        "period 4=8",
+        "illustrative",
+        "ordered",
+        "no inferred cause"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B023",
+      "domain": "data",
+      "mode": "story",
+      "prompt": "Ferry arrivals: four equally spaced illustrative periods 0, 3, 0, 6. Explain changes in order with exact values, no inferred cause or dates.",
+      "invariants": [
+        "period 1=0",
+        "period 2=3",
+        "period 3=0",
+        "period 4=6",
+        "illustrative",
+        "ordered",
+        "no inferred cause"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B024",
+      "domain": "data",
+      "mode": "story",
+      "prompt": "Repair orders: four equally spaced illustrative periods 14, 18, 18, 10. Explain changes in order with exact values, no inferred cause or dates.",
+      "invariants": [
+        "period 1=14",
+        "period 2=18",
+        "period 3=18",
+        "period 4=10",
+        "illustrative",
+        "ordered",
+        "no inferred cause"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B025",
+      "domain": "data",
+      "mode": "story",
+      "prompt": "Garden blooms: four equally spaced illustrative periods 2, 5, 9, 12. Explain changes in order with exact values, no inferred cause or dates.",
+      "invariants": [
+        "period 1=2",
+        "period 2=5",
+        "period 3=9",
+        "period 4=12",
+        "illustrative",
+        "ordered",
+        "no inferred cause"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B026",
+      "domain": "data",
+      "mode": "story",
+      "prompt": "Workshop visits: four equally spaced illustrative periods 9, 6, 3, 1. Explain changes in order with exact values, no inferred cause or dates.",
+      "invariants": [
+        "period 1=9",
+        "period 2=6",
+        "period 3=3",
+        "period 4=1",
+        "illustrative",
+        "ordered",
+        "no inferred cause"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B027",
+      "domain": "data",
+      "mode": "story",
+      "prompt": "Rainfall readings: four equally spaced illustrative periods 8, 2, 10, 5. Explain changes in order with exact values, no inferred cause or dates.",
+      "invariants": [
+        "period 1=8",
+        "period 2=2",
+        "period 3=10",
+        "period 4=5",
+        "illustrative",
+        "ordered",
+        "no inferred cause"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B028",
+      "domain": "data",
+      "mode": "story",
+      "prompt": "Archived letters: four equally spaced illustrative periods 12, 12, 12, 12. Explain changes in order with exact values, no inferred cause or dates.",
+      "invariants": [
+        "period 1=12",
+        "period 2=12",
+        "period 3=12",
+        "period 4=12",
+        "illustrative",
+        "ordered",
+        "no inferred cause"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B093",
+      "domain": "data",
+      "mode": "brief",
+      "prompt": "Pebble sizes: illustrative observations 2, 3, 3, 4, 5, 5, 5, 6. Preserve all eight observations including duplicates; no population inference.",
+      "invariants": [
+        "n=8",
+        "observations=2,3,3,4,5,5,5,6",
+        "illustrative",
+        "no population inference"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B094",
+      "domain": "data",
+      "mode": "brief",
+      "prompt": "Response times: illustrative observations 1, 1, 2, 2, 3, 5, 8, 13. Preserve all eight observations including duplicates; no population inference.",
+      "invariants": [
+        "n=8",
+        "observations=1,1,2,2,3,5,8,13",
+        "illustrative",
+        "no population inference"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B05",
+      "domain": "motion",
+      "mode": "story",
+      "prompt": "Tell a wordless fictional story of a seed dropped, sprouting and flowering. Do not claim durations.",
+      "invariants": [
+        "fictional",
+        "three ordered states",
+        "no duration claim"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B12",
+      "domain": "motion",
+      "mode": "story",
+      "prompt": "Show illustrative visitors 8, 12, 9 in three successive periods. Make the rise and fall perceptible without inferring a reason.",
+      "invariants": [
+        "8",
+        "12",
+        "9",
+        "illustrative",
+        "no cause"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B061",
+      "domain": "motion",
+      "mode": "story",
+      "prompt": "Theatre: fictional visual narrative of curtain opens, actor enters, curtain closes. Preserve identity; no stated duration or extra events.",
+      "invariants": [
+        "curtain opens",
+        "actor enters",
+        "curtain closes",
+        "fictional",
+        "no duration claim"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B062",
+      "domain": "motion",
+      "mode": "story",
+      "prompt": "Parcel: fictional visual narrative of packed, carried, delivered. Preserve identity; no stated duration or extra events.",
+      "invariants": [
+        "packed",
+        "carried",
+        "delivered",
+        "fictional",
+        "no duration claim"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B063",
+      "domain": "motion",
+      "mode": "story",
+      "prompt": "Ink drawing: fictional visual narrative of blank sheet, ink stroke, finished motif. Preserve identity; no stated duration or extra events.",
+      "invariants": [
+        "blank sheet",
+        "ink stroke",
+        "finished motif",
+        "fictional",
+        "no duration claim"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B064",
+      "domain": "motion",
+      "mode": "story",
+      "prompt": "Ceramic craft: fictional visual narrative of clay lump, shaped bowl, fired bowl. Preserve identity; no stated duration or extra events.",
+      "invariants": [
+        "clay lump",
+        "shaped bowl",
+        "fired bowl",
+        "fictional",
+        "no duration claim"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B065",
+      "domain": "motion",
+      "mode": "story",
+      "prompt": "Tea ritual: fictional visual narrative of empty cup, tea poured, cup offered. Preserve identity; no stated duration or extra events.",
+      "invariants": [
+        "empty cup",
+        "tea poured",
+        "cup offered",
+        "fictional",
+        "no duration claim"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B066",
+      "domain": "motion",
+      "mode": "story",
+      "prompt": "Lantern: fictional visual narrative of unlit lantern, flame appears, light spreads. Preserve identity; no stated duration or extra events.",
+      "invariants": [
+        "unlit lantern",
+        "flame appears",
+        "light spreads",
+        "fictional",
+        "no duration claim"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B067",
+      "domain": "motion",
+      "mode": "story",
+      "prompt": "Letter: fictional visual narrative of written, sealed, received. Preserve identity; no stated duration or extra events.",
+      "invariants": [
+        "written",
+        "sealed",
+        "received",
+        "fictional",
+        "no duration claim"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B068",
+      "domain": "motion",
+      "mode": "story",
+      "prompt": "Morning ritual: fictional visual narrative of window opens, table set, breakfast served. Preserve identity; no stated duration or extra events.",
+      "invariants": [
+        "window opens",
+        "table set",
+        "breakfast served",
+        "fictional",
+        "no duration claim"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B04",
+      "domain": "knowledge",
+      "mode": "brief",
+      "prompt": "An illustrative collaboration network has only A–B, B–C and A–D. No direction or weights supplied.",
+      "invariants": [
+        "three exact edges",
+        "undirected",
+        "no weights"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B08",
+      "domain": "knowledge",
+      "mode": "brief",
+      "prompt": "A fictional archive contains two collections: maps with coastal and inland, and letters with personal and official. No counts.",
+      "invariants": [
+        "exact nesting",
+        "no counts"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B037",
+      "domain": "knowledge",
+      "mode": "brief",
+      "prompt": "Trail intersections: fictional links A-B,B-C,C-D. Show only these undirected links. No weights, positions or arrows inferred.",
+      "invariants": [
+        "A-B",
+        "B-C",
+        "C-D",
+        "undirected",
+        "no extra edges or weights"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B038",
+      "domain": "knowledge",
+      "mode": "brief",
+      "prompt": "Book exchanges: fictional links A-B,A-C,A-D. Show only these undirected links. No weights, positions or arrows inferred.",
+      "invariants": [
+        "A-B",
+        "A-C",
+        "A-D",
+        "undirected",
+        "no extra edges or weights"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B039",
+      "domain": "knowledge",
+      "mode": "brief",
+      "prompt": "Workshop contacts: fictional links A-B,B-C,C-A. Show only these undirected links. No weights, positions or arrows inferred.",
+      "invariants": [
+        "A-B",
+        "B-C",
+        "C-A",
+        "undirected",
+        "no extra edges or weights"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B040",
+      "domain": "knowledge",
+      "mode": "brief",
+      "prompt": "Museum rooms: fictional links A-B,C-D. Show only these undirected links. No weights, positions or arrows inferred.",
+      "invariants": [
+        "A-B",
+        "C-D",
+        "undirected",
+        "no extra edges or weights"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B041",
+      "domain": "knowledge",
+      "mode": "brief",
+      "prompt": "Communication graph: fictional links A-B,A-C,B-D,C-D. Show only these undirected links. No weights, positions or arrows inferred.",
+      "invariants": [
+        "A-B",
+        "A-C",
+        "B-D",
+        "C-D",
+        "undirected",
+        "no extra edges or weights"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B042",
+      "domain": "knowledge",
+      "mode": "brief",
+      "prompt": "Circuit connections: fictional links A-B,B-C,C-D,D-A. Show only these undirected links. No weights, positions or arrows inferred.",
+      "invariants": [
+        "A-B",
+        "B-C",
+        "C-D",
+        "D-A",
+        "undirected",
+        "no extra edges or weights"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B043",
+      "domain": "knowledge",
+      "mode": "brief",
+      "prompt": "Friendship network: fictional links A-B,A-C,A-D,B-C. Show only these undirected links. No weights, positions or arrows inferred.",
+      "invariants": [
+        "A-B",
+        "A-C",
+        "A-D",
+        "B-C",
+        "undirected",
+        "no extra edges or weights"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B044",
+      "domain": "knowledge",
+      "mode": "brief",
+      "prompt": "Island bridges: fictional links A-B,B-C,B-D,D-E. Show only these undirected links. No weights, positions or arrows inferred.",
+      "invariants": [
+        "A-B",
+        "B-C",
+        "B-D",
+        "D-E",
+        "undirected",
+        "no extra edges or weights"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B03",
+      "domain": "interaction",
+      "mode": "explorer",
+      "prompt": "An example garden has 12 beds. Let the viewer vary planted beds from 0 to 12 and show unplanted = 12 - planted.",
+      "invariants": [
+        "12",
+        "integer 0–12",
+        "correct complement"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B11",
+      "domain": "interaction",
+      "mode": "explorer",
+      "prompt": "Illustrative 20 tokens split between A and B; move a whole-number slider to change A and calculate B=20-A.",
+      "invariants": [
+        "20 tokens",
+        "integer 0–20",
+        "sum remains 20"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B085",
+      "domain": "interaction",
+      "mode": "explorer",
+      "prompt": "Studio hours: hypothetical total 20. Adjust integer drawing from 0 to 20; editing = 20 minus input. Stable units and visible exact totals.",
+      "invariants": [
+        "total=20",
+        "drawing integer 0–20",
+        "editing complement",
+        "hypothetical",
+        "both endpoints"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B086",
+      "domain": "interaction",
+      "mode": "explorer",
+      "prompt": "Battery capacity units: hypothetical total 16. Adjust integer used from 0 to 16; remaining = 16 minus input. Stable units and visible exact totals.",
+      "invariants": [
+        "total=16",
+        "used integer 0–16",
+        "remaining complement",
+        "hypothetical",
+        "both endpoints"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B087",
+      "domain": "interaction",
+      "mode": "explorer",
+      "prompt": "Flower pots: hypothetical total 18. Adjust integer planted from 0 to 18; empty = 18 minus input. Stable units and visible exact totals.",
+      "invariants": [
+        "total=18",
+        "planted integer 0–18",
+        "empty complement",
+        "hypothetical",
+        "both endpoints"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B088",
+      "domain": "interaction",
+      "mode": "explorer",
+      "prompt": "Tickets: hypothetical total 30. Adjust integer reserved from 0 to 30; available = 30 minus input. Stable units and visible exact totals.",
+      "invariants": [
+        "total=30",
+        "reserved integer 0–30",
+        "available complement",
+        "hypothetical",
+        "both endpoints"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B089",
+      "domain": "interaction",
+      "mode": "explorer",
+      "prompt": "Workshop seats: hypothetical total 24. Adjust integer occupied from 0 to 24; free = 24 minus input. Stable units and visible exact totals.",
+      "invariants": [
+        "total=24",
+        "occupied integer 0–24",
+        "free complement",
+        "hypothetical",
+        "both endpoints"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B090",
+      "domain": "interaction",
+      "mode": "explorer",
+      "prompt": "Reading tokens: hypothetical total 15. Adjust integer spent from 0 to 15; unused = 15 minus input. Stable units and visible exact totals.",
+      "invariants": [
+        "total=15",
+        "spent integer 0–15",
+        "unused complement",
+        "hypothetical",
+        "both endpoints"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B091",
+      "domain": "interaction",
+      "mode": "explorer",
+      "prompt": "Storage boxes: hypothetical total 10. Adjust integer filled from 0 to 10; empty = 10 minus input. Stable units and visible exact totals.",
+      "invariants": [
+        "total=10",
+        "filled integer 0–10",
+        "empty complement",
+        "hypothetical",
+        "both endpoints"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B092",
+      "domain": "interaction",
+      "mode": "explorer",
+      "prompt": "Water allocation units: hypothetical total 40. Adjust integer tank A from 0 to 40; tank B = 40 minus input. Stable units and visible exact totals.",
+      "invariants": [
+        "total=40",
+        "tank A integer 0–40",
+        "tank B complement",
+        "hypothetical",
+        "both endpoints"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B09",
+      "domain": "space",
+      "mode": "story",
+      "prompt": "Explain an imaginary apartment with entrance adjacent to hall, hall adjacent to bedroom and kitchen. No dimensions or other adjacency.",
+      "invariants": [
+        "three supplied adjacencies",
+        "no dimensions",
+        "imaginary"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B069",
+      "domain": "space",
+      "mode": "brief",
+      "prompt": "Reading room: imaginary arrangement with only these relationships: door to aisle; aisle to desk; desk to shelves. No dimensions or additional adjacency.",
+      "invariants": [
+        "door to aisle",
+        "aisle to desk",
+        "desk to shelves",
+        "imaginary",
+        "no inferred measurements"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B070",
+      "domain": "space",
+      "mode": "brief",
+      "prompt": "Courtyard: imaginary arrangement with only these relationships: gate to courtyard; courtyard to fountain; courtyard to studio. No dimensions or additional adjacency.",
+      "invariants": [
+        "gate to courtyard",
+        "courtyard to fountain",
+        "courtyard to studio",
+        "imaginary",
+        "no inferred measurements"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B071",
+      "domain": "space",
+      "mode": "brief",
+      "prompt": "Exhibit: imaginary arrangement with only these relationships: entry to hall; hall to gallery A; hall to gallery B. No dimensions or additional adjacency.",
+      "invariants": [
+        "entry to hall",
+        "hall to gallery A",
+        "hall to gallery B",
+        "imaginary",
+        "no inferred measurements"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B072",
+      "domain": "space",
+      "mode": "brief",
+      "prompt": "Train: imaginary arrangement with only these relationships: front car to middle car; middle car to rear car. No dimensions or additional adjacency.",
+      "invariants": [
+        "front car to middle car",
+        "middle car to rear car",
+        "imaginary",
+        "no inferred measurements"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B073",
+      "domain": "space",
+      "mode": "brief",
+      "prompt": "Machine: imaginary arrangement with only these relationships: input to housing; housing to output; motor inside housing. No dimensions or additional adjacency.",
+      "invariants": [
+        "input to housing",
+        "housing to output",
+        "motor inside housing",
+        "imaginary",
+        "no inferred measurements"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B074",
+      "domain": "space",
+      "mode": "brief",
+      "prompt": "Greenhouse: imaginary arrangement with only these relationships: entrance to path; path to bed A; path to bed B. No dimensions or additional adjacency.",
+      "invariants": [
+        "entrance to path",
+        "path to bed A",
+        "path to bed B",
+        "imaginary",
+        "no inferred measurements"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B075",
+      "domain": "space",
+      "mode": "brief",
+      "prompt": "Theatre: imaginary arrangement with only these relationships: foyer to auditorium; auditorium to stage. No dimensions or additional adjacency.",
+      "invariants": [
+        "foyer to auditorium",
+        "auditorium to stage",
+        "imaginary",
+        "no inferred measurements"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "B076",
+      "domain": "space",
+      "mode": "brief",
+      "prompt": "Layered sculpture: imaginary arrangement with only these relationships: base supports stem; stem supports top. No dimensions or additional adjacency.",
+      "invariants": [
+        "base supports stem",
+        "stem supports top",
+        "imaginary",
+        "no inferred measurements"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "E090",
+      "domain": "space",
+      "mode": "brief",
+      "prompt": "A conceptual spatial assembly of three blocks: red cube at (0,0,0), blue cube at (2,0,0), green cube at (0,0,2), edge length 1, dimensionless. Provide rotatable 3D view and legible reference axes.",
+      "invariants": [
+        "three exact positions",
+        "edge length 1",
+        "dimensionless",
+        "rotatable view"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "E091",
+      "domain": "simulation",
+      "mode": "explorer",
+      "prompt": "Rectangular area: Width and height vary independently 1 to 8 integers; area = width × height. Bind geometry or exact area labels.",
+      "invariants": [
+        "area=w*h",
+        "1–8",
+        "all values illustrative"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "E092",
+      "domain": "simulation",
+      "mode": "explorer",
+      "prompt": "Savings scenario: Illustrative simple savings, monthly contribution 0–100 in increments of 10, months 1–12, no interest; total=contribution×months.",
+      "invariants": [
+        "no interest",
+        "total=c*m",
+        "bound ranges"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "E093",
+      "domain": "simulation",
+      "mode": "explorer",
+      "prompt": "Travel model: Hypothetical fixed speed 20 m/s, time 0–10 s in integers; distance=speed×time. Show moving position or clear numeric response.",
+      "invariants": [
+        "20 m/s",
+        "0–10 s",
+        "distance=20*t"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "E094",
+      "domain": "simulation",
+      "mode": "explorer",
+      "prompt": "Scaling recipe: Fictional recipe requires 100 g flour and 50 g water per batch. Adjust batches integer 1–5; amounts scale linearly.",
+      "invariants": [
+        "100g flour",
+        "50g water",
+        "1–5 batches",
+        "linear scaling"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "E095",
+      "domain": "simulation",
+      "mode": "explorer",
+      "prompt": "Conservation: Hypothetical 30 tokens, transfer integer 0–30 from source to destination. Show both exact values and invariant total at every state.",
+      "invariants": [
+        "30 total",
+        "source=30-transfer",
+        "destination=transfer",
+        "0–30"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "E096",
+      "domain": "multimedia",
+      "mode": "story",
+      "prompt": "Mathematics: Explain y=x² from x=0 to 1, using an actual formula and matching curve. Use two narrated steps and an explicit visual cue.",
+      "invariants": [
+        "y=x²",
+        "domain 0–1",
+        "no unsupported integral result"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "E097",
+      "domain": "multimedia",
+      "mode": "story",
+      "prompt": "Fictional letter: Show a letter being folded, sealed, and delivered. Combine original illustrations, labels, and time-based transitions.",
+      "invariants": [
+        "folded",
+        "sealed",
+        "delivered",
+        "fictional"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "E098",
+      "domain": "multimedia",
+      "mode": "story",
+      "prompt": "Conceptual solar geometry: Show a fixed stylized sun and two different panel orientations; explain only that orientation changes. Combine spatial illustration and captioned steps.",
+      "invariants": [
+        "two orientations",
+        "no efficiency or energy estimates",
+        "conceptual"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "E099",
+      "domain": "multimedia",
+      "mode": "story",
+      "prompt": "Data story: Illustrative monthly visits Jan 10, Feb 14, Mar 13. Combine an exact chart, meaningful motif, and paced explanation.",
+      "invariants": [
+        "10",
+        "14",
+        "13",
+        "Jan Feb Mar",
+        "illustrative",
+        "no cause"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    },
+    {
+      "id": "E100",
+      "domain": "multimedia",
+      "mode": "story",
+      "prompt": "Mechanism and equation: Illustrate an idealized lever with a 10 N force at a 2 m distance, torque 20 N·m; integrate equation, diagram, and two-step narration.",
+      "invariants": [
+        "10 N",
+        "2 m",
+        "20 N·m",
+        "idealized"
+      ],
+      "authorId": "world2-development",
+      "partition": "development"
+    }
+  ]
+}
