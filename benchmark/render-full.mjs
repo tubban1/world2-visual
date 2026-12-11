@@ -1,0 +1,70 @@
+import {chromium} from "playwright-core";import {spawn} from "node:child_process";import {mkdir,readFile,writeFile} from "node:fs/promises";import {join,resolve} from "node:path";import {createHash} from "node:crypto";import {project} from "../lib/presentation.mjs";import {compileSemantic} from "../lib/semantic-story.mjs";import assert from "node:assert/strict";
+const out=resolve(process.argv[2]||".full-eval"),rows=JSON.parse(await readFile(join(out,"authored.json"))),base="http://127.0.0.1:4182";
+const child=spawn(process.execPath,["scripts/dev.mjs"],{stdio:["ignore","pipe","pipe"]});let browser;const report=[];
+const sha=b=>createHash("sha256").update(b).digest("hex");
+async function rpc(name,args){const res=await fetch(base+"/mcp",{method:"POST",headers:{"content-type":"application/json",accept:"application/json, text/event-stream"},body:JSON.stringify({jsonrpc:"2.0",id:1,method:"tools/call",params:{name,arguments:args}})});const j=await res.json();assert.ok(j.result&&!j.result.isError,j.result?.content?.[0]?.text??JSON.stringify(j));return j.result}
+try{
+ await new Promise((r,j)=>{const t=setTimeout(()=>j(Error("Server startup")),10000);child.stdout.on("data",b=>{if(String(b).includes("4182")){clearTimeout(t);r()}});child.once("exit",j)});child.stderr.resume();
+ browser=await chromium.launch({executablePath:process.env.CHROME_PATH||"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",headless:true,args:["--enable-unsafe-swiftshader","--use-angle=swiftshader"]});
+ const ctx=await browser.newContext({viewport:{width:1120,height:960},reducedMotion:"reduce",serviceWorkers:"block"});await ctx.route("**/*",r=>r.request().url().startsWith(base+"/")?r.continue():r.abort());
+ const page=await ctx.newPage();page.setDefaultTimeout(5500);
+ let pageErrors=[];page.on("pageerror",e=>pageErrors.push(e.message));await page.goto(base);
+ await mkdir(join(out,"render"),{recursive:true});await mkdir(join(out,"evidence"),{recursive:true});
+ for(const item of rows){
+  const record={id:item.id,domain:item.domain,mode:item.mode,status:"failed",frames:[],issues:[],checks:[],errors:[]};
+  try{
+   if(!item.ok)throw Error(item.error);
+   pageErrors=[];const result=await rpc("create_"+item.mode,item.args),p=result.structuredContent.presentation;
+   await page.evaluate(result=>window.dispatchEvent(new CustomEvent("openai:set_globals",{detail:{globals:{toolOutput:result}}})),result);
+   await page.locator(".canvas-viewport > svg [data-element]").first().waitFor();await page.evaluate(()=>document.fonts.ready);
+   await page.waitForFunction(()=>[...document.querySelectorAll('.canvas-viewport [data-visible="1"][data-math-state]')].every(e=>e.dataset.mathState==="ready")&&[...document.querySelectorAll('.canvas-viewport .engine-shell')].every(e=>["ready","error"].includes(e.dataset.renderState)),{},{timeout:6000});
+   record.warnings=p.quality.warnings;
+   async function capture(tag){
+    await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
+    const evidence=await page.evaluate(()=>{const q=document.querySelector(".render-evidence");if(!q)return null;q.querySelector("button").click();return JSON.parse(q.querySelector("pre").textContent)});
+    if(evidence){record.issues.push(...(evidence.issues??[]).map(x=>({...x,frame:tag})));await writeFile(join(out,"evidence",item.id+"-"+tag+".json"),JSON.stringify(evidence,null,2))}
+    const file=item.id+"-"+tag+".png";
+    let data;
+    if(item.mode==="brief")data=await page.locator(".canvas-viewport").screenshot({path:join(out,"render",file),animations:"disabled",timeout:6000});
+    else{
+      const clip=await page.evaluate(mode=>{const selectors=mode==="story"?[".timeline-controls",".canvas-viewport",".canvas-narration"]:[".explorer-controls",".explorer-results",".canvas-viewport"];const rs=selectors.flatMap(s=>[...document.querySelectorAll(s)].map(e=>e.getBoundingClientRect())).filter(r=>r.width&&r.height);const x=Math.max(0,Math.floor(Math.min(...rs.map(r=>r.left))+scrollX)),y=Math.max(0,Math.floor(Math.min(...rs.map(r=>r.top))+scrollY));return {x,y,width:Math.ceil(Math.max(...rs.map(r=>r.right))+scrollX-x),height:Math.ceil(Math.max(...rs.map(r=>r.bottom))+scrollY-y)}} ,item.mode);
+      data=await page.screenshot({path:join(out,"render",file),clip,animations:"disabled",timeout:6000});
+    }
+    const visible=await page.locator('.canvas-viewport [data-element][data-visible="1"]').evaluateAll(ns=>ns.map(e=>e.getAttribute("data-element")));
+    const actualRepeat=await page.locator('.canvas-viewport [data-repeat-role="count"][data-visible="1"]').evaluateAll(ns=>ns.map(g=>({id:g.getAttribute("data-element"),expected:g.dataset.repeatCount,actual:g.querySelectorAll("[data-repeat-mark]").length})));
+    for(const x of actualRepeat)assert.equal(x.actual,x.expected==="null"?0:Number(x.expected),"Exact visible mark count "+x.id);
+    record.frames.push({tag,file,sha256:sha(data),visible,actualRepeat});
+   }
+   if(item.mode==="story"){
+    const timeline=page.getByRole("slider",{name:"Timeline position",exact:true}),max=Number(await timeline.getAttribute("max"));assert.ok(Number.isFinite(max)&&max>0,"timeline duration");record.duration=max;
+    const cues=p.story.timeline?.cues??compileSemantic(p.story.semantic,p.document,p.story.rate).cues;
+    const frameTimes=cues.map((c,i)=>i===cues.length-1?max:Math.max(c,Math.floor(((cues[i+1]??max)-.04)*100)/100));for(let i=0;i<frameTimes.length;i++){await timeline.fill(String(frameTimes[i]));await capture("step-"+(i+1));}
+    record.checks.push({type:"seek",pass:true,times:frameTimes,distinct:new Set(record.frames.map(f=>f.sha256)).size});
+    assert.ok(new Set(record.frames.map(f=>f.sha256)).size>=2,"No visible change across timeline");
+   }else if(item.mode==="explorer"){
+    for(const [tag,mode] of [["initial","initial"],["min","min"],["max","max"]]){
+     const values=Object.fromEntries(p.explorer.variables.map(v=>[v.id,v[mode]]));if(tag!=="initial")for(const v of p.explorer.variables)await page.getByRole("slider",{name:v.label,exact:true}).fill(String(values[v.id]));
+     await capture(tag);const expected=project(p.document,p.explorer,values),actual=await page.locator(".explorer-result strong").allTextContents();
+     const expectedResults=p.explorer.formulas.map(f=>{const n=expected.values[f.id];return n===null?"—":Number(n.toFixed(f.decimals)).toLocaleString(p.document.language)+(f.unit?" "+f.unit:"")});
+     assert.deepEqual(actual,expectedResults,"Live formula output differs");record.checks.push({type:"scenario",tag,values,expected:expectedResults,actual,pass:true});
+    }
+   }else {await capture("main");if(item.id==="E090"){
+    const mount=page.locator('[data-engine-element="space"] .engine-mount'),snapshot=()=>mount.evaluate(e=>e.__visualEvidence());const initial=await snapshot();
+    assert.deepEqual(initial.interaction.solids.map(n=>n.position),[[0,0,0],[2,0,0],[0,0,2]]);
+    assert.deepEqual(initial.interaction.solids.map(n=>n.dimensions),[[1,1,1],[1,1,1],[1,1,1]]);
+    assert.deepEqual(initial.interaction.solids.map(n=>n.color),["#e65c55","#447ed3","#41a66e"]);
+    assert.equal(record.issues.filter(x=>x.reason==="label_overlap").length,0,"Initial spatial labels overlap");assert.deepEqual(initial.interaction.axisLabels,["X","Y","Z"],"All three initial axes must be visible");
+    const box=await mount.locator("canvas").boundingBox();await page.mouse.move(box.x+box.width*.48,box.y+box.height*.55);await page.mouse.down();await page.mouse.move(box.x+box.width*.64,box.y+box.height*.48,{steps:10});await page.mouse.up();
+    const rotated=await snapshot();assert.notDeepEqual(rotated.interaction.camera,initial.interaction.camera,"Rotation camera did not change");
+    assert.deepEqual(rotated.interaction.solids.map(n=>n.position),initial.interaction.solids.map(n=>n.position));assert.deepEqual(rotated.interaction.axisLabels,["X","Y","Z"],"All three rotated axes must be visible");await capture("rotated");record.checks.push({type:"world-space-geometry-and-orbit",pass:true,initial:initial.interaction,rotated:rotated.interaction});
+   }}
+   const engineErrors=await page.locator('.canvas-viewport .engine-shell[data-render-state="error"]').count();
+   if(engineErrors)throw Error("Embedded engine error");
+   if(pageErrors.length)throw Error("Uncaught page errors: "+pageErrors.join("; "));
+   record.status="rendered";
+   await writeFile(join(out,"evidence",item.id+"-presentation.json"),JSON.stringify(p,null,2));
+  }catch(e){record.errors.push(e.message.slice(0,1200));try{await page.reload({timeout:5000})}catch{}}
+  report.push(record);await writeFile(join(out,"render-report.json"),JSON.stringify({scope:"Full frozen developer-authored 100-task suite; real MCP and browser, keyframes and scenario endpoints; not generalization or aesthetic acceptance",rows:report},null,2));console.log(report.length+"/"+rows.length,item.id,record.status,record.frames.length,"frames",record.issues.length,"issues",record.errors[0]??"");
+ }
+ console.log("FULL RENDER",report.filter(r=>r.status==="rendered").length,"/",report.length,"frames",report.reduce((n,r)=>n+r.frames.length,0));
+}finally{await browser?.close();child.kill()}

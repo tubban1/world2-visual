@@ -1,0 +1,232 @@
+{
+  "version": 1,
+  "scenarioRevision": null,
+  "scope": "client-measured; canvas adapter geometry, not pixel-perfect or glyph-level proof",
+  "measuredAt": "2026-12-11T11:30:38.985Z",
+  "viewport": {
+    "width": 1120,
+    "height": 960,
+    "dpr": 1
+  },
+  "canvas": {
+    "model": {
+      "width": 960,
+      "height": 640
+    },
+    "bounds": {
+      "x": 70,
+      "y": 269.16,
+      "w": 980,
+      "h": 653.33
+    },
+    "viewBox": "0 0 960 640"
+  },
+  "step": -1,
+  "elements": [
+    {
+      "id": "kicker",
+      "kind": "text",
+      "visible": true,
+      "bounds": {
+        "x": 114.92,
+        "y": 292.56,
+        "w": 890.16,
+        "h": 36.82
+      }
+    },
+    {
+      "id": "heading",
+      "kind": "text",
+      "visible": true,
+      "bounds": {
+        "x": 114.92,
+        "y": 335.51,
+        "w": 890.16,
+        "h": 63.29
+      }
+    },
+    {
+      "id": "space",
+      "kind": "engine",
+      "visible": true,
+      "bounds": {
+        "x": 136.36,
+        "y": 422.28,
+        "w": 847.28,
+        "h": 406.29
+      }
+    },
+    {
+      "id": "foot",
+      "kind": "text",
+      "visible": true,
+      "bounds": {
+        "x": 114.92,
+        "y": 854.71,
+        "w": 890.16,
+        "h": 51.44
+      }
+    }
+  ],
+  "engines": [
+    {
+      "elementId": "space",
+      "engine": "three",
+      "status": "rendered",
+      "errors": [],
+      "canvases": [
+        {
+          "width": 830,
+          "height": 340,
+          "bounds": {
+            "x": 136.34,
+            "y": 444.72,
+            "w": 847.28,
+            "h": 347.08
+          }
+        }
+      ],
+      "bounds": {
+        "x": 136.34,
+        "y": 422.27,
+        "w": 847.28,
+        "h": 406.29
+      },
+      "labels": [
+        {
+          "id": "node:red",
+          "x": 513.245617917989,
+          "y": 605.882501410561,
+          "w": 77.96506875024087,
+          "h": 18.37484955907056,
+          "fontPx": 12.249848483680626,
+          "fontAvailable": true,
+          "fontFallbackSuspected": false
+        },
+        {
+          "id": "node:blue",
+          "x": 645.282215462348,
+          "y": 605.1807202675427,
+          "w": 81.42629160890266,
+          "h": 18.37478852400855,
+          "fontPx": 12.249807793809428,
+          "fontAvailable": true,
+          "fontFallbackSuspected": false
+        },
+        {
+          "id": "node:green",
+          "x": 444.1170159088282,
+          "y": 636.5709916254401,
+          "w": 91.02837896644664,
+          "h": 18.37484955907056,
+          "fontPx": 12.249848483680626,
+          "fontAvailable": true,
+          "fontFallbackSuspected": false
+        }
+      ],
+      "edges": [],
+      "issues": [],
+      "frame": 2,
+      "interaction": {
+        "coordinates": "world",
+        "axisLabels": [
+          "X",
+          "Y",
+          "Z"
+        ],
+        "camera": [
+          6.022668332055071,
+          4.018134665644057,
+          7.529468831671592
+        ],
+        "target": [
+          0.9999999999999998,
+          0,
+          0.9999999999999998
+        ],
+        "zoom": 1,
+        "motion": 0,
+        "section": null,
+        "solids": [
+          {
+            "id": "red",
+            "geometry": "BoxGeometry",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "dimensions": [
+              1,
+              1,
+              1
+            ],
+            "color": "#e65c55",
+            "material": "matte"
+          },
+          {
+            "id": "blue",
+            "geometry": "BoxGeometry",
+            "position": [
+              2,
+              0,
+              0
+            ],
+            "dimensions": [
+              1,
+              1,
+              1
+            ],
+            "color": "#447ed3",
+            "material": "matte"
+          },
+          {
+            "id": "green",
+            "geometry": "BoxGeometry",
+            "position": [
+              0,
+              0,
+              2
+            ],
+            "dimensions": [
+              1,
+              1,
+              1
+            ],
+            "color": "#41a66e",
+            "material": "matte"
+          }
+        ]
+      }
+    },
+    {
+      "engine": "mathjax",
+      "status": "not-used",
+      "elements": []
+    },
+    {
+      "engine": "function",
+      "status": "not-used"
+    },
+    {
+      "engine": "rough",
+      "status": "not-used",
+      "paths": 0
+    },
+    {
+      "engine": "d3",
+      "status": "not-used",
+      "charts": 0,
+      "values": []
+    },
+    {
+      "engine": "gsap",
+      "status": "not-used",
+      "step": -1,
+      "progress": 0,
+      "active": false
+    }
+  ],
+  "issues": [],
+  "fontStatus": "loaded"
+}

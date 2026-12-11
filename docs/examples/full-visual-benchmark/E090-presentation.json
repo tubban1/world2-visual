@@ -1,0 +1,186 @@
+{
+  "mode": "brief",
+  "document": {
+    "title": "Three cubes",
+    "summary": "A conceptual spatial assembly of three blocks: red cube at (0,0,0), blue cube at (2,0,0), green cube at (0,0,2), edge length 1, dimensionless. Provide rotatable 3D view and legible reference axes.",
+    "language": "en",
+    "style": "clean",
+    "art": {
+      "paper": "#142A39",
+      "ink": "#F4E9D3",
+      "font": "serif",
+      "texture": "grain",
+      "textureStrength": 0.025,
+      "seed": 90
+    },
+    "datasets": [],
+    "channels": [],
+    "canvas": {
+      "width": 960,
+      "height": 640
+    },
+    "elements": [
+      {
+        "id": "kicker",
+        "x": 44,
+        "y": 24,
+        "w": 872,
+        "h": 35,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "system",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0.08,
+          "strokeWidth": 0
+        },
+        "text": "CONCEPTUAL 3D ASSEMBLY",
+        "size": 18,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "heading",
+        "x": 44,
+        "y": 65,
+        "w": 872,
+        "h": 62,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "serif",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0
+        },
+        "text": "Three dimensionless cubes",
+        "size": 42,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "space",
+        "x": 65,
+        "y": 150,
+        "w": 830,
+        "h": 398,
+        "tone": "ink",
+        "refs": [],
+        "kind": "engine",
+        "scene": {
+          "title": "Spatial assembly · coordinates as supplied",
+          "refs": [],
+          "type": "space",
+          "coordinates": "world",
+          "nodes": [
+            {
+              "id": "red",
+              "label": "Red (0,0,0)",
+              "tone": "negative",
+              "refs": [],
+              "shape": "box",
+              "x": 0,
+              "y": 0,
+              "color": "#E65C55",
+              "solid": "box",
+              "dimensions": [
+                1,
+                1,
+                1
+              ],
+              "material": "matte",
+              "z": 0
+            },
+            {
+              "id": "blue",
+              "label": "Blue (2,0,0)",
+              "tone": "neutral",
+              "refs": [],
+              "shape": "box",
+              "x": 2,
+              "y": 0,
+              "color": "#447ED3",
+              "solid": "box",
+              "dimensions": [
+                1,
+                1,
+                1
+              ],
+              "material": "matte",
+              "z": 0
+            },
+            {
+              "id": "green",
+              "label": "Green (0,0,2)",
+              "tone": "positive",
+              "refs": [],
+              "shape": "box",
+              "x": 0,
+              "y": 0,
+              "color": "#41A66E",
+              "solid": "box",
+              "dimensions": [
+                1,
+                1,
+                1
+              ],
+              "material": "matte",
+              "z": 2
+            }
+          ],
+          "edges": [],
+          "axes": true
+        }
+      },
+      {
+        "id": "foot",
+        "x": 44,
+        "y": 574,
+        "w": 872,
+        "h": 50,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "family": "serif",
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0
+        },
+        "text": "Edge length 1 · supplied coordinates, no physical unit.",
+        "size": 23,
+        "weight": "medium",
+        "align": "left",
+        "accent": "none"
+      }
+    ],
+    "steps": [],
+    "sources": [
+      {
+        "id": "brief",
+        "label": "Illustrative benchmark brief",
+        "excerpt": "A conceptual spatial assembly of three blocks: red cube at (0,0,0), blue cube at (2,0,0), green cube at (0,0,2), edge length 1, dimensionless. Provide rotatable 3D view and legible reference axes."
+      }
+    ]
+  },
+  "quality": {
+    "peakVisibleLabels": 3,
+    "peakWeightedCharacters": 102,
+    "warnings": [
+      {
+        "code": "small_text",
+        "ids": [
+          "kicker"
+        ],
+        "message": "Small label at normal reading width: kicker"
+      }
+    ]
+  }
+}
