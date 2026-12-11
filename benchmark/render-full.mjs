@@ -36,6 +36,9 @@ try{
     for(const x of actualRepeat)assert.equal(x.actual,x.expected==="null"?0:Number(x.expected),"Exact visible mark count "+x.id);
     const fiberElements=p.document.elements.filter(e=>e.kind==="dataArt"&&e.mapping==="fiber_count");
     if(fiberElements.length===1&&item.mode==="brief"){const dataset=p.document.datasets.find(d=>d.id===fiberElements[0].dataset),valid=dataset.rows.length<=6&&dataset.rows.every(r=>r.value===null||Number.isInteger(r.value)&&r.value>=0&&r.value<=100)&&dataset.rows.reduce((n,r)=>n+(r.value??0),0)<=240;for(const row of dataset.rows){const marks=fibers.filter(f=>f.id===row.id);assert.equal(marks.length,valid?(row.value??0):0,"Exact rendered fiber count "+row.id);assert.equal(new Set(marks.map(f=>f.index)).size,marks.length);}}
+    const network=p.document.elements.filter(e=>e.kind==="dataArt"&&e.mapping==="network_constellation"&&e.layout==="organic");
+    if(network.length===1){const d=p.document.datasets.find(d=>d.id===network[0].dataset),links=await page.locator('.canvas-viewport [data-link-from][data-link-to]').evaluateAll(ns=>ns.map(n=>[n.dataset.linkFrom,n.dataset.linkTo]));assert.deepEqual(links,d.edges.map(e=>[e.from,e.to]),"Exact rendered network topology");record.checks.push({type:"exact-rendered-network",tag,links,pass:true});}
+    if(item.id==="L04"){assert.equal(fibers.length,60,"Conserved visible fiber count");const a=Number(await page.getByRole("slider",{name:"Allocation A",exact:true}).inputValue());assert.equal(fibers.filter(f=>f.id==="a").length,a);assert.equal(fibers.filter(f=>f.id==="b").length,60-a);}
     record.frames.push({tag,file,sha256:sha(data),visible,actualRepeat,...(fiberElements.length?{fibers}:{})});
    }
    if(item.mode==="story"){

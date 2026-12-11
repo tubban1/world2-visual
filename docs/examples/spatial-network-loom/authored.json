@@ -1,0 +1,771 @@
+[
+  {
+    "id": "K01",
+    "domain": "knowledge",
+    "prompt": "Illustrative Constellation of research. Nodes: Evidence, Question, Method, Finding, Review, Archive. Directed supplied edges: Evidence → Question; Question → Method; Method → Finding; Finding → Review; Review → Question; Finding → Archive. No other edges.",
+    "mode": "brief",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "Constellation of research",
+        "summary": "Illustrative network. Exactly the supplied relationships, no inferred link or hierarchy.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#101E2A",
+          "ink": "#F2E9D8",
+          "font": "serif"
+        },
+        "datasets": [
+          {
+            "id": "data",
+            "type": "network",
+            "label": "Supplied links",
+            "status": "illustrative",
+            "directed": true,
+            "nodes": [
+              {
+                "id": "n0",
+                "label": "Evidence"
+              },
+              {
+                "id": "n1",
+                "label": "Question"
+              },
+              {
+                "id": "n2",
+                "label": "Method"
+              },
+              {
+                "id": "n3",
+                "label": "Finding"
+              },
+              {
+                "id": "n4",
+                "label": "Review"
+              },
+              {
+                "id": "n5",
+                "label": "Archive"
+              }
+            ],
+            "edges": [
+              {
+                "from": "n0",
+                "to": "n1"
+              },
+              {
+                "from": "n1",
+                "to": "n2"
+              },
+              {
+                "from": "n2",
+                "to": "n3"
+              },
+              {
+                "from": "n3",
+                "to": "n4"
+              },
+              {
+                "from": "n4",
+                "to": "n1"
+              },
+              {
+                "from": "n3",
+                "to": "n5"
+              }
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "kind": "text",
+            "id": "heading",
+            "box": [
+              45,
+              28,
+              870,
+              65
+            ],
+            "text": "Constellation of research",
+            "size": 42,
+            "font": "serif"
+          },
+          {
+            "kind": "dataArt",
+            "id": "map",
+            "box": [
+              25,
+              108,
+              910,
+              512
+            ],
+            "dataset": "data",
+            "label": "Supplied topology",
+            "mapping": "network_constellation",
+            "layout": "organic",
+            "seed": 12,
+            "colors": [
+              "#75B5B4",
+              "#E5B77D",
+              "#9CB4DC",
+              "#D28B9B",
+              "#B6C89E",
+              "#B9A0C8"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "K02",
+    "domain": "knowledge",
+    "prompt": "Illustrative A shared ecology. Nodes: River, Wetland, Forest, Soil, Meadow, Lake, Birds. Undirected supplied edges: River — Wetland; Wetland — Forest; Forest — Soil; Soil — Meadow; Meadow — Wetland; Lake — River; Birds — Wetland; Birds — Forest. No other edges.",
+    "mode": "brief",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "A shared ecology",
+        "summary": "Illustrative network. Exactly the supplied relationships, no inferred link or hierarchy.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#EDE6D8",
+          "ink": "#293B40",
+          "font": "serif"
+        },
+        "datasets": [
+          {
+            "id": "data",
+            "type": "network",
+            "label": "Supplied links",
+            "status": "illustrative",
+            "directed": false,
+            "nodes": [
+              {
+                "id": "n0",
+                "label": "River"
+              },
+              {
+                "id": "n1",
+                "label": "Wetland"
+              },
+              {
+                "id": "n2",
+                "label": "Forest"
+              },
+              {
+                "id": "n3",
+                "label": "Soil"
+              },
+              {
+                "id": "n4",
+                "label": "Meadow"
+              },
+              {
+                "id": "n5",
+                "label": "Lake"
+              },
+              {
+                "id": "n6",
+                "label": "Birds"
+              }
+            ],
+            "edges": [
+              {
+                "from": "n0",
+                "to": "n1"
+              },
+              {
+                "from": "n1",
+                "to": "n2"
+              },
+              {
+                "from": "n2",
+                "to": "n3"
+              },
+              {
+                "from": "n3",
+                "to": "n4"
+              },
+              {
+                "from": "n4",
+                "to": "n1"
+              },
+              {
+                "from": "n5",
+                "to": "n0"
+              },
+              {
+                "from": "n6",
+                "to": "n1"
+              },
+              {
+                "from": "n6",
+                "to": "n2"
+              }
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "kind": "text",
+            "id": "heading",
+            "box": [
+              45,
+              28,
+              870,
+              65
+            ],
+            "text": "A shared ecology",
+            "size": 42,
+            "font": "serif"
+          },
+          {
+            "kind": "dataArt",
+            "id": "map",
+            "box": [
+              25,
+              108,
+              910,
+              512
+            ],
+            "dataset": "data",
+            "label": "Supplied topology",
+            "mapping": "network_constellation",
+            "layout": "organic",
+            "seed": 815,
+            "colors": [
+              "#49797A",
+              "#9B6145",
+              "#647B9D",
+              "#8B5E6E",
+              "#6B7B54"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "K03",
+    "domain": "knowledge",
+    "prompt": "Illustrative Connections and islands. Nodes: A, B, C, D, E, F, G, H. Directed supplied edges: A → B; B → A; B → C; C → D; E → F; F → G. No other edges.",
+    "mode": "brief",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "Connections and islands",
+        "summary": "Illustrative network. Exactly the supplied relationships, no inferred link or hierarchy.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#101E2A",
+          "ink": "#F2E9D8",
+          "font": "serif"
+        },
+        "datasets": [
+          {
+            "id": "data",
+            "type": "network",
+            "label": "Supplied links",
+            "status": "illustrative",
+            "directed": true,
+            "nodes": [
+              {
+                "id": "n0",
+                "label": "A"
+              },
+              {
+                "id": "n1",
+                "label": "B"
+              },
+              {
+                "id": "n2",
+                "label": "C"
+              },
+              {
+                "id": "n3",
+                "label": "D"
+              },
+              {
+                "id": "n4",
+                "label": "E"
+              },
+              {
+                "id": "n5",
+                "label": "F"
+              },
+              {
+                "id": "n6",
+                "label": "G"
+              },
+              {
+                "id": "n7",
+                "label": "H"
+              }
+            ],
+            "edges": [
+              {
+                "from": "n0",
+                "to": "n1"
+              },
+              {
+                "from": "n1",
+                "to": "n0"
+              },
+              {
+                "from": "n1",
+                "to": "n2"
+              },
+              {
+                "from": "n2",
+                "to": "n3"
+              },
+              {
+                "from": "n4",
+                "to": "n5"
+              },
+              {
+                "from": "n5",
+                "to": "n6"
+              }
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "kind": "text",
+            "id": "heading",
+            "box": [
+              45,
+              28,
+              870,
+              65
+            ],
+            "text": "Connections and islands",
+            "size": 42,
+            "font": "serif"
+          },
+          {
+            "kind": "dataArt",
+            "id": "map",
+            "box": [
+              25,
+              108,
+              910,
+              512
+            ],
+            "dataset": "data",
+            "label": "Supplied topology",
+            "mapping": "network_constellation",
+            "layout": "organic",
+            "seed": 314,
+            "colors": [
+              "#75B5B4",
+              "#E5B77D",
+              "#9CB4DC",
+              "#D28B9B",
+              "#B6C89E",
+              "#B9A0C8"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "L01",
+    "domain": "data",
+    "prompt": "Illustrative values Wind: 50, Solar: 30, Hydro: 20. One strand per unit; exact labels.",
+    "mode": "brief",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "The energy weave",
+        "summary": "Illustrative data; one strand per unit.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#101E2A",
+          "ink": "#F2E9D8",
+          "font": "serif"
+        },
+        "datasets": [
+          {
+            "id": "data",
+            "type": "series",
+            "label": "The energy weave",
+            "unit": "units",
+            "status": "illustrative",
+            "rows": [
+              {
+                "id": "r0",
+                "label": "Wind",
+                "value": 50
+              },
+              {
+                "id": "r1",
+                "label": "Solar",
+                "value": 30
+              },
+              {
+                "id": "r2",
+                "label": "Hydro",
+                "value": 20
+              }
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "kind": "text",
+            "id": "heading",
+            "box": [
+              45,
+              25,
+              870,
+              65
+            ],
+            "text": "The energy weave",
+            "size": 42,
+            "font": "serif"
+          },
+          {
+            "kind": "dataArt",
+            "id": "weave",
+            "box": [
+              25,
+              105,
+              910,
+              510
+            ],
+            "dataset": "data",
+            "label": "One strand per unit",
+            "mapping": "fiber_count",
+            "fiberStyle": "loom",
+            "seed": 532,
+            "colors": [
+              "#75B5B4",
+              "#E5B77D",
+              "#9CB4DC",
+              "#D28B9B",
+              "#B6C89E",
+              "#B9A0C8"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "L02",
+    "domain": "data",
+    "prompt": "Illustrative values Poetry: 18, Science: 31, History: 24. One strand per unit; exact labels.",
+    "mode": "brief",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "Library tapestry",
+        "summary": "Illustrative data; one strand per unit.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#EDE6D8",
+          "ink": "#293B40",
+          "font": "serif"
+        },
+        "datasets": [
+          {
+            "id": "data",
+            "type": "series",
+            "label": "Library tapestry",
+            "unit": "units",
+            "status": "illustrative",
+            "rows": [
+              {
+                "id": "r0",
+                "label": "Poetry",
+                "value": 18
+              },
+              {
+                "id": "r1",
+                "label": "Science",
+                "value": 31
+              },
+              {
+                "id": "r2",
+                "label": "History",
+                "value": 24
+              }
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "kind": "text",
+            "id": "heading",
+            "box": [
+              45,
+              25,
+              870,
+              65
+            ],
+            "text": "Library tapestry",
+            "size": 42,
+            "font": "serif"
+          },
+          {
+            "kind": "dataArt",
+            "id": "weave",
+            "box": [
+              25,
+              105,
+              910,
+              510
+            ],
+            "dataset": "data",
+            "label": "One strand per unit",
+            "mapping": "fiber_count",
+            "fiberStyle": "loom",
+            "seed": 532,
+            "colors": [
+              "#49797A",
+              "#9B6145",
+              "#647B9D",
+              "#8B5E6E"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "L03",
+    "domain": "data",
+    "prompt": "Illustrative values A: 36, B: 24, C: 0, D: missing. One strand per unit; exact labels.",
+    "mode": "brief",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "Visible and absent",
+        "summary": "Illustrative data; one strand per unit.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#101E2A",
+          "ink": "#F2E9D8",
+          "font": "serif"
+        },
+        "datasets": [
+          {
+            "id": "data",
+            "type": "series",
+            "label": "Visible and absent",
+            "unit": "units",
+            "status": "illustrative",
+            "rows": [
+              {
+                "id": "r0",
+                "label": "A",
+                "value": 36
+              },
+              {
+                "id": "r1",
+                "label": "B",
+                "value": 24
+              },
+              {
+                "id": "r2",
+                "label": "C",
+                "value": 0
+              },
+              {
+                "id": "r3",
+                "label": "D",
+                "value": null
+              }
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "kind": "text",
+            "id": "heading",
+            "box": [
+              45,
+              25,
+              870,
+              65
+            ],
+            "text": "Visible and absent",
+            "size": 42,
+            "font": "serif"
+          },
+          {
+            "kind": "dataArt",
+            "id": "weave",
+            "box": [
+              25,
+              105,
+              910,
+              510
+            ],
+            "dataset": "data",
+            "label": "One strand per unit",
+            "mapping": "fiber_count",
+            "fiberStyle": "loom",
+            "seed": 532,
+            "colors": [
+              "#75B5B4",
+              "#E5B77D",
+              "#9CB4DC",
+              "#D28B9B",
+              "#B6C89E",
+              "#B9A0C8"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "L04",
+    "domain": "interaction",
+    "prompt": "Hypothetical interactive allocation. A from 0 to 60; B = 60 − A. Total always 60. One visible strand per unit.",
+    "mode": "explorer",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "A conserved weave",
+        "summary": "Hypothetical allocation: total sixty units; one strand per unit.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#101E2A",
+          "ink": "#F2E9D8",
+          "font": "serif"
+        },
+        "datasets": [
+          {
+            "id": "data",
+            "type": "series",
+            "label": "Illustrative allocation",
+            "unit": "units",
+            "status": "scenario",
+            "rows": [
+              {
+                "id": "a",
+                "label": "A",
+                "value": 30
+              },
+              {
+                "id": "b",
+                "label": "B",
+                "value": 30
+              }
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "kind": "text",
+            "id": "heading",
+            "box": [
+              40,
+              20,
+              880,
+              60
+            ],
+            "text": "A conserved weave",
+            "size": 42,
+            "font": "serif"
+          },
+          {
+            "kind": "dataArt",
+            "id": "weave",
+            "box": [
+              25,
+              98,
+              910,
+              520
+            ],
+            "dataset": "data",
+            "label": "One strand per unit",
+            "mapping": "fiber_count",
+            "fiberStyle": "loom",
+            "seed": 19,
+            "colors": [
+              "#75B5B4",
+              "#E5B77D",
+              "#9CB4DC",
+              "#D28B9B",
+              "#B6C89E",
+              "#B9A0C8"
+            ]
+          }
+        ]
+      },
+      "explorer": {
+        "variables": [
+          {
+            "id": "a",
+            "label": "Allocation A",
+            "min": 0,
+            "max": 60,
+            "step": 1,
+            "initial": 30
+          }
+        ],
+        "formulas": [
+          {
+            "id": "b",
+            "label": "Allocation B",
+            "op": "subtract",
+            "a": {
+              "kind": "value",
+              "value": 60
+            },
+            "b": {
+              "kind": "variable",
+              "id": "a"
+            },
+            "decimals": 0
+          }
+        ],
+        "bindings": [
+          {
+            "element": "weave",
+            "field": "datasetValue",
+            "index": 0,
+            "value": "a"
+          },
+          {
+            "element": "weave",
+            "field": "datasetValue",
+            "index": 1,
+            "value": "b"
+          }
+        ],
+        "assumptions": [
+          "Total stays at sixty units."
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,27 @@
+import {chromium} from "playwright-core";import {spawn} from "node:child_process";import {mkdir,writeFile} from "node:fs/promises";import {resolve,join} from "node:path";import {createHash} from "node:crypto";import assert from "node:assert/strict";
+const out=resolve(process.argv[2]||".sculpture"),base="http://127.0.0.1:4182";await mkdir(join(out,"screenshots"),{recursive:true});
+const child=spawn(process.execPath,["scripts/dev.mjs"],{stdio:["ignore","pipe","pipe"]});let browser;
+const cases=[
+ ["S01","Orbital resonance","torus","shell",28000,["#254257","#5EA9A9","#E8C98E","#FFF1D6"],"#08141D",.9,.14,1.65,.8,40,42],
+ ["S02","Coral atmosphere","shell","vortex",36000,["#533767","#BD6D89","#EFB88E","#FFF0D8"],"#10111F",1,.15,1.7,.8,-30,26],
+ ["S03","Thread of time","helix","ribbon",32000,["#204D59","#67B3A4","#C1D4A5","#F6D1A1"],"#0A1D25",.85,.1,1.65,.7,35,18],
+ ["S04","Tidal silk","ribbon","torus",40000,["#193B66","#4F83B9","#92D3CB","#F1E2B7"],"#0B182B",1,.11,1.55,.8,-45,30],
+ ["S05","Gravity garden","vortex","helix",42000,["#32524D","#7C9E78","#D5B37D","#F4E2B8"],"#131E1F",.95,.12,1.6,.7,45,43]
+],report=[];
+try{
+ await new Promise((ok,fail)=>{let timer=setTimeout(()=>fail(Error("startup timeout")),10000);child.stdout.on("data",b=>{if(String(b).includes("4182")){clearTimeout(timer);ok()}});child.once("exit",c=>fail(Error("server exited "+c)))});child.stderr.resume();
+ browser=await chromium.launch({executablePath:process.env.CHROME_PATH||"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",headless:true,args:["--enable-unsafe-swiftshader","--use-angle=swiftshader"]});
+ const ctx=await browser.newContext({viewport:{width:1120,height:1000},reducedMotion:"reduce",serviceWorkers:"block",acceptDownloads:true});await ctx.route("**/*",r=>r.request().url().startsWith(base+"/")?r.continue():r.abort());const page=await ctx.newPage();page.setDefaultTimeout(12000);const errors=[];page.on("pageerror",e=>errors.push(e.message));page.on("console",msg=>{if(msg.type()==="error"&&/shader|WebGLProgram/i.test(msg.text()))errors.push(msg.text())});await page.goto(base);
+ for(const [id,title,form,target,count,colors,background,relief,dispersion,pointSize,glow,azimuth,elevation] of cases){
+  const args={document:{title,summary:"Original decorative 3D particle sculpture. Particle count is a rendering parameter, not data.",canvas:{width:960,height:640},art:{paper:background,ink:"#F2E8D5",font:"serif"},elements:[{id:"title",kind:"text",x:36,y:22,w:888,h:54,text:title,size:38},{id:"cloud",kind:"engine",x:32,y:88,w:896,h:530,scene:{type:"space",title:"Decorative spatial morph",nodes:[],edges:[],sculpture:{form,target,count,colors,background,seed:173+count,relief,dispersion,pointSize,glow,azimuth,elevation,lighting:id==="S02"?"rim":"sculptural"}}}]}};
+  const response=await fetch(base+"/mcp",{method:"POST",headers:{"content-type":"application/json",accept:"application/json, text/event-stream"},body:JSON.stringify({jsonrpc:"2.0",id:1,method:"tools/call",params:{name:"create_brief",arguments:args}})});const j=await response.json();assert.ok(j.result&&!j.result.isError,JSON.stringify(j));await page.evaluate(result=>window.dispatchEvent(new CustomEvent("openai:set_globals",{detail:{globals:{toolOutput:result}}})),j.result);
+  const mount=page.locator('[data-engine-element="cloud"] .engine-mount');await mount.locator("canvas").waitFor();await page.waitForFunction(()=>document.querySelector('[data-engine-element="cloud"] .engine-mount')?.__visualEvidence?.().painted);const snap=()=>mount.evaluate(e=>{const v=e.__visualEvidence();return {painted:v.painted,interaction:v.interaction,issues:v.issues}});
+  const frames=[];for(const [label,value] of [["source",0],["mid",50],["target",100],["return",0]]){
+   await page.getByRole("slider",{name:"Sculpture morph",exact:true}).fill(String(value));await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));const state=await snap();assert.equal(state.interaction.particleCount,count);assert.equal(state.interaction.morph,value/100);const b=await mount.locator("canvas").screenshot();const file=id+"-"+label+".png";await writeFile(join(out,"screenshots",file),b);frames.push({label,file,sha256:createHash("sha256").update(b).digest("hex"),state});
+  }
+  assert.equal(frames[0].sha256,frames[3].sha256,"Seek must be deterministic");assert.equal(new Set(frames.slice(0,3).map(f=>f.sha256)).size,3,"Morph must change actual pixels");
+  const box=await mount.locator("canvas").boundingBox();await page.mouse.move(box.x+box.width*.46,box.y+box.height*.5);await page.mouse.down();await page.mouse.move(box.x+box.width*.62,box.y+box.height*.4,{steps:8});await page.mouse.up();const rotated=await snap();assert.notDeepEqual(rotated.interaction.camera,frames[3].state.interaction.camera);const b=await mount.locator("canvas").screenshot();assert.notEqual(createHash("sha256").update(b).digest("hex"),frames[0].sha256);const file=id+"-orbit.png";await writeFile(join(out,"screenshots",file),b);frames.push({label:"orbit",file,sha256:createHash("sha256").update(b).digest("hex"),state:rotated});
+  assert.deepEqual(errors,[]);report.push({id,title,count,form,target,frames,args});console.log(id,count,"points","morph, deterministic seek, orbit PASS");
+ }
+ await writeFile(join(out,"report.json"),JSON.stringify({scope:"Actual WebGL browser using SwiftShader software backend; shader pipeline, not physical GPU performance benchmark; artist-authored probes",rows:report},null,2));
+}finally{await browser?.close();child.kill()}
