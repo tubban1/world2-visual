@@ -1,0 +1,281 @@
+{
+  "scope": "Independent Codex author sessions; developer prompts, one initial candidate per task and one validation retry. Not actual ChatGPT host testing, holdout or final aesthetic acceptance.",
+  "total": 100,
+  "attempted": 100,
+  "valid": 54,
+  "attempts": [
+    {
+      "batch": 3,
+      "round": 1,
+      "requested": 5,
+      "valid": 0,
+      "failure": null
+    },
+    {
+      "batch": 1,
+      "round": 1,
+      "requested": 5,
+      "valid": 2,
+      "failure": null
+    },
+    {
+      "batch": 2,
+      "round": 1,
+      "requested": 5,
+      "valid": 3,
+      "failure": null
+    },
+    {
+      "batch": 2,
+      "round": 2,
+      "requested": 2,
+      "valid": 2,
+      "failure": null
+    },
+    {
+      "batch": 1,
+      "round": 2,
+      "requested": 3,
+      "valid": 0,
+      "failure": null
+    },
+    {
+      "batch": 3,
+      "round": 2,
+      "requested": 5,
+      "valid": 2,
+      "failure": null
+    },
+    {
+      "batch": 6,
+      "round": 1,
+      "requested": 5,
+      "valid": 5,
+      "failure": null
+    },
+    {
+      "batch": 4,
+      "round": 1,
+      "requested": 5,
+      "valid": 0,
+      "failure": null
+    },
+    {
+      "batch": 5,
+      "round": 1,
+      "requested": 5,
+      "valid": 4,
+      "failure": null
+    },
+    {
+      "batch": 5,
+      "round": 2,
+      "requested": 1,
+      "valid": 1,
+      "failure": null
+    },
+    {
+      "batch": 4,
+      "round": 2,
+      "requested": 5,
+      "valid": 0,
+      "failure": null
+    },
+    {
+      "batch": 7,
+      "round": 1,
+      "requested": 5,
+      "valid": 0,
+      "failure": null
+    },
+    {
+      "batch": 9,
+      "round": 1,
+      "requested": 5,
+      "valid": 0,
+      "failure": null
+    },
+    {
+      "batch": 8,
+      "round": 1,
+      "requested": 5,
+      "valid": 4,
+      "failure": null
+    },
+    {
+      "batch": 7,
+      "round": 2,
+      "requested": 5,
+      "valid": 2,
+      "failure": null
+    },
+    {
+      "batch": 8,
+      "round": 2,
+      "requested": 1,
+      "valid": 1,
+      "failure": null
+    },
+    {
+      "batch": 10,
+      "round": 1,
+      "requested": 5,
+      "valid": 0,
+      "failure": null
+    },
+    {
+      "batch": 11,
+      "round": 1,
+      "requested": 5,
+      "valid": 0,
+      "failure": null
+    },
+    {
+      "batch": 9,
+      "round": 2,
+      "requested": 5,
+      "valid": 5,
+      "failure": null
+    },
+    {
+      "batch": 10,
+      "round": 2,
+      "requested": 5,
+      "valid": 0,
+      "failure": null
+    },
+    {
+      "batch": 11,
+      "round": 2,
+      "requested": 5,
+      "valid": 0,
+      "failure": null
+    },
+    {
+      "batch": 12,
+      "round": 1,
+      "requested": 5,
+      "valid": 3,
+      "failure": null
+    },
+    {
+      "batch": 12,
+      "round": 2,
+      "requested": 2,
+      "valid": 0,
+      "failure": null
+    },
+    {
+      "batch": 13,
+      "round": 1,
+      "requested": 5,
+      "valid": 0,
+      "failure": null
+    },
+    {
+      "batch": 14,
+      "round": 1,
+      "requested": 5,
+      "valid": 1,
+      "failure": null
+    },
+    {
+      "batch": 13,
+      "round": 2,
+      "requested": 5,
+      "valid": 0,
+      "failure": null
+    },
+    {
+      "batch": 15,
+      "round": 1,
+      "requested": 5,
+      "valid": 4,
+      "failure": null
+    },
+    {
+      "batch": 14,
+      "round": 2,
+      "requested": 4,
+      "valid": 4,
+      "failure": null
+    },
+    {
+      "batch": 15,
+      "round": 2,
+      "requested": 1,
+      "valid": 1,
+      "failure": null
+    },
+    {
+      "batch": 16,
+      "round": 1,
+      "requested": 5,
+      "valid": 0,
+      "failure": null
+    },
+    {
+      "batch": 17,
+      "round": 1,
+      "requested": 5,
+      "valid": 1,
+      "failure": null
+    },
+    {
+      "batch": 18,
+      "round": 1,
+      "requested": 5,
+      "valid": 0,
+      "failure": null
+    },
+    {
+      "batch": 17,
+      "round": 2,
+      "requested": 4,
+      "valid": 3,
+      "failure": null
+    },
+    {
+      "batch": 16,
+      "round": 2,
+      "requested": 5,
+      "valid": 0,
+      "failure": null
+    },
+    {
+      "batch": 18,
+      "round": 2,
+      "requested": 5,
+      "valid": 1,
+      "failure": null
+    },
+    {
+      "batch": 19,
+      "round": 1,
+      "requested": 5,
+      "valid": 0,
+      "failure": null
+    },
+    {
+      "batch": 20,
+      "round": 1,
+      "requested": 5,
+      "valid": 0,
+      "failure": null
+    },
+    {
+      "batch": 19,
+      "round": 2,
+      "requested": 5,
+      "valid": 5,
+      "failure": null
+    },
+    {
+      "batch": 20,
+      "round": 2,
+      "requested": 5,
+      "valid": 0,
+      "failure": null
+    }
+  ]
+}
