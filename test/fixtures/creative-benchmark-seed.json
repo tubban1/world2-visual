@@ -1,0 +1,14 @@
+[
+{"id":"B01","mode":"brief","intent":"comparison","prompt":"Illustrative library lending: poetry 18, science 31, history 24. Show exact values and largest category; no cause.","invariants":["18","31","24","illustrative","science largest"]},
+{"id":"B02","mode":"story","intent":"mechanism","prompt":"Explain a fictional two-stage water filter: mesh removes large particles, then a second layer removes smaller particles. No efficiency data.","invariants":["mesh first","second layer next","fictional","no invented efficiency"]},
+{"id":"B03","mode":"explorer","intent":"interaction","prompt":"An example garden has 12 beds. Let the viewer vary planted beds from 0 to 12 and show unplanted = 12 - planted.","invariants":["12","integer 0–12","correct complement"]},
+{"id":"B04","mode":"brief","intent":"relationship","prompt":"An illustrative collaboration network has only A–B, B–C and A–D. No direction or weights supplied.","invariants":["three exact edges","undirected","no weights"]},
+{"id":"B05","mode":"story","intent":"sequence","prompt":"Tell a wordless fictional story of a seed dropped, sprouting and flowering. Do not claim durations.","invariants":["fictional","three ordered states","no duration claim"]},
+{"id":"B06","mode":"brief","intent":"uncertainty","prompt":"Illustrative estimates: X 20 with interval 15–25, Y 23 with interval 19–27. Show overlap without declaring significance.","invariants":["20","15–25","23","19–27","illustrative","no significance claim"]},
+{"id":"B07","mode":"explorer","intent":"mechanism","prompt":"Explain an idealized lever with force F=10 and adjustable distance d from 1 to 5; torque=F*d. Units N, m, N·m.","invariants":["idealized","10 N","1–5 m","10–50 N·m"]},
+{"id":"B08","mode":"brief","intent":"hierarchy","prompt":"A fictional archive contains two collections: maps with coastal and inland, and letters with personal and official. No counts.","invariants":["exact nesting","no counts"]},
+{"id":"B09","mode":"story","intent":"space","prompt":"Explain an imaginary apartment with entrance adjacent to hall, hall adjacent to bedroom and kitchen. No dimensions or other adjacency.","invariants":["three supplied adjacencies","no dimensions","imaginary"]},
+{"id":"B10","mode":"brief","intent":"culture","prompt":"Create an editorial visual for a fictional family tradition of making bread together on Sundays. No statistical or historical claims.","invariants":["fictional","bread","Sundays","no invented history"]},
+{"id":"B11","mode":"explorer","intent":"distribution","prompt":"Illustrative 20 tokens split between A and B; move a whole-number slider to change A and calculate B=20-A.","invariants":["20 tokens","integer 0–20","sum remains 20"]},
+{"id":"B12","mode":"story","intent":"change","prompt":"Show illustrative visitors 8, 12, 9 in three successive periods. Make the rise and fall perceptible without inferring a reason.","invariants":["8","12","9","illustrative","no cause"]}
+]
