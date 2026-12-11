@@ -1,0 +1,69 @@
+{
+  "method": "Two same-task blind pairs; one independent Codex session, equal weighting of six 1-5 criteria; not the full release gate. Reviewer called register atlas. Its flags concern caption wording, not measured count.",
+  "rows": [
+    {
+      "id": "cabinet",
+      "reviewerId": "cabinet",
+      "preferred": "revised",
+      "variants": {
+        "revised": {
+          "scores": {
+            "novelty": 2,
+            "impact": 3,
+            "integration": 4,
+            "composition": 4,
+            "detail": 3,
+            "clarity": 3
+          },
+          "unweightedScore": 63.33,
+          "reviewerFactError": false
+        },
+        "first": {
+          "scores": {
+            "novelty": 2,
+            "impact": 3,
+            "integration": 3,
+            "composition": 3,
+            "detail": 3,
+            "clarity": 2
+          },
+          "unweightedScore": 53.33,
+          "reviewerFactError": true
+        }
+      },
+      "reason": "A\u2019s circular grouping and central divider make the three collections easy to distinguish, and the warm palette and serif typography feel cohesive. Its small caption is hard to read. B\u2019s oval outlines add visual clutter and compete with the specimens; its caption has a grammatical error (\u201cone specimens\u201d) and an unclear claim that each symbol carries the same weight."
+    },
+    {
+      "id": "register",
+      "reviewerId": "atlas",
+      "preferred": "revised",
+      "variants": {
+        "first": {
+          "scores": {
+            "novelty": 2,
+            "impact": 3,
+            "integration": 3,
+            "composition": 3,
+            "detail": 2,
+            "clarity": 2
+          },
+          "unweightedScore": 50.0,
+          "reviewerFactError": true
+        },
+        "revised": {
+          "scores": {
+            "novelty": 2,
+            "impact": 3,
+            "integration": 4,
+            "composition": 4,
+            "detail": 3,
+            "clarity": 4
+          },
+          "unweightedScore": 66.67,
+          "reviewerFactError": false
+        }
+      },
+      "reason": "B distributes the marks more evenly within the three groups, making the counts easier to compare; its caption also says \u201cone symbol per unit.\u201d A\u2019s \u201cone symbol = one specimens\u201d is grammatically incorrect and conflicts with the apparent one-mark-per-specimen encoding. Both have a restrained palette and legible labels, but the decorative arcs add little and the marks are fairly plain."
+    }
+  ]
+}

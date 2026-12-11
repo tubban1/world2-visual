@@ -37,3 +37,7 @@ Real six-second silent test MP4: [pigment](examples/cva-quality/pigment.mp4), [s
 The first round passed technical rendering and the candidate is a preview, not an artistic pass. Remaining: richer ink-edge/fiber realism and cloth, complex skeletal skinning, contour matching from font geometry, more general safe channel registry, autonomous held-out agent authoring and multiple independent human/motion reviews. Preserve the old expressive examples, rather than replacing them with mechanism tests.
 
 Final technical gate: 134/134 unit tests; Chromium, Firefox, WebKit, 390px viewport, revised static phase comparisons, prior data-art regression, both MCP protocols passed. Earlier SDK bridge and expressive regression also passed. Final offline o200k_base inventory 3,698 tokens, reconstructed full-schema reference 197,280 tokens; four tools. No added frontend dependencies.
+
+## Aesthetic reference research
+
+- [v0.26.0 aesthetic study and evidence](CVA-AESTHETIC-STUDY.md) — candidate only; creative gate not passed.

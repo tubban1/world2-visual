@@ -1,0 +1,21 @@
+{
+  "name": "chromium",
+  "width": 1250,
+  "report": [
+    {
+      "id": "cabinet",
+      "size": 18.168270158542157,
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "register",
+      "size": 18.00752213533015,
+      "issues": [],
+      "warnings": []
+    }
+  ],
+  "errors": [],
+  "explorer": true,
+  "story": true
+}

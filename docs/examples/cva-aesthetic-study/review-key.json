@@ -1,0 +1,28 @@
+[
+  {
+    "id": "cabinet",
+    "files": [
+      {
+        "file": "f35926fb2e0aaeb4bf5b.png",
+        "variant": "revised"
+      },
+      {
+        "file": "4ee0daaa78909b36b3d6.png",
+        "variant": "first"
+      }
+    ]
+  },
+  {
+    "id": "register",
+    "files": [
+      {
+        "file": "e633b4c97c6eb7ec0d84.png",
+        "variant": "first"
+      },
+      {
+        "file": "8a8bcba3bd71a7b1e31a.png",
+        "variant": "revised"
+      }
+    ]
+  }
+]
