@@ -2,7 +2,7 @@ import {build} from "esbuild";import {publicTasks,version,arms} from "../researc
 // p5 diagnostics are disabled in the engine; prevent their eager translation fetches, including CDN fallback. Fail closed if the pinned upstream source changes.
 const offlineP5={name:"offline-p5-diagnostics",setup(b){b.onLoad({filter:/[\\/]p5[\\/]dist[\\/]fes-[^/]+\.js$/},async({path})=>{const src=await readFile(path,"utf8"),start=src.indexOf("const defaultLanguage = navigator.language;"),end=src.indexOf("var FES = class FES",start);if(start<0||end<0||!src.slice(start,end).includes("cdn.jsdelivr.net/npm/p5@"))throw Error("Pinned p5 diagnostics initializer changed");return {contents:src.slice(0,start)+"const translationPromise = Promise.resolve();\n"+src.slice(end),loader:"js"};})}};
 await mkdir("public/assets/v0280",{recursive:true});
-for(const name of ["echarts","p5","konva","three","math","video"]){
+for(const name of ["echarts","p5","konva","three","math","video","shader-field"]){
  await build({entryPoints:["ui/engines/"+name+".js"],bundle:true,minify:true,format:"iife",target:"es2022",outfile:"public/assets/v0280/"+name+".js",legalComments:"none",...(name==="p5"?{define:{IS_MINIFIED:"true"},plugins:[offlineP5]}:{})});
 }
 const result=await build({entryPoints:["ui/widget.js"],loader:{".webp":"dataurl"},bundle:true,format:"iife",minify:true,write:false,target:"es2022"});

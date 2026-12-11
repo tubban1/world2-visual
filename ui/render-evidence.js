@@ -44,6 +44,7 @@ export function collectEvidence(root,doc,step=-1,animation=null){
  }
  const svgLabels=Array.from(svg.querySelectorAll("[data-element][data-visible='1'] text")).filter(isVisible).map((t,i)=>label(t,"svg:"+i));allIssues.push(...issuesFor(svgLabels,canvas).filter(i=>i.reason==="label_overlap").map(i=>({...i,engine:"svg"})));
  for(let i=0;i<crossLabels.length;i++)for(let j=i+1;j<crossLabels.length;j++){const a=crossLabels[i],b=crossLabels[j];if(a.owner===b.owner)continue;const area=intersect(a,b);if(area>6&&area>Math.min(a.w*a.h,b.w*b.h)*.18)allIssues.push({id:a.id,other:b.id,reason:"cross_element_label_overlap",elementId:a.owner,otherElementId:b.owner,engine:"mixed"});}
+ for(const img of svg.querySelectorAll("[data-shader-field]")){const g=img.closest("[data-element]");entries.push({elementId:g?.dataset.element,engine:img.dataset.shaderRenderer,status:img.hasAttribute("href")?"rendered":"unverified",family:img.dataset.shaderField,reason:img.dataset.shaderReason});}
  const prim=doc.elements.filter(e=>e.kind!=="engine"&&elements.some(x=>x.id===e.id&&x.visible));
  const roughCount=svg.querySelectorAll('[data-element][data-visible="1"] [data-renderer="rough"] path').length;
  const charts=Array.from(svg.querySelectorAll('[data-element][data-visible="1"][data-renderer="d3"]')).map(g=>({id:g.dataset.element,values:JSON.parse(g.dataset.renderValues??"[]")}));
