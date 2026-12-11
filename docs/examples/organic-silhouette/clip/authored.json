@@ -1,0 +1,821 @@
+[
+  {
+    "id": "SIL01",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Create a unified birdlike sweeping silhouette with organic continuous streams, no counted birds or factual claims.",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "Migration",
+        "summary": "Create a unified birdlike sweeping silhouette with organic continuous streams, no counted birds or factual claims.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#101D2A",
+          "ink": "#E9E2D1",
+          "font": "serif"
+        },
+        "marks": [
+          {
+            "id": "surface",
+            "kind": "field",
+            "box": [
+              30,
+              92,
+              900,
+              500
+            ],
+            "label": "Original decorative silhouette",
+            "field": {
+              "type": "stream",
+              "density": 1750,
+              "scale": 2.1,
+              "angle": -25,
+              "turbulence": 1.2,
+              "twist": 0.37,
+              "steps": 104
+            },
+            "lines": 48,
+            "colors": [
+              "#152E48",
+              "#457A8B",
+              "#B1C8BD",
+              "#E7D3A4"
+            ],
+            "stroke": 0.8,
+            "opacity": 0.88,
+            "seed": 29,
+            "silhouette": {
+              "commands": [
+                {
+                  "op": "M",
+                  "to": [
+                    4,
+                    57
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    22,
+                    20
+                  ],
+                  "control2": [
+                    44,
+                    22
+                  ],
+                  "to": [
+                    56,
+                    48
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    64,
+                    20
+                  ],
+                  "control2": [
+                    82,
+                    13
+                  ],
+                  "to": [
+                    96,
+                    5
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    88,
+                    38
+                  ],
+                  "control2": [
+                    83,
+                    63
+                  ],
+                  "to": [
+                    61,
+                    75
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    58,
+                    81
+                  ],
+                  "control2": [
+                    54,
+                    91
+                  ],
+                  "to": [
+                    46,
+                    95
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    43,
+                    83
+                  ],
+                  "control2": [
+                    44,
+                    75
+                  ],
+                  "to": [
+                    32,
+                    72
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    20,
+                    70
+                  ],
+                  "control2": [
+                    11,
+                    65
+                  ],
+                  "to": [
+                    4,
+                    57
+                  ]
+                },
+                {
+                  "op": "Z"
+                }
+              ],
+              "underpaint": {
+                "type": "linear",
+                "from": [
+                  0,
+                  0
+                ],
+                "to": [
+                  100,
+                  100
+                ],
+                "stops": [
+                  {
+                    "at": 0,
+                    "color": "#152E48"
+                  },
+                  {
+                    "at": 0.5,
+                    "color": "#152E48"
+                  },
+                  {
+                    "at": 1,
+                    "color": "#101D2A"
+                  }
+                ]
+              },
+              "edge": {
+                "color": "#E7D3A4",
+                "width": 0.7,
+                "opacity": 0.35
+              }
+            }
+          },
+          {
+            "id": "title",
+            "kind": "text",
+            "box": [
+              45,
+              24,
+              870,
+              62
+            ],
+            "text": "Migration",
+            "size": 44,
+            "font": "serif"
+          },
+          {
+            "id": "note",
+            "kind": "text",
+            "box": [
+              45,
+              594,
+              870,
+              28
+            ],
+            "text": "Original generative study · no measured data",
+            "size": 17
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "SIL02",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "An abstract breaking wave, ink deposits and currents within the crest, not measured fluid behavior.",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "Memory of a tide",
+        "summary": "An abstract breaking wave, ink deposits and currents within the crest, not measured fluid behavior.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#E8E1D0",
+          "ink": "#293B3D",
+          "font": "serif"
+        },
+        "marks": [
+          {
+            "id": "surface",
+            "kind": "field",
+            "box": [
+              30,
+              92,
+              900,
+              500
+            ],
+            "label": "Original decorative silhouette",
+            "field": {
+              "type": "pigment",
+              "density": 1400,
+              "scale": 2.6,
+              "angle": -22,
+              "turbulence": 1.05,
+              "twist": 0.55,
+              "wetness": 0.75,
+              "grain": 0.8,
+              "steps": 90,
+              "sources": [
+                {
+                  "at": [
+                    34,
+                    72
+                  ],
+                  "radius": 25
+                },
+                {
+                  "at": [
+                    67,
+                    35
+                  ],
+                  "radius": 23
+                },
+                {
+                  "at": [
+                    82,
+                    40
+                  ],
+                  "radius": 15
+                }
+              ]
+            },
+            "lines": 48,
+            "colors": [
+              "#46676C",
+              "#7B9790",
+              "#173C49",
+              "#B49974"
+            ],
+            "stroke": 0.8,
+            "opacity": 0.88,
+            "seed": 72,
+            "silhouette": {
+              "commands": [
+                {
+                  "op": "M",
+                  "to": [
+                    2,
+                    85
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    13,
+                    71
+                  ],
+                  "control2": [
+                    25,
+                    79
+                  ],
+                  "to": [
+                    39,
+                    49
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    49,
+                    21
+                  ],
+                  "control2": [
+                    67,
+                    6
+                  ],
+                  "to": [
+                    85,
+                    15
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    95,
+                    21
+                  ],
+                  "control2": [
+                    98,
+                    37
+                  ],
+                  "to": [
+                    89,
+                    48
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    82,
+                    56
+                  ],
+                  "control2": [
+                    67,
+                    53
+                  ],
+                  "to": [
+                    65,
+                    44
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    76,
+                    51
+                  ],
+                  "control2": [
+                    83,
+                    38
+                  ],
+                  "to": [
+                    74,
+                    33
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    55,
+                    25
+                  ],
+                  "control2": [
+                    58,
+                    79
+                  ],
+                  "to": [
+                    39,
+                    87
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    24,
+                    94
+                  ],
+                  "control2": [
+                    11,
+                    89
+                  ],
+                  "to": [
+                    2,
+                    85
+                  ]
+                },
+                {
+                  "op": "Z"
+                }
+              ],
+              "underpaint": {
+                "type": "linear",
+                "from": [
+                  0,
+                  0
+                ],
+                "to": [
+                  100,
+                  100
+                ],
+                "stops": [
+                  {
+                    "at": 0,
+                    "color": "#46676C"
+                  },
+                  {
+                    "at": 0.5,
+                    "color": "#46676C"
+                  },
+                  {
+                    "at": 1,
+                    "color": "#E8E1D0"
+                  }
+                ]
+              },
+              "edge": {
+                "color": "#B49974",
+                "width": 0.7,
+                "opacity": 0.35
+              }
+            }
+          },
+          {
+            "id": "title",
+            "kind": "text",
+            "box": [
+              45,
+              24,
+              870,
+              62
+            ],
+            "text": "Memory of a tide",
+            "size": 44,
+            "font": "serif"
+          },
+          {
+            "id": "note",
+            "kind": "text",
+            "box": [
+              45,
+              594,
+              870,
+              28
+            ],
+            "text": "Original generative study · no measured data",
+            "size": 17
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "SIL03",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Original abstract woven terrain, dramatic continuous relief and organic fabric texture; no real geography.",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "A folded landscape",
+        "summary": "Original abstract woven terrain, dramatic continuous relief and organic fabric texture; no real geography.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#192521",
+          "ink": "#F2E8D0",
+          "font": "serif"
+        },
+        "marks": [
+          {
+            "id": "surface",
+            "kind": "field",
+            "box": [
+              30,
+              92,
+              900,
+              500
+            ],
+            "label": "Original decorative silhouette",
+            "field": {
+              "type": "woven",
+              "threads": 96,
+              "cross": 94,
+              "folds": 2.6,
+              "warp": 0.7,
+              "relief": 0.85,
+              "angle": -8
+            },
+            "lines": 48,
+            "colors": [
+              "#26372F",
+              "#769585",
+              "#B9AE82",
+              "#D5BD94"
+            ],
+            "stroke": 0.8,
+            "opacity": 0.88,
+            "seed": 83,
+            "silhouette": {
+              "commands": [
+                {
+                  "op": "M",
+                  "to": [
+                    2,
+                    82
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    18,
+                    63
+                  ],
+                  "control2": [
+                    22,
+                    35
+                  ],
+                  "to": [
+                    39,
+                    47
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    50,
+                    56
+                  ],
+                  "control2": [
+                    56,
+                    11
+                  ],
+                  "to": [
+                    71,
+                    17
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    83,
+                    22
+                  ],
+                  "control2": [
+                    87,
+                    47
+                  ],
+                  "to": [
+                    98,
+                    62
+                  ]
+                },
+                {
+                  "op": "L",
+                  "to": [
+                    98,
+                    96
+                  ]
+                },
+                {
+                  "op": "L",
+                  "to": [
+                    2,
+                    96
+                  ]
+                },
+                {
+                  "op": "Z"
+                }
+              ],
+              "underpaint": {
+                "type": "linear",
+                "from": [
+                  0,
+                  0
+                ],
+                "to": [
+                  100,
+                  100
+                ],
+                "stops": [
+                  {
+                    "at": 0,
+                    "color": "#26372F"
+                  },
+                  {
+                    "at": 0.5,
+                    "color": "#26372F"
+                  },
+                  {
+                    "at": 1,
+                    "color": "#192521"
+                  }
+                ]
+              },
+              "edge": {
+                "color": "#D5BD94",
+                "width": 0.7,
+                "opacity": 0.35
+              }
+            }
+          },
+          {
+            "id": "title",
+            "kind": "text",
+            "box": [
+              45,
+              24,
+              870,
+              62
+            ],
+            "text": "A folded landscape",
+            "size": 44,
+            "font": "serif"
+          },
+          {
+            "id": "note",
+            "kind": "text",
+            "box": [
+              45,
+              594,
+              870,
+              28
+            ],
+            "text": "Original generative study · no measured data",
+            "size": 17
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "SIL04",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "A decorative leaf-shaped organic growth study, not a botanical diagram or factual claim.",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "An anatomy of light",
+        "summary": "A decorative leaf-shaped organic growth study, not a botanical diagram or factual claim.",
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "art": {
+          "paper": "#EDE9DD",
+          "ink": "#293D32",
+          "font": "serif"
+        },
+        "marks": [
+          {
+            "id": "surface",
+            "kind": "field",
+            "box": [
+              30,
+              92,
+              900,
+              500
+            ],
+            "label": "Original decorative silhouette",
+            "field": {
+              "type": "growth",
+              "form": "leaf",
+              "targets": 870,
+              "maxNodes": 2400,
+              "iterations": 80,
+              "influence": 18,
+              "step": 1.1,
+              "curvature": 0.65,
+              "tips": 0.5,
+              "filaments": 4
+            },
+            "lines": 48,
+            "colors": [
+              "#536D4E",
+              "#98AC76",
+              "#BDD0A1",
+              "#F2E9CA"
+            ],
+            "stroke": 0.8,
+            "opacity": 0.88,
+            "seed": 111,
+            "silhouette": {
+              "commands": [
+                {
+                  "op": "M",
+                  "to": [
+                    8,
+                    70
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    13,
+                    25
+                  ],
+                  "control2": [
+                    53,
+                    4
+                  ],
+                  "to": [
+                    92,
+                    8
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    85,
+                    43
+                  ],
+                  "control2": [
+                    68,
+                    73
+                  ],
+                  "to": [
+                    45,
+                    83
+                  ]
+                },
+                {
+                  "op": "C",
+                  "control": [
+                    30,
+                    89
+                  ],
+                  "control2": [
+                    16,
+                    84
+                  ],
+                  "to": [
+                    8,
+                    70
+                  ]
+                },
+                {
+                  "op": "Z"
+                }
+              ],
+              "underpaint": {
+                "type": "linear",
+                "from": [
+                  0,
+                  0
+                ],
+                "to": [
+                  100,
+                  100
+                ],
+                "stops": [
+                  {
+                    "at": 0,
+                    "color": "#536D4E"
+                  },
+                  {
+                    "at": 0.5,
+                    "color": "#536D4E"
+                  },
+                  {
+                    "at": 1,
+                    "color": "#EDE9DD"
+                  }
+                ]
+              },
+              "edge": {
+                "color": "#F2E9CA",
+                "width": 0.7,
+                "opacity": 0.35
+              }
+            }
+          },
+          {
+            "id": "title",
+            "kind": "text",
+            "box": [
+              45,
+              24,
+              870,
+              62
+            ],
+            "text": "An anatomy of light",
+            "size": 44,
+            "font": "serif"
+          },
+          {
+            "id": "note",
+            "kind": "text",
+            "box": [
+              45,
+              594,
+              870,
+              28
+            ],
+            "text": "Original generative study · no measured data",
+            "size": 17
+          }
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,945 @@
+{
+  "scope": "Two separate AI sessions per domain; actual digest-verified stills/keyframes. Not human, full motion, independent holdout or native baseline acceptance. All tasks retained.",
+  "total": 4,
+  "pass": 0,
+  "complete": 4,
+  "formalStatus": "INCOMPLETE",
+  "byDomain": {
+    "art": {
+      "total": 4,
+      "rated": 4,
+      "pass": 0,
+      "mean": 78
+    }
+  },
+  "rows": [
+    {
+      "id": "SIL01",
+      "domain": "art",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "SIL01",
+          "origin": "current",
+          "digest": "e69d068fd72499dc0f6f0b89b709255e0c4095f756b19a04fb3d7f8ffdc8fa3c",
+          "status": "REVISE",
+          "mean": 77,
+          "min": 76,
+          "weak": [],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "e69d068fd72499dc0f6f0b89b709255e0c4095f756b19a04fb3d7f8ffdc8fa3c",
+              "scores": {
+                "accuracy": 4,
+                "originality": 4,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 3,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 4,
+                "depth": 4,
+                "rhythm": 4,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "A sweeping, unified silhouette and continuous marbled streams meet the brief. The pointed lobes suggest a bird in motion, though the shape can also read as a ray or abstract wing; the interior flow is the strongest feature.",
+              "repair": "Clarify the birdlike gesture with a more readable head and wing sweep while keeping the silhouette unified; preserve the flowing interior lines."
+            },
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "e69d068fd72499dc0f6f0b89b709255e0c4095f756b19a04fb3d7f8ffdc8fa3c",
+              "scores": {
+                "accuracy": 4,
+                "originality": 4,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 4,
+                "depth": 4,
+                "rhythm": 5,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "The overall sweep suggests a bird in motion and the flowing lines unify the interior. The strong central convergence and dark ground add energy. A sharp side projection and several pointed edges make the silhouette appear split into separate appendages rather than one continuous form.",
+              "repair": "Integrate the side projection into the main sweep and smooth the joins between the winglike forms to strengthen the unified silhouette."
+            }
+          ]
+        },
+        {
+          "id": "SIL01",
+          "origin": "prior",
+          "digest": "d19c9165dfa1b782161f937cf81f2f411362f67e68e27bb14b24525b50a19b36",
+          "status": "REVISE",
+          "mean": 77,
+          "min": 76,
+          "weak": [],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "d19c9165dfa1b782161f937cf81f2f411362f67e68e27bb14b24525b50a19b36",
+              "scores": {
+                "accuracy": 4,
+                "originality": 4,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 3,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 4,
+                "depth": 4,
+                "rhythm": 5,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "The continuous streams have strong flow and the compact silhouette suggests a sweeping birdlike motion. Its angular central junction and pointed lobes also evoke a stylized winged emblem, leaving the intended unified bird form somewhat ambiguous.",
+              "repair": "Soften the central notch and refine the outer contour into a clearer single birdlike sweep while preserving the strong stream rhythm."
+            },
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "d19c9165dfa1b782161f937cf81f2f411362f67e68e27bb14b24525b50a19b36",
+              "scores": {
+                "accuracy": 4,
+                "originality": 4,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 4,
+                "depth": 4,
+                "rhythm": 5,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "The sweeping silhouette reads as birdlike without presenting a count or factual claim. Continuous streams create strong directional movement and a luminous focal junction. The silhouette is more angular and multi-lobed than unified, so the bird association is suggestive rather than immediate.",
+              "repair": "Soften the abrupt inner notches and connect the winglike sweeps through a clearer central body while keeping the continuous stream pattern."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "SIL01",
+        "origin": "prior",
+        "digest": "d19c9165dfa1b782161f937cf81f2f411362f67e68e27bb14b24525b50a19b36",
+        "status": "REVISE",
+        "mean": 77,
+        "min": 76,
+        "weak": [],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality",
+          "material"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "art-critic-2",
+            "digest": "d19c9165dfa1b782161f937cf81f2f411362f67e68e27bb14b24525b50a19b36",
+            "scores": {
+              "accuracy": 4,
+              "originality": 4,
+              "composition": 4,
+              "impact": 4,
+              "clarity": 3,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 4,
+              "material": 4,
+              "depth": 4,
+              "rhythm": 5,
+              "originality": 4
+            },
+            "factError": false,
+            "reason": "The continuous streams have strong flow and the compact silhouette suggests a sweeping birdlike motion. Its angular central junction and pointed lobes also evoke a stylized winged emblem, leaving the intended unified bird form somewhat ambiguous.",
+            "repair": "Soften the central notch and refine the outer contour into a clearer single birdlike sweep while preserving the strong stream rhythm."
+          },
+          {
+            "reviewerId": "art-critic-1",
+            "digest": "d19c9165dfa1b782161f937cf81f2f411362f67e68e27bb14b24525b50a19b36",
+            "scores": {
+              "accuracy": 4,
+              "originality": 4,
+              "composition": 4,
+              "impact": 4,
+              "clarity": 4,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 4,
+              "material": 4,
+              "depth": 4,
+              "rhythm": 5,
+              "originality": 4
+            },
+            "factError": false,
+            "reason": "The sweeping silhouette reads as birdlike without presenting a count or factual claim. Continuous streams create strong directional movement and a luminous focal junction. The silhouette is more angular and multi-lobed than unified, so the bird association is suggestive rather than immediate.",
+            "repair": "Soften the abrupt inner notches and connect the winglike sweeps through a clearer central body while keeping the continuous stream pattern."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "SIL02",
+      "domain": "art",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "SIL02",
+          "origin": "current",
+          "digest": "3588feb57e30d1d45d877450b3a2e88b5810476a1d8c698b19d6cc9d1e525ee7",
+          "status": "REVISE",
+          "mean": 78.5,
+          "min": 77,
+          "weak": [
+            "material"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "3588feb57e30d1d45d877450b3a2e88b5810476a1d8c698b19d6cc9d1e525ee7",
+              "scores": {
+                "accuracy": 4,
+                "originality": 4,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 4,
+                "narrative": 4,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 4,
+                "depth": 4,
+                "rhythm": 4,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "The curling crest reads as an abstract wave and its internal streaks suggest currents and deposits. The broad ribbon-like body is elegant, though the wave identity depends heavily on the title and curl.",
+              "repair": "Give the crest a more forceful breaking edge and make the internal deposits more varied to distinguish it from a generic curling ribbon."
+            },
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "3588feb57e30d1d45d877450b3a2e88b5810476a1d8c698b19d6cc9d1e525ee7",
+              "scores": {
+                "accuracy": 4,
+                "originality": 4,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 4,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 3,
+                "depth": 4,
+                "rhythm": 3,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "The curling wave form is legible and well placed, with teal against warm cream providing a calm, editorial contrast. Its internal currents are sparse and soft, so the requested ink deposits are only weakly expressed. The caption avoids implying measured fluid behavior.",
+              "repair": "Add a few distinct, controlled ink-like deposits and stronger current lines within the crest to make the surface activity more visible."
+            }
+          ]
+        },
+        {
+          "id": "SIL02",
+          "origin": "prior",
+          "digest": "9286741cb79a453cdf8624a3d2dc6df67cbcad06ad33062dda5f5cbbc65e142e",
+          "status": "REVISE",
+          "mean": 80,
+          "min": 80,
+          "weak": [],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "9286741cb79a453cdf8624a3d2dc6df67cbcad06ad33062dda5f5cbbc65e142e",
+              "scores": {
+                "accuracy": 4,
+                "originality": 4,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 4,
+                "narrative": 4,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 4,
+                "depth": 4,
+                "rhythm": 4,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "The curled crest and ink-like internal currents communicate an abstract breaking wave without implying measured behavior. The warm ground and teal form are cohesive, though the restrained surface detail softens the sense of impact.",
+              "repair": "Increase the contrast and variation of the ink deposits around the crest so the wave’s turn reads more distinctly."
+            },
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "9286741cb79a453cdf8624a3d2dc6df67cbcad06ad33062dda5f5cbbc65e142e",
+              "scores": {
+                "accuracy": 4,
+                "originality": 4,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 4,
+                "narrative": 4,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 4,
+                "depth": 4,
+                "rhythm": 4,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "The curled crest and trailing sweep create a readable abstract wave, with current-like lines giving it motion and an inked surface. The cream ground gives the dark teal form a strong silhouette. Some internal marks are faint and the lower tail feels less resolved than the crest.",
+              "repair": "Give the internal currents more consistent visibility across the crest and tail, and refine the tail transition so the sweep reads as one deliberate form."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "SIL02",
+        "origin": "prior",
+        "digest": "9286741cb79a453cdf8624a3d2dc6df67cbcad06ad33062dda5f5cbbc65e142e",
+        "status": "REVISE",
+        "mean": 80,
+        "min": 80,
+        "weak": [],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality",
+          "material"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "art-critic-2",
+            "digest": "9286741cb79a453cdf8624a3d2dc6df67cbcad06ad33062dda5f5cbbc65e142e",
+            "scores": {
+              "accuracy": 4,
+              "originality": 4,
+              "composition": 4,
+              "impact": 4,
+              "clarity": 4,
+              "narrative": 4,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 4,
+              "material": 4,
+              "depth": 4,
+              "rhythm": 4,
+              "originality": 4
+            },
+            "factError": false,
+            "reason": "The curled crest and ink-like internal currents communicate an abstract breaking wave without implying measured behavior. The warm ground and teal form are cohesive, though the restrained surface detail softens the sense of impact.",
+            "repair": "Increase the contrast and variation of the ink deposits around the crest so the wave’s turn reads more distinctly."
+          },
+          {
+            "reviewerId": "art-critic-1",
+            "digest": "9286741cb79a453cdf8624a3d2dc6df67cbcad06ad33062dda5f5cbbc65e142e",
+            "scores": {
+              "accuracy": 4,
+              "originality": 4,
+              "composition": 4,
+              "impact": 4,
+              "clarity": 4,
+              "narrative": 4,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 4,
+              "material": 4,
+              "depth": 4,
+              "rhythm": 4,
+              "originality": 4
+            },
+            "factError": false,
+            "reason": "The curled crest and trailing sweep create a readable abstract wave, with current-like lines giving it motion and an inked surface. The cream ground gives the dark teal form a strong silhouette. Some internal marks are faint and the lower tail feels less resolved than the crest.",
+            "repair": "Give the internal currents more consistent visibility across the crest and tail, and refine the tail transition so the sweep reads as one deliberate form."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "SIL03",
+      "domain": "art",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "SIL03",
+          "origin": "current",
+          "digest": "744b7e2c04105d3a920d06ec4483abe25a41b3f1aaf71c453d1381dd52fbf848",
+          "status": "REVISE",
+          "mean": 74.5,
+          "min": 74,
+          "weak": [
+            "composition",
+            "originality",
+            "material"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "744b7e2c04105d3a920d06ec4483abe25a41b3f1aaf71c453d1381dd52fbf848",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 3,
+                "depth": 4,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The deeper central rise and sweeping mesh create a legible abstract relief. The repeated grid remains diagrammatic, so the fabric quality and subject-specific character are less convincing than the form’s depth.",
+              "repair": "Vary strand spacing and weave direction across the peaks and troughs to make the surface feel more like folded textile."
+            },
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "744b7e2c04105d3a920d06ec4483abe25a41b3f1aaf71c453d1381dd52fbf848",
+              "scores": {
+                "accuracy": 4,
+                "originality": 4,
+                "composition": 3,
+                "impact": 4,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 4,
+                "form": 4,
+                "material": 4,
+                "depth": 3,
+                "rhythm": 4,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "The woven mesh and large folds suggest abstract fabric terrain, with a distinctive muted palette. The surface has visible relief, though its lower edge reads like a flat cut base and the fold structure is less clearly staged than the peaks. The caption correctly disclaims real geography and measured data.",
+              "repair": "Let the folds resolve into a more intentional continuous terrain silhouette, and reduce the boxlike lower edge so the relief feels less like a cutout."
+            }
+          ]
+        },
+        {
+          "id": "SIL03",
+          "origin": "prior",
+          "digest": "ed352ccacbccaaa4da4cba5ed19b0d9690717ee6a2bad6b158698242d9ae707d",
+          "status": "REVISE",
+          "mean": 76,
+          "min": 74,
+          "weak": [
+            "originality",
+            "material"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "ed352ccacbccaaa4da4cba5ed19b0d9690717ee6a2bad6b158698242d9ae707d",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 3,
+                "depth": 4,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The raised mesh ridges and multiple folds convey abstract terrain with continuous relief. The regular grid reads more as a technical surface model than woven fabric, and the silhouette is close to a generic landscape study.",
+              "repair": "Break the grid’s uniformity and introduce overlapping, fiber-like strands that follow the folds to strengthen the woven material."
+            },
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "ed352ccacbccaaa4da4cba5ed19b0d9690717ee6a2bad6b158698242d9ae707d",
+              "scores": {
+                "accuracy": 4,
+                "originality": 4,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 4,
+                "depth": 4,
+                "rhythm": 4,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "The high and low folds form a dramatic abstract terrain, and the fine woven grid reinforces the fabric-like surface. The silhouette is more coherent than a conventional map or chart, with a clear peak and valley structure. The grid remains regular enough to make the surface feel somewhat diagrammatic.",
+              "repair": "Vary the weave and lighting more selectively across the folds so the surface feels tactile and the relief reads before the grid."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "SIL03",
+        "origin": "prior",
+        "digest": "ed352ccacbccaaa4da4cba5ed19b0d9690717ee6a2bad6b158698242d9ae707d",
+        "status": "REVISE",
+        "mean": 76,
+        "min": 74,
+        "weak": [
+          "originality",
+          "material"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality",
+          "material"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "art-critic-2",
+            "digest": "ed352ccacbccaaa4da4cba5ed19b0d9690717ee6a2bad6b158698242d9ae707d",
+            "scores": {
+              "accuracy": 4,
+              "originality": 3,
+              "composition": 4,
+              "impact": 4,
+              "clarity": 4,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 4,
+              "material": 3,
+              "depth": 4,
+              "rhythm": 4,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The raised mesh ridges and multiple folds convey abstract terrain with continuous relief. The regular grid reads more as a technical surface model than woven fabric, and the silhouette is close to a generic landscape study.",
+            "repair": "Break the grid’s uniformity and introduce overlapping, fiber-like strands that follow the folds to strengthen the woven material."
+          },
+          {
+            "reviewerId": "art-critic-1",
+            "digest": "ed352ccacbccaaa4da4cba5ed19b0d9690717ee6a2bad6b158698242d9ae707d",
+            "scores": {
+              "accuracy": 4,
+              "originality": 4,
+              "composition": 4,
+              "impact": 4,
+              "clarity": 4,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 4,
+              "material": 4,
+              "depth": 4,
+              "rhythm": 4,
+              "originality": 4
+            },
+            "factError": false,
+            "reason": "The high and low folds form a dramatic abstract terrain, and the fine woven grid reinforces the fabric-like surface. The silhouette is more coherent than a conventional map or chart, with a clear peak and valley structure. The grid remains regular enough to make the surface feel somewhat diagrammatic.",
+            "repair": "Vary the weave and lighting more selectively across the folds so the surface feels tactile and the relief reads before the grid."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "SIL04",
+      "domain": "art",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "SIL04",
+          "origin": "current",
+          "digest": "c7bcddd414e0d1b8a851b2efbabe094b81aece8f7b5e79e556d74ca8372b844f",
+          "status": "REVISE",
+          "mean": 79,
+          "min": 74,
+          "weak": [
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "c7bcddd414e0d1b8a851b2efbabe094b81aece8f7b5e79e556d74ca8372b844f",
+              "scores": {
+                "accuracy": 5,
+                "originality": 4,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 5,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 4,
+                "depth": 4,
+                "rhythm": 4,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "The single leaf-shaped form is clear and decorative, with fine branching lines and soft light suggesting organic growth without making an explicit botanical claim. The centered presentation is polished but familiar.",
+              "repair": "Give the vein pattern a more distinctive flow or asymmetry to make the study feel more specific and less like a conventional leaf illustration."
+            },
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "c7bcddd414e0d1b8a851b2efbabe094b81aece8f7b5e79e556d74ca8372b844f",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 4,
+                "depth": 4,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The leaf shape remains clear, and the marbled surface adds stronger depth and visual interest than a plain vein pattern. The extra swirls compete with the branching veins, making the image feel closer to decorative marbling than an organic growth study. Its caption appropriately disclaims measured data.",
+              "repair": "Reduce the prominence of the broad marbling and give the vein structure a more distinct, subject-specific role in shaping the surface."
+            }
+          ]
+        },
+        {
+          "id": "SIL04",
+          "origin": "prior",
+          "digest": "326755e8fedc37b7a8b63711d51ecfaf394f173835e74631ec51bb03edc96f2c",
+          "status": "REVISE",
+          "mean": 74,
+          "min": 71,
+          "weak": [
+            "originality",
+            "material"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "326755e8fedc37b7a8b63711d51ecfaf394f173835e74631ec51bb03edc96f2c",
+              "scores": {
+                "accuracy": 5,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 3,
+                "depth": 3,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The leaf shape is immediate and the sparse branching veins maintain a decorative, nonliteral treatment. Compared with the denser companion study, the broad empty areas make this version feel less resolved and less texturally rich.",
+              "repair": "Develop the branching pattern across more of the leaf and add subtle tonal variation while retaining the open, light presentation."
+            },
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "326755e8fedc37b7a8b63711d51ecfaf394f173835e74631ec51bb03edc96f2c",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 3,
+                "depth": 3,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The leaf silhouette and branching veins read clearly as a decorative growth study, and the restrained palette suits it. The conventional leaf-and-vein treatment keeps the image familiar, while the smooth shading gives limited depth. The caption appropriately states that it is generative and has no measured data.",
+              "repair": "Make the vein pattern more individually composed and let its branching rhythms shape the leaf; add subtle surface variation to give the form more depth."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "SIL04",
+        "origin": "current",
+        "digest": "c7bcddd414e0d1b8a851b2efbabe094b81aece8f7b5e79e556d74ca8372b844f",
+        "status": "REVISE",
+        "mean": 79,
+        "min": 74,
+        "weak": [
+          "originality"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality",
+          "material"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "art-critic-2",
+            "digest": "c7bcddd414e0d1b8a851b2efbabe094b81aece8f7b5e79e556d74ca8372b844f",
+            "scores": {
+              "accuracy": 5,
+              "originality": 4,
+              "composition": 4,
+              "impact": 4,
+              "clarity": 5,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 4,
+              "material": 4,
+              "depth": 4,
+              "rhythm": 4,
+              "originality": 4
+            },
+            "factError": false,
+            "reason": "The single leaf-shaped form is clear and decorative, with fine branching lines and soft light suggesting organic growth without making an explicit botanical claim. The centered presentation is polished but familiar.",
+            "repair": "Give the vein pattern a more distinctive flow or asymmetry to make the study feel more specific and less like a conventional leaf illustration."
+          },
+          {
+            "reviewerId": "art-critic-1",
+            "digest": "c7bcddd414e0d1b8a851b2efbabe094b81aece8f7b5e79e556d74ca8372b844f",
+            "scores": {
+              "accuracy": 4,
+              "originality": 3,
+              "composition": 4,
+              "impact": 4,
+              "clarity": 4,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 4,
+              "material": 4,
+              "depth": 4,
+              "rhythm": 4,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The leaf shape remains clear, and the marbled surface adds stronger depth and visual interest than a plain vein pattern. The extra swirls compete with the branching veins, making the image feel closer to decorative marbling than an organic growth study. Its caption appropriately disclaims measured data.",
+            "repair": "Reduce the prominence of the broad marbling and give the vein structure a more distinct, subject-specific role in shaping the surface."
+          }
+        ]
+      },
+      "status": "REVISE"
+    }
+  ],
+  "reviewErrors": []
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "SIL01",
+    "mode": "brief",
+    "domain": "art",
+    "prompt": "Create a unified birdlike sweeping silhouette with organic continuous streams, no counted birds or factual claims."
+  },
+  {
+    "id": "SIL02",
+    "mode": "brief",
+    "domain": "art",
+    "prompt": "An abstract breaking wave, ink deposits and currents within the crest, not measured fluid behavior."
+  },
+  {
+    "id": "SIL03",
+    "mode": "brief",
+    "domain": "art",
+    "prompt": "Original abstract woven terrain, dramatic continuous relief and organic fabric texture; no real geography."
+  },
+  {
+    "id": "SIL04",
+    "mode": "brief",
+    "domain": "art",
+    "prompt": "A decorative leaf-shaped organic growth study, not a botanical diagram or factual claim."
+  }
+]
