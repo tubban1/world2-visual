@@ -70,3 +70,6 @@ See [creative-quality evidence and limits](CVA-CREATIVE-QUALITY.md). Technical c
 
 ## v0.24.0 candidate — independent authoring and visual feedback
 [Round 3 evidence](CVA-CREATIVE-QUALITY-ROUND3.md): explicit local geometry, professional typography, compact authoring guidance and opt-in actual artwork review. Independent authoring and aesthetic gate NOT PASSED.
+
+## v0.25.0 candidate — artboard and bounded autonomous quality loop
+[Round 4 evidence](CVA-CREATIVE-QUALITY-ROUND4.md). Four tools; compact canvas-space authoring, explicit anchors, actual three-mode browser tests, five independent author/review cycles. Aesthetic and independent authoring gates NOT PASSED.

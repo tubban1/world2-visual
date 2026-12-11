@@ -1,0 +1,65 @@
+[
+  {
+    "id": "weave",
+    "prompt": "Illustrative concept: a torn letter is repaired with gold stitching. It remains visibly fragmented, yet becomes one meaningful whole. No quotes, materials claims or factual mechanism. Design a refined, expressive print.",
+    "labels": [
+      "Fragments",
+      "Repair",
+      "Whole"
+    ]
+  },
+  {
+    "id": "lantern",
+    "prompt": "A fictional seed shelters beneath a winter landscape. Its possible future growth is an imaginative scene, not a botanical or causal claim. Create an original cinematic cross-section illustration.",
+    "labels": [
+      "Winter",
+      "Seed",
+      "Possible future"
+    ]
+  },
+  {
+    "id": "migration",
+    "prompt": "A fictional underground passage and a surface passage share one entrance and exit. Only the surface passage visits a tower on the way. Show two distinct continuous routes; do not invent distances, times, geography or extra links.",
+    "labels": [
+      "Entrance",
+      "Tower",
+      "Exit"
+    ],
+    "paths": [
+      {
+        "id": "direct",
+        "points": [
+          "origin",
+          "destination"
+        ]
+      },
+      {
+        "id": "via",
+        "points": [
+          "origin",
+          "waystation",
+          "destination"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "balance",
+    "prompt": "Example data: 18 blue leaves and 9 gold leaves. Draw exactly one visible mark per leaf with matching mark size. Compose a collectible botanical artwork, not a chart. Label the values illustrative.",
+    "labels": [
+      "Blue 18",
+      "Gold 9"
+    ],
+    "counts": [
+      {
+        "id": "blue",
+        "count": 18
+      },
+      {
+        "id": "gold",
+        "count": 9
+      }
+    ],
+    "equalSize": true
+  }
+]

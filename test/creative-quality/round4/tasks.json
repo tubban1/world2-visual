@@ -1,0 +1,6 @@
+[
+ {"id":"weave","prompt":"Illustrative concept: two separate threads interweave to form one fabric. No quantity, material performance or factual mechanism supplied. Make a refined, original textile-inspired editorial artwork.","labels":["Two threads","Interweave","One fabric"]},
+ {"id":"lantern","prompt":"Poetic fictional concept: a question is carried through darkness toward a distant light. No physical or causal claims. Make a cinematic visual metaphor with a clear focal point.","labels":["Question","Journey","Light"]},
+ {"id":"migration","prompt":"Fictional diagram: two alternative paths begin at the same origin and end at the same destination. One passes through a waystation; the other is direct. No map, distances, speeds, or extra links. Render like an original illustrated travel print.","labels":["Origin","Waystation","Destination"],"paths":[{"id":"direct","points":["origin","destination"]},{"id":"via","points":["origin","waystation","destination"]}]},
+ {"id":"balance","prompt":"Illustrative values: 24 blue objects and 12 gold objects. Exactly one visible count mark per object; no extra mark within either count group. Create a visually compelling decorative collection with a truthful exact comparison, not ordinary bars.","labels":["Blue 24","Gold 12"],"counts":[{"id":"blue","count":24},{"id":"gold","count":12}]}
+]

@@ -1,0 +1,168 @@
+[
+  {
+    "cycle": 1,
+    "mean": 18.25,
+    "min": 0,
+    "technical": false,
+    "fact": false,
+    "pass": false,
+    "rows": [
+      {
+        "id": "weave",
+        "status": "failed",
+        "error": "[\n  {\n    \"origin\": \"number\",\n    \"code\": \"too_big\",\n    \"maximum\": 12,\n    \"inclusive\": true,\n    \"path\": [\n      \"marks\",\n      1,\n      \"strokeWidth\"\n    ],\n    \"message\": \"Too big: expected number to be <=12\"\n  },\n  {\n    \"origin\": \"number\",\n    \"code\": \"too_big\",\n    \"maximum\": 12,\n    \"inclusive\": true,\n    \"path\": [\n      \"marks\",\n      2,\n      \"strokeWidth\"\n    ],\n    \"message\": \"Too big: expected number to be <=12\"\n  },\n  {\n    \"origin\": \"number\",\n    \"code\": \"too_big\",\n    \"maximum\": 12,\n    \"inclusive\": true,\n    \"path\": [\n      \"marks\",\n      3,\n      \"strokeWidth\"\n    ],\n    \"message\": \"Too big: expected number to be <=12\"\n  },\n  {\n    \"origin\": \"number\",\n    \"code\": \"too_big\",\n    \"maximum\": 12,\n    \"inclusive\": true,\n    \"path\": [\n      \"marks\",\n      4,\n      \"strokeWidth\"\n    ],\n    \"message\": \"Too big: expected number to be <=12\"\n  },\n  {\n    \"origin\": \"number\",\n    \"code\": \"too_big\",\n    \"maximum\": 12,\n    \"inclusive\": true,\n    \"path\": [\n      \"marks\",\n      5,\n      \"strokeWidth\"\n    ],\n    \"message\": \"Too big: expected number to be <=12\"\n  },\n  {\n    \"origin\": \"number\",\n    \"code\": \"too_big\",\n    \"maximum\": 12,\n    \"inclusive\": true,\n    \"path\": [\n      \"marks\",\n      6,\n      \"strokeWidth\"\n    ],\n    \"message\": \"Too big: expected number to be <=12\"\n  },\n  {\n    \"origin\": \"number\",\n    \"code\": \"too_big\",\n    \"maximum\": 12,\n    \"inclusive\": true,\n    \"path\": [\n      \"marks\",\n      7,\n      \"strokeWidth\"\n    ],\n    \"message\": \"Too big: expected number to be <=12\"\n  },\n  {\n    \"origin\": \"number\",\n    \"code\": \"too_big\",\n    \"maximum\": 12,\n    \"inclusive\": true,\n    \"path\": [\n      \"marks\",\n      8,\n      \"strokeWidth\"\n    ],\n    \"message\": \"Too big: expected number to be <=12\"\n  }\n]",
+        "score": 0,
+        "review": null
+      },
+      {
+        "id": "lantern",
+        "status": "rendered",
+        "issues": [],
+        "warnings": [
+          {
+            "code": "duplicate_title",
+            "ids": [
+              "title"
+            ],
+            "message": "Title repeats in the canvas; use the space for the takeaway."
+          }
+        ],
+        "sha": "2c3396435ed658a2dbe558f667a467bf2c866b847d19bc6bd9b88dbf1b571506",
+        "score": 73,
+        "review": {
+          "id": "lantern",
+          "factError": false,
+          "scores": {
+            "novelty": 3,
+            "impact": 4,
+            "integration": 4,
+            "composition": 4,
+            "detail": 3,
+            "clarity": 4
+          },
+          "reason": "The question mark, dark journey, and distant light communicate the metaphor clearly, with strong contrast and a readable focal point. The restrained palette and simple silhouettes feel cohesive, though the concept is familiar and the figure and landscape have limited detail. Improve the arm and question mark connection, and refine the labels’ placement so they sit more naturally within the scene."
+        }
+      },
+      {
+        "id": "migration",
+        "status": "failed",
+        "error": "Drawing extent outside canvas",
+        "score": 0,
+        "review": null
+      },
+      {
+        "id": "balance",
+        "status": "failed",
+        "error": "[\n  {\n    \"origin\": \"number\",\n    \"code\": \"too_big\",\n    \"maximum\": 0.2,\n    \"inclusive\": true,\n    \"path\": [\n      \"marks\",\n      3,\n      \"size\"\n    ],\n    \"message\": \"Too big: expected number to be <=0.2\"\n  },\n  {\n    \"origin\": \"number\",\n    \"code\": \"too_big\",\n    \"maximum\": 0.2,\n    \"inclusive\": true,\n    \"path\": [\n      \"marks\",\n      4,\n      \"size\"\n    ],\n    \"message\": \"Too big: expected number to be <=0.2\"\n  }\n]",
+        "score": 0,
+        "review": null
+      }
+    ],
+    "scope": "AI-only static sample gate; human and motion gate remain separate."
+  },
+  {
+    "cycle": 2,
+    "mean": 52.5,
+    "min": 0,
+    "technical": false,
+    "fact": false,
+    "pass": false,
+    "rows": [
+      {
+        "id": "weave",
+        "status": "rendered",
+        "issues": [],
+        "warnings": [
+          {
+            "code": "duplicate_title",
+            "ids": [
+              "title"
+            ],
+            "message": "Title repeats in the canvas; use the space for the takeaway."
+          }
+        ],
+        "sha": "53a98b679058a3621f7c4cbc926d989f2c114cc2ebfdfb7dc0eb820d7fb8b672",
+        "score": 69,
+        "review": {
+          "id": "weave",
+          "factError": false,
+          "scores": {
+            "novelty": 3,
+            "impact": 3,
+            "integration": 4,
+            "composition": 4,
+            "detail": 3,
+            "clarity": 4
+          },
+          "reason": "The two orange strands and teal crossing strands read as threads joining into one fabric, and the restrained palette feels cohesive. The loose teal ends and broad dark band make the interweave slightly ambiguous. Clarify the crossings and show the threads visibly converging into a single woven strip; consider adding finer textile texture."
+        }
+      },
+      {
+        "id": "lantern",
+        "status": "rendered",
+        "issues": [],
+        "warnings": [
+          {
+            "code": "duplicate_title",
+            "ids": [
+              "title"
+            ],
+            "message": "Title repeats in the canvas; use the space for the takeaway."
+          }
+        ],
+        "sha": "be7dd2461d657441815951ec5a7f471ac872f82891254db31f5640f5eb819d20",
+        "score": 80,
+        "review": {
+          "id": "lantern",
+          "factError": false,
+          "scores": {
+            "novelty": 4,
+            "impact": 4,
+            "integration": 4,
+            "composition": 4,
+            "detail": 4,
+            "clarity": 4
+          },
+          "reason": "The small figure, question mark, and distant concentric light create a clear journey through darkness, with a strong focal point. The mountain overlaps the light and the “Light” label, making the destination feel crowded. Separate the peak from the light and reposition the label; give the carried question a clearer connection to the figure."
+        }
+      },
+      {
+        "id": "migration",
+        "status": "rendered",
+        "issues": [],
+        "warnings": [
+          {
+            "code": "duplicate_title",
+            "ids": [
+              "title"
+            ],
+            "message": "Title repeats in the canvas; use the space for the takeaway."
+          }
+        ],
+        "sha": "dc24da318010144f13c2eb3a96cb5632b24fde70b47a366d698a2492cc6f4379",
+        "score": 61,
+        "review": {
+          "id": "migration",
+          "factError": true,
+          "scores": {
+            "novelty": 3,
+            "impact": 3,
+            "integration": 3,
+            "composition": 4,
+            "detail": 3,
+            "clarity": 2
+          },
+          "reason": "The direct orange route correctly joins origin to destination, but the teal route appears to begin at the origin and terminate at the waystation, rather than continuing to the destination. The waystation also overlaps both paths, obscuring their connections. Draw the alternate route continuously from origin through the waystation to destination, and keep both endpoints and the two route connections visibly distinct."
+        }
+      },
+      {
+        "id": "balance",
+        "status": "failed",
+        "error": "locator.getAttribute: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('[data-element=\"blue\"]')\n",
+        "score": 0,
+        "review": null
+      }
+    ],
+    "scope": "AI-only static sample gate; human and motion gate remain separate."
+  }
+]

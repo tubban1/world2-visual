@@ -1,0 +1,85 @@
+[
+  {
+    "cycle": 1,
+    "mean": 17.5,
+    "min": 0,
+    "technical": false,
+    "fact": false,
+    "pass": false,
+    "rows": [
+      {
+        "id": "weave",
+        "status": "failed",
+        "error": "Lettering fill must contrast with declared paper",
+        "score": 0,
+        "review": null
+      },
+      {
+        "id": "lantern",
+        "status": "failed",
+        "error": "[\n  {\n    \"origin\": \"number\",\n    \"code\": \"too_small\",\n    \"minimum\": 0.5,\n    \"inclusive\": true,\n    \"path\": [\n      \"marks\",\n      0,\n      \"strokeWidth\"\n    ],\n    \"message\": \"Too small: expected number to be >=0.5\"\n  },\n  {\n    \"origin\": \"number\",\n    \"code\": \"too_small\",\n    \"minimum\": 0.5,\n    \"inclusive\": true,\n    \"path\": [\n      \"marks\",\n      1,\n      \"strokeWidth\"\n    ],\n    \"message\": \"Too small: expected number to be >=0.5\"\n  },\n  {\n    \"origin\": \"number\",\n    \"code\": \"too_small\",\n    \"minimum\": 0.5,\n    \"inclusive\": true,\n    \"path\": [\n      \"marks\",\n      2,\n      \"strokeWidth\"\n    ],\n    \"message\": \"Too small: expected number to be >=0.5\"\n  },\n  {\n    \"origin\": \"number\",\n    \"code\": \"too_small\",\n    \"minimum\": 0.5,\n    \"inclusive\": true,\n    \"path\": [\n      \"marks\",\n      3,\n      \"strokeWidth\"\n    ],\n    \"message\": \"Too small: expected number to be >=0.5\"\n  },\n  {\n    \"origin\": \"number\",\n    \"code\": \"too_small\",\n    \"minimum\": 0.5,\n    \"inclusive\": true,\n    \"path\": [\n      \"marks\",\n      8,\n      \"strokeWidth\"\n    ],\n    \"message\": \"Too small: expected number to be >=0.5\"\n  },\n  {\n    \"origin\": \"number\",\n    \"code\": \"too_small\",\n    \"minimum\": 0.5,\n    \"inclusive\": true,\n    \"path\": [\n      \"marks\",\n      13,\n      \"strokeWidth\"\n    ],\n    \"message\": \"Too small: expected number to be >=0.5\"\n  },\n  {\n    \"origin\": \"number\",\n    \"code\": \"too_small\",\n    \"minimum\": 0.5,\n    \"inclusive\": true,\n    \"path\": [\n      \"marks\",\n      14,\n      \"strokeWidth\"\n    ],\n    \"message\": \"Too small: expected number to be >=0.5\"\n  }\n]",
+        "score": 0,
+        "review": null
+      },
+      {
+        "id": "migration",
+        "status": "failed",
+        "error": "[\n  {\n    \"origin\": \"number\",\n    \"code\": \"too_small\",\n    \"minimum\": 0.5,\n    \"inclusive\": true,\n    \"path\": [\n      \"marks\",\n      0,\n      \"strokeWidth\"\n    ],\n    \"message\": \"Too small: expected number to be >=0.5\"\n  },\n  {\n    \"origin\": \"number\",\n    \"code\": \"too_small\",\n    \"minimum\": 0.5,\n    \"inclusive\": true,\n    \"path\": [\n      \"marks\",\n      1,\n      \"strokeWidth\"\n    ],\n    \"message\": \"Too small: expected number to be >=0.5\"\n  },\n  {\n    \"origin\": \"number\",\n    \"code\": \"too_small\",\n    \"minimum\": 0.5,\n    \"inclusive\": true,\n    \"path\": [\n      \"marks\",\n      2,\n      \"strokeWidth\"\n    ],\n    \"message\": \"Too small: expected number to be >=0.5\"\n  },\n  {\n    \"origin\": \"number\",\n    \"code\": \"too_small\",\n    \"minimum\": 0.5,\n    \"inclusive\": true,\n    \"path\": [\n      \"marks\",\n      3,\n      \"strokeWidth\"\n    ],\n    \"message\": \"Too small: expected number to be >=0.5\"\n  },\n  {\n    \"code\": \"invalid_union\",\n    \"errors\": [\n      [\n        {\n          \"code\": \"too_big\",\n          \"maximum\": 2,\n          \"inclusive\": true,\n          \"origin\": \"array\",\n          \"path\": [],\n          \"message\": \"Too big: expected array to have <=2 items\"\n        },\n        {\n          \"code\": \"invalid_value\",\n          \"values\": [\n            \"M\"\n          ],\n          \"path\": [\n            0\n          ],\n          \"message\": \"Invalid input: expected \\\"M\\\"\"\n        }\n      ],\n      [\n        {\n          \"code\": \"too_big\",\n          \"maximum\": 2,\n          \"inclusive\": true,\n          \"origin\": \"array\",\n          \"path\": [],\n          \"message\": \"Too big: expected array to have <=2 items\"\n        },\n        {\n          \"code\": \"invalid_value\",\n          \"values\": [\n            \"L\"\n          ],\n          \"path\": [\n            0\n          ],\n          \"message\": \"Invalid input: expected \\\"L\\\"\"\n        }\n      ],\n      [\n        {\n          \"code\": \"too_big\",\n          \"maximum\": 3,\n          \"inclusive\": true,\n          \"origin\": \"array\",\n          \"path\": [],\n          \"message\": \"Too big: expected array to have <=3 items\"\n        },\n        {\n          \"code\": \"invalid_value\",\n          \"values\": [\n            \"Q\"\n          ],\n          \"path\": [\n            0\n          ],\n          \"message\": \"Invalid input: expected \\\"Q\\\"\"\n        }\n      ],\n      [\n        {\n          \"code\": \"invalid_union\",\n          \"errors\": [\n            [\n              {\n                \"code\": \"too_small\",\n                \"minimum\": 2,\n                \"inclusive\": true,\n                \"origin\": \"array\",\n                \"path\": [],\n                \"message\": \"Too small: expected array to have >=2 items\"\n              }\n            ],\n            [\n              {\n                \"expected\": \"string\",\n                \"code\": \"invalid_type\",\n                \"path\": [],\n                \"message\": \"Invalid input: expected string, received array\"\n              }\n            ]\n          ],\n          \"path\": [\n            3\n          ],\n          \"message\": \"Invalid input\"\n        }\n      ],\n      [\n        {\n          \"code\": \"too_big\",\n          \"maximum\": 1,\n          \"inclusive\": true,\n          \"origin\": \"array\",\n          \"path\": [],\n          \"message\": \"Too big: expected array to have <=1 items\"\n        },\n        {\n          \"code\": \"invalid_value\",\n          \"values\": [\n            \"Z\"\n          ],\n          \"path\": [\n            0\n          ],\n          \"message\": \"Invalid input: expected \\\"Z\\\"\"\n        }\n      ]\n    ],\n    \"path\": [\n      \"marks\",\n      6,\n      \"commands\",",
+        "score": 0,
+        "review": null
+      },
+      {
+        "id": "balance",
+        "status": "rendered",
+        "issues": [
+          {
+            "id": "svg:1",
+            "reason": "label_overlap",
+            "other": "svg:5",
+            "engine": "svg"
+          },
+          {
+            "id": "blue:1",
+            "other": "blue-label:0",
+            "reason": "cross_element_label_overlap",
+            "elementId": "blue",
+            "otherElementId": "blue-label",
+            "engine": "mixed"
+          }
+        ],
+        "warnings": [
+          {
+            "code": "small_text",
+            "ids": [
+              "illustrative-note"
+            ],
+            "message": "Small label at normal reading width: illustrative-note"
+          },
+          {
+            "code": "duplicate_title",
+            "ids": [
+              "title"
+            ],
+            "message": "Title repeats in the canvas; use the space for the takeaway."
+          }
+        ],
+        "sha": "82483d3971f0be9674fcee695a2b7b306a0968d753e06816f920b16c04fb871c",
+        "score": 70,
+        "review": {
+          "id": "balance",
+          "factError": false,
+          "scores": {
+            "novelty": 3,
+            "impact": 4,
+            "integration": 4,
+            "composition": 3,
+            "detail": 3,
+            "clarity": 4
+          },
+          "reason": "The artwork shows 18 blue marks and 9 gold marks, with matching mark sizes, and identifies the values as illustrative. The restrained palette, curved stems, and serif labels create a cohesive botanical feel. The broad empty space between the clusters makes the layout feel unbalanced, and the gold count label sits close to its stem. Move the clusters closer or use the open space more deliberately, and give the gold label a little more separation."
+        }
+      }
+    ],
+    "scope": "AI-only static sample gate; human and motion gate remain separate."
+  }
+]

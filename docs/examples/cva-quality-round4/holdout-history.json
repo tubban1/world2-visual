@@ -1,0 +1,116 @@
+[
+  {
+    "cycle": 1,
+    "mean": 0,
+    "min": 0,
+    "technical": false,
+    "fact": false,
+    "pass": false,
+    "rows": [
+      {
+        "id": "weave",
+        "status": "failed",
+        "error": "Missing/duplicate task\n\n0 !== 1\n",
+        "score": 0,
+        "review": null
+      },
+      {
+        "id": "lantern",
+        "status": "failed",
+        "error": "Missing/duplicate task\n\n0 !== 1\n",
+        "score": 0,
+        "review": null
+      },
+      {
+        "id": "migration",
+        "status": "failed",
+        "error": "Missing/duplicate task\n\n0 !== 1\n",
+        "score": 0,
+        "review": null
+      },
+      {
+        "id": "balance",
+        "status": "failed",
+        "error": "Missing/duplicate task\n\n0 !== 1\n",
+        "score": 0,
+        "review": null
+      }
+    ],
+    "scope": "AI-only static sample gate; human and motion gate remain separate."
+  },
+  {
+    "cycle": 2,
+    "mean": 35,
+    "min": 0,
+    "technical": false,
+    "fact": false,
+    "pass": false,
+    "rows": [
+      {
+        "id": "weave",
+        "status": "rendered",
+        "issues": [],
+        "warnings": [],
+        "sha": "81f3e35097b7e7d2ba9876c3a17d3a71d904e992fd91fa457a2fe92fdfa3b2e1",
+        "score": 73,
+        "review": {
+          "id": "weave",
+          "factError": false,
+          "scores": {
+            "novelty": 3,
+            "impact": 4,
+            "integration": 4,
+            "composition": 4,
+            "detail": 3,
+            "clarity": 4
+          },
+          "reason": "The repaired letter reads clearly, with contrasting paper tones and gold stitching carrying the concept. The bold dark shadow adds depth but the page edges and stitch pattern feel somewhat schematic; refine the paper contours and stitch placement for a more polished print."
+        }
+      },
+      {
+        "id": "lantern",
+        "status": "failed",
+        "error": "Path control point outside canvas: night-glow",
+        "score": 0,
+        "review": null
+      },
+      {
+        "id": "migration",
+        "status": "failed",
+        "error": "Missing required path direct",
+        "score": 0,
+        "review": null
+      },
+      {
+        "id": "balance",
+        "status": "rendered",
+        "issues": [],
+        "warnings": [
+          {
+            "code": "small_text",
+            "ids": [
+              "illustrative-note"
+            ],
+            "message": "Small label at normal reading width: illustrative-note"
+          }
+        ],
+        "sha": "10bb43b2fd2f8fc509563fcb478446084f1dd608df56a30fbc75a640bdcb4703",
+        "score": 67,
+        "review": {
+          "id": "balance",
+          "factError": true,
+          "scores": {
+            "novelty": 3,
+            "impact": 4,
+            "integration": 3,
+            "composition": 4,
+            "detail": 3,
+            "clarity": 3
+          },
+          "reason": "The artwork labels the values as illustrative, but the marks do not match the stated counts: there appear to be about 18 blue marks and 12 gold marks, rather than 18 and 9. Remove three gold marks so each leaf is represented by exactly one matching mark. The crossed lines also make the botanical composition read partly like a chart."
+        }
+      }
+    ],
+    "scope": "AI-only static sample gate; human and motion gate remain separate."
+  }
+]
