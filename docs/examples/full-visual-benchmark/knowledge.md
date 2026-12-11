@@ -2,9 +2,15 @@
 
 初轮有效平均：78.8（新截图不是旧评分依据）
 
+**第二轮完整截图平均分：78**
+
 [返回总览](README.md)
 
-## B04 · 初轮 78
+## B04 · 初轮 78 · 复评 77
+
+第二轮评语：Shows exactly A–B, B–C, and A–D as undirected links, with no weights or arrows. The schematic is clear, though it uses a familiar node-and-line layout.
+
+第二轮改进建议：Keep the three links and labels; refine the spacing and line endpoints so each connection meets its node cleanly.
 
 An illustrative collaboration network has only A–B, B–C and A–D. No direction or weights supplied.
 
@@ -16,7 +22,11 @@ An illustrative collaboration network has only A–B, B–C and A–D. No direct
 ![B04-main.png](screenshots/B04-main.png)
 
 
-## B08 · 初轮 83
+## B08 · 初轮 83 · 复评 80
+
+第二轮评语：Both collections and their specified children are present, with no counts. The hierarchy reads clearly against the dark background.
+
+第二轮改进建议：Preserve the parent-child structure; consider making the two collection branches more visually distinct without adding categories or counts.
 
 A fictional archive contains two collections: maps with coastal and inland, and letters with personal and official. No counts.
 
@@ -28,7 +38,11 @@ A fictional archive contains two collections: maps with coastal and inland, and 
 ![B08-main.png](screenshots/B08-main.png)
 
 
-## B037 · 初轮 78
+## B037 · 初轮 78 · 复评 77
+
+第二轮评语：Shows only A–B, B–C, and C–D as undirected links. Labels and connections are easy to distinguish.
+
+第二轮改进建议：Retain the exact path; adjust the node spacing to give the three links a more even visual rhythm.
 
 Trail intersections: fictional links A-B,B-C,C-D. Show only these undirected links. No weights, positions or arrows inferred.
 
@@ -40,7 +54,11 @@ Trail intersections: fictional links A-B,B-C,C-D. Show only these undirected lin
 ![B037-main.png](screenshots/B037-main.png)
 
 
-## B038 · 初轮 78
+## B038 · 初轮 78 · 复评 77
+
+第二轮评语：A is connected to B, C, and D, with no extra links, arrows, or weights. The radial arrangement makes the pattern immediately legible.
+
+第二轮改进建议：Keep the three spokes and improve their spacing around A so the layout feels balanced while remaining schematic.
 
 Book exchanges: fictional links A-B,A-C,A-D. Show only these undirected links. No weights, positions or arrows inferred.
 
@@ -52,7 +70,11 @@ Book exchanges: fictional links A-B,A-C,A-D. Show only these undirected links. N
 ![B038-main.png](screenshots/B038-main.png)
 
 
-## B039 · 初轮 78
+## B039 · 初轮 78 · 复评 77
+
+第二轮评语：The three requested links form a complete triangle among A, B, and C. All nodes and undirected links are visible.
+
+第二轮改进建议：Keep the triangle intact; increase separation between the lower nodes and their connecting line for clearer visual breathing room.
 
 Workshop contacts: fictional links A-B,B-C,C-A. Show only these undirected links. No weights, positions or arrows inferred.
 
@@ -64,7 +86,11 @@ Workshop contacts: fictional links A-B,B-C,C-A. Show only these undirected links
 ![B039-main.png](screenshots/B039-main.png)
 
 
-## B040 · 初轮 81
+## B040 · 初轮 81 · 复评 80
+
+第二轮评语：Shows exactly the disconnected pairs A–B and C–D. The gap between them clearly communicates that no other links are supplied.
+
+第二轮改进建议：Preserve the two separate pairs; balance their placement so both use the available canvas more evenly.
 
 Museum rooms: fictional links A-B,C-D. Show only these undirected links. No weights, positions or arrows inferred.
 
@@ -76,7 +102,11 @@ Museum rooms: fictional links A-B,C-D. Show only these undirected links. No weig
 ![B040-main.png](screenshots/B040-main.png)
 
 
-## B041 · 初轮 75
+## B041 · 初轮 75 · 复评 75
+
+第二轮评语：All four requested links appear and no others are visible. The crossing at the center is understandable, though it slightly complicates tracing the connections.
+
+第二轮改进建议：Reposition the nodes or route the links so they do not cross at the center, while keeping the same four undirected connections.
 
 Communication graph: fictional links A-B,A-C,B-D,C-D. Show only these undirected links. No weights, positions or arrows inferred.
 
@@ -88,7 +118,11 @@ Communication graph: fictional links A-B,A-C,B-D,C-D. Show only these undirected
 ![B041-main.png](screenshots/B041-main.png)
 
 
-## B042 · 初轮 78
+## B042 · 初轮 78 · 复评 80
+
+第二轮评语：The diagram shows the requested A–B–C–D–A cycle and no additional links. Its diamond arrangement makes the circuit pattern clear.
+
+第二轮改进建议：Keep the cycle; make node spacing and edge lengths more consistent for a more deliberate composition.
 
 Circuit connections: fictional links A-B,B-C,C-D,D-A. Show only these undirected links. No weights, positions or arrows inferred.
 
@@ -100,7 +134,11 @@ Circuit connections: fictional links A-B,B-C,C-D,D-A. Show only these undirected
 ![B042-main.png](screenshots/B042-main.png)
 
 
-## B043 · 初轮 78
+## B043 · 初轮 78 · 复评 77
+
+第二轮评语：Shows A–B, A–C, A–D, and B–C, with D connected only to A. The edge pattern is clear and matches the brief.
+
+第二轮改进建议：Retain the exact connections; adjust node positions to separate the central A–C edge from nearby diagonals.
 
 Friendship network: fictional links A-B,A-C,A-D,B-C. Show only these undirected links. No weights, positions or arrows inferred.
 
@@ -112,7 +150,11 @@ Friendship network: fictional links A-B,A-C,A-D,B-C. Show only these undirected 
 ![B043-main.png](screenshots/B043-main.png)
 
 
-## B044 · 初轮 81
+## B044 · 初轮 81 · 复评 80
+
+第二轮评语：Shows exactly A–B, B–C, B–D, and D–E as undirected links. The connections are legible and no unsupported facts are added.
+
+第二轮改进建议：Keep the same five nodes and four links; refine spacing around B and D so the converging edges remain easy to follow.
 
 Island bridges: fictional links A-B,B-C,B-D,D-E. Show only these undirected links. No weights, positions or arrows inferred.
 

@@ -2,9 +2,15 @@
 
 初轮有效平均：75.8（新截图不是旧评分依据）
 
+**第二轮完整截图平均分：71.4**
+
 [返回总览](README.md)
 
-## B021 · 初轮 74
+## B021 · 初轮 74 · 复评 70
+
+第二轮评语：All four values appear in order, and each frame adds the next observation. The chart is clean and legible but uses a familiar line-chart treatment with little subject-specific detail.
+
+第二轮改进建议：Add a brief change summary as observations arrive: 4→9 (+5), 9→6 (−3), and 6→11 (+5).
 
 Night-sky observations: four equally spaced illustrative periods 4, 9, 6, 11. Explain changes in order with exact values, no inferred cause or dates.
 
@@ -25,7 +31,11 @@ Night-sky observations: four equally spaced illustrative periods 4, 9, 6, 11. Ex
 ![B021-step-4.png](screenshots/B021-step-4.png)
 
 
-## B022 · 初轮 74
+## B022 · 初轮 74 · 复评 70
+
+第二轮评语：The four plotted values match the brief and the sequence builds clearly. The equal final values are visible, though the generic chart gives no concise textual account of the changes.
+
+第二轮改进建议：Add the ordered changes: 15→13 (−2), 13→8 (−5), and 8→8 (no change).
 
 Library returns: four equally spaced illustrative periods 15, 13, 8, 8. Explain changes in order with exact values, no inferred cause or dates.
 
@@ -46,7 +56,11 @@ Library returns: four equally spaced illustrative periods 15, 13, 8, 8. Explain 
 ![B022-step-4.png](screenshots/B022-step-4.png)
 
 
-## B023 · 初轮 74
+## B023 · 初轮 74 · 复评 70
+
+第二轮评语：All values, including both zeroes, are plotted in the correct order; the zero markers sit on the baseline. The progression is legible but visually generic.
+
+第二轮改进建议：Add a short ordered summary: 0→3 (+3), 3→0 (−3), and 0→6 (+6).
 
 Ferry arrivals: four equally spaced illustrative periods 0, 3, 0, 6. Explain changes in order with exact values, no inferred cause or dates.
 
@@ -67,7 +81,11 @@ Ferry arrivals: four equally spaced illustrative periods 0, 3, 0, 6. Explain cha
 ![B023-step-4.png](screenshots/B023-step-4.png)
 
 
-## B024 · 初轮 74
+## B024 · 初轮 74 · 复评 70
+
+第二轮评语：The plotted sequence 14, 18, 18, 10 is correct, with the plateau and drop easy to see. The chart does not state the changes in text.
+
+第二轮改进建议：Add the ordered changes: 14→18 (+4), 18→18 (no change), and 18→10 (−8).
 
 Repair orders: four equally spaced illustrative periods 14, 18, 18, 10. Explain changes in order with exact values, no inferred cause or dates.
 
@@ -88,7 +106,11 @@ Repair orders: four equally spaced illustrative periods 14, 18, 18, 10. Explain 
 ![B024-step-4.png](screenshots/B024-step-4.png)
 
 
-## B025 · 初轮 74
+## B025 · 初轮 74 · 复评 70
+
+第二轮评语：The four values are accurate and the steady rise is clear across the frames. The presentation is polished but follows a standard chart template.
+
+第二轮改进建议：Add the exact ordered changes: 2→5 (+3), 5→9 (+4), and 9→12 (+3).
 
 Garden blooms: four equally spaced illustrative periods 2, 5, 9, 12. Explain changes in order with exact values, no inferred cause or dates.
 
@@ -109,7 +131,11 @@ Garden blooms: four equally spaced illustrative periods 2, 5, 9, 12. Explain cha
 ![B025-step-4.png](screenshots/B025-step-4.png)
 
 
-## B026 · 初轮 74
+## B026 · 初轮 74 · 复评 70
+
+第二轮评语：All values are correct and the downward sequence is easy to follow. The final decrease is smaller, as shown by the line, but no textual change summary is provided.
+
+第二轮改进建议：Add the ordered changes: 9→6 (−3), 6→3 (−3), and 3→1 (−2).
 
 Workshop visits: four equally spaced illustrative periods 9, 6, 3, 1. Explain changes in order with exact values, no inferred cause or dates.
 
@@ -130,7 +156,11 @@ Workshop visits: four equally spaced illustrative periods 9, 6, 3, 1. Explain ch
 ![B026-step-4.png](screenshots/B026-step-4.png)
 
 
-## B027 · 初轮 74
+## B027 · 初轮 74 · 复评 70
+
+第二轮评语：The plotted values 8, 2, 10, 5 match the brief and preserve the rise-and-fall pattern. The graph is readable but generic, with changes left to visual interpretation.
+
+第二轮改进建议：Add the exact ordered changes: 8→2 (−6), 2→10 (+8), and 10→5 (−5).
 
 Rainfall readings: four equally spaced illustrative periods 8, 2, 10, 5. Explain changes in order with exact values, no inferred cause or dates.
 
@@ -151,7 +181,11 @@ Rainfall readings: four equally spaced illustrative periods 8, 2, 10, 5. Explain
 ![B027-step-4.png](screenshots/B027-step-4.png)
 
 
-## B028 · 初轮 77
+## B028 · 初轮 77 · 复评 68
+
+第二轮评语：All four values are 12 and the horizontal line correctly communicates no change. The sequence is clear, though it offers little narrative development beyond repetition.
+
+第二轮改进建议：State explicitly that each period remains at 12, so all three changes are zero.
 
 Archived letters: four equally spaced illustrative periods 12, 12, 12, 12. Explain changes in order with exact values, no inferred cause or dates.
 
@@ -172,7 +206,11 @@ Archived letters: four equally spaced illustrative periods 12, 12, 12, 12. Expla
 ![B028-step-4.png](screenshots/B028-step-4.png)
 
 
-## B093 · 初轮 85
+## B093 · 初轮 85 · 复评 78
+
+第二轮评语：The display preserves all eight observations: 2 once, 3 twice, 4 once, 5 three times, and 6 once. Stacking repeated values keeps duplicates visible without implying a population result.
+
+第二轮改进建议：Consider adding horizontal position labels or a small value scale to make the mapping from dot groups to values even faster to read.
 
 Pebble sizes: illustrative observations 2, 3, 3, 4, 5, 5, 5, 6. Preserve all eight observations including duplicates; no population inference.
 
@@ -184,7 +222,11 @@ Pebble sizes: illustrative observations 2, 3, 3, 4, 5, 5, 5, 6. Preserve all eig
 ![B093-main.png](screenshots/B093-main.png)
 
 
-## B094 · 初轮 78
+## B094 · 初轮 78 · 复评 78
+
+第二轮评语：All eight observations are shown, including two 1s and two 2s; the remaining values 3, 5, 8, and 13 appear once each. Repeated observations remain visible and no population inference is made.
+
+第二轮改进建议：Add a subtle horizontal value scale or axis labels to clarify the spacing between observed values.
 
 Response times: illustrative observations 1, 1, 2, 2, 3, 5, 8, 13. Preserve all eight observations including duplicates; no population inference.
 

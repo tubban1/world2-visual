@@ -2,9 +2,15 @@
 
 初轮有效平均：71.7（新截图不是旧评分依据）
 
+**第二轮完整截图平均分：78.6**
+
 [返回总览](README.md)
 
-## B09 · 初轮 53
+## B09 · 初轮 53 · 复评 80
+
+第二轮评语：The two frames build from entrance–hall to the completed hall–bedroom–kitchen relationships; no extra links or dimensions appear.
+
+第二轮改进建议：Keep the staged reveal. Consider a clearer visual cue connecting the first frame to the completed arrangement.
 
 Explain an imaginary apartment with entrance adjacent to hall, hall adjacent to bedroom and kitchen. No dimensions or other adjacency.
 
@@ -19,7 +25,11 @@ Explain an imaginary apartment with entrance adjacent to hall, hall adjacent to 
 ![B09-step-2.png](screenshots/B09-step-2.png)
 
 
-## B069 · 初轮 81
+## B069 · 初轮 81 · 复评 81
+
+第二轮评语：All three requested links are shown, and no additional relationships or dimensions are implied.
+
+第二轮改进建议：Give the desk–shelves link a little more separation from nearby lines to make the chain easier to scan.
 
 Reading room: imaginary arrangement with only these relationships: door to aisle; aisle to desk; desk to shelves. No dimensions or additional adjacency.
 
@@ -31,7 +41,11 @@ Reading room: imaginary arrangement with only these relationships: door to aisle
 ![B069-main.png](screenshots/B069-main.png)
 
 
-## B070 · 初轮 78
+## B070 · 初轮 78 · 复评 81
+
+第二轮评语：Gate, courtyard, fountain, and studio have exactly the specified connections; the labels and relationship note are clear.
+
+第二轮改进建议：Use a slightly more distinctive courtyard-specific visual treatment while keeping the schematic relationships explicit.
 
 Courtyard: imaginary arrangement with only these relationships: gate to courtyard; courtyard to fountain; courtyard to studio. No dimensions or additional adjacency.
 
@@ -43,7 +57,11 @@ Courtyard: imaginary arrangement with only these relationships: gate to courtyar
 ![B070-main.png](screenshots/B070-main.png)
 
 
-## B071 · 初轮 78
+## B071 · 初轮 78 · 复评 81
+
+第二轮评语：The entry connects to the hall, and both galleries connect to the hall, with no extra links shown.
+
+第二轮改进建议：Differentiate the two gallery branches more clearly through spacing or layout while preserving their shared connection.
 
 Exhibit: imaginary arrangement with only these relationships: entry to hall; hall to gallery A; hall to gallery B. No dimensions or additional adjacency.
 
@@ -55,7 +73,11 @@ Exhibit: imaginary arrangement with only these relationships: entry to hall; hal
 ![B071-main.png](screenshots/B071-main.png)
 
 
-## B072 · 初轮 67
+## B072 · 初轮 67 · 复评 78
+
+第二轮评语：The three cars are arranged in the requested front–middle–rear chain, and the stated relationships are unambiguous.
+
+第二轮改进建议：Add a modest train-specific visual cue so the simple chain feels tailored to the subject.
 
 Train: imaginary arrangement with only these relationships: front car to middle car; middle car to rear car. No dimensions or additional adjacency.
 
@@ -67,7 +89,11 @@ Train: imaginary arrangement with only these relationships: front car to middle 
 ![B072-main.png](screenshots/B072-main.png)
 
 
-## B073 · 初轮 82
+## B073 · 初轮 82 · 复评 78
+
+第二轮评语：The motor is visibly inside the housing, with input and output on either side connected through the housing. The crossing line and motor label make the interior relation slightly less immediate.
+
+第二轮改进建议：Route the input and output links to the housing boundary and separate them visually from the motor label.
 
 Machine: imaginary arrangement with only these relationships: input to housing; housing to output; motor inside housing. No dimensions or additional adjacency.
 
@@ -79,7 +105,11 @@ Machine: imaginary arrangement with only these relationships: input to housing; 
 ![B073-main.png](screenshots/B073-main.png)
 
 
-## B074 · 初轮 78
+## B074 · 初轮 78 · 复评 81
+
+第二轮评语：Entrance, path, and both beds have exactly the specified connections, with no dimensions or extra adjacency shown.
+
+第二轮改进建议：Introduce a restrained greenhouse-specific cue while keeping the diagram schematic.
 
 Greenhouse: imaginary arrangement with only these relationships: entrance to path; path to bed A; path to bed B. No dimensions or additional adjacency.
 
@@ -91,7 +121,11 @@ Greenhouse: imaginary arrangement with only these relationships: entrance to pat
 ![B074-main.png](screenshots/B074-main.png)
 
 
-## B075 · 初轮 78
+## B075 · 初轮 78 · 复评 78
+
+第二轮评语：Foyer–auditorium–stage forms the requested chain, and the labels are legible.
+
+第二轮改进建议：Use more of the available canvas or add subtle theatre-specific visual context to strengthen the composition.
 
 Theatre: imaginary arrangement with only these relationships: foyer to auditorium; auditorium to stage. No dimensions or additional adjacency.
 
@@ -103,7 +137,11 @@ Theatre: imaginary arrangement with only these relationships: foyer to auditoriu
 ![B075-main.png](screenshots/B075-main.png)
 
 
-## B076 · 初轮 84
+## B076 · 初轮 84 · 复评 83
+
+第二轮评语：The vertical stack clearly shows base supporting stem and stem supporting top; the footer reinforces the intended direction.
+
+第二轮改进建议：Make the support direction even more explicit with subtle upward cues or clearer support contact.
 
 Layered sculpture: imaginary arrangement with only these relationships: base supports stem; stem supports top. No dimensions or additional adjacency.
 
@@ -115,7 +153,11 @@ Layered sculpture: imaginary arrangement with only these relationships: base sup
 ![B076-main.png](screenshots/B076-main.png)
 
 
-## E090 · 初轮 38
+## E090 · 初轮 38 · 复评 65
+
+第二轮评语：Both visible states show three labeled cubes, reference axes, and a changed view. In the rotated frame, the cubes and axis labels crowd together, making the coordinate relationships harder to read.
+
+第二轮改进建议：Increase the plot area and reposition labels to keep each cube and axis marker distinct in both views.
 
 A conceptual spatial assembly of three blocks: red cube at (0,0,0), blue cube at (2,0,0), green cube at (0,0,2), edge length 1, dimensionless. Provide rotatable 3D view and legible reference axes.
 
