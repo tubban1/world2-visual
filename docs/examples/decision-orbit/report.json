@@ -1,0 +1,16 @@
+[
+  {
+    "width": 1120,
+    "file": "flight-1120.png",
+    "sha256": "ce2d3d8e7af168912c8d444136f0b444d6ffcca0f8177e4602572cf90e3936db",
+    "marks": 5,
+    "priceOnly": true
+  },
+  {
+    "width": 390,
+    "file": "flight-390.png",
+    "sha256": "8c57dc671b835fedf9603fedca26a5b0230c4a477a61a8cb9cff1f4507d1941f",
+    "marks": 5,
+    "priceOnly": true
+  }
+]

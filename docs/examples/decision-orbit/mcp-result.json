@@ -1,0 +1,576 @@
+{
+  "presentation": {
+    "mode": "brief",
+    "document": {
+      "title": "机票筛选｜价格门槛",
+      "summary": "优先追踪南昌、合肥；总价低于400 CHF且全程不超过28小时才合格。南昌或合肥转高铁约378–390 CHF。截图未给出每条航线的全程时长和完整总价，因此仅能筛查列出的机票报价，不判定整体合格。",
+      "language": "zh",
+      "style": "clean",
+      "art": {
+        "paper": "#0B1926",
+        "ink": "#E7EEE8",
+        "font": "system",
+        "texture": "none",
+        "textureStrength": 0.035,
+        "seed": 1
+      },
+      "datasets": [
+        {
+          "id": "fares",
+          "type": "series",
+          "label": "含托运行李机票报价",
+          "unit": "CHF",
+          "status": "supplied",
+          "ordered": false,
+          "rows": [
+            {
+              "id": "r1",
+              "label": "14日 日内瓦→南昌",
+              "value": 350,
+              "refs": []
+            },
+            {
+              "id": "r2",
+              "label": "14日 日内瓦→合肥",
+              "value": 358,
+              "refs": []
+            },
+            {
+              "id": "r3",
+              "label": "14日 巴塞尔→成都",
+              "value": 410,
+              "refs": []
+            },
+            {
+              "id": "r4",
+              "label": "15日 巴塞尔→武汉",
+              "value": 521,
+              "refs": []
+            },
+            {
+              "id": "r5",
+              "label": "16日 巴塞尔→成都",
+              "value": 458,
+              "refs": []
+            }
+          ],
+          "refs": []
+        }
+      ],
+      "channels": [],
+      "canvas": {
+        "width": 960,
+        "height": 1020
+      },
+      "elements": [
+        {
+          "id": "title",
+          "x": 40,
+          "y": 24,
+          "w": 880,
+          "h": 95,
+          "tone": "ink",
+          "refs": [],
+          "kind": "text",
+          "text": "低于 400 CHF：两条候选报价",
+          "size": 42,
+          "weight": "bold",
+          "align": "left",
+          "accent": "none"
+        },
+        {
+          "id": "scope",
+          "x": 40,
+          "y": 104,
+          "w": 880,
+          "h": 30,
+          "tone": "ink",
+          "refs": [],
+          "kind": "text",
+          "text": "截图所列 14–16 日报价 · 含托运行李",
+          "size": 20,
+          "weight": "medium",
+          "align": "left",
+          "accent": "none"
+        },
+        {
+          "id": "context-value-0",
+          "x": 40,
+          "y": 148,
+          "w": 283.3333333333333,
+          "h": 51,
+          "tone": "ink",
+          "refs": [],
+          "kind": "text",
+          "text": "400 CHF",
+          "size": 35,
+          "weight": "bold",
+          "align": "left",
+          "accent": "none"
+        },
+        {
+          "id": "context-label-0",
+          "x": 40,
+          "y": 202,
+          "w": 283.3333333333333,
+          "h": 55,
+          "tone": "ink",
+          "refs": [],
+          "kind": "text",
+          "text": "总费用上限（严格低于）",
+          "size": 22,
+          "weight": "medium",
+          "align": "left",
+          "accent": "none"
+        },
+        {
+          "id": "context-value-1",
+          "x": 333.3333333333333,
+          "y": 148,
+          "w": 283.3333333333333,
+          "h": 51,
+          "tone": "ink",
+          "refs": [],
+          "kind": "text",
+          "text": "28 小时",
+          "size": 35,
+          "weight": "bold",
+          "align": "left",
+          "accent": "none"
+        },
+        {
+          "id": "context-label-1",
+          "x": 333.3333333333333,
+          "y": 202,
+          "w": 283.3333333333333,
+          "h": 55,
+          "tone": "ink",
+          "refs": [],
+          "kind": "text",
+          "text": "全程时长上限",
+          "size": 22,
+          "weight": "medium",
+          "align": "left",
+          "accent": "none"
+        },
+        {
+          "id": "context-value-2",
+          "x": 626.6666666666666,
+          "y": 148,
+          "w": 283.3333333333333,
+          "h": 51,
+          "tone": "ink",
+          "refs": [],
+          "kind": "text",
+          "text": "378–390 CHF",
+          "size": 35,
+          "weight": "bold",
+          "align": "left",
+          "accent": "none"
+        },
+        {
+          "id": "context-label-2",
+          "x": 626.6666666666666,
+          "y": 202,
+          "w": 283.3333333333333,
+          "h": 55,
+          "tone": "ink",
+          "refs": [],
+          "kind": "text",
+          "text": "南昌／合肥转高铁（约）",
+          "size": 22,
+          "weight": "medium",
+          "align": "left",
+          "accent": "none"
+        },
+        {
+          "id": "dataset-title",
+          "x": 40,
+          "y": 239,
+          "w": 880,
+          "h": 30,
+          "tone": "ink",
+          "refs": [],
+          "kind": "text",
+          "text": "含托运行李机票报价",
+          "size": 26,
+          "weight": "medium",
+          "align": "left",
+          "accent": "none"
+        },
+        {
+          "id": "decision",
+          "x": 40,
+          "y": 271,
+          "w": 880,
+          "h": 676,
+          "tone": "ink",
+          "refs": [],
+          "kind": "dataArt",
+          "threshold": {
+            "value": 400,
+            "rule": "lt",
+            "label": "价格门槛"
+          },
+          "label": "含托运行李机票报价",
+          "dataset": "fares",
+          "mapping": "decision_orbit",
+          "showChanges": true,
+          "fiberStyle": "orbit",
+          "colors": [
+            "#65DDC5",
+            "#E7A685"
+          ],
+          "layout": "radial",
+          "animate": false,
+          "seed": 1
+        },
+        {
+          "id": "scope-note",
+          "x": 40,
+          "y": 956,
+          "w": 880,
+          "h": 51,
+          "tone": "ink",
+          "refs": [],
+          "kind": "text",
+          "text": "仅判断所列数值是否满足此门槛；其他条件未知。",
+          "size": 20,
+          "weight": "regular",
+          "align": "left",
+          "accent": "none"
+        }
+      ],
+      "steps": [],
+      "sources": []
+    },
+    "directorReport": {
+      "method": "decision-orbit-routing",
+      "selected": "decision-orbit",
+      "candidates": [
+        {
+          "id": "decision-orbit",
+          "mapping": "decision_orbit",
+          "concept": "决策星轨",
+          "score": 12,
+          "fit": 12,
+          "preference": 0,
+          "warnings": 6,
+          "repairChanges": 0
+        }
+      ],
+      "limits": "Explicit supplied threshold. Only radial distance encodes value. Other eligibility conditions are not inferred. Layout score is not aesthetic review."
+    },
+    "portrait": {
+      "title": "机票筛选｜价格门槛",
+      "summary": "优先追踪南昌、合肥；总价低于400 CHF且全程不超过28小时才合格。南昌或合肥转高铁约378–390 CHF。截图未给出每条航线的全程时长和完整总价，因此仅能筛查列出的机票报价，不判定整体合格。",
+      "language": "zh",
+      "style": "clean",
+      "art": {
+        "paper": "#0B1926",
+        "ink": "#E7EEE8",
+        "font": "system",
+        "texture": "none",
+        "textureStrength": 0.035,
+        "seed": 1
+      },
+      "datasets": [
+        {
+          "id": "fares",
+          "type": "series",
+          "label": "含托运行李机票报价",
+          "unit": "CHF",
+          "status": "supplied",
+          "ordered": false,
+          "rows": [
+            {
+              "id": "r1",
+              "label": "14日 日内瓦→南昌",
+              "value": 350,
+              "refs": []
+            },
+            {
+              "id": "r2",
+              "label": "14日 日内瓦→合肥",
+              "value": 358,
+              "refs": []
+            },
+            {
+              "id": "r3",
+              "label": "14日 巴塞尔→成都",
+              "value": 410,
+              "refs": []
+            },
+            {
+              "id": "r4",
+              "label": "15日 巴塞尔→武汉",
+              "value": 521,
+              "refs": []
+            },
+            {
+              "id": "r5",
+              "label": "16日 巴塞尔→成都",
+              "value": 458,
+              "refs": []
+            }
+          ],
+          "refs": []
+        }
+      ],
+      "channels": [],
+      "canvas": {
+        "width": 600,
+        "height": 1280
+      },
+      "elements": [
+        {
+          "id": "title",
+          "x": 24,
+          "y": 24,
+          "w": 552,
+          "h": 95,
+          "tone": "ink",
+          "refs": [],
+          "kind": "text",
+          "text": "低于 400 CHF：两条候选报价",
+          "size": 35,
+          "weight": "bold",
+          "align": "left",
+          "accent": "none"
+        },
+        {
+          "id": "scope",
+          "x": 24,
+          "y": 104,
+          "w": 552,
+          "h": 30,
+          "tone": "ink",
+          "refs": [],
+          "kind": "text",
+          "text": "截图所列 14–16 日报价 · 含托运行李",
+          "size": 20,
+          "weight": "medium",
+          "align": "left",
+          "accent": "none"
+        },
+        {
+          "id": "context-value-0",
+          "x": 24,
+          "y": 148,
+          "w": 174,
+          "h": 51,
+          "tone": "ink",
+          "refs": [],
+          "kind": "text",
+          "text": "400 CHF",
+          "size": 28,
+          "weight": "bold",
+          "align": "left",
+          "accent": "none"
+        },
+        {
+          "id": "context-label-0",
+          "x": 24,
+          "y": 202,
+          "w": 174,
+          "h": 55,
+          "tone": "ink",
+          "refs": [],
+          "kind": "text",
+          "text": "总费用上限（严格低于）",
+          "size": 19,
+          "weight": "medium",
+          "align": "left",
+          "accent": "none"
+        },
+        {
+          "id": "context-value-1",
+          "x": 208,
+          "y": 148,
+          "w": 174,
+          "h": 51,
+          "tone": "ink",
+          "refs": [],
+          "kind": "text",
+          "text": "28 小时",
+          "size": 28,
+          "weight": "bold",
+          "align": "left",
+          "accent": "none"
+        },
+        {
+          "id": "context-label-1",
+          "x": 208,
+          "y": 202,
+          "w": 174,
+          "h": 55,
+          "tone": "ink",
+          "refs": [],
+          "kind": "text",
+          "text": "全程时长上限",
+          "size": 19,
+          "weight": "medium",
+          "align": "left",
+          "accent": "none"
+        },
+        {
+          "id": "context-value-2",
+          "x": 392,
+          "y": 148,
+          "w": 174,
+          "h": 51,
+          "tone": "ink",
+          "refs": [],
+          "kind": "text",
+          "text": "378–390 CHF",
+          "size": 28,
+          "weight": "bold",
+          "align": "left",
+          "accent": "none"
+        },
+        {
+          "id": "context-label-2",
+          "x": 392,
+          "y": 202,
+          "w": 174,
+          "h": 55,
+          "tone": "ink",
+          "refs": [],
+          "kind": "text",
+          "text": "南昌／合肥转高铁（约）",
+          "size": 19,
+          "weight": "medium",
+          "align": "left",
+          "accent": "none"
+        },
+        {
+          "id": "dataset-title",
+          "x": 24,
+          "y": 293,
+          "w": 552,
+          "h": 30,
+          "tone": "ink",
+          "refs": [],
+          "kind": "text",
+          "text": "含托运行李机票报价",
+          "size": 22,
+          "weight": "medium",
+          "align": "left",
+          "accent": "none"
+        },
+        {
+          "id": "decision",
+          "x": 24,
+          "y": 325,
+          "w": 552,
+          "h": 882,
+          "tone": "ink",
+          "refs": [],
+          "kind": "dataArt",
+          "threshold": {
+            "value": 400,
+            "rule": "lt",
+            "label": "价格门槛"
+          },
+          "label": "含托运行李机票报价",
+          "dataset": "fares",
+          "mapping": "decision_orbit",
+          "showChanges": true,
+          "fiberStyle": "orbit",
+          "colors": [
+            "#65DDC5",
+            "#E7A685"
+          ],
+          "layout": "radial",
+          "animate": false,
+          "seed": 1
+        },
+        {
+          "id": "scope-note",
+          "x": 24,
+          "y": 1216,
+          "w": 552,
+          "h": 51,
+          "tone": "ink",
+          "refs": [],
+          "kind": "text",
+          "text": "仅判断所列数值是否满足此门槛；其他条件未知。",
+          "size": 20,
+          "weight": "regular",
+          "align": "left",
+          "accent": "none"
+        }
+      ],
+      "steps": [],
+      "sources": []
+    },
+    "quality": {
+      "peakVisibleLabels": 10,
+      "peakWeightedCharacters": 203,
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "scope"
+          ],
+          "message": "Small label at normal reading width: scope"
+        },
+        {
+          "code": "small_text",
+          "ids": [
+            "scope-note"
+          ],
+          "message": "Small label at normal reading width: scope-note"
+        },
+        {
+          "code": "overlap",
+          "ids": [
+            "title",
+            "scope"
+          ],
+          "message": "Check overlapping content: title / scope"
+        },
+        {
+          "code": "overlap",
+          "ids": [
+            "context-label-0",
+            "dataset-title"
+          ],
+          "message": "Check overlapping content: context-label-0 / dataset-title"
+        },
+        {
+          "code": "overlap",
+          "ids": [
+            "context-label-1",
+            "dataset-title"
+          ],
+          "message": "Check overlapping content: context-label-1 / dataset-title"
+        },
+        {
+          "code": "overlap",
+          "ids": [
+            "context-label-2",
+            "dataset-title"
+          ],
+          "message": "Check overlapping content: context-label-2 / dataset-title"
+        }
+      ]
+    },
+    "routingReport": {
+      "templateBias": [],
+      "route": "data-director",
+      "conventionalElements": [],
+      "limits": "Routing checks the submitted structure, not the original user intent or subjective beauty. Candidate ranking is not pixel review."
+    }
+  },
+  "delivery": {
+    "format": "world2-work-1",
+    "mode": "brief",
+    "viewer": "https://visual.world2.co/",
+    "availableOutputs": [
+      "json"
+    ],
+    "interactive": "Open the portable JSON in Web Studio or an MCP Apps host. No stored work or public share link was created.",
+    "renderStatus": "portable-only"
+  }
+}
