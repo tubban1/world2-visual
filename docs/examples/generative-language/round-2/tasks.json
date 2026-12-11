@@ -1,0 +1,98 @@
+[
+  {
+    "id": "G01",
+    "domain": "stream",
+    "mode": "brief",
+    "prompt": "Organic turbulent currents, layered density and deliberate empty space."
+  },
+  {
+    "id": "G02",
+    "domain": "stream",
+    "mode": "brief",
+    "prompt": "A coherent ribbon-shaped moving mass, not isolated chevrons."
+  },
+  {
+    "id": "G03",
+    "domain": "stream",
+    "mode": "brief",
+    "prompt": "An abstract diagonal confluence with two contrasting currents."
+  },
+  {
+    "id": "G04",
+    "domain": "stream",
+    "mode": "brief",
+    "prompt": "An isolated orbit of interwoven filaments in warm paper space."
+  },
+  {
+    "id": "G05",
+    "domain": "pigment",
+    "mode": "brief",
+    "prompt": "Ink deposition and granular feathering, asymmetric landscape composition."
+  },
+  {
+    "id": "G06",
+    "domain": "pigment",
+    "mode": "brief",
+    "prompt": "A delicate ink gesture with controlled source clusters and open negative space."
+  },
+  {
+    "id": "G07",
+    "domain": "pigment",
+    "mode": "brief",
+    "prompt": "Pigmented filaments in rust and ink, two separated source clusters."
+  },
+  {
+    "id": "G08",
+    "domain": "woven",
+    "mode": "brief",
+    "prompt": "Continuous thread geometry with two systems interlaced on folded relief."
+  },
+  {
+    "id": "G09",
+    "domain": "woven",
+    "mode": "brief",
+    "prompt": "A folded silk-like textile on a warm pale ground, diagonal focal shape."
+  },
+  {
+    "id": "G10",
+    "domain": "woven",
+    "mode": "brief",
+    "prompt": "Metallic color palette, a complex warped structure with layered thread density."
+  },
+  {
+    "id": "G11",
+    "domain": "volume",
+    "mode": "brief",
+    "prompt": "High-density depth-sorted particle sculpture and open space."
+  },
+  {
+    "id": "G12",
+    "domain": "volume",
+    "mode": "brief",
+    "prompt": "Depth and a high-density turbulent shell; low-key spatial light."
+  },
+  {
+    "id": "G13",
+    "domain": "volume",
+    "mode": "brief",
+    "prompt": "An elongated particle helix with directional depth, not a simple object icon."
+  },
+  {
+    "id": "G14",
+    "domain": "volume",
+    "mode": "brief",
+    "prompt": "Layered folded point surface, optical depth and asymmetrical spatial orientation."
+  },
+  {
+    "id": "G15",
+    "domain": "hybrid",
+    "mode": "brief",
+    "prompt": "Combined pigment and stream, distinct structure and restrained palette."
+  },
+  {
+    "id": "G16",
+    "domain": "hybrid",
+    "mode": "brief",
+    "prompt": "A textile-like visual metaphor combining spatial particle relief and folded threads."
+  }
+]

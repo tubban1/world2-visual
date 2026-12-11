@@ -1,0 +1,462 @@
+{
+  "scope": "Full frozen developer-authored 100-task suite; real MCP and browser, keyframes and scenario endpoints; not generalization or aesthetic acceptance",
+  "rows": [
+    {
+      "id": "G01",
+      "domain": "stream",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G01-main.png",
+          "sha256": "95babc737ccf9e0056934224def493e5bcde071fa80253a7f5ff604ae2751c5a",
+          "visible": [
+            "current",
+            "title",
+            "sub"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "sub"
+          ],
+          "message": "Small label at normal reading width: sub"
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "domain": "stream",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G02-main.png",
+          "sha256": "486f79565e877e36b7aa1c6fb6c2b58d711198bdb2f5bb418a285369ac919ab8",
+          "visible": [
+            "migration",
+            "title",
+            "note"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "note"
+          ],
+          "message": "Small label at normal reading width: note"
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "domain": "stream",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G03-main.png",
+          "sha256": "d8c5f6c0aa4ccff730cc5f49aac88b5bce7f6a3eadcf669cd00ea256b097a156",
+          "visible": [
+            "flowA",
+            "flowB",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "G04",
+      "domain": "stream",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G04-main.png",
+          "sha256": "0eb6e39383c72db1c390ee453b76213337750075fc243bd0531318bb96ee345a",
+          "visible": [
+            "vortex",
+            "title",
+            "num"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "num"
+          ],
+          "message": "Small label at normal reading width: num"
+        }
+      ]
+    },
+    {
+      "id": "G05",
+      "domain": "pigment",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G05-main.png",
+          "sha256": "1d61edb0532dd8863597dd584e640db3a6cc5265e84f7a5ccbb7d7a93bdb1084",
+          "visible": [
+            "wash",
+            "title",
+            "sig"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "sig"
+          ],
+          "message": "Small label at normal reading width: sig"
+        }
+      ]
+    },
+    {
+      "id": "G06",
+      "domain": "pigment",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G06-main.png",
+          "sha256": "8c79f9636177028bef8ed5ca856707200de62ee37e7dc2adc14d1a8b1f55bfdc",
+          "visible": [
+            "ink",
+            "title",
+            "note"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "note"
+          ],
+          "message": "Small label at normal reading width: note"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "G07",
+      "domain": "pigment",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G07-main.png",
+          "sha256": "821448de0724674a83238a96ad62151820b5ab861e854e395aa4b3d37276d0fc",
+          "visible": [
+            "rift",
+            "title",
+            "number"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "G08",
+      "domain": "woven",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G08-main.png",
+          "sha256": "1f59b0b7c16c392f5538995c496ed76ac76d48e77608987aa3b2c3cdcd3e607b",
+          "visible": [
+            "weave",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "G09",
+      "domain": "woven",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G09-main.png",
+          "sha256": "8c45af358d7d22d7c0a9678d13b8a3fe548c579a25f59d3bb16889e8e5454f2e",
+          "visible": [
+            "silk",
+            "title",
+            "number"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "number"
+          ],
+          "message": "Small label at normal reading width: number"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "G10",
+      "domain": "woven",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G10-main.png",
+          "sha256": "11d491b5f4da8aa0457ef49d0de0b191e3d548841c752045c4c79f2a0e26570a",
+          "visible": [
+            "fold",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "G11",
+      "domain": "volume",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G11-main.png",
+          "sha256": "20d10c123295a3e09c9f8b5adbc0a4a53a42a2aa246826cfdb051d2c881494f4",
+          "visible": [
+            "torus",
+            "title",
+            "sub"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "sub"
+          ],
+          "message": "Small label at normal reading width: sub"
+        }
+      ]
+    },
+    {
+      "id": "G12",
+      "domain": "volume",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G12-main.png",
+          "sha256": "ac6d66e9ef1c6766b3922d452a010982b6916562970bc1c48a5f1a2ba5215eac",
+          "visible": [
+            "shell",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "G13",
+      "domain": "volume",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G13-main.png",
+          "sha256": "a789b4d4bd995ba4b602dabb45ffd1011007ae25fdff6da82ccfafbce95844f2",
+          "visible": [
+            "helix",
+            "title",
+            "sub"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "sub"
+          ],
+          "message": "Small label at normal reading width: sub"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "G14",
+      "domain": "volume",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G14-main.png",
+          "sha256": "167d995923f091b1efc29886f5afcc2907008a7d03b7dd510fe984be57af4f07",
+          "visible": [
+            "surface",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "G15",
+      "domain": "hybrid",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G15-main.png",
+          "sha256": "30bfdea04c2ae068d4f561340c2599751a3519751051926823dbd407fb025797",
+          "visible": [
+            "deposit",
+            "lines",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "G16",
+      "domain": "hybrid",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G16-main.png",
+          "sha256": "686abe643c03766ea3a7e95b8a8a985545d91ac68f6a9601b678edd25785c286",
+          "visible": [
+            "weave",
+            "volume",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

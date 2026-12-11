@@ -1,0 +1,1500 @@
+[
+  {
+    "id": "G01",
+    "domain": "stream",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "Organic turbulent currents, layered density and deliberate empty space.",
+    "args": {
+      "document": {
+        "title": "Memory of a storm — current",
+        "summary": "Original illustrative generative study. Organic turbulent currents, layered density and deliberate empty space.",
+        "art": {
+          "paper": "#0B1826",
+          "ink": "#F3E8D1",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "current",
+            "x": 0,
+            "y": 40,
+            "w": 960,
+            "h": 600,
+            "field": {
+              "type": "stream",
+              "density": 1350,
+              "steps": 105,
+              "scale": 2.4,
+              "angle": 13,
+              "turbulence": 1.1,
+              "twist": 0.12,
+              "mask": "ellipse",
+              "attractors": [
+                {
+                  "at": [
+                    37,
+                    49
+                  ],
+                  "strength": 0.75
+                },
+                {
+                  "at": [
+                    72,
+                    39
+                  ],
+                  "strength": -0.6
+                }
+              ]
+            },
+            "seed": 43,
+            "lines": 2,
+            "label": "Decorative procedural artwork",
+            "colors": [
+              "#11344B",
+              "#285B79",
+              "#6CA8A5",
+              "#F6CF9D",
+              "#E4F0E6"
+            ],
+            "stroke": 0.75,
+            "opacity": 0.72,
+            "phase": 18
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 44,
+            "y": 22,
+            "w": 800,
+            "h": 56,
+            "text": "MEMORY OF A STORM",
+            "size": 24,
+            "weight": "medium",
+            "align": "left",
+            "lettering": {
+              "family": "system",
+              "tracking": 0.18
+            }
+          },
+          {
+            "kind": "text",
+            "id": "sub",
+            "x": 690,
+            "y": 585,
+            "w": 228,
+            "h": 34,
+            "text": "01 — CURRENT",
+            "size": 16,
+            "weight": "regular",
+            "align": "right",
+            "lettering": {
+              "family": "mono",
+              "tracking": 0.1
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "G02",
+    "domain": "stream",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "A coherent ribbon-shaped moving mass, not isolated chevrons.",
+    "args": {
+      "document": {
+        "title": "Migrating flock — passage",
+        "summary": "Original illustrative generative study. A coherent ribbon-shaped moving mass, not isolated chevrons.",
+        "art": {
+          "paper": "#E9E4D8",
+          "ink": "#182D38",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "migration",
+            "x": 30,
+            "y": 65,
+            "w": 900,
+            "h": 510,
+            "field": {
+              "type": "stream",
+              "density": 1700,
+              "steps": 82,
+              "scale": 1.8,
+              "angle": -12,
+              "turbulence": 0.46,
+              "twist": 0.1,
+              "mask": "ribbon"
+            },
+            "seed": 726,
+            "lines": 2,
+            "label": "Decorative procedural artwork",
+            "colors": [
+              "#C69A77",
+              "#324952",
+              "#1E333E",
+              "#957655"
+            ],
+            "stroke": 0.8,
+            "opacity": 0.74,
+            "phase": -35
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 52,
+            "y": 23,
+            "w": 850,
+            "h": 63,
+            "text": "Passage",
+            "size": 46,
+            "weight": "regular",
+            "align": "left",
+            "lettering": {
+              "family": "serif",
+              "tracking": 0
+            }
+          },
+          {
+            "kind": "text",
+            "id": "note",
+            "x": 52,
+            "y": 571,
+            "w": 840,
+            "h": 45,
+            "text": "MIGRATING FLOCK  /  A STUDY IN COHERENCE",
+            "size": 17,
+            "weight": "medium",
+            "align": "left",
+            "lettering": {
+              "family": "system",
+              "tracking": 0.09
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "G03",
+    "domain": "stream",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "An abstract diagonal confluence with two contrasting currents.",
+    "args": {
+      "document": {
+        "title": "Tidal memory",
+        "summary": "Original illustrative generative study. An abstract diagonal confluence with two contrasting currents.",
+        "art": {
+          "paper": "#101C20",
+          "ink": "#E2DEC9",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "flowA",
+            "x": 10,
+            "y": 35,
+            "w": 930,
+            "h": 570,
+            "field": {
+              "type": "stream",
+              "density": 950,
+              "steps": 82,
+              "angle": 37,
+              "scale": 2.1,
+              "turbulence": 0.86,
+              "mask": "ellipse",
+              "attractors": [
+                {
+                  "at": [
+                    29,
+                    60
+                  ],
+                  "strength": 0.7
+                }
+              ]
+            },
+            "seed": 881,
+            "lines": 2,
+            "label": "Decorative procedural artwork",
+            "colors": [
+              "#153B43",
+              "#34857E",
+              "#B5CFAD",
+              "#EBDCB6"
+            ],
+            "stroke": 1,
+            "opacity": 0.7,
+            "phase": 43
+          },
+          {
+            "kind": "field",
+            "id": "flowB",
+            "x": 150,
+            "y": 130,
+            "w": 650,
+            "h": 420,
+            "field": {
+              "type": "stream",
+              "density": 650,
+              "steps": 55,
+              "angle": -55,
+              "scale": 1.4,
+              "turbulence": 1.13,
+              "mask": "ribbon"
+            },
+            "seed": 992,
+            "lines": 2,
+            "label": "Decorative procedural artwork",
+            "colors": [
+              "#6F413E",
+              "#CB6A54",
+              "#E0B274"
+            ],
+            "stroke": 0.7,
+            "opacity": 0.68,
+            "phase": 80
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 45,
+            "y": 24,
+            "w": 800,
+            "h": 46,
+            "text": "TIDAL MEMORY",
+            "size": 24,
+            "weight": "medium",
+            "align": "left",
+            "lettering": {
+              "family": "system",
+              "tracking": 0.2
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "G04",
+    "domain": "stream",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "An isolated orbit of interwoven filaments in warm paper space.",
+    "args": {
+      "document": {
+        "title": "Quiet vortex",
+        "summary": "Original illustrative generative study. An isolated orbit of interwoven filaments in warm paper space.",
+        "art": {
+          "paper": "#F0E9DC",
+          "ink": "#24343D",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "vortex",
+            "x": 220,
+            "y": 35,
+            "w": 535,
+            "h": 535,
+            "field": {
+              "type": "stream",
+              "density": 1200,
+              "steps": 100,
+              "angle": 86,
+              "scale": 1.5,
+              "turbulence": 0.53,
+              "twist": 0.95,
+              "mask": "ellipse"
+            },
+            "seed": 201,
+            "lines": 2,
+            "label": "Decorative procedural artwork",
+            "colors": [
+              "#1F333F",
+              "#4C746F",
+              "#AA744F",
+              "#D7B08B"
+            ],
+            "stroke": 0.64,
+            "opacity": 0.62,
+            "phase": 15
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 45,
+            "y": 44,
+            "w": 240,
+            "h": 104,
+            "text": "Quiet\nvortex",
+            "size": 42,
+            "weight": "regular",
+            "align": "left",
+            "lettering": {
+              "family": "serif",
+              "tracking": 0
+            }
+          },
+          {
+            "kind": "text",
+            "id": "num",
+            "x": 48,
+            "y": 570,
+            "w": 260,
+            "h": 35,
+            "text": "FIELD NOTES · 04",
+            "size": 16,
+            "weight": "medium",
+            "align": "left",
+            "lettering": {
+              "family": "mono",
+              "tracking": 0.1
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "G05",
+    "domain": "pigment",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "Ink deposition and granular feathering, asymmetric landscape composition.",
+    "args": {
+      "document": {
+        "title": "墨迹 · 山气",
+        "summary": "Original illustrative generative study. Ink deposition and granular feathering, asymmetric landscape composition.",
+        "art": {
+          "paper": "#F2EDE1",
+          "ink": "#263236",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "wash",
+            "x": 0,
+            "y": 95,
+            "w": 960,
+            "h": 490,
+            "field": {
+              "type": "pigment",
+              "density": 1600,
+              "steps": 68,
+              "angle": 8,
+              "scale": 2,
+              "turbulence": 0.86,
+              "twist": 0.12,
+              "wetness": 0.8,
+              "grain": 0.9,
+              "sources": [
+                {
+                  "at": [
+                    14,
+                    59
+                  ],
+                  "radius": 6
+                },
+                {
+                  "at": [
+                    29,
+                    52
+                  ],
+                  "radius": 5
+                },
+                {
+                  "at": [
+                    45,
+                    43
+                  ],
+                  "radius": 7
+                },
+                {
+                  "at": [
+                    60,
+                    65
+                  ],
+                  "radius": 5
+                }
+              ]
+            },
+            "seed": 512,
+            "lines": 2,
+            "label": "Decorative procedural artwork",
+            "colors": [
+              "#A4ABA4",
+              "#4E6664",
+              "#12292F"
+            ],
+            "stroke": 1.55,
+            "opacity": 0.82,
+            "phase": 9
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 55,
+            "y": 36,
+            "w": 790,
+            "h": 90,
+            "text": "山气",
+            "size": 56,
+            "weight": "regular",
+            "align": "left",
+            "lettering": {
+              "family": "serif",
+              "tracking": 0
+            }
+          },
+          {
+            "kind": "text",
+            "id": "sig",
+            "x": 741,
+            "y": 572,
+            "w": 173,
+            "h": 32,
+            "text": "INK STUDY 05",
+            "size": 17,
+            "weight": "regular",
+            "align": "right",
+            "lettering": {
+              "family": "mono",
+              "tracking": 0.08
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "G06",
+    "domain": "pigment",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "A delicate ink gesture with controlled source clusters and open negative space.",
+    "args": {
+      "document": {
+        "title": "Nocturnal ink",
+        "summary": "Original illustrative generative study. A delicate ink gesture with controlled source clusters and open negative space.",
+        "art": {
+          "paper": "#F1EEE6",
+          "ink": "#293637",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "ink",
+            "x": 50,
+            "y": 15,
+            "w": 860,
+            "h": 610,
+            "field": {
+              "type": "pigment",
+              "density": 1250,
+              "steps": 88,
+              "angle": -48,
+              "scale": 1.8,
+              "turbulence": 1.02,
+              "twist": 0.16,
+              "wetness": 0.65,
+              "grain": 0.85,
+              "sources": [
+                {
+                  "at": [
+                    24,
+                    73
+                  ],
+                  "radius": 8
+                },
+                {
+                  "at": [
+                    44,
+                    55
+                  ],
+                  "radius": 4
+                },
+                {
+                  "at": [
+                    60,
+                    38
+                  ],
+                  "radius": 3
+                }
+              ]
+            },
+            "seed": 17,
+            "lines": 2,
+            "label": "Decorative procedural artwork",
+            "colors": [
+              "#A2AEA7",
+              "#3E5E60",
+              "#172E39"
+            ],
+            "stroke": 1.15,
+            "opacity": 0.75,
+            "phase": 51
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 48,
+            "y": 42,
+            "w": 330,
+            "h": 70,
+            "text": "Nocturnal ink",
+            "size": 34,
+            "weight": "regular",
+            "align": "left",
+            "lettering": {
+              "family": "serif",
+              "tracking": 0
+            }
+          },
+          {
+            "kind": "text",
+            "id": "note",
+            "x": 49,
+            "y": 570,
+            "w": 420,
+            "h": 34,
+            "text": "A study of accumulation",
+            "size": 18,
+            "weight": "regular",
+            "align": "left",
+            "lettering": {
+              "family": "system",
+              "tracking": 0.05
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "G07",
+    "domain": "pigment",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "Pigmented filaments in rust and ink, two separated source clusters.",
+    "args": {
+      "document": {
+        "title": "Rift",
+        "summary": "Original illustrative generative study. Pigmented filaments in rust and ink, two separated source clusters.",
+        "art": {
+          "paper": "#E9DED0",
+          "ink": "#202D30",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "rift",
+            "x": 10,
+            "y": 40,
+            "w": 940,
+            "h": 550,
+            "field": {
+              "type": "pigment",
+              "density": 1550,
+              "steps": 64,
+              "angle": 15,
+              "scale": 3,
+              "turbulence": 1.3,
+              "twist": -0.14,
+              "grain": 0.9,
+              "wetness": 0.9,
+              "sources": [
+                {
+                  "at": [
+                    19,
+                    22
+                  ],
+                  "radius": 8
+                },
+                {
+                  "at": [
+                    47,
+                    54
+                  ],
+                  "radius": 4
+                },
+                {
+                  "at": [
+                    68,
+                    69
+                  ],
+                  "radius": 8
+                }
+              ]
+            },
+            "seed": 385,
+            "lines": 2,
+            "label": "Decorative procedural artwork",
+            "colors": [
+              "#2A3438",
+              "#795345",
+              "#C16A4C",
+              "#CDA580"
+            ],
+            "stroke": 1.2,
+            "opacity": 0.8,
+            "phase": -24
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 45,
+            "y": 25,
+            "w": 850,
+            "h": 63,
+            "text": "RIFT",
+            "size": 25,
+            "weight": "medium",
+            "align": "left",
+            "lettering": {
+              "family": "system",
+              "tracking": 0.23
+            }
+          },
+          {
+            "kind": "text",
+            "id": "number",
+            "x": 730,
+            "y": 570,
+            "w": 182,
+            "h": 40,
+            "text": "07",
+            "size": 24,
+            "weight": "medium",
+            "align": "right",
+            "lettering": {
+              "family": "mono",
+              "tracking": 0.15
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "G08",
+    "domain": "woven",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "Continuous thread geometry with two systems interlaced on folded relief.",
+    "args": {
+      "document": {
+        "title": "Woven landscape — ridgeline",
+        "summary": "Original illustrative generative study. Continuous thread geometry with two systems interlaced on folded relief.",
+        "art": {
+          "paper": "#101C27",
+          "ink": "#E6DEC4",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "weave",
+            "x": 15,
+            "y": 54,
+            "w": 930,
+            "h": 555,
+            "field": {
+              "type": "woven",
+              "threads": 94,
+              "cross": 71,
+              "folds": 1.55,
+              "warp": 0.8,
+              "relief": 1,
+              "angle": -7
+            },
+            "seed": 67,
+            "lines": 2,
+            "label": "Decorative procedural artwork",
+            "colors": [
+              "#25475C",
+              "#498F8D",
+              "#C2BFA0",
+              "#E4A66F",
+              "#C07159"
+            ],
+            "stroke": 1.05,
+            "opacity": 0.92,
+            "phase": 35
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 45,
+            "y": 23,
+            "w": 900,
+            "h": 54,
+            "text": "WOVEN LANDSCAPE",
+            "size": 24,
+            "weight": "medium",
+            "align": "left",
+            "lettering": {
+              "family": "system",
+              "tracking": 0.17
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "G09",
+    "domain": "woven",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "A folded silk-like textile on a warm pale ground, diagonal focal shape.",
+    "args": {
+      "document": {
+        "title": "Silk topography",
+        "summary": "Original illustrative generative study. A folded silk-like textile on a warm pale ground, diagonal focal shape.",
+        "art": {
+          "paper": "#E9E0CF",
+          "ink": "#38454A",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "silk",
+            "x": 90,
+            "y": 58,
+            "w": 820,
+            "h": 540,
+            "field": {
+              "type": "woven",
+              "threads": 82,
+              "cross": 64,
+              "folds": 2.3,
+              "warp": 0.67,
+              "relief": 0.95,
+              "angle": 12
+            },
+            "seed": 32,
+            "lines": 2,
+            "label": "Decorative procedural artwork",
+            "colors": [
+              "#374D59",
+              "#637C83",
+              "#C4B3A0",
+              "#D1A477",
+              "#805D62"
+            ],
+            "stroke": 1.3,
+            "opacity": 0.9,
+            "phase": -12
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 44,
+            "y": 24,
+            "w": 870,
+            "h": 62,
+            "text": "Silk topography",
+            "size": 42,
+            "weight": "regular",
+            "align": "left",
+            "lettering": {
+              "family": "serif",
+              "tracking": 0
+            }
+          },
+          {
+            "kind": "text",
+            "id": "number",
+            "x": 735,
+            "y": 578,
+            "w": 174,
+            "h": 34,
+            "text": "09 / WEAVE",
+            "size": 15,
+            "weight": "medium",
+            "align": "right",
+            "lettering": {
+              "family": "mono",
+              "tracking": 0.09
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "G10",
+    "domain": "woven",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "Metallic color palette, a complex warped structure with layered thread density.",
+    "args": {
+      "document": {
+        "title": "Copper fold",
+        "summary": "Original illustrative generative study. Metallic color palette, a complex warped structure with layered thread density.",
+        "art": {
+          "paper": "#151C24",
+          "ink": "#E7D9C4",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "fold",
+            "x": 10,
+            "y": 20,
+            "w": 940,
+            "h": 600,
+            "field": {
+              "type": "woven",
+              "threads": 96,
+              "cross": 86,
+              "folds": 3.1,
+              "warp": 0.95,
+              "relief": 0.92,
+              "angle": -12
+            },
+            "seed": 821,
+            "lines": 2,
+            "label": "Decorative procedural artwork",
+            "colors": [
+              "#1D3341",
+              "#4E7684",
+              "#B47E55",
+              "#F6D4A4"
+            ],
+            "stroke": 1.12,
+            "opacity": 0.93,
+            "phase": 101
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 43,
+            "y": 25,
+            "w": 780,
+            "h": 48,
+            "text": "COPPER FOLD",
+            "size": 22,
+            "weight": "medium",
+            "align": "left",
+            "lettering": {
+              "family": "system",
+              "tracking": 0.21
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "G11",
+    "domain": "volume",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "High-density depth-sorted particle sculpture and open space.",
+    "args": {
+      "document": {
+        "title": "Orbital sediment",
+        "summary": "Original illustrative generative study. High-density depth-sorted particle sculpture and open space.",
+        "art": {
+          "paper": "#081521",
+          "ink": "#E7E5D7",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "torus",
+            "x": 200,
+            "y": 30,
+            "w": 600,
+            "h": 600,
+            "field": {
+              "type": "volume",
+              "form": "torus",
+              "density": 13000,
+              "dispersion": 0.14,
+              "relief": 0.9,
+              "azimuth": 30,
+              "elevation": 52,
+              "perspective": 0.92,
+              "structure": "striated",
+              "lighting": "directional",
+              "glow": 0.52
+            },
+            "seed": 81,
+            "lines": 2,
+            "label": "Decorative procedural artwork",
+            "colors": [
+              "#163D55",
+              "#438D9D",
+              "#B1E1CE",
+              "#F6D8A6",
+              "#FFFFFF"
+            ],
+            "stroke": 0.92,
+            "opacity": 0.85,
+            "phase": 0
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 42,
+            "y": 41,
+            "w": 280,
+            "h": 108,
+            "text": "Orbital\nsediment",
+            "size": 35,
+            "weight": "regular",
+            "align": "left",
+            "lettering": {
+              "family": "serif",
+              "tracking": 0
+            }
+          },
+          {
+            "kind": "text",
+            "id": "sub",
+            "x": 42,
+            "y": 570,
+            "w": 280,
+            "h": 35,
+            "text": "POINT SCULPTURE  /  11",
+            "size": 15,
+            "weight": "medium",
+            "align": "left",
+            "lettering": {
+              "family": "mono",
+              "tracking": 0.08
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "G12",
+    "domain": "volume",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "Depth and a high-density turbulent shell; low-key spatial light.",
+    "args": {
+      "document": {
+        "title": "Luminous shell",
+        "summary": "Original illustrative generative study. Depth and a high-density turbulent shell; low-key spatial light.",
+        "art": {
+          "paper": "#101321",
+          "ink": "#EDE2D0",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "shell",
+            "x": 200,
+            "y": 23,
+            "w": 610,
+            "h": 610,
+            "field": {
+              "type": "volume",
+              "form": "shell",
+              "density": 13500,
+              "dispersion": 0.27,
+              "relief": 1,
+              "elevation": 20,
+              "azimuth": -27,
+              "perspective": 0.9,
+              "structure": "clustered",
+              "lighting": "rim",
+              "glow": 0.7
+            },
+            "seed": 982,
+            "lines": 2,
+            "label": "Decorative procedural artwork",
+            "colors": [
+              "#55335B",
+              "#A2639A",
+              "#EB9B88",
+              "#F7DDBD",
+              "#FFF6E7"
+            ],
+            "stroke": 0.9,
+            "opacity": 0.88,
+            "phase": 45
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 46,
+            "y": 27,
+            "w": 900,
+            "h": 55,
+            "text": "LUMINOUS SHELL",
+            "size": 22,
+            "weight": "medium",
+            "align": "left",
+            "lettering": {
+              "family": "system",
+              "tracking": 0.2
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "G13",
+    "domain": "volume",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "An elongated particle helix with directional depth, not a simple object icon.",
+    "args": {
+      "document": {
+        "title": "Resonance",
+        "summary": "Original illustrative generative study. An elongated particle helix with directional depth, not a simple object icon.",
+        "art": {
+          "paper": "#0F222B",
+          "ink": "#F0E6D1",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "helix",
+            "x": 250,
+            "y": 10,
+            "w": 570,
+            "h": 620,
+            "field": {
+              "type": "volume",
+              "form": "helix",
+              "density": 13500,
+              "turns": 2.4,
+              "dispersion": 0.25,
+              "azimuth": 45,
+              "elevation": 26,
+              "perspective": 0.95,
+              "structure": "striated",
+              "lighting": "directional",
+              "glow": 0.48
+            },
+            "seed": 398,
+            "lines": 2,
+            "label": "Decorative procedural artwork",
+            "colors": [
+              "#214655",
+              "#4F8B83",
+              "#A8C6A9",
+              "#E9BE86",
+              "#F5E4C7"
+            ],
+            "stroke": 0.93,
+            "opacity": 0.87,
+            "phase": 15
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 48,
+            "y": 55,
+            "w": 280,
+            "h": 70,
+            "text": "Resonance",
+            "size": 38,
+            "weight": "regular",
+            "align": "left",
+            "lettering": {
+              "family": "serif",
+              "tracking": 0
+            }
+          },
+          {
+            "kind": "text",
+            "id": "sub",
+            "x": 50,
+            "y": 548,
+            "w": 185,
+            "h": 65,
+            "text": "SPACE\nAND RHYTHM",
+            "size": 17,
+            "weight": "medium",
+            "align": "left",
+            "lettering": {
+              "family": "system",
+              "tracking": 0.12
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "G14",
+    "domain": "volume",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "Layered folded point surface, optical depth and asymmetrical spatial orientation.",
+    "args": {
+      "document": {
+        "title": "A surface in motion",
+        "summary": "Original illustrative generative study. Layered folded point surface, optical depth and asymmetrical spatial orientation.",
+        "art": {
+          "paper": "#0C1724",
+          "ink": "#EEE6D4",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "surface",
+            "x": 65,
+            "y": 13,
+            "w": 830,
+            "h": 610,
+            "field": {
+              "type": "volume",
+              "form": "surface",
+              "density": 14000,
+              "turns": 1.35,
+              "dispersion": 0.14,
+              "relief": 1,
+              "azimuth": -32,
+              "elevation": 38,
+              "perspective": 0.95,
+              "structure": "clustered",
+              "lighting": "rim",
+              "glow": 0.45
+            },
+            "seed": 39,
+            "lines": 2,
+            "label": "Decorative procedural artwork",
+            "colors": [
+              "#11344B",
+              "#285B79",
+              "#6CA8A5",
+              "#F6CF9D",
+              "#E4F0E6"
+            ],
+            "stroke": 1.05,
+            "opacity": 0.9,
+            "phase": 17
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 45,
+            "y": 32,
+            "w": 870,
+            "h": 48,
+            "text": "A SURFACE IN MOTION",
+            "size": 23,
+            "weight": "medium",
+            "align": "left",
+            "lettering": {
+              "family": "system",
+              "tracking": 0.18
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "G15",
+    "domain": "hybrid",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "Combined pigment and stream, distinct structure and restrained palette.",
+    "args": {
+      "document": {
+        "title": "The quiet field",
+        "summary": "Original illustrative generative study. Combined pigment and stream, distinct structure and restrained palette.",
+        "art": {
+          "paper": "#ECE4D6",
+          "ink": "#2E3B3E",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "deposit",
+            "x": 50,
+            "y": 95,
+            "w": 880,
+            "h": 460,
+            "field": {
+              "type": "pigment",
+              "density": 850,
+              "steps": 70,
+              "scale": 2,
+              "angle": 0,
+              "turbulence": 0.8,
+              "sources": [
+                {
+                  "at": [
+                    25,
+                    58
+                  ],
+                  "radius": 6
+                },
+                {
+                  "at": [
+                    46,
+                    43
+                  ],
+                  "radius": 7
+                }
+              ]
+            },
+            "seed": 201,
+            "lines": 2,
+            "label": "Decorative procedural artwork",
+            "colors": [
+              "#A1AAA0",
+              "#5E7676",
+              "#273B40"
+            ],
+            "stroke": 0.9,
+            "opacity": 0.62,
+            "phase": 31
+          },
+          {
+            "kind": "field",
+            "id": "lines",
+            "x": 80,
+            "y": 115,
+            "w": 800,
+            "h": 430,
+            "field": {
+              "type": "stream",
+              "density": 580,
+              "steps": 64,
+              "scale": 1.6,
+              "angle": -15,
+              "turbulence": 0.6,
+              "mask": "ribbon"
+            },
+            "seed": 986,
+            "lines": 2,
+            "label": "Decorative procedural artwork",
+            "colors": [
+              "#9F8663",
+              "#627F7A",
+              "#344E55"
+            ],
+            "stroke": 0.55,
+            "opacity": 0.55,
+            "phase": 22
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 47,
+            "y": 36,
+            "w": 870,
+            "h": 60,
+            "text": "The quiet field",
+            "size": 42,
+            "weight": "regular",
+            "align": "left",
+            "lettering": {
+              "family": "serif",
+              "tracking": 0
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "G16",
+    "domain": "hybrid",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "A textile-like visual metaphor combining spatial particle relief and folded threads.",
+    "args": {
+      "document": {
+        "title": "Earth in threads",
+        "summary": "Original illustrative generative study. A textile-like visual metaphor combining spatial particle relief and folded threads.",
+        "art": {
+          "paper": "#11212A",
+          "ink": "#E9E3D1",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "weave",
+            "x": 40,
+            "y": 65,
+            "w": 880,
+            "h": 520,
+            "field": {
+              "type": "woven",
+              "threads": 80,
+              "cross": 48,
+              "folds": 1.2,
+              "warp": 0.85,
+              "relief": 0.9,
+              "angle": 6
+            },
+            "seed": 53,
+            "lines": 2,
+            "label": "Decorative procedural artwork",
+            "colors": [
+              "#102C3C",
+              "#24545E",
+              "#60958C",
+              "#C4CBA2",
+              "#F2DBA7"
+            ],
+            "stroke": 0.8,
+            "opacity": 0.69,
+            "phase": 19
+          },
+          {
+            "kind": "field",
+            "id": "volume",
+            "x": 220,
+            "y": 45,
+            "w": 540,
+            "h": 540,
+            "field": {
+              "type": "volume",
+              "form": "shell",
+              "density": 8000,
+              "dispersion": 0.18,
+              "relief": 0.8,
+              "azimuth": 30,
+              "elevation": 17,
+              "structure": "clustered",
+              "lighting": "rim",
+              "glow": 0.48
+            },
+            "seed": 95,
+            "lines": 2,
+            "label": "Decorative procedural artwork",
+            "colors": [
+              "#365C5C",
+              "#9BC1A3",
+              "#E9C894"
+            ],
+            "stroke": 0.62,
+            "opacity": 0.44,
+            "phase": 35
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 45,
+            "y": 24,
+            "w": 870,
+            "h": 48,
+            "text": "EARTH IN THREADS",
+            "size": 24,
+            "weight": "medium",
+            "align": "left",
+            "lettering": {
+              "family": "system",
+              "tracking": 0.2
+            }
+          }
+        ]
+      }
+    }
+  }
+]

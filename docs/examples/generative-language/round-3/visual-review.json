@@ -1,0 +1,846 @@
+{
+  "scope": "Independent AI visual assessment of developer-authored generative studies only; not a full capability benchmark or human release acceptance.",
+  "total": 16,
+  "rendered": 16,
+  "rated": 16,
+  "conditionalMean": 82.06,
+  "formalStatus": "INCOMPLETE",
+  "byDomain": {
+    "stream": {
+      "total": 4,
+      "rendered": 4,
+      "rated": 4,
+      "mean": 84,
+      "factErrors": 0,
+      "below80": 1
+    },
+    "pigment": {
+      "total": 3,
+      "rendered": 3,
+      "rated": 3,
+      "mean": 88.33,
+      "factErrors": 0,
+      "below80": 0
+    },
+    "woven": {
+      "total": 3,
+      "rendered": 3,
+      "rated": 3,
+      "mean": 84.33,
+      "factErrors": 0,
+      "below80": 1
+    },
+    "volume": {
+      "total": 4,
+      "rendered": 4,
+      "rated": 4,
+      "mean": 80,
+      "factErrors": 0,
+      "below80": 1
+    },
+    "hybrid": {
+      "total": 2,
+      "rendered": 2,
+      "rated": 2,
+      "mean": 69.5,
+      "factErrors": 0,
+      "below80": 2
+    }
+  },
+  "rows": [
+    {
+      "id": "G01",
+      "domain": "stream",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G01-main.png",
+          "sha256": "68d4a1ae58ebdd3d2385ce73b964a78e4e7c53ca4fbf1c76c2c420b605fb224b",
+          "visible": [
+            "current",
+            "title",
+            "sub"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "sub"
+          ],
+          "message": "Small label at normal reading width: sub"
+        }
+      ],
+      "review": {
+        "id": "G01",
+        "scores": {
+          "accuracy": 4,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The dark field and layered currents clearly deliver the turbulent-storm brief, with deliberate margins and strong tonal contrast. The visual is polished, though the currents read more as an abstract flow study than a specific storm narrative.",
+        "repair": "Add one subtle directional or atmospheric cue that makes the storm’s movement feel more distinct while keeping the open margins.",
+        "blindId": "V001",
+        "artifactDigests": [
+          "68d4a1ae58ebdd3d2385ce73b964a78e4e7c53ca4fbf1c76c2c420b605fb224b"
+        ],
+        "score": 78
+      }
+    },
+    {
+      "id": "G02",
+      "domain": "stream",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G02-main.png",
+          "sha256": "6fdce2e1fcff554bc6700303ea7ca8aa9d955ba72efbe23df872ab3c60cb7bb6",
+          "visible": [
+            "migration",
+            "title",
+            "note"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "note"
+          ],
+          "message": "Small label at normal reading width: note"
+        }
+      ],
+      "review": {
+        "id": "G02",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 5,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The continuous ribbon-shaped mass reads as a coherent migrating flock, with no isolated chevrons. The warm paper space and restrained typography suit the study; the form is clear but somewhat centered and conventional.",
+        "repair": "Refine the ribbon’s asymmetry or vary its density to make the flock’s passage feel more specific and less like a standalone wave.",
+        "blindId": "V002",
+        "artifactDigests": [
+          "6fdce2e1fcff554bc6700303ea7ca8aa9d955ba72efbe23df872ab3c60cb7bb6"
+        ],
+        "score": 87
+      }
+    },
+    {
+      "id": "G03",
+      "domain": "stream",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G03-main.png",
+          "sha256": "8c76489e1210a1e81dd59677978050c2d50caa8c497fca80b18ca16e339b2822",
+          "visible": [
+            "flowA",
+            "flowB",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [],
+      "review": {
+        "id": "G03",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 4,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "Two contrasting currents visibly converge diagonally, with color and flow distinguishing them. The overlap communicates confluence, though the warm current is comparatively faint and the overall field resembles the other abstract flow studies.",
+        "repair": "Strengthen the warm current’s presence at the convergence and give the two flows more distinct trajectories.",
+        "blindId": "V003",
+        "artifactDigests": [
+          "8c76489e1210a1e81dd59677978050c2d50caa8c497fca80b18ca16e339b2822"
+        ],
+        "score": 84
+      }
+    },
+    {
+      "id": "G04",
+      "domain": "stream",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G04-main.png",
+          "sha256": "6621584b2d1a03764c37cccd12c06049a0a6f1984f2c0addb525fad4452e390f",
+          "visible": [
+            "vortex",
+            "title",
+            "num"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "num"
+          ],
+          "message": "Small label at normal reading width: num"
+        }
+      ],
+      "review": {
+        "id": "G04",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 5,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The interwoven filaments form a distinct, isolated orbit against warm paper, and the title and field-note label reinforce the quiet study mood. The spiral is legible and polished, but the orbit remains a familiar vortex motif.",
+        "repair": "Introduce a small, deliberate irregularity in the orbit’s outer path or density so the filament pattern feels more particular to this study.",
+        "blindId": "V004",
+        "artifactDigests": [
+          "6621584b2d1a03764c37cccd12c06049a0a6f1984f2c0addb525fad4452e390f"
+        ],
+        "score": 87
+      }
+    },
+    {
+      "id": "G05",
+      "domain": "pigment",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G05-main.png",
+          "sha256": "a7f5b51a4fd8997bb7d534970af2d3e8cb376dc77cb11ecb94700b61b5b53558",
+          "visible": [
+            "wash",
+            "title",
+            "sig"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "sig"
+          ],
+          "message": "Small label at normal reading width: sig"
+        }
+      ],
+      "review": {
+        "id": "G05",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 5,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 4,
+          "modeValue": 5,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The asymmetrical landscape and layered ink filaments clearly convey deposition and feathering. The long upper gesture gives the piece a strong flow, balanced by a smaller isolated stroke; some edges look softly blurred.",
+        "repair": "Preserve the current layout and layering; sharpen a few filament edges to make the granular feathering read more distinctly.",
+        "blindId": "V005",
+        "artifactDigests": [
+          "a7f5b51a4fd8997bb7d534970af2d3e8cb376dc77cb11ecb94700b61b5b53558"
+        ],
+        "score": 88
+      }
+    },
+    {
+      "id": "G06",
+      "domain": "pigment",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G06-main.png",
+          "sha256": "02d779f06d3fc4f2b8c906aaf5f1b0d9fdceadad8b8a3459b6d16ce224e3231d",
+          "visible": [
+            "ink",
+            "title",
+            "note"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "note"
+          ],
+          "message": "Small label at normal reading width: note"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "G06",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 5,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 5,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "Two controlled gesture clusters frame generous open space, and the thin branching lines make the ink feel delicate. The composition is clear and intentional, though the filament edges are somewhat soft.",
+        "repair": "Keep the cluster placement and negative space; add a little edge definition to the finer lines.",
+        "blindId": "V006",
+        "artifactDigests": [
+          "02d779f06d3fc4f2b8c906aaf5f1b0d9fdceadad8b8a3459b6d16ce224e3231d"
+        ],
+        "score": 90
+      }
+    },
+    {
+      "id": "G07",
+      "domain": "pigment",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G07-main.png",
+          "sha256": "b5f70491b0e7ef9833357d9c1ee569442bd8c5d41bf4140d2aadafb45f413496",
+          "visible": [
+            "rift",
+            "title",
+            "number"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [],
+      "review": {
+        "id": "G07",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 5,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The separated dark and rust clusters are immediately legible, with distinct colors and flowing filaments. The smaller upper-left cluster and larger lower-right form create a pleasing diagonal, though the main rust cluster feels somewhat crowded.",
+        "repair": "Open a little space around the rust cluster’s central crossing while preserving the separation between the two sources.",
+        "blindId": "V007",
+        "artifactDigests": [
+          "b5f70491b0e7ef9833357d9c1ee569442bd8c5d41bf4140d2aadafb45f413496"
+        ],
+        "score": 87
+      }
+    },
+    {
+      "id": "G08",
+      "domain": "woven",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G08-main.png",
+          "sha256": "1f59b0b7c16c392f5538995c496ed76ac76d48e77608987aa3b2c3cdcd3e607b",
+          "visible": [
+            "weave",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [],
+      "review": {
+        "id": "G08",
+        "scores": {
+          "accuracy": 4,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The dark, folded mesh reads as continuous interlaced thread systems, with teal-to-copper contrast giving the relief depth. The centered form and restrained title suit the brief, though the two systems are not distinctly separable and the image has little narrative beyond material study.",
+        "repair": "Differentiate the two thread systems with subtle changes in hue or line weight, and strengthen the brightest fold transitions to clarify the relief.",
+        "blindId": "V008",
+        "artifactDigests": [
+          "1f59b0b7c16c392f5538995c496ed76ac76d48e77608987aa3b2c3cdcd3e607b"
+        ],
+        "score": 78
+      }
+    },
+    {
+      "id": "G09",
+      "domain": "woven",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G09-main.png",
+          "sha256": "8c45af358d7d22d7c0a9678d13b8a3fe548c579a25f59d3bb16889e8e5454f2e",
+          "visible": [
+            "silk",
+            "title",
+            "number"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "number"
+          ],
+          "message": "Small label at normal reading width: number"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "G09",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 5,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 4,
+          "technical": 5
+        },
+        "factError": false,
+        "reason": "The warm pale ground, translucent silk-like grid, and diagonal sweep match the brief closely. The angled form and generous negative space create a specific, polished composition; the fine grid remains legible and the title reinforces the material impression.",
+        "repair": "Add a few localized highlights or softer edge transitions along the diagonal ridge to make the silk surface feel more tactile.",
+        "blindId": "V009",
+        "artifactDigests": [
+          "8c45af358d7d22d7c0a9678d13b8a3fe548c579a25f59d3bb16889e8e5454f2e"
+        ],
+        "score": 90
+      }
+    },
+    {
+      "id": "G10",
+      "domain": "woven",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G10-main.png",
+          "sha256": "11d491b5f4da8aa0457ef49d0de0b191e3d548841c752045c4c79f2a0e26570a",
+          "visible": [
+            "fold",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [],
+      "review": {
+        "id": "G10",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 4,
+          "impact": 5,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "Copper and blue metallic tones, dense layered threads, and a deeply warped surface fulfill the prompt with strong contrast and visual impact. The form is dramatic and coherent, though the dense crossing lines obscure some of the structure and the composition remains an abstract material study.",
+        "repair": "Open a few small gaps in the densest crossings and vary line brightness more selectively so the layered folds read clearly.",
+        "blindId": "V010",
+        "artifactDigests": [
+          "11d491b5f4da8aa0457ef49d0de0b191e3d548841c752045c4c79f2a0e26570a"
+        ],
+        "score": 85
+      }
+    },
+    {
+      "id": "G11",
+      "domain": "volume",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G11-main.png",
+          "sha256": "1da8896a18a3bb2493249d41081217dfa0e0e66c855f0be4ca2be97d92d8057e",
+          "visible": [
+            "torus",
+            "title",
+            "sub"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "sub"
+          ],
+          "message": "Small label at normal reading width: sub"
+        }
+      ],
+      "review": {
+        "id": "G11",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "A dense, hollow particle sculpture reads clearly against generous dark space, matching the brief. Its centered, roughly spherical form is polished but familiar.",
+        "repair": "Introduce a more distinctive asymmetry or directional depth cue while preserving the open center and surrounding negative space.",
+        "blindId": "V011",
+        "artifactDigests": [
+          "1da8896a18a3bb2493249d41081217dfa0e0e66c855f0be4ca2be97d92d8057e"
+        ],
+        "score": 82
+      }
+    },
+    {
+      "id": "G12",
+      "domain": "volume",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G12-main.png",
+          "sha256": "342bcd5c2b38fb33ffca361f16e726c8e908ce425eb3a4ffbefcc3d9919a28c1",
+          "visible": [
+            "shell",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [],
+      "review": {
+        "id": "G12",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 3,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The turbulent, irregular shell and restrained low-key lighting fit the brief. The dim, uneven particle density makes the shell’s boundary and depth less immediately legible.",
+        "repair": "Strengthen a few near-side highlights and vary particle density across the shell to define its volume without brightening the overall scene.",
+        "blindId": "V012",
+        "artifactDigests": [
+          "342bcd5c2b38fb33ffca361f16e726c8e908ce425eb3a4ffbefcc3d9919a28c1"
+        ],
+        "score": 80
+      }
+    },
+    {
+      "id": "G13",
+      "domain": "volume",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G13-main.png",
+          "sha256": "6ce5f562131a38a0cb4a5e20702e3c687abb042fc2fbd29f19919063ed1e3bd3",
+          "visible": [
+            "helix",
+            "title",
+            "sub"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "sub"
+          ],
+          "message": "Small label at normal reading width: sub"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "G13",
+        "scores": {
+          "accuracy": 4,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 4,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The vertically elongated, curling particle form has visible directional flow and reads as a spatial sculpture rather than a simple icon. The helix interpretation is present but not unmistakable.",
+        "repair": "Make the turns more continuous and clearly receding in depth, while retaining the loose particle texture.",
+        "blindId": "V013",
+        "artifactDigests": [
+          "6ce5f562131a38a0cb4a5e20702e3c687abb042fc2fbd29f19919063ed1e3bd3"
+        ],
+        "score": 80
+      }
+    },
+    {
+      "id": "G14",
+      "domain": "volume",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G14-main.png",
+          "sha256": "6397ac91c746a6b555f15a604f17655d6ae211f3dec974e7177440e6d3df27ec",
+          "visible": [
+            "surface",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [],
+      "review": {
+        "id": "G14",
+        "scores": {
+          "accuracy": 4,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The layered, folded point surface has an asymmetrical horizontal orientation and convincing depth against open dark space. The surface reads as several soft lobes, so the fold structure is somewhat ambiguous.",
+        "repair": "Clarify the surface’s continuous path with more consistent particle flow through the folds and stronger near-to-far contrast.",
+        "blindId": "V014",
+        "artifactDigests": [
+          "6397ac91c746a6b555f15a604f17655d6ae211f3dec974e7177440e6d3df27ec"
+        ],
+        "score": 78
+      }
+    },
+    {
+      "id": "G15",
+      "domain": "hybrid",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G15-main.png",
+          "sha256": "316d44673749d4ba10ba09063beb9a252f75db606d7daeb5d09719ac180b08e1",
+          "visible": [
+            "deposit",
+            "lines",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "G15",
+        "scores": {
+          "accuracy": 4,
+          "originality": 4,
+          "composition": 4,
+          "impact": 3,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The restrained palette and branching, flowing pigment lines fit the brief and form a distinct central structure. The title is legible, though the field of lines feels more like a polished abstract study than a strongly specific scene.",
+        "repair": "Make the stream’s path more identifiable through clearer pooling, branching, or pigment edges, while keeping the fine subsidiary lines subdued.",
+        "blindId": "V015",
+        "artifactDigests": [
+          "316d44673749d4ba10ba09063beb9a252f75db606d7daeb5d09719ac180b08e1"
+        ],
+        "score": 75
+      }
+    },
+    {
+      "id": "G16",
+      "domain": "hybrid",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "G16-main.png",
+          "sha256": "fb8144fa818baf930bca8527bec8c9b5f7f12de000a5525f1496b3468b4d88e7",
+          "visible": [
+            "weave",
+            "volume",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [],
+      "review": {
+        "id": "G16",
+        "scores": {
+          "accuracy": 3,
+          "originality": 3,
+          "composition": 4,
+          "impact": 3,
+          "clarity": 3,
+          "narrative": 3,
+          "modeValue": 3,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The dark palette and curved grid suggest a textile surface, with a small particle cluster above it. The regular wireframe dominates, so folded threads and spatial particle relief are only weakly conveyed.",
+        "repair": "Introduce a few broad, overlapping folds with varied thread density and depth; make the particle relief more visible and integrated with the fabric.",
+        "blindId": "V016",
+        "artifactDigests": [
+          "fb8144fa818baf930bca8527bec8c9b5f7f12de000a5525f1496b3468b4d88e7"
+        ],
+        "score": 64
+      }
+    }
+  ],
+  "reviewErrors": []
+}

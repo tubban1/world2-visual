@@ -1,0 +1,914 @@
+{
+  "G01": {
+    "round-1": {
+      "image": "round-1/screenshots/G01-main.png",
+      "sha256": "95babc737ccf9e0056934224def493e5bcde071fa80253a7f5ff604ae2751c5a",
+      "review": null
+    },
+    "round-2": {
+      "image": "round-2/screenshots/G01-main.png",
+      "sha256": "68d4a1ae58ebdd3d2385ce73b964a78e4e7c53ca4fbf1c76c2c420b605fb224b",
+      "review": {
+        "id": "G01",
+        "scores": {
+          "accuracy": 5,
+          "originality": 5,
+          "composition": 5,
+          "impact": 5,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 5,
+          "technical": 5
+        },
+        "factError": false,
+        "reason": "Dense, turbulent filaments form a distinctive organic field, with deliberate dark margins preserving negative space. Restrained color and typography give it a polished, storm-like mood.",
+        "repair": "Consider opening a small additional pocket of negative space within the currents to make the layered density feel even more deliberate.",
+        "blindId": "V001",
+        "artifactDigests": [
+          "68d4a1ae58ebdd3d2385ce73b964a78e4e7c53ca4fbf1c76c2c420b605fb224b"
+        ],
+        "score": 98
+      }
+    },
+    "round-3": {
+      "image": "round-3/screenshots/G01-main.png",
+      "sha256": "68d4a1ae58ebdd3d2385ce73b964a78e4e7c53ca4fbf1c76c2c420b605fb224b",
+      "review": {
+        "id": "G01",
+        "scores": {
+          "accuracy": 4,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The dark field and layered currents clearly deliver the turbulent-storm brief, with deliberate margins and strong tonal contrast. The visual is polished, though the currents read more as an abstract flow study than a specific storm narrative.",
+        "repair": "Add one subtle directional or atmospheric cue that makes the storm’s movement feel more distinct while keeping the open margins.",
+        "blindId": "V001",
+        "artifactDigests": [
+          "68d4a1ae58ebdd3d2385ce73b964a78e4e7c53ca4fbf1c76c2c420b605fb224b"
+        ],
+        "score": 78
+      }
+    }
+  },
+  "G02": {
+    "round-1": {
+      "image": "round-1/screenshots/G02-main.png",
+      "sha256": "486f79565e877e36b7aa1c6fb6c2b58d711198bdb2f5bb418a285369ac919ab8",
+      "review": null
+    },
+    "round-2": {
+      "image": "round-2/screenshots/G02-main.png",
+      "sha256": "6fdce2e1fcff554bc6700303ea7ca8aa9d955ba72efbe23df872ab3c60cb7bb6",
+      "review": {
+        "id": "G02",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 5,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 5,
+          "technical": 5
+        },
+        "factError": false,
+        "reason": "The fine lines read as one continuous ribbon-shaped mass, with broad directional bends rather than isolated chevrons. The warm ground and sparse typography suit the calm, editorial presentation.",
+        "repair": "Strengthen the ribbon’s sense of motion with a subtle shift in line density or contrast along its length.",
+        "blindId": "V002",
+        "artifactDigests": [
+          "6fdce2e1fcff554bc6700303ea7ca8aa9d955ba72efbe23df872ab3c60cb7bb6"
+        ],
+        "score": 91
+      }
+    },
+    "round-3": {
+      "image": "round-3/screenshots/G02-main.png",
+      "sha256": "6fdce2e1fcff554bc6700303ea7ca8aa9d955ba72efbe23df872ab3c60cb7bb6",
+      "review": {
+        "id": "G02",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 5,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The continuous ribbon-shaped mass reads as a coherent migrating flock, with no isolated chevrons. The warm paper space and restrained typography suit the study; the form is clear but somewhat centered and conventional.",
+        "repair": "Refine the ribbon’s asymmetry or vary its density to make the flock’s passage feel more specific and less like a standalone wave.",
+        "blindId": "V002",
+        "artifactDigests": [
+          "6fdce2e1fcff554bc6700303ea7ca8aa9d955ba72efbe23df872ab3c60cb7bb6"
+        ],
+        "score": 87
+      }
+    }
+  },
+  "G03": {
+    "round-1": {
+      "image": "round-1/screenshots/G03-main.png",
+      "sha256": "d8c5f6c0aa4ccff730cc5f49aac88b5bce7f6a3eadcf669cd00ea256b097a156",
+      "review": null
+    },
+    "round-2": {
+      "image": "round-2/screenshots/G03-main.png",
+      "sha256": "8c76489e1210a1e81dd59677978050c2d50caa8c497fca80b18ca16e339b2822",
+      "review": {
+        "id": "G03",
+        "scores": {
+          "accuracy": 5,
+          "originality": 5,
+          "composition": 5,
+          "impact": 5,
+          "clarity": 4,
+          "narrative": 4,
+          "modeValue": 5,
+          "technical": 5
+        },
+        "factError": false,
+        "reason": "Teal and rust currents meet across a clear diagonal, making the two-part confluence legible within a richly layered field. The palette and luminous crossings give the image strong presence.",
+        "repair": "Clarify the two currents’ paths at the central crossing with a slightly more distinct contrast in line weight or color.",
+        "blindId": "V003",
+        "artifactDigests": [
+          "8c76489e1210a1e81dd59677978050c2d50caa8c497fca80b18ca16e339b2822"
+        ],
+        "score": 96
+      }
+    },
+    "round-3": {
+      "image": "round-3/screenshots/G03-main.png",
+      "sha256": "8c76489e1210a1e81dd59677978050c2d50caa8c497fca80b18ca16e339b2822",
+      "review": {
+        "id": "G03",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 4,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "Two contrasting currents visibly converge diagonally, with color and flow distinguishing them. The overlap communicates confluence, though the warm current is comparatively faint and the overall field resembles the other abstract flow studies.",
+        "repair": "Strengthen the warm current’s presence at the convergence and give the two flows more distinct trajectories.",
+        "blindId": "V003",
+        "artifactDigests": [
+          "8c76489e1210a1e81dd59677978050c2d50caa8c497fca80b18ca16e339b2822"
+        ],
+        "score": 84
+      }
+    }
+  },
+  "G04": {
+    "round-1": {
+      "image": "round-1/screenshots/G04-main.png",
+      "sha256": "0eb6e39383c72db1c390ee453b76213337750075fc243bd0531318bb96ee345a",
+      "review": null
+    },
+    "round-2": {
+      "image": "round-2/screenshots/G04-main.png",
+      "sha256": "6621584b2d1a03764c37cccd12c06049a0a6f1984f2c0addb525fad4452e390f",
+      "review": {
+        "id": "G04",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 5,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 5,
+          "technical": 5
+        },
+        "factError": false,
+        "reason": "The filaments form an isolated, interwoven orbit against warm paper, and the inward spiral gives the form a quiet vortex quality. The asymmetrical placement leaves generous space for the title and footer.",
+        "repair": "Vary filament density slightly around the outer arc so the orbit feels less uniformly enclosed.",
+        "blindId": "V004",
+        "artifactDigests": [
+          "6621584b2d1a03764c37cccd12c06049a0a6f1984f2c0addb525fad4452e390f"
+        ],
+        "score": 91
+      }
+    },
+    "round-3": {
+      "image": "round-3/screenshots/G04-main.png",
+      "sha256": "6621584b2d1a03764c37cccd12c06049a0a6f1984f2c0addb525fad4452e390f",
+      "review": {
+        "id": "G04",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 5,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The interwoven filaments form a distinct, isolated orbit against warm paper, and the title and field-note label reinforce the quiet study mood. The spiral is legible and polished, but the orbit remains a familiar vortex motif.",
+        "repair": "Introduce a small, deliberate irregularity in the orbit’s outer path or density so the filament pattern feels more particular to this study.",
+        "blindId": "V004",
+        "artifactDigests": [
+          "6621584b2d1a03764c37cccd12c06049a0a6f1984f2c0addb525fad4452e390f"
+        ],
+        "score": 87
+      }
+    }
+  },
+  "G05": {
+    "round-1": {
+      "image": "round-1/screenshots/G05-main.png",
+      "sha256": "1d61edb0532dd8863597dd584e640db3a6cc5265e84f7a5ccbb7d7a93bdb1084",
+      "review": null
+    },
+    "round-2": {
+      "image": "round-2/screenshots/G05-main.png",
+      "sha256": "a7f5b51a4fd8997bb7d534970af2d3e8cb376dc77cb11ecb94700b61b5b53558",
+      "review": {
+        "id": "G05",
+        "scores": {
+          "accuracy": 4,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The asymmetric landscape and layered ink filaments read clearly, with a strong dark-to-light flow. The feathered ends are graceful, though the image emphasizes smooth strand contours more than granular ink deposition.",
+        "repair": "Add subtle pooling, grain, or pigment breakup where the filaments gather and feather, while preserving the open landscape balance.",
+        "blindId": "V005",
+        "artifactDigests": [
+          "a7f5b51a4fd8997bb7d534970af2d3e8cb376dc77cb11ecb94700b61b5b53558"
+        ],
+        "score": 78
+      }
+    },
+    "round-3": {
+      "image": "round-3/screenshots/G05-main.png",
+      "sha256": "a7f5b51a4fd8997bb7d534970af2d3e8cb376dc77cb11ecb94700b61b5b53558",
+      "review": {
+        "id": "G05",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 5,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 4,
+          "modeValue": 5,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The asymmetrical landscape and layered ink filaments clearly convey deposition and feathering. The long upper gesture gives the piece a strong flow, balanced by a smaller isolated stroke; some edges look softly blurred.",
+        "repair": "Preserve the current layout and layering; sharpen a few filament edges to make the granular feathering read more distinctly.",
+        "blindId": "V005",
+        "artifactDigests": [
+          "a7f5b51a4fd8997bb7d534970af2d3e8cb376dc77cb11ecb94700b61b5b53558"
+        ],
+        "score": 88
+      }
+    }
+  },
+  "G06": {
+    "round-1": {
+      "image": "round-1/screenshots/G06-main.png",
+      "sha256": "8c79f9636177028bef8ed5ca856707200de62ee37e7dc2adc14d1a8b1f55bfdc",
+      "review": null
+    },
+    "round-2": {
+      "image": "round-2/screenshots/G06-main.png",
+      "sha256": "02d779f06d3fc4f2b8c906aaf5f1b0d9fdceadad8b8a3459b6d16ce224e3231d",
+      "review": {
+        "id": "G06",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "Two distinct ink gestures frame generous negative space, and their differing weight and direction make the source clusters easy to read. The restrained palette and typography support a coherent print-like study.",
+        "repair": "Strengthen the contrast between the very faint interior strands and the main gestures slightly so the delicate accumulation remains legible at smaller sizes.",
+        "blindId": "V006",
+        "artifactDigests": [
+          "02d779f06d3fc4f2b8c906aaf5f1b0d9fdceadad8b8a3459b6d16ce224e3231d"
+        ],
+        "score": 84
+      }
+    },
+    "round-3": {
+      "image": "round-3/screenshots/G06-main.png",
+      "sha256": "02d779f06d3fc4f2b8c906aaf5f1b0d9fdceadad8b8a3459b6d16ce224e3231d",
+      "review": {
+        "id": "G06",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 5,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 5,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "Two controlled gesture clusters frame generous open space, and the thin branching lines make the ink feel delicate. The composition is clear and intentional, though the filament edges are somewhat soft.",
+        "repair": "Keep the cluster placement and negative space; add a little edge definition to the finer lines.",
+        "blindId": "V006",
+        "artifactDigests": [
+          "02d779f06d3fc4f2b8c906aaf5f1b0d9fdceadad8b8a3459b6d16ce224e3231d"
+        ],
+        "score": 90
+      }
+    }
+  },
+  "G07": {
+    "round-1": {
+      "image": "round-1/screenshots/G07-main.png",
+      "sha256": "821448de0724674a83238a96ad62151820b5ab861e854e395aa4b3d37276d0fc",
+      "review": null
+    },
+    "round-2": {
+      "image": "round-2/screenshots/G07-main.png",
+      "sha256": "b5f70491b0e7ef9833357d9c1ee569442bd8c5d41bf4140d2aadafb45f413496",
+      "review": {
+        "id": "G07",
+        "scores": {
+          "accuracy": 4,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The dark upper-left cluster and rust-colored lower-right cluster are visibly separated, with filament detail and a restrained palette. The rust gesture spreads widely enough that its source cluster feels less compact than the ink one.",
+        "repair": "Concentrate the rust filaments around a clearer origin and let the two clusters read as more distinct deposits.",
+        "blindId": "V007",
+        "artifactDigests": [
+          "b5f70491b0e7ef9833357d9c1ee569442bd8c5d41bf4140d2aadafb45f413496"
+        ],
+        "score": 78
+      }
+    },
+    "round-3": {
+      "image": "round-3/screenshots/G07-main.png",
+      "sha256": "b5f70491b0e7ef9833357d9c1ee569442bd8c5d41bf4140d2aadafb45f413496",
+      "review": {
+        "id": "G07",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 5,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The separated dark and rust clusters are immediately legible, with distinct colors and flowing filaments. The smaller upper-left cluster and larger lower-right form create a pleasing diagonal, though the main rust cluster feels somewhat crowded.",
+        "repair": "Open a little space around the rust cluster’s central crossing while preserving the separation between the two sources.",
+        "blindId": "V007",
+        "artifactDigests": [
+          "b5f70491b0e7ef9833357d9c1ee569442bd8c5d41bf4140d2aadafb45f413496"
+        ],
+        "score": 87
+      }
+    }
+  },
+  "G08": {
+    "round-1": {
+      "image": "round-1/screenshots/G08-main.png",
+      "sha256": "1f59b0b7c16c392f5538995c496ed76ac76d48e77608987aa3b2c3cdcd3e607b",
+      "review": null
+    },
+    "round-2": {
+      "image": "round-2/screenshots/G08-main.png",
+      "sha256": "1f59b0b7c16c392f5538995c496ed76ac76d48e77608987aa3b2c3cdcd3e607b",
+      "review": {
+        "id": "G08",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The continuous fine grid reads as interlaced thread over a folded, undulating surface, with a dark ground and restrained metallic tones. The form is elegant but fairly uniform, so the two systems and relief compete for attention.",
+        "repair": "Give the two thread systems more distinct spacing or color, and strengthen a few fold ridges with local density or contrast changes.",
+        "blindId": "V008",
+        "artifactDigests": [
+          "1f59b0b7c16c392f5538995c496ed76ac76d48e77608987aa3b2c3cdcd3e607b"
+        ],
+        "score": 82
+      }
+    },
+    "round-3": {
+      "image": "round-3/screenshots/G08-main.png",
+      "sha256": "1f59b0b7c16c392f5538995c496ed76ac76d48e77608987aa3b2c3cdcd3e607b",
+      "review": {
+        "id": "G08",
+        "scores": {
+          "accuracy": 4,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The dark, folded mesh reads as continuous interlaced thread systems, with teal-to-copper contrast giving the relief depth. The centered form and restrained title suit the brief, though the two systems are not distinctly separable and the image has little narrative beyond material study.",
+        "repair": "Differentiate the two thread systems with subtle changes in hue or line weight, and strengthen the brightest fold transitions to clarify the relief.",
+        "blindId": "V008",
+        "artifactDigests": [
+          "1f59b0b7c16c392f5538995c496ed76ac76d48e77608987aa3b2c3cdcd3e607b"
+        ],
+        "score": 78
+      }
+    }
+  },
+  "G09": {
+    "round-1": {
+      "image": "round-1/screenshots/G09-main.png",
+      "sha256": "8c45af358d7d22d7c0a9678d13b8a3fe548c579a25f59d3bb16889e8e5454f2e",
+      "review": null
+    },
+    "round-2": {
+      "image": "round-2/screenshots/G09-main.png",
+      "sha256": "8c45af358d7d22d7c0a9678d13b8a3fe548c579a25f59d3bb16889e8e5454f2e",
+      "review": {
+        "id": "G09",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 5,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The warm pale ground and silk-like mesh fit the brief; a long diagonal fold provides a clear focal shape. Fine lines and soft contrast keep the surface refined, though the main fold could read more decisively.",
+        "repair": "Increase the light-to-shadow shift along the diagonal ridge and reduce nearby mesh contrast slightly to make the focal fold clearer.",
+        "blindId": "V009",
+        "artifactDigests": [
+          "8c45af358d7d22d7c0a9678d13b8a3fe548c579a25f59d3bb16889e8e5454f2e"
+        ],
+        "score": 85
+      }
+    },
+    "round-3": {
+      "image": "round-3/screenshots/G09-main.png",
+      "sha256": "8c45af358d7d22d7c0a9678d13b8a3fe548c579a25f59d3bb16889e8e5454f2e",
+      "review": {
+        "id": "G09",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 5,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 4,
+          "technical": 5
+        },
+        "factError": false,
+        "reason": "The warm pale ground, translucent silk-like grid, and diagonal sweep match the brief closely. The angled form and generous negative space create a specific, polished composition; the fine grid remains legible and the title reinforces the material impression.",
+        "repair": "Add a few localized highlights or softer edge transitions along the diagonal ridge to make the silk surface feel more tactile.",
+        "blindId": "V009",
+        "artifactDigests": [
+          "8c45af358d7d22d7c0a9678d13b8a3fe548c579a25f59d3bb16889e8e5454f2e"
+        ],
+        "score": 90
+      }
+    }
+  },
+  "G10": {
+    "round-1": {
+      "image": "round-1/screenshots/G10-main.png",
+      "sha256": "11d491b5f4da8aa0457ef49d0de0b191e3d548841c752045c4c79f2a0e26570a",
+      "review": null
+    },
+    "round-2": {
+      "image": "round-2/screenshots/G10-main.png",
+      "sha256": "11d491b5f4da8aa0457ef49d0de0b191e3d548841c752045c4c79f2a0e26570a",
+      "review": {
+        "id": "G10",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 4,
+          "impact": 5,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The copper and blue metallic palette, dense thread grid, and complex warped folds strongly match the brief. Layered highlights make the image striking, though the central crossings become visually crowded.",
+        "repair": "Open a small area of negative space around the central crossing and reserve the brightest highlights for the main fold.",
+        "blindId": "V010",
+        "artifactDigests": [
+          "11d491b5f4da8aa0457ef49d0de0b191e3d548841c752045c4c79f2a0e26570a"
+        ],
+        "score": 85
+      }
+    },
+    "round-3": {
+      "image": "round-3/screenshots/G10-main.png",
+      "sha256": "11d491b5f4da8aa0457ef49d0de0b191e3d548841c752045c4c79f2a0e26570a",
+      "review": {
+        "id": "G10",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 4,
+          "impact": 5,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "Copper and blue metallic tones, dense layered threads, and a deeply warped surface fulfill the prompt with strong contrast and visual impact. The form is dramatic and coherent, though the dense crossing lines obscure some of the structure and the composition remains an abstract material study.",
+        "repair": "Open a few small gaps in the densest crossings and vary line brightness more selectively so the layered folds read clearly.",
+        "blindId": "V010",
+        "artifactDigests": [
+          "11d491b5f4da8aa0457ef49d0de0b191e3d548841c752045c4c79f2a0e26570a"
+        ],
+        "score": 85
+      }
+    }
+  },
+  "G11": {
+    "round-1": {
+      "image": "round-1/screenshots/G11-main.png",
+      "sha256": "20d10c123295a3e09c9f8b5adbc0a4a53a42a2aa246826cfdb051d2c881494f4",
+      "review": null
+    },
+    "round-2": {
+      "image": "round-2/screenshots/G11-main.png",
+      "sha256": "e7b1557a6b02531a878f2afebffb2f401547bd244fff8a6f8e697b47bdd2c7fb",
+      "review": {
+        "id": "G11",
+        "scores": {
+          "accuracy": 4,
+          "originality": 3,
+          "composition": 4,
+          "impact": 3,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 3,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "A dense, depth-shaded particle form sits in ample dark negative space. The flattened oval reads more like a compact cloud or disk than a clearly sculptural volume, and the sparse palette keeps the impact restrained.",
+        "repair": "Increase visible depth cues and variation in the particle silhouette while preserving the open margins; reduce or reposition the title so the sculpture remains the clear focal point.",
+        "blindId": "V011",
+        "artifactDigests": [
+          "e7b1557a6b02531a878f2afebffb2f401547bd244fff8a6f8e697b47bdd2c7fb"
+        ],
+        "score": 70
+      }
+    },
+    "round-3": {
+      "image": "round-3/screenshots/G11-main.png",
+      "sha256": "1da8896a18a3bb2493249d41081217dfa0e0e66c855f0be4ca2be97d92d8057e",
+      "review": {
+        "id": "G11",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "A dense, hollow particle sculpture reads clearly against generous dark space, matching the brief. Its centered, roughly spherical form is polished but familiar.",
+        "repair": "Introduce a more distinctive asymmetry or directional depth cue while preserving the open center and surrounding negative space.",
+        "blindId": "V011",
+        "artifactDigests": [
+          "1da8896a18a3bb2493249d41081217dfa0e0e66c855f0be4ca2be97d92d8057e"
+        ],
+        "score": 82
+      }
+    }
+  },
+  "G12": {
+    "round-1": {
+      "image": "round-1/screenshots/G12-main.png",
+      "sha256": "ac6d66e9ef1c6766b3922d452a010982b6916562970bc1c48a5f1a2ba5215eac",
+      "review": null
+    },
+    "round-2": {
+      "image": "round-2/screenshots/G12-main.png",
+      "sha256": "627361926d27cf518a2080289ebd16f8ccbc1f3bd714361383fcb0683edd68fc",
+      "review": {
+        "id": "G12",
+        "scores": {
+          "accuracy": 4,
+          "originality": 3,
+          "composition": 4,
+          "impact": 3,
+          "clarity": 3,
+          "narrative": 3,
+          "modeValue": 3,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The dim, densely speckled spherical shell suggests spatial depth and low-key light. Its regular spherical outline and even particle spread make the requested turbulence difficult to see.",
+        "repair": "Introduce uneven density and subtle distortions across the shell, with a clearer light falloff to show depth without losing the dark, restrained treatment.",
+        "blindId": "V012",
+        "artifactDigests": [
+          "627361926d27cf518a2080289ebd16f8ccbc1f3bd714361383fcb0683edd68fc"
+        ],
+        "score": 68
+      }
+    },
+    "round-3": {
+      "image": "round-3/screenshots/G12-main.png",
+      "sha256": "342bcd5c2b38fb33ffca361f16e726c8e908ce425eb3a4ffbefcc3d9919a28c1",
+      "review": {
+        "id": "G12",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 3,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The turbulent, irregular shell and restrained low-key lighting fit the brief. The dim, uneven particle density makes the shell’s boundary and depth less immediately legible.",
+        "repair": "Strengthen a few near-side highlights and vary particle density across the shell to define its volume without brightening the overall scene.",
+        "blindId": "V012",
+        "artifactDigests": [
+          "342bcd5c2b38fb33ffca361f16e726c8e908ce425eb3a4ffbefcc3d9919a28c1"
+        ],
+        "score": 80
+      }
+    }
+  },
+  "G13": {
+    "round-1": {
+      "image": "round-1/screenshots/G13-main.png",
+      "sha256": "a789b4d4bd995ba4b602dabb45ffd1011007ae25fdff6da82ccfafbce95844f2",
+      "review": null
+    },
+    "round-2": {
+      "image": "round-2/screenshots/G13-main.png",
+      "sha256": "400df5a20be49933b3c0117e5d3e9d6ecf1293ae65e0aea02dd8a85f55ff4e47",
+      "review": {
+        "id": "G13",
+        "scores": {
+          "accuracy": 3,
+          "originality": 3,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 3,
+          "narrative": 3,
+          "modeValue": 3,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The tall, directional particle path has depth shading and reads as a helix-like ribbon, though its broad alternating bends resemble a loose zigzag more than a tightly legible helix.",
+        "repair": "Strengthen the continuous winding around a discernible axis and vary particle scale or density by depth, while keeping the elongated orientation.",
+        "blindId": "V013",
+        "artifactDigests": [
+          "400df5a20be49933b3c0117e5d3e9d6ecf1293ae65e0aea02dd8a85f55ff4e47"
+        ],
+        "score": 67
+      }
+    },
+    "round-3": {
+      "image": "round-3/screenshots/G13-main.png",
+      "sha256": "6ce5f562131a38a0cb4a5e20702e3c687abb042fc2fbd29f19919063ed1e3bd3",
+      "review": {
+        "id": "G13",
+        "scores": {
+          "accuracy": 4,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 4,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The vertically elongated, curling particle form has visible directional flow and reads as a spatial sculpture rather than a simple icon. The helix interpretation is present but not unmistakable.",
+        "repair": "Make the turns more continuous and clearly receding in depth, while retaining the loose particle texture.",
+        "blindId": "V013",
+        "artifactDigests": [
+          "6ce5f562131a38a0cb4a5e20702e3c687abb042fc2fbd29f19919063ed1e3bd3"
+        ],
+        "score": 80
+      }
+    }
+  },
+  "G14": {
+    "round-1": {
+      "image": "round-1/screenshots/G14-main.png",
+      "sha256": "167d995923f091b1efc29886f5afcc2907008a7d03b7dd510fe984be57af4f07",
+      "review": null
+    },
+    "round-2": {
+      "image": "round-2/screenshots/G14-main.png",
+      "sha256": "b0269665ae67b71fb34e948b8a2f1d6847ab6208d015ee3a8363bd57b2560afe",
+      "review": {
+        "id": "G14",
+        "scores": {
+          "accuracy": 4,
+          "originality": 3,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 3,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The point surface has layered folds, visible tonal depth, and an asymmetrical horizontal wave. The repeated regular peaks make the surface feel patterned rather than strongly spatially oriented.",
+        "repair": "Vary fold spacing and depth, and angle or taper the surface so its orientation and layered structure are more distinct.",
+        "blindId": "V014",
+        "artifactDigests": [
+          "b0269665ae67b71fb34e948b8a2f1d6847ab6208d015ee3a8363bd57b2560afe"
+        ],
+        "score": 73
+      }
+    },
+    "round-3": {
+      "image": "round-3/screenshots/G14-main.png",
+      "sha256": "6397ac91c746a6b555f15a604f17655d6ae211f3dec974e7177440e6d3df27ec",
+      "review": {
+        "id": "G14",
+        "scores": {
+          "accuracy": 4,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The layered, folded point surface has an asymmetrical horizontal orientation and convincing depth against open dark space. The surface reads as several soft lobes, so the fold structure is somewhat ambiguous.",
+        "repair": "Clarify the surface’s continuous path with more consistent particle flow through the folds and stronger near-to-far contrast.",
+        "blindId": "V014",
+        "artifactDigests": [
+          "6397ac91c746a6b555f15a604f17655d6ae211f3dec974e7177440e6d3df27ec"
+        ],
+        "score": 78
+      }
+    }
+  },
+  "G15": {
+    "round-1": {
+      "image": "round-1/screenshots/G15-main.png",
+      "sha256": "30bfdea04c2ae068d4f561340c2599751a3519751051926823dbd407fb025797",
+      "review": null
+    },
+    "round-2": {
+      "image": "round-2/screenshots/G15-main.png",
+      "sha256": "316d44673749d4ba10ba09063beb9a252f75db606d7daeb5d09719ac180b08e1",
+      "review": {
+        "id": "G15",
+        "scores": {
+          "accuracy": 4,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The flowing, layered pigment-like lines and restrained warm-and-teal palette fit the brief, with clear variation in density and direction. The title adds atmosphere, though the visual reads more as flowing strands than pigment in a field.",
+        "repair": "Strengthen the pigment quality with a few soft, translucent color blooms where the streams overlap, while preserving the restrained palette and open space.",
+        "blindId": "V015",
+        "artifactDigests": [
+          "316d44673749d4ba10ba09063beb9a252f75db606d7daeb5d09719ac180b08e1"
+        ],
+        "score": 78
+      }
+    },
+    "round-3": {
+      "image": "round-3/screenshots/G15-main.png",
+      "sha256": "316d44673749d4ba10ba09063beb9a252f75db606d7daeb5d09719ac180b08e1",
+      "review": {
+        "id": "G15",
+        "scores": {
+          "accuracy": 4,
+          "originality": 4,
+          "composition": 4,
+          "impact": 3,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The restrained palette and branching, flowing pigment lines fit the brief and form a distinct central structure. The title is legible, though the field of lines feels more like a polished abstract study than a strongly specific scene.",
+        "repair": "Make the stream’s path more identifiable through clearer pooling, branching, or pigment edges, while keeping the fine subsidiary lines subdued.",
+        "blindId": "V015",
+        "artifactDigests": [
+          "316d44673749d4ba10ba09063beb9a252f75db606d7daeb5d09719ac180b08e1"
+        ],
+        "score": 75
+      }
+    }
+  },
+  "G16": {
+    "round-1": {
+      "image": "round-1/screenshots/G16-main.png",
+      "sha256": "686abe643c03766ea3a7e95b8a8a985545d91ac68f6a9601b678edd25785c286",
+      "review": null
+    },
+    "round-2": {
+      "image": "round-2/screenshots/G16-main.png",
+      "sha256": "27ec94b7427f6bec38d5d8b5983875671e761e4700e99bc2b18f1a0bab30c469",
+      "review": {
+        "id": "G16",
+        "scores": {
+          "accuracy": 4,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The bowed grid and scattered particles suggest spatial relief, and the dark palette gives the fine thread structure contrast and presence. It reads as a textile metaphor, though the regular mesh feels more like a warped wireframe than folded threads.",
+        "repair": "Introduce a few distinct ridges and overlapping thread paths in the mesh so the folds read clearly, while keeping the particle field and restrained palette.",
+        "blindId": "V016",
+        "artifactDigests": [
+          "27ec94b7427f6bec38d5d8b5983875671e761e4700e99bc2b18f1a0bab30c469"
+        ],
+        "score": 78
+      }
+    },
+    "round-3": {
+      "image": "round-3/screenshots/G16-main.png",
+      "sha256": "fb8144fa818baf930bca8527bec8c9b5f7f12de000a5525f1496b3468b4d88e7",
+      "review": {
+        "id": "G16",
+        "scores": {
+          "accuracy": 3,
+          "originality": 3,
+          "composition": 4,
+          "impact": 3,
+          "clarity": 3,
+          "narrative": 3,
+          "modeValue": 3,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The dark palette and curved grid suggest a textile surface, with a small particle cluster above it. The regular wireframe dominates, so folded threads and spatial particle relief are only weakly conveyed.",
+        "repair": "Introduce a few broad, overlapping folds with varied thread density and depth; make the particle relief more visible and integrated with the fabric.",
+        "blindId": "V016",
+        "artifactDigests": [
+          "fb8144fa818baf930bca8527bec8c9b5f7f12de000a5525f1496b3468b4d88e7"
+        ],
+        "score": 64
+      }
+    }
+  }
+}
