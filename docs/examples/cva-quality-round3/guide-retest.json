@@ -1,0 +1,34 @@
+{
+  "scope": "Separate author session, actual MCP/Chromium render, no subjective score",
+  "report": [
+    {
+      "id": "constellation",
+      "status": "rendered",
+      "sha": "7ef0d769d4723e380621ff739c5a758a342cbb69a14c05518fbb3c72fbef1d04",
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "subtitle"
+          ],
+          "message": "Small label at normal reading width: subtitle"
+        },
+        {
+          "code": "small_text",
+          "ids": [
+            "caption"
+          ],
+          "message": "Small label at normal reading width: caption"
+        }
+      ],
+      "issues": [],
+      "fact": null
+    },
+    {
+      "id": "time",
+      "status": "failed",
+      "error": "[{\"type\":\"text\",\"text\":\"[\\n  {\\n    \\\"origin\\\": \\\"number\\\",\\n    \\\"code\\\": \\\"too_big\\\",\\n    \\\"maximum\\\": 100,\\n    \\\"inclusive\\\": true,\\n    \\\"path\\\": [\\n      \\\"elements\\\",\\n      2,\\n      \\\"commands\\\",\\n      1,\\n      \\\"control\\\",\\n      0\\n    ],\\n    \\\"message\\\": \\\"Too big: expected number to be <=100\\\"\\n  },\\n  {\\n    \\\"origin\\\": \\\"number\\\",\\n    \\\"code\\\": \\\"too_big\\\",\\n    \\\"maximum\\\": 100,\\n    \\\"inclusive\\\": true,\\n    \\\"path\\\": [\\n      \\\"elements\\\",\\n      2,\\n      \\\"commands\\\",\\n      1,\\n      \\\"control2\\\",\\n      0\\n    ],\\n    \\\"message\\\": \\\"Too big: expected number to be <=100\\\"\\n  },\\n  {\\n    \\\"origin\\\": \\\"number\\\",\\n    \\\"code\\\": \\\"too_big\\\",\\n    \\\"maximum\\\": 100,\\n    \\\"inclusive\\\": true,\\n    \\\"path\\\": [\\n      \\\"elements\\\",\\n      2,\\n      \\\"commands\\\",\\n      1,\\n      \\\"to\\\",\\n      0\\n    ],\\n    \\\"message\\\": \\\"Too big: expected number to be <=100\\\"\\n  },\\n  {\\n    \\\"origin\\\": \\\"number\\\",\\n    \\\"code\\\": \\\"too_big\\\",\\n    \\\"maximum\\\": 100,\\n    \\\"inclusive\\\": true,\\n    \\\"path\\\": [\\n      \\\"elements\\\",\\n      2,\\n      \\\"commands\\\",\\n      2,\\n      \\\"control\\\",\\n      0\\n    ],\\n    \\\"message\\\": \\\"Too big: expected number to be <=100\\\"\\n  },\\n  {\\n    \\\"origin\\\": \\\"number\\\",\\n    \\\"code\\\": \\\"too_big\\\",\\n    \\\"maximum\\\": 100,\\n    \\\"inclusive\\\": true,\\n    \\\"path\\\": [\\n      \\\"elements\\\",\\n      2,\\n      \\\"commands\\\",\\n      2,\\n      \\\"control\\\",\\n      1\\n    ],\\n    \\\"message\\\": \\\"Too big: expected number to be <=100\\\"\\n  },\\n  {\\n    \\\"origin\\\": \\\"number\\\",\\n    \\\"code\\\": \\\"too_big\\\",\\n    \\\"maximum\\\": 100,\\n    \\\"inclusive\\\": true,\\n    \\\"path\\\": [\\n      \\\"elements\\\",\\n      2,\\n      \\\"commands\\\",\\n      2,\\n      \\\"control2\\\",\\n      0\\n    ],\\n    \\\"message\\\": \\\"Too big: expected number to be <=100\\\"\\n  },\\n  {\\n    \\\"origin\\\": \\\"number\\\",\\n    \\\"code\\\": \\\"too_big\\\",\\n    \\\"maximum\\\": 100,\\n    \\\"inclusive\\\": true,\\n    \\\"path\\\": [\\n      \\\"elements\\\",\\n      2,\\n      \\\"commands\\\",\\n      2,\\n      \\\"to\\\",\\n      0\\n    ],\\n    \\\"message\\\": \\\"Too big: expected number to be <=100\\\"\\n  },\\n  {\\n    \\\"origin\\\": \\\"number\\\",\\n    \\\"code\\\": \\\"too_big\\\",\\n    \\\"maximum\\\": 100,\\n    \\\"inclusive\\\": true,\\n    \\\"path\\\": [\\n      \\\"elements\\\",\\n      2,\\n      \\\"commands\\\",\\n      3,\\n      \\\"control\\\",\\n      0\\n    ],\\n    \\\"message\\\": \\\"Too big: expected number to be <=100\\\"\\n  },\\n  {\\n    \\\"origin\\\": \\\"number\\\",\\n    \\\"code\\\": \\\"too_big\\\",\\n    \\\"maximum\\\": 100,\\n    \\\"inclusive\\\": true,\\n    \\\"path\\\": [\\n      \\\"elements\\\",\\n      2,\\n      \\\"commands\\\",\\n      3,\\n      \\\"control2\\\",\\n      0\\n    ],\\n    \\\"message\\\": \\\"Too big: expected number to be <=100\\\"\\n  },\\n  {\\n    \\\"origin\\\": \\\"number\\\",\\n    \\\"code\\\": \\\"too_big\\\",\\n    \\\"maximum\\\": 100,\\n    \\\"inclusive\\\": true,\\n    \\\"path\\\": [\\n      \\\"elements\\\",\\n      2,\\n      \\\"commands\\\",\\n      3,\\n      \\\"to\\\",\\n      0\\n    ],\\n    \\\"message\\\": \\\"Too big: expected number to be <=100\\\"\\n  }\\n]\"}]"
+    }
+  ],
+  "errors": []
+}

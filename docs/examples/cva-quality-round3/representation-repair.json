@@ -1,0 +1,77 @@
+[
+  {
+    "id": "tension",
+    "changes": [
+      "source wire keys",
+      "ribbon: path coordinates, paint and clip wire keys; preserve absolute geometry",
+      "counter-ribbon: path coordinates, paint and clip wire keys; preserve absolute geometry"
+    ]
+  },
+  {
+    "id": "memory",
+    "changes": [
+      "source wire keys",
+      "shard-a: path coordinates, paint and clip wire keys; preserve absolute geometry",
+      "shard-b: path coordinates, paint and clip wire keys; preserve absolute geometry",
+      "shard-c: path coordinates, paint and clip wire keys; preserve absolute geometry",
+      "reformed-whole: path coordinates, paint and clip wire keys; preserve absolute geometry"
+    ]
+  },
+  {
+    "id": "harbour",
+    "changes": [
+      "source wire keys",
+      "water-a: path coordinates, paint and clip wire keys; preserve absolute geometry",
+      "water-b: path coordinates, paint and clip wire keys; preserve absolute geometry",
+      "dock: path coordinates, paint and clip wire keys; preserve absolute geometry"
+    ]
+  },
+  {
+    "id": "garden",
+    "changes": [
+      "source wire keys",
+      "red-seeds: exact count role, ordered placement and pixel-to-relative size; count unchanged",
+      "blue-seeds: exact count role, ordered placement and pixel-to-relative size; count unchanged",
+      "gold-seeds: exact count role, ordered placement and pixel-to-relative size; count unchanged"
+    ]
+  },
+  {
+    "id": "echo",
+    "changes": [
+      "source wire keys",
+      "direct-ray: path coordinates, paint and clip wire keys; preserve absolute geometry",
+      "reflected-ray: path coordinates, paint and clip wire keys; preserve absolute geometry",
+      "mirror: path coordinates, paint and clip wire keys; preserve absolute geometry"
+    ]
+  },
+  {
+    "id": "book",
+    "changes": [
+      "source wire keys",
+      "open-book: path coordinates, paint and clip wire keys; preserve absolute geometry",
+      "left-page: path coordinates, paint and clip wire keys; preserve absolute geometry",
+      "right-page: path coordinates, paint and clip wire keys; preserve absolute geometry",
+      "imagined-form: path coordinates, paint and clip wire keys; preserve absolute geometry"
+    ]
+  },
+  {
+    "id": "balance",
+    "changes": [
+      "source wire keys",
+      "reservoir: path coordinates, paint and clip wire keys; preserve absolute geometry",
+      "spout: path coordinates, paint and clip wire keys; preserve absolute geometry",
+      "pool: path coordinates, paint and clip wire keys; preserve absolute geometry"
+    ]
+  },
+  {
+    "id": "bridge",
+    "changes": [
+      "source wire keys",
+      "left-bank: path coordinates, paint and clip wire keys; preserve absolute geometry",
+      "right-bank: path coordinates, paint and clip wire keys; preserve absolute geometry",
+      "span: path coordinates, paint and clip wire keys; preserve absolute geometry",
+      "left-support: path coordinates, paint and clip wire keys; preserve absolute geometry",
+      "right-support: path coordinates, paint and clip wire keys; preserve absolute geometry"
+    ]
+  }
+]

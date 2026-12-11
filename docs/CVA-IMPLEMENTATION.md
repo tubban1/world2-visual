@@ -67,3 +67,6 @@ See [creative-quality evidence and limits](CVA-CREATIVE-QUALITY.md). Technical c
 
 ## v0.23.0 candidate — detail and actual creative comparison
 [Second-round quality assessment](CVA-CREATIVE-QUALITY-ROUND2.md): weighted silhouettes, resampled closed contours, directional pigment diffusion, richer lighting, 21 typed channels, cubic ribbon fields and interactive candidate comparison. Technical gate passed; aesthetic gate remains open.
+
+## v0.24.0 candidate — independent authoring and visual feedback
+[Round 3 evidence](CVA-CREATIVE-QUALITY-ROUND3.md): explicit local geometry, professional typography, compact authoring guidance and opt-in actual artwork review. Independent authoring and aesthetic gate NOT PASSED.

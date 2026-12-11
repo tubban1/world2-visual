@@ -1,0 +1,5 @@
+import {mkdir,readFile,writeFile,copyFile} from "node:fs/promises";import {randomBytes} from "node:crypto";import prompts from "./prompts.json" with {type:"json"};
+const src=process.argv[2],out=process.argv[3];await mkdir(out,{recursive:true});const entries=[];
+for(const p of prompts){const name=randomBytes(10).toString("hex")+".png";await copyFile(src+"/"+p.id+".png",out+"/"+name);entries.push({id:p.id,prompt:p.prompt,file:name})}
+await writeFile(out+"/tasks.json",JSON.stringify(entries,null,2));const esc=x=>x.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;");
+for(let i=0;i<entries.length;i+=2){const h='<!doctype html><meta charset="utf-8"><style>body{margin:0;padding:18px;background:#efede7;color:#243137;font:23px Arial}section{margin-bottom:18px}p{margin:5px 0 10px;font-size:22px}img{width:100%;max-height:520px;object-fit:contain}</style>'+entries.slice(i,i+2).map(x=>'<section><b>'+esc(x.id.toUpperCase())+'</b><p>'+esc(x.prompt)+'</p><img src="'+x.file+'"></section>').join("");await writeFile(out+"/sheet-"+(i/2+1)+".html",h)}

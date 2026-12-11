@@ -1,0 +1,29 @@
+{
+  "scope": "Separate author session, actual MCP/Chromium render, no subjective score",
+  "report": [
+    {
+      "id": "tension",
+      "status": "failed",
+      "error": "[{\"type\":\"text\",\"text\":\"Vector coordinate outside declared percent box: focus-ribbon\"}]"
+    },
+    {
+      "id": "harbour",
+      "status": "failed",
+      "error": "[{\"type\":\"text\",\"text\":\"[\\n  {\\n    \\\"origin\\\": \\\"number\\\",\\n    \\\"code\\\": \\\"too_small\\\",\\n    \\\"minimum\\\": 8,\\n    \\\"inclusive\\\": true,\\n    \\\"path\\\": [\\n      \\\"elements\\\",\\n      5,\\n      \\\"h\\\"\\n    ],\\n    \\\"message\\\": \\\"Too small: expected number to be >=8\\\"\\n  }\\n]\"}]"
+    },
+    {
+      "id": "echo",
+      "status": "failed",
+      "error": "[{\"type\":\"text\",\"text\":\"[\\n  {\\n    \\\"origin\\\": \\\"number\\\",\\n    \\\"code\\\": \\\"too_small\\\",\\n    \\\"minimum\\\": 8,\\n    \\\"inclusive\\\": true,\\n    \\\"path\\\": [\\n      \\\"elements\\\",\\n      0,\\n      \\\"h\\\"\\n    ],\\n    \\\"message\\\": \\\"Too small: expected number to be >=8\\\"\\n  }\\n]\"}]"
+    },
+    {
+      "id": "bridge",
+      "status": "rendered",
+      "sha": "1ee97c995297ca2f33d48a2ea11d4e74c236469a63a43dded4c118a7b5146442",
+      "warnings": [],
+      "issues": [],
+      "fact": null
+    }
+  ],
+  "errors": []
+}

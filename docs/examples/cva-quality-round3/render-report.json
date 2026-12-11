@@ -1,0 +1,91 @@
+{
+  "scope": "Separate author session, actual MCP/Chromium render, no subjective score",
+  "report": [
+    {
+      "id": "tension",
+      "status": "rendered",
+      "sha": "06ffe5e97179728e0d76fae77b91bb2dda5181ef225c59bdfdf31363f68fd822",
+      "warnings": [],
+      "issues": [],
+      "fact": null
+    },
+    {
+      "id": "memory",
+      "status": "rendered",
+      "sha": "5cc8695c5bede48f583becb38a7e36bf05c7af2f0f23a126a4995360b86188dc",
+      "warnings": [],
+      "issues": [],
+      "fact": null
+    },
+    {
+      "id": "harbour",
+      "status": "rendered",
+      "sha": "edc71ed258759da243ab8ba1b127a40bc1612da229ef1c40cd674bb7cf244e67",
+      "warnings": [],
+      "issues": [],
+      "fact": null
+    },
+    {
+      "id": "garden",
+      "status": "rendered",
+      "sha": "44cbb8e19297f8782909dab2755f9c2fed6b1c7e4abe7123da685f092a29c2e1",
+      "warnings": [],
+      "issues": [],
+      "fact": {
+        "countMarks": [
+          {
+            "id": "red-seeds",
+            "count": 12,
+            "marks": 12
+          },
+          {
+            "id": "blue-seeds",
+            "count": 18,
+            "marks": 18
+          },
+          {
+            "id": "gold-seeds",
+            "count": 9,
+            "marks": 9
+          }
+        ]
+      }
+    },
+    {
+      "id": "echo",
+      "status": "rendered",
+      "sha": "83a99328f8c96c373c8e3f02d227ab2d38d6dcafd9d5a37359ae74d41980ce2d",
+      "warnings": [],
+      "issues": [],
+      "fact": null
+    },
+    {
+      "id": "book",
+      "status": "rendered",
+      "sha": "6a719d178e76ec48c17f450f9a8099a6e086d2c8b0c1d3d36f836b804161b5ea",
+      "warnings": [],
+      "issues": [],
+      "fact": null
+    },
+    {
+      "id": "balance",
+      "status": "rendered",
+      "sha": "b0f3fd6d57d20e0817d3b9df6ee1647d131fcbcb142bfe7464fda93ec390f04e",
+      "warnings": [],
+      "issues": [],
+      "fact": {
+        "identity": "80 = 50 + 30",
+        "exactLabels": true
+      }
+    },
+    {
+      "id": "bridge",
+      "status": "rendered",
+      "sha": "06d985f48888fb4380c8b1744723ea0a943e0835b732c3118031cce2832f44ba",
+      "warnings": [],
+      "issues": [],
+      "fact": null
+    }
+  ],
+  "errors": []
+}
