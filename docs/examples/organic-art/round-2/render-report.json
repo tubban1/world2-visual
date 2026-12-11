@@ -1,0 +1,1741 @@
+{
+  "scope": "Full frozen developer-authored 100-task suite; real MCP and browser, keyframes and scenario endpoints; not generalization or aesthetic acceptance",
+  "rows": [
+    {
+      "id": "A01",
+      "domain": "growth",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A01-main.png",
+          "sha256": "5d75b072b45975838a7b09b2d28f9a87ef2a6952bda6daadc887a583d2f74079",
+          "visible": [
+            "fan",
+            "title",
+            "note"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "note"
+          ],
+          "message": "Small label at normal reading width: note"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "domain": "growth",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A02-main.png",
+          "sha256": "b94f5493a08da343ac98c7fec71058dc17e5c354924efc53c9deb3d573c28e06",
+          "visible": [
+            "leaf",
+            "title",
+            "note"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "note"
+          ],
+          "message": "Small label at normal reading width: note"
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "domain": "growth",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A03-main.png",
+          "sha256": "04f8cd4488ae0fb71065fed273ca7b57fef52e275097572f675c14e2933227f9",
+          "visible": [
+            "coral",
+            "title",
+            "note"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "note"
+          ],
+          "message": "Small label at normal reading width: note"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "domain": "hybrid",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A04-main.png",
+          "sha256": "30af346342d15fbff3f151b108b2faf98d166cfadfc2401cbbe9a111f607daca",
+          "visible": [
+            "mist",
+            "branches",
+            "title",
+            "note"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "note"
+          ],
+          "message": "Small label at normal reading width: note"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "A05",
+      "domain": "wash",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A05-main.png",
+          "sha256": "dfa886855c06f779ef8857d6ec55e18ec7b8c4c456c6567e70f47014eea1828f",
+          "visible": [
+            "cloud",
+            "title",
+            "note"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "note"
+          ],
+          "message": "Small label at normal reading width: note"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "A06",
+      "domain": "wash",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A06-main.png",
+          "sha256": "d321970d4ca9220030ee47cd7d69a2eab6d26b923b0b33c3160c4093328ec0e7",
+          "visible": [
+            "ink",
+            "title",
+            "note"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "note"
+          ],
+          "message": "Small label at normal reading width: note"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "A07",
+      "domain": "wash",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A07-main.png",
+          "sha256": "a293f44d70f97c16e3966ecadabf2e1f9dcb2153dcfe2bc57f6d28ed00e7b34d",
+          "visible": [
+            "first",
+            "second",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "A08",
+      "domain": "hybrid",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A08-main.png",
+          "sha256": "9f5fa1be2a63feb538316ad1539d07a818b55129c295c897770901984f3d73d8",
+          "visible": [
+            "wash",
+            "root",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "A09",
+      "domain": "data-art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A09-main.png",
+          "sha256": "d395bd6dbecd4c9935f0059391dd2c8f5c2ddb3b70427ae7684a6f14715cd199",
+          "visible": [
+            "title",
+            "art"
+          ],
+          "actualRepeat": [],
+          "fibers": [
+            {
+              "id": "r0",
+              "index": "0"
+            },
+            {
+              "id": "r0",
+              "index": "1"
+            },
+            {
+              "id": "r0",
+              "index": "2"
+            },
+            {
+              "id": "r0",
+              "index": "3"
+            },
+            {
+              "id": "r0",
+              "index": "4"
+            },
+            {
+              "id": "r0",
+              "index": "5"
+            },
+            {
+              "id": "r0",
+              "index": "6"
+            },
+            {
+              "id": "r0",
+              "index": "7"
+            },
+            {
+              "id": "r0",
+              "index": "8"
+            },
+            {
+              "id": "r0",
+              "index": "9"
+            },
+            {
+              "id": "r0",
+              "index": "10"
+            },
+            {
+              "id": "r0",
+              "index": "11"
+            },
+            {
+              "id": "r0",
+              "index": "12"
+            },
+            {
+              "id": "r0",
+              "index": "13"
+            },
+            {
+              "id": "r0",
+              "index": "14"
+            },
+            {
+              "id": "r0",
+              "index": "15"
+            },
+            {
+              "id": "r0",
+              "index": "16"
+            },
+            {
+              "id": "r0",
+              "index": "17"
+            },
+            {
+              "id": "r0",
+              "index": "18"
+            },
+            {
+              "id": "r0",
+              "index": "19"
+            },
+            {
+              "id": "r0",
+              "index": "20"
+            },
+            {
+              "id": "r0",
+              "index": "21"
+            },
+            {
+              "id": "r0",
+              "index": "22"
+            },
+            {
+              "id": "r0",
+              "index": "23"
+            },
+            {
+              "id": "r0",
+              "index": "24"
+            },
+            {
+              "id": "r0",
+              "index": "25"
+            },
+            {
+              "id": "r0",
+              "index": "26"
+            },
+            {
+              "id": "r0",
+              "index": "27"
+            },
+            {
+              "id": "r0",
+              "index": "28"
+            },
+            {
+              "id": "r0",
+              "index": "29"
+            },
+            {
+              "id": "r0",
+              "index": "30"
+            },
+            {
+              "id": "r0",
+              "index": "31"
+            },
+            {
+              "id": "r0",
+              "index": "32"
+            },
+            {
+              "id": "r0",
+              "index": "33"
+            },
+            {
+              "id": "r0",
+              "index": "34"
+            },
+            {
+              "id": "r0",
+              "index": "35"
+            },
+            {
+              "id": "r0",
+              "index": "36"
+            },
+            {
+              "id": "r0",
+              "index": "37"
+            },
+            {
+              "id": "r0",
+              "index": "38"
+            },
+            {
+              "id": "r0",
+              "index": "39"
+            },
+            {
+              "id": "r0",
+              "index": "40"
+            },
+            {
+              "id": "r0",
+              "index": "41"
+            },
+            {
+              "id": "r0",
+              "index": "42"
+            },
+            {
+              "id": "r0",
+              "index": "43"
+            },
+            {
+              "id": "r0",
+              "index": "44"
+            },
+            {
+              "id": "r0",
+              "index": "45"
+            },
+            {
+              "id": "r0",
+              "index": "46"
+            },
+            {
+              "id": "r0",
+              "index": "47"
+            },
+            {
+              "id": "r0",
+              "index": "48"
+            },
+            {
+              "id": "r0",
+              "index": "49"
+            },
+            {
+              "id": "r1",
+              "index": "0"
+            },
+            {
+              "id": "r1",
+              "index": "1"
+            },
+            {
+              "id": "r1",
+              "index": "2"
+            },
+            {
+              "id": "r1",
+              "index": "3"
+            },
+            {
+              "id": "r1",
+              "index": "4"
+            },
+            {
+              "id": "r1",
+              "index": "5"
+            },
+            {
+              "id": "r1",
+              "index": "6"
+            },
+            {
+              "id": "r1",
+              "index": "7"
+            },
+            {
+              "id": "r1",
+              "index": "8"
+            },
+            {
+              "id": "r1",
+              "index": "9"
+            },
+            {
+              "id": "r1",
+              "index": "10"
+            },
+            {
+              "id": "r1",
+              "index": "11"
+            },
+            {
+              "id": "r1",
+              "index": "12"
+            },
+            {
+              "id": "r1",
+              "index": "13"
+            },
+            {
+              "id": "r1",
+              "index": "14"
+            },
+            {
+              "id": "r1",
+              "index": "15"
+            },
+            {
+              "id": "r1",
+              "index": "16"
+            },
+            {
+              "id": "r1",
+              "index": "17"
+            },
+            {
+              "id": "r1",
+              "index": "18"
+            },
+            {
+              "id": "r1",
+              "index": "19"
+            },
+            {
+              "id": "r1",
+              "index": "20"
+            },
+            {
+              "id": "r1",
+              "index": "21"
+            },
+            {
+              "id": "r1",
+              "index": "22"
+            },
+            {
+              "id": "r1",
+              "index": "23"
+            },
+            {
+              "id": "r1",
+              "index": "24"
+            },
+            {
+              "id": "r1",
+              "index": "25"
+            },
+            {
+              "id": "r1",
+              "index": "26"
+            },
+            {
+              "id": "r1",
+              "index": "27"
+            },
+            {
+              "id": "r1",
+              "index": "28"
+            },
+            {
+              "id": "r1",
+              "index": "29"
+            },
+            {
+              "id": "r2",
+              "index": "0"
+            },
+            {
+              "id": "r2",
+              "index": "1"
+            },
+            {
+              "id": "r2",
+              "index": "2"
+            },
+            {
+              "id": "r2",
+              "index": "3"
+            },
+            {
+              "id": "r2",
+              "index": "4"
+            },
+            {
+              "id": "r2",
+              "index": "5"
+            },
+            {
+              "id": "r2",
+              "index": "6"
+            },
+            {
+              "id": "r2",
+              "index": "7"
+            },
+            {
+              "id": "r2",
+              "index": "8"
+            },
+            {
+              "id": "r2",
+              "index": "9"
+            },
+            {
+              "id": "r2",
+              "index": "10"
+            },
+            {
+              "id": "r2",
+              "index": "11"
+            },
+            {
+              "id": "r2",
+              "index": "12"
+            },
+            {
+              "id": "r2",
+              "index": "13"
+            },
+            {
+              "id": "r2",
+              "index": "14"
+            },
+            {
+              "id": "r2",
+              "index": "15"
+            },
+            {
+              "id": "r2",
+              "index": "16"
+            },
+            {
+              "id": "r2",
+              "index": "17"
+            },
+            {
+              "id": "r2",
+              "index": "18"
+            },
+            {
+              "id": "r2",
+              "index": "19"
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "A10",
+      "domain": "data-art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A10-main.png",
+          "sha256": "1ee6fb5a17fdb7d6a9b3f4f24ed605b27d52fc59b119d303447ef5f1bd909c6c",
+          "visible": [
+            "title",
+            "art"
+          ],
+          "actualRepeat": [],
+          "fibers": [
+            {
+              "id": "r0",
+              "index": "0"
+            },
+            {
+              "id": "r0",
+              "index": "1"
+            },
+            {
+              "id": "r0",
+              "index": "2"
+            },
+            {
+              "id": "r0",
+              "index": "3"
+            },
+            {
+              "id": "r0",
+              "index": "4"
+            },
+            {
+              "id": "r0",
+              "index": "5"
+            },
+            {
+              "id": "r0",
+              "index": "6"
+            },
+            {
+              "id": "r0",
+              "index": "7"
+            },
+            {
+              "id": "r0",
+              "index": "8"
+            },
+            {
+              "id": "r0",
+              "index": "9"
+            },
+            {
+              "id": "r0",
+              "index": "10"
+            },
+            {
+              "id": "r0",
+              "index": "11"
+            },
+            {
+              "id": "r0",
+              "index": "12"
+            },
+            {
+              "id": "r0",
+              "index": "13"
+            },
+            {
+              "id": "r0",
+              "index": "14"
+            },
+            {
+              "id": "r0",
+              "index": "15"
+            },
+            {
+              "id": "r0",
+              "index": "16"
+            },
+            {
+              "id": "r0",
+              "index": "17"
+            },
+            {
+              "id": "r1",
+              "index": "0"
+            },
+            {
+              "id": "r1",
+              "index": "1"
+            },
+            {
+              "id": "r1",
+              "index": "2"
+            },
+            {
+              "id": "r1",
+              "index": "3"
+            },
+            {
+              "id": "r1",
+              "index": "4"
+            },
+            {
+              "id": "r1",
+              "index": "5"
+            },
+            {
+              "id": "r1",
+              "index": "6"
+            },
+            {
+              "id": "r1",
+              "index": "7"
+            },
+            {
+              "id": "r1",
+              "index": "8"
+            },
+            {
+              "id": "r1",
+              "index": "9"
+            },
+            {
+              "id": "r1",
+              "index": "10"
+            },
+            {
+              "id": "r1",
+              "index": "11"
+            },
+            {
+              "id": "r1",
+              "index": "12"
+            },
+            {
+              "id": "r1",
+              "index": "13"
+            },
+            {
+              "id": "r1",
+              "index": "14"
+            },
+            {
+              "id": "r1",
+              "index": "15"
+            },
+            {
+              "id": "r1",
+              "index": "16"
+            },
+            {
+              "id": "r1",
+              "index": "17"
+            },
+            {
+              "id": "r1",
+              "index": "18"
+            },
+            {
+              "id": "r1",
+              "index": "19"
+            },
+            {
+              "id": "r1",
+              "index": "20"
+            },
+            {
+              "id": "r1",
+              "index": "21"
+            },
+            {
+              "id": "r1",
+              "index": "22"
+            },
+            {
+              "id": "r1",
+              "index": "23"
+            },
+            {
+              "id": "r1",
+              "index": "24"
+            },
+            {
+              "id": "r1",
+              "index": "25"
+            },
+            {
+              "id": "r1",
+              "index": "26"
+            },
+            {
+              "id": "r1",
+              "index": "27"
+            },
+            {
+              "id": "r1",
+              "index": "28"
+            },
+            {
+              "id": "r1",
+              "index": "29"
+            },
+            {
+              "id": "r1",
+              "index": "30"
+            },
+            {
+              "id": "r2",
+              "index": "0"
+            },
+            {
+              "id": "r2",
+              "index": "1"
+            },
+            {
+              "id": "r2",
+              "index": "2"
+            },
+            {
+              "id": "r2",
+              "index": "3"
+            },
+            {
+              "id": "r2",
+              "index": "4"
+            },
+            {
+              "id": "r2",
+              "index": "5"
+            },
+            {
+              "id": "r2",
+              "index": "6"
+            },
+            {
+              "id": "r2",
+              "index": "7"
+            },
+            {
+              "id": "r2",
+              "index": "8"
+            },
+            {
+              "id": "r2",
+              "index": "9"
+            },
+            {
+              "id": "r2",
+              "index": "10"
+            },
+            {
+              "id": "r2",
+              "index": "11"
+            },
+            {
+              "id": "r2",
+              "index": "12"
+            },
+            {
+              "id": "r2",
+              "index": "13"
+            },
+            {
+              "id": "r2",
+              "index": "14"
+            },
+            {
+              "id": "r2",
+              "index": "15"
+            },
+            {
+              "id": "r2",
+              "index": "16"
+            },
+            {
+              "id": "r2",
+              "index": "17"
+            },
+            {
+              "id": "r2",
+              "index": "18"
+            },
+            {
+              "id": "r2",
+              "index": "19"
+            },
+            {
+              "id": "r2",
+              "index": "20"
+            },
+            {
+              "id": "r2",
+              "index": "21"
+            },
+            {
+              "id": "r2",
+              "index": "22"
+            },
+            {
+              "id": "r2",
+              "index": "23"
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "A11",
+      "domain": "data-art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A11-main.png",
+          "sha256": "7fbe8c91e3788694f25d0d7d326959e9ccb736c6f3790a9afa9cde64619b2d8c",
+          "visible": [
+            "title",
+            "art"
+          ],
+          "actualRepeat": [],
+          "fibers": [
+            {
+              "id": "r0",
+              "index": "0"
+            },
+            {
+              "id": "r0",
+              "index": "1"
+            },
+            {
+              "id": "r0",
+              "index": "2"
+            },
+            {
+              "id": "r0",
+              "index": "3"
+            },
+            {
+              "id": "r0",
+              "index": "4"
+            },
+            {
+              "id": "r0",
+              "index": "5"
+            },
+            {
+              "id": "r0",
+              "index": "6"
+            },
+            {
+              "id": "r0",
+              "index": "7"
+            },
+            {
+              "id": "r0",
+              "index": "8"
+            },
+            {
+              "id": "r0",
+              "index": "9"
+            },
+            {
+              "id": "r0",
+              "index": "10"
+            },
+            {
+              "id": "r0",
+              "index": "11"
+            },
+            {
+              "id": "r0",
+              "index": "12"
+            },
+            {
+              "id": "r0",
+              "index": "13"
+            },
+            {
+              "id": "r0",
+              "index": "14"
+            },
+            {
+              "id": "r0",
+              "index": "15"
+            },
+            {
+              "id": "r0",
+              "index": "16"
+            },
+            {
+              "id": "r0",
+              "index": "17"
+            },
+            {
+              "id": "r0",
+              "index": "18"
+            },
+            {
+              "id": "r0",
+              "index": "19"
+            },
+            {
+              "id": "r0",
+              "index": "20"
+            },
+            {
+              "id": "r0",
+              "index": "21"
+            },
+            {
+              "id": "r0",
+              "index": "22"
+            },
+            {
+              "id": "r0",
+              "index": "23"
+            },
+            {
+              "id": "r0",
+              "index": "24"
+            },
+            {
+              "id": "r0",
+              "index": "25"
+            },
+            {
+              "id": "r0",
+              "index": "26"
+            },
+            {
+              "id": "r0",
+              "index": "27"
+            },
+            {
+              "id": "r0",
+              "index": "28"
+            },
+            {
+              "id": "r0",
+              "index": "29"
+            },
+            {
+              "id": "r0",
+              "index": "30"
+            },
+            {
+              "id": "r0",
+              "index": "31"
+            },
+            {
+              "id": "r0",
+              "index": "32"
+            },
+            {
+              "id": "r0",
+              "index": "33"
+            },
+            {
+              "id": "r0",
+              "index": "34"
+            },
+            {
+              "id": "r0",
+              "index": "35"
+            },
+            {
+              "id": "r0",
+              "index": "36"
+            },
+            {
+              "id": "r0",
+              "index": "37"
+            },
+            {
+              "id": "r0",
+              "index": "38"
+            },
+            {
+              "id": "r0",
+              "index": "39"
+            },
+            {
+              "id": "r0",
+              "index": "40"
+            },
+            {
+              "id": "r0",
+              "index": "41"
+            },
+            {
+              "id": "r0",
+              "index": "42"
+            },
+            {
+              "id": "r0",
+              "index": "43"
+            },
+            {
+              "id": "r0",
+              "index": "44"
+            },
+            {
+              "id": "r0",
+              "index": "45"
+            },
+            {
+              "id": "r1",
+              "index": "0"
+            },
+            {
+              "id": "r1",
+              "index": "1"
+            },
+            {
+              "id": "r1",
+              "index": "2"
+            },
+            {
+              "id": "r1",
+              "index": "3"
+            },
+            {
+              "id": "r1",
+              "index": "4"
+            },
+            {
+              "id": "r1",
+              "index": "5"
+            },
+            {
+              "id": "r1",
+              "index": "6"
+            },
+            {
+              "id": "r1",
+              "index": "7"
+            },
+            {
+              "id": "r1",
+              "index": "8"
+            },
+            {
+              "id": "r1",
+              "index": "9"
+            },
+            {
+              "id": "r1",
+              "index": "10"
+            },
+            {
+              "id": "r1",
+              "index": "11"
+            },
+            {
+              "id": "r1",
+              "index": "12"
+            },
+            {
+              "id": "r1",
+              "index": "13"
+            },
+            {
+              "id": "r1",
+              "index": "14"
+            },
+            {
+              "id": "r1",
+              "index": "15"
+            },
+            {
+              "id": "r1",
+              "index": "16"
+            },
+            {
+              "id": "r1",
+              "index": "17"
+            },
+            {
+              "id": "r1",
+              "index": "18"
+            },
+            {
+              "id": "r1",
+              "index": "19"
+            },
+            {
+              "id": "r1",
+              "index": "20"
+            },
+            {
+              "id": "r1",
+              "index": "21"
+            },
+            {
+              "id": "r1",
+              "index": "22"
+            },
+            {
+              "id": "r1",
+              "index": "23"
+            },
+            {
+              "id": "r1",
+              "index": "24"
+            },
+            {
+              "id": "r1",
+              "index": "25"
+            },
+            {
+              "id": "r1",
+              "index": "26"
+            },
+            {
+              "id": "r1",
+              "index": "27"
+            },
+            {
+              "id": "r1",
+              "index": "28"
+            },
+            {
+              "id": "r1",
+              "index": "29"
+            },
+            {
+              "id": "r1",
+              "index": "30"
+            },
+            {
+              "id": "r1",
+              "index": "31"
+            },
+            {
+              "id": "r1",
+              "index": "32"
+            },
+            {
+              "id": "r1",
+              "index": "33"
+            },
+            {
+              "id": "r1",
+              "index": "34"
+            },
+            {
+              "id": "r1",
+              "index": "35"
+            },
+            {
+              "id": "r2",
+              "index": "0"
+            },
+            {
+              "id": "r2",
+              "index": "1"
+            },
+            {
+              "id": "r2",
+              "index": "2"
+            },
+            {
+              "id": "r2",
+              "index": "3"
+            },
+            {
+              "id": "r2",
+              "index": "4"
+            },
+            {
+              "id": "r2",
+              "index": "5"
+            },
+            {
+              "id": "r2",
+              "index": "6"
+            },
+            {
+              "id": "r2",
+              "index": "7"
+            },
+            {
+              "id": "r2",
+              "index": "8"
+            },
+            {
+              "id": "r2",
+              "index": "9"
+            },
+            {
+              "id": "r2",
+              "index": "10"
+            },
+            {
+              "id": "r2",
+              "index": "11"
+            },
+            {
+              "id": "r2",
+              "index": "12"
+            },
+            {
+              "id": "r2",
+              "index": "13"
+            },
+            {
+              "id": "r2",
+              "index": "14"
+            },
+            {
+              "id": "r2",
+              "index": "15"
+            },
+            {
+              "id": "r2",
+              "index": "16"
+            },
+            {
+              "id": "r2",
+              "index": "17"
+            },
+            {
+              "id": "r2",
+              "index": "18"
+            },
+            {
+              "id": "r2",
+              "index": "19"
+            },
+            {
+              "id": "r2",
+              "index": "20"
+            },
+            {
+              "id": "r2",
+              "index": "21"
+            },
+            {
+              "id": "r2",
+              "index": "22"
+            },
+            {
+              "id": "r2",
+              "index": "23"
+            },
+            {
+              "id": "r3",
+              "index": "0"
+            },
+            {
+              "id": "r3",
+              "index": "1"
+            },
+            {
+              "id": "r3",
+              "index": "2"
+            },
+            {
+              "id": "r3",
+              "index": "3"
+            },
+            {
+              "id": "r3",
+              "index": "4"
+            },
+            {
+              "id": "r3",
+              "index": "5"
+            },
+            {
+              "id": "r3",
+              "index": "6"
+            },
+            {
+              "id": "r3",
+              "index": "7"
+            },
+            {
+              "id": "r3",
+              "index": "8"
+            },
+            {
+              "id": "r3",
+              "index": "9"
+            },
+            {
+              "id": "r3",
+              "index": "10"
+            },
+            {
+              "id": "r3",
+              "index": "11"
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "A12",
+      "domain": "data-art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A12-main.png",
+          "sha256": "3ba76909954807f3efd15db7cc1b29c0d7ce84bae3371f346f312102c5b31cd7",
+          "visible": [
+            "title",
+            "art"
+          ],
+          "actualRepeat": [],
+          "fibers": [
+            {
+              "id": "r0",
+              "index": "0"
+            },
+            {
+              "id": "r0",
+              "index": "1"
+            },
+            {
+              "id": "r0",
+              "index": "2"
+            },
+            {
+              "id": "r0",
+              "index": "3"
+            },
+            {
+              "id": "r0",
+              "index": "4"
+            },
+            {
+              "id": "r0",
+              "index": "5"
+            },
+            {
+              "id": "r0",
+              "index": "6"
+            },
+            {
+              "id": "r0",
+              "index": "7"
+            },
+            {
+              "id": "r0",
+              "index": "8"
+            },
+            {
+              "id": "r0",
+              "index": "9"
+            },
+            {
+              "id": "r0",
+              "index": "10"
+            },
+            {
+              "id": "r0",
+              "index": "11"
+            },
+            {
+              "id": "r0",
+              "index": "12"
+            },
+            {
+              "id": "r0",
+              "index": "13"
+            },
+            {
+              "id": "r0",
+              "index": "14"
+            },
+            {
+              "id": "r0",
+              "index": "15"
+            },
+            {
+              "id": "r0",
+              "index": "16"
+            },
+            {
+              "id": "r0",
+              "index": "17"
+            },
+            {
+              "id": "r0",
+              "index": "18"
+            },
+            {
+              "id": "r0",
+              "index": "19"
+            },
+            {
+              "id": "r0",
+              "index": "20"
+            },
+            {
+              "id": "r0",
+              "index": "21"
+            },
+            {
+              "id": "r0",
+              "index": "22"
+            },
+            {
+              "id": "r0",
+              "index": "23"
+            },
+            {
+              "id": "r0",
+              "index": "24"
+            },
+            {
+              "id": "r0",
+              "index": "25"
+            },
+            {
+              "id": "r0",
+              "index": "26"
+            },
+            {
+              "id": "r0",
+              "index": "27"
+            },
+            {
+              "id": "r0",
+              "index": "28"
+            },
+            {
+              "id": "r0",
+              "index": "29"
+            },
+            {
+              "id": "r1",
+              "index": "0"
+            },
+            {
+              "id": "r1",
+              "index": "1"
+            },
+            {
+              "id": "r1",
+              "index": "2"
+            },
+            {
+              "id": "r1",
+              "index": "3"
+            },
+            {
+              "id": "r1",
+              "index": "4"
+            },
+            {
+              "id": "r1",
+              "index": "5"
+            },
+            {
+              "id": "r1",
+              "index": "6"
+            },
+            {
+              "id": "r1",
+              "index": "7"
+            },
+            {
+              "id": "r1",
+              "index": "8"
+            },
+            {
+              "id": "r1",
+              "index": "9"
+            },
+            {
+              "id": "r1",
+              "index": "10"
+            },
+            {
+              "id": "r1",
+              "index": "11"
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    }
+  ]
+}

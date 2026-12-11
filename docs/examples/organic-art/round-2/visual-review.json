@@ -1,0 +1,2033 @@
+{
+  "scope": "Independent AI visual assessment of developer-authored generative studies only; not a full capability benchmark or human release acceptance.",
+  "total": 12,
+  "rendered": 12,
+  "rated": 12,
+  "conditionalMean": 79.58,
+  "formalStatus": "INCOMPLETE",
+  "byDomain": {
+    "growth": {
+      "total": 3,
+      "rendered": 3,
+      "rated": 3,
+      "mean": 89.33,
+      "factErrors": 0,
+      "below80": 0
+    },
+    "hybrid": {
+      "total": 2,
+      "rendered": 2,
+      "rated": 2,
+      "mean": 78,
+      "factErrors": 0,
+      "below80": 1
+    },
+    "wash": {
+      "total": 3,
+      "rendered": 3,
+      "rated": 3,
+      "mean": 81.33,
+      "factErrors": 0,
+      "below80": 1
+    },
+    "data-art": {
+      "total": 4,
+      "rendered": 4,
+      "rated": 4,
+      "mean": 71.75,
+      "factErrors": 1,
+      "below80": 4
+    }
+  },
+  "rows": [
+    {
+      "id": "A01",
+      "domain": "growth",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A01-main.png",
+          "sha256": "5d75b072b45975838a7b09b2d28f9a87ef2a6952bda6daadc887a583d2f74079",
+          "visible": [
+            "fan",
+            "title",
+            "note"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "note"
+          ],
+          "message": "Small label at normal reading width: note"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "A01",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 5,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 4,
+          "technical": 5
+        },
+        "factError": false,
+        "reason": "A clear sea-fan silhouette with fine branching hierarchy, restrained color, and generous dark negative space. The centered form and editorial labeling feel polished, though the branching sculpture motif is familiar.",
+        "repair": "Vary the branch lengths and spacing a little more to give the fan a more distinctive growth pattern.",
+        "blindId": "V001",
+        "artifactDigests": [
+          "5d75b072b45975838a7b09b2d28f9a87ef2a6952bda6daadc887a583d2f74079"
+        ],
+        "score": 90
+      }
+    },
+    {
+      "id": "A02",
+      "domain": "growth",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A02-main.png",
+          "sha256": "b94f5493a08da343ac98c7fec71058dc17e5c354924efc53c9deb3d573c28e06",
+          "visible": [
+            "leaf",
+            "title",
+            "note"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "note"
+          ],
+          "message": "Small label at normal reading width: note"
+        }
+      ],
+      "review": {
+        "id": "A02",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 5,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 4,
+          "technical": 5
+        },
+        "factError": false,
+        "reason": "Reads as a delicate branching print about veins, without presenting measurement cues or making botanical claims. The pale ground and fine green lines keep it legible and quiet; the upright, evenly spaced main veins are somewhat conventional.",
+        "repair": "Introduce more variation in the main vein angles and branch intervals while keeping the print-like delicacy.",
+        "blindId": "V002",
+        "artifactDigests": [
+          "b94f5493a08da343ac98c7fec71058dc17e5c354924efc53c9deb3d573c28e06"
+        ],
+        "score": 90
+      }
+    },
+    {
+      "id": "A03",
+      "domain": "growth",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A03-main.png",
+          "sha256": "04f8cd4488ae0fb71065fed273ca7b57fef52e275097572f675c14e2933227f9",
+          "visible": [
+            "coral",
+            "title",
+            "note"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "note"
+          ],
+          "message": "Small label at normal reading width: note"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "A03",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 5,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 4,
+          "modeValue": 4,
+          "technical": 5
+        },
+        "factError": false,
+        "reason": "The radial growth and uneven branch lengths create natural asymmetry, and the fine tips contrast against the dark field. Some outer branches are faint, so the tip contrast is subtle at this scale.",
+        "repair": "Strengthen the contrast at a few branch tips and slightly separate overlapping outer branches to make the radial structure read more clearly.",
+        "blindId": "V003",
+        "artifactDigests": [
+          "04f8cd4488ae0fb71065fed273ca7b57fef52e275097572f675c14e2933227f9"
+        ],
+        "score": 88
+      }
+    },
+    {
+      "id": "A04",
+      "domain": "hybrid",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A04-main.png",
+          "sha256": "30af346342d15fbff3f151b108b2faf98d166cfadfc2401cbbe9a111f607daca",
+          "visible": [
+            "mist",
+            "branches",
+            "title",
+            "note"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "note"
+          ],
+          "message": "Small label at normal reading width: note"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "A04",
+        "scores": {
+          "accuracy": 4,
+          "originality": 3,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The soft deposits and dark ridges read clearly as an abstract ink landscape, with the branching linework adding detail. The restrained palette and broad margins suit the brief, though the familiar ink-wash treatment feels less subject-specific.",
+        "repair": "Make the ridges more distinctive in silhouette and vary the ink density so the central crossing feels less like a generic wash. Keep the open margins.",
+        "blindId": "V004",
+        "artifactDigests": [
+          "30af346342d15fbff3f151b108b2faf98d166cfadfc2401cbbe9a111f607daca"
+        ],
+        "score": 74
+      }
+    },
+    {
+      "id": "A05",
+      "domain": "wash",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A05-main.png",
+          "sha256": "dfa886855c06f779ef8857d6ec55e18ec7b8c4c456c6567e70f47014eea1828f",
+          "visible": [
+            "cloud",
+            "title",
+            "note"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "note"
+          ],
+          "message": "Small label at normal reading width: note"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "A05",
+        "scores": {
+          "accuracy": 5,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 5
+        },
+        "factError": false,
+        "reason": "Broad blue-gray washes have softly irregular, concentrated areas, with convincing paper grain and diffuse edges. The secondary lower-right wash adds depth without crowding the page.",
+        "repair": "Vary the wash shapes and spacing slightly to make the secondary pigment feel less like a separate repeat of the main band.",
+        "blindId": "V005",
+        "artifactDigests": [
+          "dfa886855c06f779ef8857d6ec55e18ec7b8c4c456c6567e70f47014eea1828f"
+        ],
+        "score": 85
+      }
+    },
+    {
+      "id": "A06",
+      "domain": "wash",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A06-main.png",
+          "sha256": "d321970d4ca9220030ee47cd7d69a2eab6d26b923b0b33c3160c4093328ec0e7",
+          "visible": [
+            "ink",
+            "title",
+            "note"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "note"
+          ],
+          "message": "Small label at normal reading width: note"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "A06",
+        "scores": {
+          "accuracy": 4,
+          "originality": 4,
+          "composition": 4,
+          "impact": 5,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The sweeping diagonal gesture and dense dark center create strong calligraphic energy, with uneven feathered edges. The forked shape reads more like branching ink than a single fault line, and the dark weight is concentrated toward the upper right.",
+        "repair": "Consolidate the fork into one clearer sweep and place the darkest concentration nearer the middle of the deposit.",
+        "blindId": "V006",
+        "artifactDigests": [
+          "d321970d4ca9220030ee47cd7d69a2eab6d26b923b0b33c3160c4093328ec0e7"
+        ],
+        "score": 81
+      }
+    },
+    {
+      "id": "A07",
+      "domain": "wash",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A07-main.png",
+          "sha256": "a293f44d70f97c16e3966ecadabf2e1f9dcb2153dcfe2bc57f6d28ed00e7b34d",
+          "visible": [
+            "first",
+            "second",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [],
+      "review": {
+        "id": "A07",
+        "scores": {
+          "accuracy": 4,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "Two distinct mineral colors overlap asymmetrically, and the soft boundary shifts suggest subtle translucency. The long shared diagonal gives the image cohesion, though the deposits feel more like one dominant band with two small accents than two balanced layers.",
+        "repair": "Make the secondary deposit more continuous and let its color show through the ochre at one overlap to clarify the layered translucency.",
+        "blindId": "V007",
+        "artifactDigests": [
+          "a293f44d70f97c16e3966ecadabf2e1f9dcb2153dcfe2bc57f6d28ed00e7b34d"
+        ],
+        "score": 78
+      }
+    },
+    {
+      "id": "A08",
+      "domain": "hybrid",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A08-main.png",
+          "sha256": "9f5fa1be2a63feb538316ad1539d07a818b55129c295c897770901984f3d73d8",
+          "visible": [
+            "wash",
+            "root",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "A08",
+        "scores": {
+          "accuracy": 4,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 5,
+          "narrative": 4,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "The branching root form is legible and integrated with the diffuse marine pigment field. Its centered, upward spread creates a clear sculpture-like focal point; the treatment is polished, if somewhat botanical in its familiar branching structure.",
+        "repair": "Introduce a more irregular, sculptural root silhouette and let the pigment field interact with it in a few specific places, while retaining the clear focal form.",
+        "blindId": "V008",
+        "artifactDigests": [
+          "9f5fa1be2a63feb538316ad1539d07a818b55129c295c897770901984f3d73d8"
+        ],
+        "score": 82
+      }
+    },
+    {
+      "id": "A09",
+      "domain": "data-art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A09-main.png",
+          "sha256": "d395bd6dbecd4c9935f0059391dd2c8f5c2ddb3b70427ae7684a6f14715cd199",
+          "visible": [
+            "title",
+            "art"
+          ],
+          "actualRepeat": [],
+          "fibers": [
+            {
+              "id": "r0",
+              "index": "0"
+            },
+            {
+              "id": "r0",
+              "index": "1"
+            },
+            {
+              "id": "r0",
+              "index": "2"
+            },
+            {
+              "id": "r0",
+              "index": "3"
+            },
+            {
+              "id": "r0",
+              "index": "4"
+            },
+            {
+              "id": "r0",
+              "index": "5"
+            },
+            {
+              "id": "r0",
+              "index": "6"
+            },
+            {
+              "id": "r0",
+              "index": "7"
+            },
+            {
+              "id": "r0",
+              "index": "8"
+            },
+            {
+              "id": "r0",
+              "index": "9"
+            },
+            {
+              "id": "r0",
+              "index": "10"
+            },
+            {
+              "id": "r0",
+              "index": "11"
+            },
+            {
+              "id": "r0",
+              "index": "12"
+            },
+            {
+              "id": "r0",
+              "index": "13"
+            },
+            {
+              "id": "r0",
+              "index": "14"
+            },
+            {
+              "id": "r0",
+              "index": "15"
+            },
+            {
+              "id": "r0",
+              "index": "16"
+            },
+            {
+              "id": "r0",
+              "index": "17"
+            },
+            {
+              "id": "r0",
+              "index": "18"
+            },
+            {
+              "id": "r0",
+              "index": "19"
+            },
+            {
+              "id": "r0",
+              "index": "20"
+            },
+            {
+              "id": "r0",
+              "index": "21"
+            },
+            {
+              "id": "r0",
+              "index": "22"
+            },
+            {
+              "id": "r0",
+              "index": "23"
+            },
+            {
+              "id": "r0",
+              "index": "24"
+            },
+            {
+              "id": "r0",
+              "index": "25"
+            },
+            {
+              "id": "r0",
+              "index": "26"
+            },
+            {
+              "id": "r0",
+              "index": "27"
+            },
+            {
+              "id": "r0",
+              "index": "28"
+            },
+            {
+              "id": "r0",
+              "index": "29"
+            },
+            {
+              "id": "r0",
+              "index": "30"
+            },
+            {
+              "id": "r0",
+              "index": "31"
+            },
+            {
+              "id": "r0",
+              "index": "32"
+            },
+            {
+              "id": "r0",
+              "index": "33"
+            },
+            {
+              "id": "r0",
+              "index": "34"
+            },
+            {
+              "id": "r0",
+              "index": "35"
+            },
+            {
+              "id": "r0",
+              "index": "36"
+            },
+            {
+              "id": "r0",
+              "index": "37"
+            },
+            {
+              "id": "r0",
+              "index": "38"
+            },
+            {
+              "id": "r0",
+              "index": "39"
+            },
+            {
+              "id": "r0",
+              "index": "40"
+            },
+            {
+              "id": "r0",
+              "index": "41"
+            },
+            {
+              "id": "r0",
+              "index": "42"
+            },
+            {
+              "id": "r0",
+              "index": "43"
+            },
+            {
+              "id": "r0",
+              "index": "44"
+            },
+            {
+              "id": "r0",
+              "index": "45"
+            },
+            {
+              "id": "r0",
+              "index": "46"
+            },
+            {
+              "id": "r0",
+              "index": "47"
+            },
+            {
+              "id": "r0",
+              "index": "48"
+            },
+            {
+              "id": "r0",
+              "index": "49"
+            },
+            {
+              "id": "r1",
+              "index": "0"
+            },
+            {
+              "id": "r1",
+              "index": "1"
+            },
+            {
+              "id": "r1",
+              "index": "2"
+            },
+            {
+              "id": "r1",
+              "index": "3"
+            },
+            {
+              "id": "r1",
+              "index": "4"
+            },
+            {
+              "id": "r1",
+              "index": "5"
+            },
+            {
+              "id": "r1",
+              "index": "6"
+            },
+            {
+              "id": "r1",
+              "index": "7"
+            },
+            {
+              "id": "r1",
+              "index": "8"
+            },
+            {
+              "id": "r1",
+              "index": "9"
+            },
+            {
+              "id": "r1",
+              "index": "10"
+            },
+            {
+              "id": "r1",
+              "index": "11"
+            },
+            {
+              "id": "r1",
+              "index": "12"
+            },
+            {
+              "id": "r1",
+              "index": "13"
+            },
+            {
+              "id": "r1",
+              "index": "14"
+            },
+            {
+              "id": "r1",
+              "index": "15"
+            },
+            {
+              "id": "r1",
+              "index": "16"
+            },
+            {
+              "id": "r1",
+              "index": "17"
+            },
+            {
+              "id": "r1",
+              "index": "18"
+            },
+            {
+              "id": "r1",
+              "index": "19"
+            },
+            {
+              "id": "r1",
+              "index": "20"
+            },
+            {
+              "id": "r1",
+              "index": "21"
+            },
+            {
+              "id": "r1",
+              "index": "22"
+            },
+            {
+              "id": "r1",
+              "index": "23"
+            },
+            {
+              "id": "r1",
+              "index": "24"
+            },
+            {
+              "id": "r1",
+              "index": "25"
+            },
+            {
+              "id": "r1",
+              "index": "26"
+            },
+            {
+              "id": "r1",
+              "index": "27"
+            },
+            {
+              "id": "r1",
+              "index": "28"
+            },
+            {
+              "id": "r1",
+              "index": "29"
+            },
+            {
+              "id": "r2",
+              "index": "0"
+            },
+            {
+              "id": "r2",
+              "index": "1"
+            },
+            {
+              "id": "r2",
+              "index": "2"
+            },
+            {
+              "id": "r2",
+              "index": "3"
+            },
+            {
+              "id": "r2",
+              "index": "4"
+            },
+            {
+              "id": "r2",
+              "index": "5"
+            },
+            {
+              "id": "r2",
+              "index": "6"
+            },
+            {
+              "id": "r2",
+              "index": "7"
+            },
+            {
+              "id": "r2",
+              "index": "8"
+            },
+            {
+              "id": "r2",
+              "index": "9"
+            },
+            {
+              "id": "r2",
+              "index": "10"
+            },
+            {
+              "id": "r2",
+              "index": "11"
+            },
+            {
+              "id": "r2",
+              "index": "12"
+            },
+            {
+              "id": "r2",
+              "index": "13"
+            },
+            {
+              "id": "r2",
+              "index": "14"
+            },
+            {
+              "id": "r2",
+              "index": "15"
+            },
+            {
+              "id": "r2",
+              "index": "16"
+            },
+            {
+              "id": "r2",
+              "index": "17"
+            },
+            {
+              "id": "r2",
+              "index": "18"
+            },
+            {
+              "id": "r2",
+              "index": "19"
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "A09",
+        "scores": {
+          "accuracy": 4,
+          "originality": 4,
+          "composition": 3,
+          "impact": 3,
+          "clarity": 3,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 3
+        },
+        "factError": false,
+        "reason": "The energy theme, categories, and point values are legible overall. The Wind label sits too close to its strand, making its count harder to read; the three similar loop forms also give the composition limited hierarchy.",
+        "repair": "Move the Wind label clear of the strand and give the three sources more distinct positions or shapes.",
+        "blindId": "V009",
+        "artifactDigests": [
+          "d395bd6dbecd4c9935f0059391dd2c8f5c2ddb3b70427ae7684a6f14715cd199"
+        ],
+        "score": 69
+      }
+    },
+    {
+      "id": "A10",
+      "domain": "data-art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A10-main.png",
+          "sha256": "1ee6fb5a17fdb7d6a9b3f4f24ed605b27d52fc59b119d303447ef5f1bd909c6c",
+          "visible": [
+            "title",
+            "art"
+          ],
+          "actualRepeat": [],
+          "fibers": [
+            {
+              "id": "r0",
+              "index": "0"
+            },
+            {
+              "id": "r0",
+              "index": "1"
+            },
+            {
+              "id": "r0",
+              "index": "2"
+            },
+            {
+              "id": "r0",
+              "index": "3"
+            },
+            {
+              "id": "r0",
+              "index": "4"
+            },
+            {
+              "id": "r0",
+              "index": "5"
+            },
+            {
+              "id": "r0",
+              "index": "6"
+            },
+            {
+              "id": "r0",
+              "index": "7"
+            },
+            {
+              "id": "r0",
+              "index": "8"
+            },
+            {
+              "id": "r0",
+              "index": "9"
+            },
+            {
+              "id": "r0",
+              "index": "10"
+            },
+            {
+              "id": "r0",
+              "index": "11"
+            },
+            {
+              "id": "r0",
+              "index": "12"
+            },
+            {
+              "id": "r0",
+              "index": "13"
+            },
+            {
+              "id": "r0",
+              "index": "14"
+            },
+            {
+              "id": "r0",
+              "index": "15"
+            },
+            {
+              "id": "r0",
+              "index": "16"
+            },
+            {
+              "id": "r0",
+              "index": "17"
+            },
+            {
+              "id": "r1",
+              "index": "0"
+            },
+            {
+              "id": "r1",
+              "index": "1"
+            },
+            {
+              "id": "r1",
+              "index": "2"
+            },
+            {
+              "id": "r1",
+              "index": "3"
+            },
+            {
+              "id": "r1",
+              "index": "4"
+            },
+            {
+              "id": "r1",
+              "index": "5"
+            },
+            {
+              "id": "r1",
+              "index": "6"
+            },
+            {
+              "id": "r1",
+              "index": "7"
+            },
+            {
+              "id": "r1",
+              "index": "8"
+            },
+            {
+              "id": "r1",
+              "index": "9"
+            },
+            {
+              "id": "r1",
+              "index": "10"
+            },
+            {
+              "id": "r1",
+              "index": "11"
+            },
+            {
+              "id": "r1",
+              "index": "12"
+            },
+            {
+              "id": "r1",
+              "index": "13"
+            },
+            {
+              "id": "r1",
+              "index": "14"
+            },
+            {
+              "id": "r1",
+              "index": "15"
+            },
+            {
+              "id": "r1",
+              "index": "16"
+            },
+            {
+              "id": "r1",
+              "index": "17"
+            },
+            {
+              "id": "r1",
+              "index": "18"
+            },
+            {
+              "id": "r1",
+              "index": "19"
+            },
+            {
+              "id": "r1",
+              "index": "20"
+            },
+            {
+              "id": "r1",
+              "index": "21"
+            },
+            {
+              "id": "r1",
+              "index": "22"
+            },
+            {
+              "id": "r1",
+              "index": "23"
+            },
+            {
+              "id": "r1",
+              "index": "24"
+            },
+            {
+              "id": "r1",
+              "index": "25"
+            },
+            {
+              "id": "r1",
+              "index": "26"
+            },
+            {
+              "id": "r1",
+              "index": "27"
+            },
+            {
+              "id": "r1",
+              "index": "28"
+            },
+            {
+              "id": "r1",
+              "index": "29"
+            },
+            {
+              "id": "r1",
+              "index": "30"
+            },
+            {
+              "id": "r2",
+              "index": "0"
+            },
+            {
+              "id": "r2",
+              "index": "1"
+            },
+            {
+              "id": "r2",
+              "index": "2"
+            },
+            {
+              "id": "r2",
+              "index": "3"
+            },
+            {
+              "id": "r2",
+              "index": "4"
+            },
+            {
+              "id": "r2",
+              "index": "5"
+            },
+            {
+              "id": "r2",
+              "index": "6"
+            },
+            {
+              "id": "r2",
+              "index": "7"
+            },
+            {
+              "id": "r2",
+              "index": "8"
+            },
+            {
+              "id": "r2",
+              "index": "9"
+            },
+            {
+              "id": "r2",
+              "index": "10"
+            },
+            {
+              "id": "r2",
+              "index": "11"
+            },
+            {
+              "id": "r2",
+              "index": "12"
+            },
+            {
+              "id": "r2",
+              "index": "13"
+            },
+            {
+              "id": "r2",
+              "index": "14"
+            },
+            {
+              "id": "r2",
+              "index": "15"
+            },
+            {
+              "id": "r2",
+              "index": "16"
+            },
+            {
+              "id": "r2",
+              "index": "17"
+            },
+            {
+              "id": "r2",
+              "index": "18"
+            },
+            {
+              "id": "r2",
+              "index": "19"
+            },
+            {
+              "id": "r2",
+              "index": "20"
+            },
+            {
+              "id": "r2",
+              "index": "21"
+            },
+            {
+              "id": "r2",
+              "index": "22"
+            },
+            {
+              "id": "r2",
+              "index": "23"
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "A10",
+        "scores": {
+          "accuracy": 4,
+          "originality": 4,
+          "composition": 3,
+          "impact": 3,
+          "clarity": 3,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 3
+        },
+        "factError": false,
+        "reason": "The library theme and counts are clear, and the restrained palette suits it. The History and Poetry labels crowd their strands, while the three repeated loops do little to distinguish the subjects.",
+        "repair": "Separate both upper labels from the loops and vary each strand’s direction or form to give the subjects clearer identities.",
+        "blindId": "V010",
+        "artifactDigests": [
+          "1ee6fb5a17fdb7d6a9b3f4f24ed605b27d52fc59b119d303447ef5f1bd909c6c"
+        ],
+        "score": 69
+      }
+    },
+    {
+      "id": "A11",
+      "domain": "data-art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A11-main.png",
+          "sha256": "7fbe8c91e3788694f25d0d7d326959e9ccb736c6f3790a9afa9cde64619b2d8c",
+          "visible": [
+            "title",
+            "art"
+          ],
+          "actualRepeat": [],
+          "fibers": [
+            {
+              "id": "r0",
+              "index": "0"
+            },
+            {
+              "id": "r0",
+              "index": "1"
+            },
+            {
+              "id": "r0",
+              "index": "2"
+            },
+            {
+              "id": "r0",
+              "index": "3"
+            },
+            {
+              "id": "r0",
+              "index": "4"
+            },
+            {
+              "id": "r0",
+              "index": "5"
+            },
+            {
+              "id": "r0",
+              "index": "6"
+            },
+            {
+              "id": "r0",
+              "index": "7"
+            },
+            {
+              "id": "r0",
+              "index": "8"
+            },
+            {
+              "id": "r0",
+              "index": "9"
+            },
+            {
+              "id": "r0",
+              "index": "10"
+            },
+            {
+              "id": "r0",
+              "index": "11"
+            },
+            {
+              "id": "r0",
+              "index": "12"
+            },
+            {
+              "id": "r0",
+              "index": "13"
+            },
+            {
+              "id": "r0",
+              "index": "14"
+            },
+            {
+              "id": "r0",
+              "index": "15"
+            },
+            {
+              "id": "r0",
+              "index": "16"
+            },
+            {
+              "id": "r0",
+              "index": "17"
+            },
+            {
+              "id": "r0",
+              "index": "18"
+            },
+            {
+              "id": "r0",
+              "index": "19"
+            },
+            {
+              "id": "r0",
+              "index": "20"
+            },
+            {
+              "id": "r0",
+              "index": "21"
+            },
+            {
+              "id": "r0",
+              "index": "22"
+            },
+            {
+              "id": "r0",
+              "index": "23"
+            },
+            {
+              "id": "r0",
+              "index": "24"
+            },
+            {
+              "id": "r0",
+              "index": "25"
+            },
+            {
+              "id": "r0",
+              "index": "26"
+            },
+            {
+              "id": "r0",
+              "index": "27"
+            },
+            {
+              "id": "r0",
+              "index": "28"
+            },
+            {
+              "id": "r0",
+              "index": "29"
+            },
+            {
+              "id": "r0",
+              "index": "30"
+            },
+            {
+              "id": "r0",
+              "index": "31"
+            },
+            {
+              "id": "r0",
+              "index": "32"
+            },
+            {
+              "id": "r0",
+              "index": "33"
+            },
+            {
+              "id": "r0",
+              "index": "34"
+            },
+            {
+              "id": "r0",
+              "index": "35"
+            },
+            {
+              "id": "r0",
+              "index": "36"
+            },
+            {
+              "id": "r0",
+              "index": "37"
+            },
+            {
+              "id": "r0",
+              "index": "38"
+            },
+            {
+              "id": "r0",
+              "index": "39"
+            },
+            {
+              "id": "r0",
+              "index": "40"
+            },
+            {
+              "id": "r0",
+              "index": "41"
+            },
+            {
+              "id": "r0",
+              "index": "42"
+            },
+            {
+              "id": "r0",
+              "index": "43"
+            },
+            {
+              "id": "r0",
+              "index": "44"
+            },
+            {
+              "id": "r0",
+              "index": "45"
+            },
+            {
+              "id": "r1",
+              "index": "0"
+            },
+            {
+              "id": "r1",
+              "index": "1"
+            },
+            {
+              "id": "r1",
+              "index": "2"
+            },
+            {
+              "id": "r1",
+              "index": "3"
+            },
+            {
+              "id": "r1",
+              "index": "4"
+            },
+            {
+              "id": "r1",
+              "index": "5"
+            },
+            {
+              "id": "r1",
+              "index": "6"
+            },
+            {
+              "id": "r1",
+              "index": "7"
+            },
+            {
+              "id": "r1",
+              "index": "8"
+            },
+            {
+              "id": "r1",
+              "index": "9"
+            },
+            {
+              "id": "r1",
+              "index": "10"
+            },
+            {
+              "id": "r1",
+              "index": "11"
+            },
+            {
+              "id": "r1",
+              "index": "12"
+            },
+            {
+              "id": "r1",
+              "index": "13"
+            },
+            {
+              "id": "r1",
+              "index": "14"
+            },
+            {
+              "id": "r1",
+              "index": "15"
+            },
+            {
+              "id": "r1",
+              "index": "16"
+            },
+            {
+              "id": "r1",
+              "index": "17"
+            },
+            {
+              "id": "r1",
+              "index": "18"
+            },
+            {
+              "id": "r1",
+              "index": "19"
+            },
+            {
+              "id": "r1",
+              "index": "20"
+            },
+            {
+              "id": "r1",
+              "index": "21"
+            },
+            {
+              "id": "r1",
+              "index": "22"
+            },
+            {
+              "id": "r1",
+              "index": "23"
+            },
+            {
+              "id": "r1",
+              "index": "24"
+            },
+            {
+              "id": "r1",
+              "index": "25"
+            },
+            {
+              "id": "r1",
+              "index": "26"
+            },
+            {
+              "id": "r1",
+              "index": "27"
+            },
+            {
+              "id": "r1",
+              "index": "28"
+            },
+            {
+              "id": "r1",
+              "index": "29"
+            },
+            {
+              "id": "r1",
+              "index": "30"
+            },
+            {
+              "id": "r1",
+              "index": "31"
+            },
+            {
+              "id": "r1",
+              "index": "32"
+            },
+            {
+              "id": "r1",
+              "index": "33"
+            },
+            {
+              "id": "r1",
+              "index": "34"
+            },
+            {
+              "id": "r1",
+              "index": "35"
+            },
+            {
+              "id": "r2",
+              "index": "0"
+            },
+            {
+              "id": "r2",
+              "index": "1"
+            },
+            {
+              "id": "r2",
+              "index": "2"
+            },
+            {
+              "id": "r2",
+              "index": "3"
+            },
+            {
+              "id": "r2",
+              "index": "4"
+            },
+            {
+              "id": "r2",
+              "index": "5"
+            },
+            {
+              "id": "r2",
+              "index": "6"
+            },
+            {
+              "id": "r2",
+              "index": "7"
+            },
+            {
+              "id": "r2",
+              "index": "8"
+            },
+            {
+              "id": "r2",
+              "index": "9"
+            },
+            {
+              "id": "r2",
+              "index": "10"
+            },
+            {
+              "id": "r2",
+              "index": "11"
+            },
+            {
+              "id": "r2",
+              "index": "12"
+            },
+            {
+              "id": "r2",
+              "index": "13"
+            },
+            {
+              "id": "r2",
+              "index": "14"
+            },
+            {
+              "id": "r2",
+              "index": "15"
+            },
+            {
+              "id": "r2",
+              "index": "16"
+            },
+            {
+              "id": "r2",
+              "index": "17"
+            },
+            {
+              "id": "r2",
+              "index": "18"
+            },
+            {
+              "id": "r2",
+              "index": "19"
+            },
+            {
+              "id": "r2",
+              "index": "20"
+            },
+            {
+              "id": "r2",
+              "index": "21"
+            },
+            {
+              "id": "r2",
+              "index": "22"
+            },
+            {
+              "id": "r2",
+              "index": "23"
+            },
+            {
+              "id": "r3",
+              "index": "0"
+            },
+            {
+              "id": "r3",
+              "index": "1"
+            },
+            {
+              "id": "r3",
+              "index": "2"
+            },
+            {
+              "id": "r3",
+              "index": "3"
+            },
+            {
+              "id": "r3",
+              "index": "4"
+            },
+            {
+              "id": "r3",
+              "index": "5"
+            },
+            {
+              "id": "r3",
+              "index": "6"
+            },
+            {
+              "id": "r3",
+              "index": "7"
+            },
+            {
+              "id": "r3",
+              "index": "8"
+            },
+            {
+              "id": "r3",
+              "index": "9"
+            },
+            {
+              "id": "r3",
+              "index": "10"
+            },
+            {
+              "id": "r3",
+              "index": "11"
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "A11",
+        "scores": {
+          "accuracy": 4,
+          "originality": 4,
+          "composition": 4,
+          "impact": 4,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": false,
+        "reason": "All four directions and values are readable, and their radial arrangement supports the idea of paths. The balanced spacing and color variation make this the clearest of the set, though the strands remain mostly decorative.",
+        "repair": "Keep the radial layout and tie each strand more specifically to its direction, such as through orientation or a subtle compass cue.",
+        "blindId": "V011",
+        "artifactDigests": [
+          "7fbe8c91e3788694f25d0d7d326959e9ccb736c6f3790a9afa9cde64619b2d8c"
+        ],
+        "score": 78
+      }
+    },
+    {
+      "id": "A12",
+      "domain": "data-art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "A12-main.png",
+          "sha256": "3ba76909954807f3efd15db7cc1b29c0d7ce84bae3371f346f312102c5b31cd7",
+          "visible": [
+            "title",
+            "art"
+          ],
+          "actualRepeat": [],
+          "fibers": [
+            {
+              "id": "r0",
+              "index": "0"
+            },
+            {
+              "id": "r0",
+              "index": "1"
+            },
+            {
+              "id": "r0",
+              "index": "2"
+            },
+            {
+              "id": "r0",
+              "index": "3"
+            },
+            {
+              "id": "r0",
+              "index": "4"
+            },
+            {
+              "id": "r0",
+              "index": "5"
+            },
+            {
+              "id": "r0",
+              "index": "6"
+            },
+            {
+              "id": "r0",
+              "index": "7"
+            },
+            {
+              "id": "r0",
+              "index": "8"
+            },
+            {
+              "id": "r0",
+              "index": "9"
+            },
+            {
+              "id": "r0",
+              "index": "10"
+            },
+            {
+              "id": "r0",
+              "index": "11"
+            },
+            {
+              "id": "r0",
+              "index": "12"
+            },
+            {
+              "id": "r0",
+              "index": "13"
+            },
+            {
+              "id": "r0",
+              "index": "14"
+            },
+            {
+              "id": "r0",
+              "index": "15"
+            },
+            {
+              "id": "r0",
+              "index": "16"
+            },
+            {
+              "id": "r0",
+              "index": "17"
+            },
+            {
+              "id": "r0",
+              "index": "18"
+            },
+            {
+              "id": "r0",
+              "index": "19"
+            },
+            {
+              "id": "r0",
+              "index": "20"
+            },
+            {
+              "id": "r0",
+              "index": "21"
+            },
+            {
+              "id": "r0",
+              "index": "22"
+            },
+            {
+              "id": "r0",
+              "index": "23"
+            },
+            {
+              "id": "r0",
+              "index": "24"
+            },
+            {
+              "id": "r0",
+              "index": "25"
+            },
+            {
+              "id": "r0",
+              "index": "26"
+            },
+            {
+              "id": "r0",
+              "index": "27"
+            },
+            {
+              "id": "r0",
+              "index": "28"
+            },
+            {
+              "id": "r0",
+              "index": "29"
+            },
+            {
+              "id": "r1",
+              "index": "0"
+            },
+            {
+              "id": "r1",
+              "index": "1"
+            },
+            {
+              "id": "r1",
+              "index": "2"
+            },
+            {
+              "id": "r1",
+              "index": "3"
+            },
+            {
+              "id": "r1",
+              "index": "4"
+            },
+            {
+              "id": "r1",
+              "index": "5"
+            },
+            {
+              "id": "r1",
+              "index": "6"
+            },
+            {
+              "id": "r1",
+              "index": "7"
+            },
+            {
+              "id": "r1",
+              "index": "8"
+            },
+            {
+              "id": "r1",
+              "index": "9"
+            },
+            {
+              "id": "r1",
+              "index": "10"
+            },
+            {
+              "id": "r1",
+              "index": "11"
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "review": {
+        "id": "A12",
+        "scores": {
+          "accuracy": 3,
+          "originality": 4,
+          "composition": 4,
+          "impact": 3,
+          "clarity": 3,
+          "narrative": 4,
+          "modeValue": 4,
+          "technical": 4
+        },
+        "factError": true,
+        "reason": "The absent category is conveyed by a dash, but it lacks the exact numeric value and unit shown for the other categories. The 0-unit category is clearly shown without a strand, supporting the absence concept.",
+        "repair": "Label D explicitly as “0 units” if it is a zero-value category, or state what the dash means so its value is exact.",
+        "blindId": "V012",
+        "artifactDigests": [
+          "3ba76909954807f3efd15db7cc1b29c0d7ce84bae3371f346f312102c5b31cd7"
+        ],
+        "score": 71
+      }
+    }
+  ],
+  "reviewErrors": []
+}

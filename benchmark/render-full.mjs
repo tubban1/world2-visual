@@ -32,8 +32,11 @@ try{
     }
     const visible=await page.locator('.canvas-viewport [data-element][data-visible="1"]').evaluateAll(ns=>ns.map(e=>e.getAttribute("data-element")));
     const actualRepeat=await page.locator('.canvas-viewport [data-repeat-role="count"][data-visible="1"]').evaluateAll(ns=>ns.map(g=>({id:g.getAttribute("data-element"),expected:g.dataset.repeatCount,actual:g.querySelectorAll("[data-repeat-mark]").length})));
+    const fibers=await page.locator('.canvas-viewport [data-data-role="fiber"]').evaluateAll(ns=>ns.map(n=>({id:n.getAttribute("data-data-mark"),index:n.getAttribute("data-fiber-index")})));
     for(const x of actualRepeat)assert.equal(x.actual,x.expected==="null"?0:Number(x.expected),"Exact visible mark count "+x.id);
-    record.frames.push({tag,file,sha256:sha(data),visible,actualRepeat});
+    const fiberElements=p.document.elements.filter(e=>e.kind==="dataArt"&&e.mapping==="fiber_count");
+    if(fiberElements.length===1&&item.mode==="brief"){const dataset=p.document.datasets.find(d=>d.id===fiberElements[0].dataset),valid=dataset.rows.length<=6&&dataset.rows.every(r=>r.value===null||Number.isInteger(r.value)&&r.value>=0&&r.value<=100)&&dataset.rows.reduce((n,r)=>n+(r.value??0),0)<=240;for(const row of dataset.rows){const marks=fibers.filter(f=>f.id===row.id);assert.equal(marks.length,valid?(row.value??0):0,"Exact rendered fiber count "+row.id);assert.equal(new Set(marks.map(f=>f.index)).size,marks.length);}}
+    record.frames.push({tag,file,sha256:sha(data),visible,actualRepeat,...(fiberElements.length?{fibers}:{})});
    }
    if(item.mode==="story"){
     const timeline=page.getByRole("slider",{name:"Timeline position",exact:true}),max=Number(await timeline.getAttribute("max"));assert.ok(Number.isFinite(max)&&max>0,"timeline duration");record.duration=max;

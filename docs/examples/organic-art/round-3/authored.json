@@ -1,0 +1,1339 @@
+[
+  {
+    "id": "A01",
+    "domain": "growth",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "An organic branching sculpture, delicate hierarchy and atmospheric negative space.",
+    "args": {
+      "document": {
+        "title": "Sea fan",
+        "summary": "An organic branching sculpture, delicate hierarchy and atmospheric negative space.",
+        "art": {
+          "paper": "#10212A",
+          "ink": "#F2E5CF",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "fan",
+            "x": 132,
+            "y": 35,
+            "w": 738,
+            "h": 590,
+            "field": {
+              "type": "growth",
+              "form": "fan",
+              "targets": 900,
+              "maxNodes": 2200,
+              "iterations": 90,
+              "influence": 13,
+              "step": 0.9,
+              "curvature": 0.8,
+              "tips": 0.14,
+              "filaments": 5
+            },
+            "seed": 211,
+            "lines": 2,
+            "label": "Original artistic field",
+            "colors": [
+              "#3C7377",
+              "#79B4A9",
+              "#F0DBB5"
+            ],
+            "stroke": 1.75,
+            "opacity": 0.92
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 45,
+            "y": 38,
+            "w": 300,
+            "h": 95,
+            "text": "Sea fan",
+            "size": 47,
+            "weight": "regular",
+            "lettering": {
+              "family": "serif",
+              "tracking": 0
+            }
+          },
+          {
+            "kind": "text",
+            "id": "note",
+            "x": 45,
+            "y": 579,
+            "w": 300,
+            "h": 30,
+            "text": "ORGANIC STRUCTURES  /  01",
+            "size": 15,
+            "weight": "regular",
+            "lettering": {
+              "family": "mono",
+              "tracking": 0.07
+            }
+          }
+        ],
+        "datasets": []
+      }
+    }
+  },
+  {
+    "id": "A02",
+    "domain": "growth",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "Leaf venation as a fine organic branching print, not botanical measurements.",
+    "args": {
+      "document": {
+        "title": "The language of veins",
+        "summary": "Leaf venation as a fine organic branching print, not botanical measurements.",
+        "art": {
+          "paper": "#EEE8D8",
+          "ink": "#293B3C",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "leaf",
+            "x": 210,
+            "y": 8,
+            "w": 550,
+            "h": 615,
+            "field": {
+              "type": "growth",
+              "form": "leaf",
+              "targets": 1000,
+              "maxNodes": 2200,
+              "iterations": 90,
+              "influence": 13,
+              "step": 0.8,
+              "curvature": 0.4,
+              "tips": 0.08,
+              "filaments": 4
+            },
+            "seed": 78,
+            "lines": 2,
+            "label": "Original artistic field",
+            "colors": [
+              "#294A42",
+              "#507C5D",
+              "#997B4A"
+            ],
+            "stroke": 1.4,
+            "opacity": 0.89
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 45,
+            "y": 45,
+            "w": 270,
+            "h": 110,
+            "text": "The language\nof veins",
+            "size": 36,
+            "weight": "regular",
+            "lettering": {
+              "family": "serif",
+              "tracking": 0
+            }
+          },
+          {
+            "kind": "text",
+            "id": "note",
+            "x": 45,
+            "y": 580,
+            "w": 340,
+            "h": 30,
+            "text": "FORM STUDY / NOT BOTANICAL DATA",
+            "size": 14,
+            "weight": "regular",
+            "lettering": {
+              "family": "mono",
+              "tracking": 0
+            }
+          }
+        ],
+        "datasets": []
+      }
+    }
+  },
+  {
+    "id": "A03",
+    "domain": "growth",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "Radially growing fine organic branches with natural asymmetry and contrasting tips.",
+    "args": {
+      "document": {
+        "title": "Coral memory",
+        "summary": "Radially growing fine organic branches with natural asymmetry and contrasting tips.",
+        "art": {
+          "paper": "#111B29",
+          "ink": "#E8DDC8",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "coral",
+            "x": 198,
+            "y": 24,
+            "w": 570,
+            "h": 570,
+            "field": {
+              "type": "growth",
+              "form": "coral",
+              "targets": 900,
+              "maxNodes": 2200,
+              "iterations": 90,
+              "influence": 13,
+              "step": 0.8,
+              "curvature": 0.9,
+              "tips": 0.42,
+              "filaments": 5
+            },
+            "seed": 314,
+            "lines": 2,
+            "label": "Original artistic field",
+            "colors": [
+              "#455B85",
+              "#B4818D",
+              "#E6C4A3"
+            ],
+            "stroke": 1.5,
+            "opacity": 0.9
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 46,
+            "y": 38,
+            "w": 320,
+            "h": 90,
+            "text": "Coral memory",
+            "size": 35,
+            "weight": "regular",
+            "lettering": {
+              "family": "serif",
+              "tracking": 0
+            }
+          },
+          {
+            "kind": "text",
+            "id": "note",
+            "x": 46,
+            "y": 579,
+            "w": 270,
+            "h": 30,
+            "text": "EMERGENT FORM  /  03",
+            "size": 15,
+            "weight": "regular",
+            "lettering": {
+              "family": "mono",
+              "tracking": 0
+            }
+          }
+        ],
+        "datasets": []
+      }
+    }
+  },
+  {
+    "id": "A04",
+    "domain": "hybrid",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "An abstract ink landscape, soft deposits and dark ridges with restrained negative space.",
+    "args": {
+      "document": {
+        "title": "冬山",
+        "summary": "An abstract ink landscape, soft deposits and dark ridges with restrained negative space.",
+        "art": {
+          "paper": "#F2ECE1",
+          "ink": "#273238",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "mist",
+            "x": 25,
+            "y": 110,
+            "w": 910,
+            "h": 480,
+            "field": {
+              "type": "wash",
+              "sources": [
+                {
+                  "at": [
+                    21,
+                    54
+                  ],
+                  "radius": 21,
+                  "angle": -18,
+                  "aspect": 0.45,
+                  "amount": 0.55
+                },
+                {
+                  "at": [
+                    37,
+                    42
+                  ],
+                  "radius": 19,
+                  "angle": 32,
+                  "aspect": 0.36,
+                  "amount": 0.73
+                },
+                {
+                  "at": [
+                    52,
+                    61
+                  ],
+                  "radius": 25,
+                  "angle": -32,
+                  "aspect": 0.36,
+                  "amount": 0.5
+                },
+                {
+                  "at": [
+                    72,
+                    38
+                  ],
+                  "radius": 21,
+                  "angle": 45,
+                  "aspect": 0.32,
+                  "amount": 0.7
+                },
+                {
+                  "at": [
+                    86,
+                    63
+                  ],
+                  "radius": 12,
+                  "angle": 10,
+                  "aspect": 0.43,
+                  "amount": 0.33
+                }
+              ],
+              "steps": 72,
+              "diffusion": 0.21,
+              "drying": 0.018,
+              "grain": 0.92,
+              "edge": 0.9
+            },
+            "seed": 35,
+            "lines": 2,
+            "label": "Original artistic field",
+            "colors": [
+              "#A9B0A4",
+              "#57736D",
+              "#233B41",
+              "#0D2029"
+            ],
+            "stroke": 1,
+            "opacity": 0.93
+          },
+          {
+            "kind": "field",
+            "id": "branches",
+            "x": 122,
+            "y": 155,
+            "w": 650,
+            "h": 400,
+            "field": {
+              "type": "growth",
+              "form": "fan",
+              "targets": 420,
+              "maxNodes": 750,
+              "iterations": 50,
+              "influence": 13,
+              "step": 1.35,
+              "curvature": 0.8,
+              "tips": 0,
+              "filaments": 3
+            },
+            "seed": 9,
+            "lines": 2,
+            "label": "Original artistic field",
+            "colors": [
+              "#3A5853",
+              "#728B7E",
+              "#ACB5A1"
+            ],
+            "stroke": 0.75,
+            "opacity": 0.55
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 50,
+            "y": 36,
+            "w": 420,
+            "h": 85,
+            "text": "冬山",
+            "size": 55,
+            "weight": "regular",
+            "lettering": {
+              "family": "serif",
+              "tracking": 0
+            }
+          },
+          {
+            "kind": "text",
+            "id": "note",
+            "x": 739,
+            "y": 580,
+            "w": 174,
+            "h": 28,
+            "text": "INK STUDY  04",
+            "size": 15,
+            "weight": "regular",
+            "lettering": {
+              "family": "mono",
+              "tracking": 0
+            }
+          }
+        ],
+        "datasets": []
+      }
+    }
+  },
+  {
+    "id": "A05",
+    "domain": "wash",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "Broad atmospheric pigment washes with softly irregular concentrations and paper detail.",
+    "args": {
+      "document": {
+        "title": "Cloud atlas",
+        "summary": "Broad atmospheric pigment washes with softly irregular concentrations and paper detail.",
+        "art": {
+          "paper": "#F0E9DB",
+          "ink": "#2C3B40",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "cloud",
+            "x": 12,
+            "y": 64,
+            "w": 936,
+            "h": 540,
+            "field": {
+              "type": "wash",
+              "sources": [
+                {
+                  "at": [
+                    23,
+                    38
+                  ],
+                  "radius": 29,
+                  "angle": 22,
+                  "aspect": 0.4,
+                  "amount": 0.37
+                },
+                {
+                  "at": [
+                    43,
+                    50
+                  ],
+                  "radius": 26,
+                  "angle": -40,
+                  "aspect": 0.45,
+                  "amount": 0.49
+                },
+                {
+                  "at": [
+                    66,
+                    38
+                  ],
+                  "radius": 31,
+                  "angle": 12,
+                  "aspect": 0.35,
+                  "amount": 0.58
+                },
+                {
+                  "at": [
+                    71,
+                    69
+                  ],
+                  "radius": 15,
+                  "angle": -32,
+                  "aspect": 0.5,
+                  "amount": 0.38
+                }
+              ],
+              "steps": 72,
+              "diffusion": 0.21,
+              "drying": 0.035,
+              "grain": 0.92,
+              "edge": 0.9
+            },
+            "seed": 678,
+            "lines": 2,
+            "label": "Original artistic field",
+            "colors": [
+              "#CCD1C5",
+              "#819C9D",
+              "#425E70",
+              "#1F344A"
+            ],
+            "stroke": 1,
+            "opacity": 0.9
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 45,
+            "y": 31,
+            "w": 860,
+            "h": 55,
+            "text": "Cloud atlas",
+            "size": 42,
+            "weight": "regular",
+            "lettering": {
+              "family": "serif",
+              "tracking": 0
+            }
+          },
+          {
+            "kind": "text",
+            "id": "note",
+            "x": 45,
+            "y": 580,
+            "w": 400,
+            "h": 29,
+            "text": "PIGMENT AND PAPER  /  05",
+            "size": 15,
+            "weight": "regular",
+            "lettering": {
+              "family": "mono",
+              "tracking": 0
+            }
+          }
+        ],
+        "datasets": []
+      }
+    }
+  },
+  {
+    "id": "A06",
+    "domain": "wash",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "A sweeping calligraphic deposit, irregular soft edges and weighted dark center.",
+    "args": {
+      "document": {
+        "title": "Ink / fault line",
+        "summary": "A sweeping calligraphic deposit, irregular soft edges and weighted dark center.",
+        "art": {
+          "paper": "#EDE6D9",
+          "ink": "#28343B",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "ink",
+            "x": 30,
+            "y": 10,
+            "w": 900,
+            "h": 610,
+            "field": {
+              "type": "wash",
+              "sources": [
+                {
+                  "at": [
+                    16,
+                    69
+                  ],
+                  "radius": 19,
+                  "angle": -38,
+                  "aspect": 0.23,
+                  "amount": 0.95
+                },
+                {
+                  "at": [
+                    33,
+                    54
+                  ],
+                  "radius": 21,
+                  "angle": -36,
+                  "aspect": 0.23,
+                  "amount": 0.92
+                },
+                {
+                  "at": [
+                    51,
+                    42
+                  ],
+                  "radius": 22,
+                  "angle": -22,
+                  "aspect": 0.24,
+                  "amount": 0.8
+                },
+                {
+                  "at": [
+                    72,
+                    31
+                  ],
+                  "radius": 22,
+                  "angle": 17,
+                  "aspect": 0.22,
+                  "amount": 0.9
+                },
+                {
+                  "at": [
+                    86,
+                    39
+                  ],
+                  "radius": 13,
+                  "angle": 54,
+                  "aspect": 0.31,
+                  "amount": 0.6
+                }
+              ],
+              "steps": 56,
+              "diffusion": 0.21,
+              "drying": 0.03,
+              "grain": 0.92,
+              "edge": 0.9
+            },
+            "seed": 29,
+            "lines": 2,
+            "label": "Original artistic field",
+            "colors": [
+              "#A1A3A0",
+              "#6B6B66",
+              "#2A3032",
+              "#12191E"
+            ],
+            "stroke": 1,
+            "opacity": 0.97
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 45,
+            "y": 30,
+            "w": 650,
+            "h": 60,
+            "text": "Ink / fault line",
+            "size": 39,
+            "weight": "regular",
+            "lettering": {
+              "family": "serif",
+              "tracking": 0
+            }
+          },
+          {
+            "kind": "text",
+            "id": "note",
+            "x": 45,
+            "y": 575,
+            "w": 350,
+            "h": 32,
+            "text": "ORIGINAL PIGMENT STUDY",
+            "size": 15,
+            "weight": "regular",
+            "lettering": {
+              "family": "mono",
+              "tracking": 0
+            }
+          }
+        ],
+        "datasets": []
+      }
+    }
+  },
+  {
+    "id": "A07",
+    "domain": "wash",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "Two layered mineral deposits, asymmetric pigment boundaries and subtle translucency.",
+    "args": {
+      "document": {
+        "title": "Ochre tide",
+        "summary": "Two layered mineral deposits, asymmetric pigment boundaries and subtle translucency.",
+        "art": {
+          "paper": "#F0E6D6",
+          "ink": "#4A3833",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "first",
+            "x": 10,
+            "y": 40,
+            "w": 940,
+            "h": 550,
+            "field": {
+              "type": "wash",
+              "sources": [
+                {
+                  "at": [
+                    24,
+                    60
+                  ],
+                  "radius": 28,
+                  "angle": -24,
+                  "aspect": 0.52,
+                  "amount": 0.62
+                },
+                {
+                  "at": [
+                    53,
+                    43
+                  ],
+                  "radius": 29,
+                  "angle": -38,
+                  "aspect": 0.37,
+                  "amount": 0.84
+                },
+                {
+                  "at": [
+                    79,
+                    28
+                  ],
+                  "radius": 17,
+                  "angle": -45,
+                  "aspect": 0.47,
+                  "amount": 0.65
+                }
+              ],
+              "steps": 72,
+              "diffusion": 0.21,
+              "drying": 0.018,
+              "grain": 0.92,
+              "edge": 0.9
+            },
+            "seed": 19,
+            "lines": 2,
+            "label": "Original artistic field",
+            "colors": [
+              "#CFB095",
+              "#AC7C59",
+              "#8D4E43",
+              "#624037"
+            ],
+            "stroke": 1,
+            "opacity": 0.91
+          },
+          {
+            "kind": "field",
+            "id": "second",
+            "x": 95,
+            "y": 65,
+            "w": 775,
+            "h": 505,
+            "field": {
+              "type": "wash",
+              "sources": [
+                {
+                  "at": [
+                    31,
+                    26
+                  ],
+                  "radius": 19,
+                  "angle": 28,
+                  "aspect": 0.45,
+                  "amount": 0.36
+                },
+                {
+                  "at": [
+                    61,
+                    60
+                  ],
+                  "radius": 22,
+                  "angle": -15,
+                  "aspect": 0.56,
+                  "amount": 0.58
+                }
+              ],
+              "steps": 48,
+              "diffusion": 0.21,
+              "drying": 0.018,
+              "grain": 0.92,
+              "edge": 0.9
+            },
+            "seed": 94,
+            "lines": 2,
+            "label": "Original artistic field",
+            "colors": [
+              "#B9C7C1",
+              "#748D8A",
+              "#405A58"
+            ],
+            "stroke": 1,
+            "opacity": 0.62
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 44,
+            "y": 32,
+            "w": 850,
+            "h": 50,
+            "text": "OCHRE TIDE",
+            "size": 24,
+            "weight": "regular",
+            "lettering": {
+              "family": "system",
+              "tracking": 0.18
+            }
+          }
+        ],
+        "datasets": []
+      }
+    }
+  },
+  {
+    "id": "A08",
+    "domain": "hybrid",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "An emergent root sculpture embedded in a soft marine pigment field.",
+    "args": {
+      "document": {
+        "title": "Root of the tide",
+        "summary": "An emergent root sculpture embedded in a soft marine pigment field.",
+        "art": {
+          "paper": "#E9E5D8",
+          "ink": "#233B40",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "field",
+            "id": "wash",
+            "x": 20,
+            "y": 50,
+            "w": 920,
+            "h": 550,
+            "field": {
+              "type": "wash",
+              "sources": [
+                {
+                  "at": [
+                    35,
+                    52
+                  ],
+                  "radius": 29,
+                  "angle": 10,
+                  "aspect": 0.65,
+                  "amount": 0.42
+                },
+                {
+                  "at": [
+                    67,
+                    33
+                  ],
+                  "radius": 24,
+                  "angle": -22,
+                  "aspect": 0.5,
+                  "amount": 0.54
+                }
+              ],
+              "steps": 72,
+              "diffusion": 0.21,
+              "drying": 0.018,
+              "grain": 0.92,
+              "edge": 0.9
+            },
+            "seed": 62,
+            "lines": 2,
+            "label": "Original artistic field",
+            "colors": [
+              "#CBD0C0",
+              "#7C9C90",
+              "#476A66"
+            ],
+            "stroke": 1,
+            "opacity": 0.72
+          },
+          {
+            "kind": "field",
+            "id": "root",
+            "x": 180,
+            "y": 20,
+            "w": 610,
+            "h": 590,
+            "field": {
+              "type": "growth",
+              "form": "fan",
+              "targets": 900,
+              "maxNodes": 2200,
+              "iterations": 90,
+              "influence": 13,
+              "step": 0.9,
+              "curvature": 1,
+              "tips": 0.17,
+              "filaments": 5
+            },
+            "seed": 387,
+            "lines": 2,
+            "label": "Original artistic field",
+            "colors": [
+              "#264E51",
+              "#497B75",
+              "#8A9E8D"
+            ],
+            "stroke": 1.4,
+            "opacity": 0.88
+          },
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 44,
+            "y": 35,
+            "w": 800,
+            "h": 62,
+            "text": "Root of the tide",
+            "size": 42,
+            "weight": "regular",
+            "lettering": {
+              "family": "serif",
+              "tracking": 0
+            }
+          }
+        ],
+        "datasets": []
+      }
+    }
+  },
+  {
+    "id": "A09",
+    "domain": "data-art",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "Illustrative values; one strand per points. Exact labels are required.",
+    "args": {
+      "document": {
+        "title": "Energy currents",
+        "summary": "Illustrative values; one strand per points. Exact labels are required.",
+        "art": {
+          "paper": "#10232C",
+          "ink": "#F1E7D2",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 45,
+            "y": 28,
+            "w": 870,
+            "h": 66,
+            "text": "Energy currents",
+            "size": 40,
+            "weight": "regular",
+            "lettering": {
+              "family": "serif",
+              "tracking": 0
+            }
+          },
+          {
+            "kind": "dataArt",
+            "id": "art",
+            "x": 30,
+            "y": 108,
+            "w": 900,
+            "h": 516,
+            "dataset": "d",
+            "mapping": "fiber_count",
+            "fiberStyle": "orbit",
+            "label": "Data woven into strands",
+            "colors": [
+              "#58B9B3",
+              "#F1B66F",
+              "#83A6DA"
+            ],
+            "seed": 35
+          }
+        ],
+        "datasets": [
+          {
+            "id": "d",
+            "type": "series",
+            "label": "Energy currents",
+            "unit": "points",
+            "status": "illustrative",
+            "rows": [
+              {
+                "id": "r0",
+                "label": "Wind",
+                "value": 50
+              },
+              {
+                "id": "r1",
+                "label": "Solar",
+                "value": 30
+              },
+              {
+                "id": "r2",
+                "label": "Hydro",
+                "value": 20
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "A10",
+    "domain": "data-art",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "Illustrative values; one strand per books. Exact labels are required.",
+    "args": {
+      "document": {
+        "title": "A library in threads",
+        "summary": "Illustrative values; one strand per books. Exact labels are required.",
+        "art": {
+          "paper": "#EEE6D6",
+          "ink": "#263C41",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 45,
+            "y": 28,
+            "w": 870,
+            "h": 66,
+            "text": "A library in threads",
+            "size": 40,
+            "weight": "regular",
+            "lettering": {
+              "family": "serif",
+              "tracking": 0
+            }
+          },
+          {
+            "kind": "dataArt",
+            "id": "art",
+            "x": 30,
+            "y": 108,
+            "w": 900,
+            "h": 516,
+            "dataset": "d",
+            "mapping": "fiber_count",
+            "fiberStyle": "current",
+            "label": "Data woven into strands",
+            "colors": [
+              "#A97055",
+              "#355D65",
+              "#648477"
+            ],
+            "seed": 35
+          }
+        ],
+        "datasets": [
+          {
+            "id": "d",
+            "type": "series",
+            "label": "A library in threads",
+            "unit": "books",
+            "status": "illustrative",
+            "rows": [
+              {
+                "id": "r0",
+                "label": "Poetry",
+                "value": 18
+              },
+              {
+                "id": "r1",
+                "label": "Science",
+                "value": 31
+              },
+              {
+                "id": "r2",
+                "label": "History",
+                "value": 24
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "A11",
+    "domain": "data-art",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "Illustrative values; one strand per units. Exact labels are required.",
+    "args": {
+      "document": {
+        "title": "Four paths",
+        "summary": "Illustrative values; one strand per units. Exact labels are required.",
+        "art": {
+          "paper": "#111D29",
+          "ink": "#F5E7D1",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 45,
+            "y": 28,
+            "w": 870,
+            "h": 66,
+            "text": "Four paths",
+            "size": 40,
+            "weight": "regular",
+            "lettering": {
+              "family": "serif",
+              "tracking": 0
+            }
+          },
+          {
+            "kind": "dataArt",
+            "id": "art",
+            "x": 30,
+            "y": 108,
+            "w": 900,
+            "h": 516,
+            "dataset": "d",
+            "mapping": "fiber_count",
+            "fiberStyle": "botanical",
+            "label": "Data woven into strands",
+            "colors": [
+              "#CF8874",
+              "#87A6BC",
+              "#D6C27F",
+              "#7AB4A0"
+            ],
+            "seed": 35
+          }
+        ],
+        "datasets": [
+          {
+            "id": "d",
+            "type": "series",
+            "label": "Four paths",
+            "unit": "units",
+            "status": "illustrative",
+            "rows": [
+              {
+                "id": "r0",
+                "label": "North",
+                "value": 46
+              },
+              {
+                "id": "r1",
+                "label": "East",
+                "value": 36
+              },
+              {
+                "id": "r2",
+                "label": "South",
+                "value": 24
+              },
+              {
+                "id": "r3",
+                "label": "West",
+                "value": 12
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "A12",
+    "domain": "data-art",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "Illustrative values; one strand per units. Exact labels are required.",
+    "args": {
+      "document": {
+        "title": "What is absent",
+        "summary": "Illustrative values; one strand per units. Exact labels are required.",
+        "art": {
+          "paper": "#F2EADD",
+          "ink": "#33434A",
+          "font": "system",
+          "texture": "none"
+        },
+        "canvas": {
+          "width": 960,
+          "height": 640
+        },
+        "elements": [
+          {
+            "kind": "text",
+            "id": "title",
+            "x": 45,
+            "y": 28,
+            "w": 870,
+            "h": 66,
+            "text": "What is absent",
+            "size": 40,
+            "weight": "regular",
+            "lettering": {
+              "family": "serif",
+              "tracking": 0
+            }
+          },
+          {
+            "kind": "dataArt",
+            "id": "art",
+            "x": 30,
+            "y": 108,
+            "w": 900,
+            "h": 516,
+            "dataset": "d",
+            "mapping": "fiber_count",
+            "fiberStyle": "orbit",
+            "label": "Data woven into strands",
+            "colors": [
+              "#517F80",
+              "#C07D57",
+              "#78939D",
+              "#A9947F"
+            ],
+            "seed": 35
+          }
+        ],
+        "datasets": [
+          {
+            "id": "d",
+            "type": "series",
+            "label": "What is absent",
+            "unit": "units",
+            "status": "illustrative",
+            "rows": [
+              {
+                "id": "r0",
+                "label": "A",
+                "value": 30
+              },
+              {
+                "id": "r1",
+                "label": "B",
+                "value": 12
+              },
+              {
+                "id": "r2",
+                "label": "C",
+                "value": 0
+              },
+              {
+                "id": "r3",
+                "label": "D",
+                "value": null
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "A13",
+    "domain": "data-art",
+    "mode": "brief",
+    "ok": true,
+    "prompt": "Illustrative energy shares: wind 50, solar 30, hydro 20 percentage points. Art-directed data composition; exact values.",
+    "args": {
+      "director": {
+        "title": "The energy weave",
+        "summary": "Illustrative energy shares, wind 50, solar 30, hydro 20 percentage points.",
+        "dataset": {
+          "type": "series",
+          "id": "director-data",
+          "label": "Illustrative energy shares",
+          "unit": "percentage points",
+          "status": "illustrative",
+          "rows": [
+            {
+              "id": "wind",
+              "label": "Wind",
+              "value": 50
+            },
+            {
+              "id": "solar",
+              "label": "Solar",
+              "value": 30
+            },
+            {
+              "id": "hydro",
+              "label": "Hydro",
+              "value": 20
+            }
+          ]
+        },
+        "preference": "artistic",
+        "preferMapping": "fiber_count"
+      }
+    }
+  }
+]

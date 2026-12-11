@@ -1,0 +1,80 @@
+[
+  {
+    "id": "A01",
+    "domain": "growth",
+    "mode": "brief",
+    "prompt": "An organic branching sculpture, delicate hierarchy and atmospheric negative space."
+  },
+  {
+    "id": "A02",
+    "domain": "growth",
+    "mode": "brief",
+    "prompt": "Leaf venation as a fine organic branching print, not botanical measurements."
+  },
+  {
+    "id": "A03",
+    "domain": "growth",
+    "mode": "brief",
+    "prompt": "Radially growing fine organic branches with natural asymmetry and contrasting tips."
+  },
+  {
+    "id": "A04",
+    "domain": "hybrid",
+    "mode": "brief",
+    "prompt": "An abstract ink landscape, soft deposits and dark ridges with restrained negative space."
+  },
+  {
+    "id": "A05",
+    "domain": "wash",
+    "mode": "brief",
+    "prompt": "Broad atmospheric pigment washes with softly irregular concentrations and paper detail."
+  },
+  {
+    "id": "A06",
+    "domain": "wash",
+    "mode": "brief",
+    "prompt": "A sweeping calligraphic deposit, irregular soft edges and weighted dark center."
+  },
+  {
+    "id": "A07",
+    "domain": "wash",
+    "mode": "brief",
+    "prompt": "Two layered mineral deposits, asymmetric pigment boundaries and subtle translucency."
+  },
+  {
+    "id": "A08",
+    "domain": "hybrid",
+    "mode": "brief",
+    "prompt": "An emergent root sculpture embedded in a soft marine pigment field."
+  },
+  {
+    "id": "A09",
+    "domain": "data-art",
+    "mode": "brief",
+    "prompt": "Illustrative values; one strand per points. Exact labels are required."
+  },
+  {
+    "id": "A10",
+    "domain": "data-art",
+    "mode": "brief",
+    "prompt": "Illustrative values; one strand per books. Exact labels are required."
+  },
+  {
+    "id": "A11",
+    "domain": "data-art",
+    "mode": "brief",
+    "prompt": "Illustrative values; one strand per units. Exact labels are required."
+  },
+  {
+    "id": "A12",
+    "domain": "data-art",
+    "mode": "brief",
+    "prompt": "Illustrative values; one strand per units. Exact labels are required."
+  },
+  {
+    "id": "A13",
+    "domain": "data-art",
+    "mode": "brief",
+    "prompt": "Illustrative energy shares: wind 50, solar 30, hydro 20 percentage points. Art-directed data composition; exact values."
+  }
+]
