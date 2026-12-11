@@ -1,0 +1,216 @@
+{
+  "scope": "One separate Codex session viewed old and revised actual static render pairs, anonymized A/B positions. No human reviewer or full-motion review; developer-authored tasks and revisions, not a held-out set. Scores are advisory, not release PASS.",
+  "weights": {
+    "accuracy": 20,
+    "originality": 20,
+    "composition": 15,
+    "impact": 15,
+    "clarity": 10,
+    "narrative": 10,
+    "modeValue": 5,
+    "technical": 5
+  },
+  "rows": [
+    {
+      "id": "B01",
+      "original": 71,
+      "revised": 86,
+      "preferred": "revised",
+      "factError": false
+    },
+    {
+      "id": "B02",
+      "original": 61,
+      "revised": 80,
+      "preferred": "revised",
+      "factError": false
+    },
+    {
+      "id": "B03",
+      "original": 51,
+      "revised": 89,
+      "preferred": "revised",
+      "factError": false
+    }
+  ],
+  "mean": {
+    "original": 61,
+    "revised": 85
+  },
+  "key": {
+    "B01": {
+      "A": "revised",
+      "B": "original"
+    },
+    "B02": {
+      "A": "original",
+      "B": "revised"
+    },
+    "B03": {
+      "A": "original",
+      "B": "revised"
+    }
+  },
+  "rawReview": {
+    "pairs": [
+      {
+        "id": "B01",
+        "A": {
+          "scores": {
+            "accuracy": 5,
+            "originality": 4,
+            "composition": 4,
+            "impact": 4,
+            "clarity": 5,
+            "narrative": 4,
+            "modeValue": 4,
+            "technical": 4
+          },
+          "reason": "The three colored panels make the categories easy to compare, and the visible spine counts match 18, 31, and 24. Science’s emphasis supports the takeaway. The compact count captions and repeated rows leave some unused space, but the layout stays balanced and legible.",
+          "factError": false
+        },
+        "B": {
+          "scores": {
+            "accuracy": 4,
+            "originality": 4,
+            "composition": 3,
+            "impact": 3,
+            "clarity": 3,
+            "narrative": 4,
+            "modeValue": 4,
+            "technical": 3
+          },
+          "reason": "The shelf-like rows and category labels communicate a counted library, and the totals and conclusion are correct. However, the horizontal dividers run through or very close to the count captions, making them crowded; the spine rows also read less cleanly as three separate groups than in A.",
+          "factError": false
+        },
+        "preferred": "A",
+        "reason": "A presents the same accurate comparison with clearer category grouping, more legible counts, and stronger visual hierarchy."
+      },
+      {
+        "id": "B02",
+        "A": {
+          "scores": {
+            "accuracy": 3,
+            "originality": 3,
+            "composition": 4,
+            "impact": 3,
+            "clarity": 3,
+            "narrative": 2,
+            "modeValue": 3,
+            "technical": 3
+          },
+          "reason": "The large particles stop at the first barrier, and the lower panel adds smaller particles beyond it before a second barrier. The simple shapes are easy to parse, but the first panel’s caption mentions only the mesh, and neither panel clearly shows what passes through each barrier, so the two-stage explanation remains incomplete.",
+          "factError": false
+        },
+        "B": {
+          "scores": {
+            "accuracy": 4,
+            "originality": 4,
+            "composition": 4,
+            "impact": 4,
+            "clarity": 4,
+            "narrative": 4,
+            "modeValue": 4,
+            "technical": 4
+          },
+          "reason": "The labeled stages, directional arrow, particle sizes, and captions make the sequence easier to understand. In the lower panel, small particles are shown between the mesh and fine layer and stopped at the latter. The sparse, diagrammatic treatment fits the conceptual brief; some labels sit close to the flow line and barriers.",
+          "factError": false
+        },
+        "preferred": "B",
+        "reason": "B makes both barrier roles and the direction of flow more explicit, especially in the second stage."
+      },
+      {
+        "id": "B03",
+        "A": {
+          "scores": {
+            "accuracy": 3,
+            "originality": 3,
+            "composition": 2,
+            "impact": 2,
+            "clarity": 2,
+            "narrative": 3,
+            "modeValue": 3,
+            "technical": 2
+          },
+          "reason": "The counts and equation communicate 5 planted plus 7 unplanted, then 12 planted and 0 unplanted. But the bed marks are scattered across broad open areas rather than grouped under their headings; in the initial panel, planted and unplanted marks share a row, weakening the category distinction. The later planted marks are also split into a small separate pair.",
+          "factError": false
+        },
+        "B": {
+          "scores": {
+            "accuracy": 5,
+            "originality": 4,
+            "composition": 5,
+            "impact": 4,
+            "clarity": 5,
+            "narrative": 4,
+            "modeValue": 4,
+            "technical": 4
+          },
+          "reason": "The colored panels group planted and unplanted beds clearly, and the repeated marks and totals show both allocations at a glance. The change from 5/7 to 12/0 is easy to follow, with consistent spacing and a strong heading-to-content hierarchy. The stills show the stated allocations without implying a process beyond them.",
+          "factError": false
+        },
+        "preferred": "B",
+        "reason": "B groups the bed marks with their categories and makes both allocations much easier to compare."
+      }
+    ]
+  },
+  "initialReview": {
+    "ratings": [
+      {
+        "id": "B01",
+        "scores": {
+          "accuracy": 4,
+          "originality": 3,
+          "composition": 3,
+          "impact": 3,
+          "clarity": 2,
+          "narrative": 3,
+          "modeValue": 3,
+          "technical": 2
+        },
+        "reason": "The stated totals and conclusion are consistent: science (31) is largest, ahead of history (24) and poetry (18). The book-spine marks suggest counts, but their arrangement is hard to decode: repeated rows and the bars do not clearly show how each group maps to its total. The totals and labels overlap or sit very close to the bars, making the count encoding less legible. The restrained palette and serif typography feel cohesive, though the layout leaves substantial unused space and the graphic has limited visual punch. Story/explorer value is judged from the still alone; no motion or interaction is visible.",
+        "flags": [
+          "Totals and category labels are crowded against the horizontal bars.",
+          "The repeated marks do not clearly communicate how 18, 31, and 24 are counted.",
+          "No factual error apparent in the stated values or conclusion."
+        ]
+      },
+      {
+        "id": "B02",
+        "scores": {
+          "accuracy": 4,
+          "originality": 3,
+          "composition": 4,
+          "impact": 3,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 3,
+          "technical": 4
+        },
+        "reason": "The second still clearly adds a finer barrier and smaller particles after the first shows large particles at the mesh. The subtitle explicitly frames this as a fictional mechanism, not an efficiency measurement, and the visuals make no quantitative performance claim. The paired stages are easy to compare and the colors and shapes are clean. The explanation is schematic: the small particles appear to pass the first barrier and stop at the second, but there are no labels identifying the barriers' material or the particles. Story/explorer value is judged from the two stills alone; motion or interactive behavior cannot be assessed.",
+        "flags": [
+          "Only the second still shows the finer layer; the first is an incomplete stage when viewed alone.",
+          "No factual error apparent; the fictional framing is explicit."
+        ]
+      },
+      {
+        "id": "B03",
+        "scores": {
+          "accuracy": 4,
+          "originality": 3,
+          "composition": 3,
+          "impact": 3,
+          "clarity": 4,
+          "narrative": 3,
+          "modeValue": 3,
+          "technical": 3
+        },
+        "reason": "The initial still depicts 5 planted and 7 unplanted beds; the all-planted still depicts 12 planted and 0 unplanted. Both preserve the stated total of 12, and the bed marks make the change understandable. In the initial still, the 5 planted beds are spaced across the left and center while the unplanted beds begin near the middle, weakening the visual grouping. In the all-planted still, 10 marks sit in the upper row and 2 are far below, so the arrangement looks accidental and the stated total is not represented as one easy-to-scan group. Story/explorer value is judged from these stills alone; no transition or interaction is visible.",
+        "flags": [
+          "The all-planted arrangement splits the 12 marks into a long row of 10 and a distant pair of 2.",
+          "No factual error apparent in the bed counts or total."
+        ]
+      }
+    ]
+  }
+}

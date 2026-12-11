@@ -1,0 +1,1367 @@
+[
+  {
+    "id": "B01",
+    "mode": "brief",
+    "intent": "comparison",
+    "prompt": "Illustrative library lending: poetry 18, science 31, history 24. Show exact values and largest category; no cause.",
+    "invariants": [
+      "18",
+      "31",
+      "24",
+      "illustrative",
+      "science largest"
+    ]
+  },
+  {
+    "id": "B02",
+    "mode": "story",
+    "intent": "mechanism",
+    "prompt": "Explain a fictional two-stage water filter: mesh removes large particles, then a second layer removes smaller particles. No efficiency data.",
+    "invariants": [
+      "mesh first",
+      "second layer next",
+      "fictional",
+      "no invented efficiency"
+    ]
+  },
+  {
+    "id": "B03",
+    "mode": "explorer",
+    "intent": "interaction",
+    "prompt": "An example garden has 12 beds. Let the viewer vary planted beds from 0 to 12 and show unplanted = 12 - planted.",
+    "invariants": [
+      "12",
+      "integer 0–12",
+      "correct complement"
+    ]
+  },
+  {
+    "id": "B04",
+    "mode": "brief",
+    "intent": "relationship",
+    "prompt": "An illustrative collaboration network has only A–B, B–C and A–D. No direction or weights supplied.",
+    "invariants": [
+      "three exact edges",
+      "undirected",
+      "no weights"
+    ]
+  },
+  {
+    "id": "B05",
+    "mode": "story",
+    "intent": "sequence",
+    "prompt": "Tell a wordless fictional story of a seed dropped, sprouting and flowering. Do not claim durations.",
+    "invariants": [
+      "fictional",
+      "three ordered states",
+      "no duration claim"
+    ]
+  },
+  {
+    "id": "B06",
+    "mode": "brief",
+    "intent": "uncertainty",
+    "prompt": "Illustrative estimates: X 20 with interval 15–25, Y 23 with interval 19–27. Show overlap without declaring significance.",
+    "invariants": [
+      "20",
+      "15–25",
+      "23",
+      "19–27",
+      "illustrative",
+      "no significance claim"
+    ]
+  },
+  {
+    "id": "B07",
+    "mode": "explorer",
+    "intent": "mechanism",
+    "prompt": "Explain an idealized lever with force F=10 and adjustable distance d from 1 to 5; torque=F*d. Units N, m, N·m.",
+    "invariants": [
+      "idealized",
+      "10 N",
+      "1–5 m",
+      "10–50 N·m"
+    ]
+  },
+  {
+    "id": "B08",
+    "mode": "brief",
+    "intent": "hierarchy",
+    "prompt": "A fictional archive contains two collections: maps with coastal and inland, and letters with personal and official. No counts.",
+    "invariants": [
+      "exact nesting",
+      "no counts"
+    ]
+  },
+  {
+    "id": "B09",
+    "mode": "story",
+    "intent": "space",
+    "prompt": "Explain an imaginary apartment with entrance adjacent to hall, hall adjacent to bedroom and kitchen. No dimensions or other adjacency.",
+    "invariants": [
+      "three supplied adjacencies",
+      "no dimensions",
+      "imaginary"
+    ]
+  },
+  {
+    "id": "B10",
+    "mode": "brief",
+    "intent": "culture",
+    "prompt": "Create an editorial visual for a fictional family tradition of making bread together on Sundays. No statistical or historical claims.",
+    "invariants": [
+      "fictional",
+      "bread",
+      "Sundays",
+      "no invented history"
+    ]
+  },
+  {
+    "id": "B11",
+    "mode": "explorer",
+    "intent": "distribution",
+    "prompt": "Illustrative 20 tokens split between A and B; move a whole-number slider to change A and calculate B=20-A.",
+    "invariants": [
+      "20 tokens",
+      "integer 0–20",
+      "sum remains 20"
+    ]
+  },
+  {
+    "id": "B12",
+    "mode": "story",
+    "intent": "change",
+    "prompt": "Show illustrative visitors 8, 12, 9 in three successive periods. Make the rise and fall perceptible without inferring a reason.",
+    "invariants": [
+      "8",
+      "12",
+      "9",
+      "illustrative",
+      "no cause"
+    ]
+  },
+  {
+    "id": "B013",
+    "mode": "brief",
+    "intent": "comparison",
+    "prompt": "Botanical specimens: illustrative counts ferns=12, mosses=19, orchids=8. Show exact values, largest including ties; no cause.",
+    "invariants": [
+      "ferns=12",
+      "mosses=19",
+      "orchids=8",
+      "illustrative",
+      "largest: mosses",
+      "no inferred cause"
+    ],
+    "family": "comparison"
+  },
+  {
+    "id": "B014",
+    "mode": "brief",
+    "intent": "comparison",
+    "prompt": "Community workshop: illustrative counts wood=25, metal=14, textile=21. Show exact values, largest including ties; no cause.",
+    "invariants": [
+      "wood=25",
+      "metal=14",
+      "textile=21",
+      "illustrative",
+      "largest: wood",
+      "no inferred cause"
+    ],
+    "family": "comparison"
+  },
+  {
+    "id": "B015",
+    "mode": "brief",
+    "intent": "comparison",
+    "prompt": "Archive photographs: illustrative counts portrait=22, landscape=22, street=13. Show exact values, largest including ties; no cause.",
+    "invariants": [
+      "portrait=22",
+      "landscape=22",
+      "street=13",
+      "illustrative",
+      "largest: portrait and landscape",
+      "no inferred cause"
+    ],
+    "family": "comparison"
+  },
+  {
+    "id": "B016",
+    "mode": "brief",
+    "intent": "comparison",
+    "prompt": "Fictional museum tickets: illustrative counts morning=16, afternoon=28, evening=11. Show exact values, largest including ties; no cause.",
+    "invariants": [
+      "morning=16",
+      "afternoon=28",
+      "evening=11",
+      "illustrative",
+      "largest: afternoon",
+      "no inferred cause"
+    ],
+    "family": "comparison"
+  },
+  {
+    "id": "B017",
+    "mode": "brief",
+    "intent": "comparison",
+    "prompt": "River samples: illustrative counts upstream=7, midstream=12, downstream=9. Show exact values, largest including ties; no cause.",
+    "invariants": [
+      "upstream=7",
+      "midstream=12",
+      "downstream=9",
+      "illustrative",
+      "largest: midstream",
+      "no inferred cause"
+    ],
+    "family": "comparison"
+  },
+  {
+    "id": "B018",
+    "mode": "brief",
+    "intent": "comparison",
+    "prompt": "Embroidery collection: illustrative counts linen=18, silk=9, cotton=26. Show exact values, largest including ties; no cause.",
+    "invariants": [
+      "linen=18",
+      "silk=9",
+      "cotton=26",
+      "illustrative",
+      "largest: cotton",
+      "no inferred cause"
+    ],
+    "family": "comparison"
+  },
+  {
+    "id": "B019",
+    "mode": "brief",
+    "intent": "comparison",
+    "prompt": "Ceramic bowls: illustrative counts blue=8, green=0, white=13. Show exact values, largest including ties; no cause.",
+    "invariants": [
+      "blue=8",
+      "green=0",
+      "white=13",
+      "illustrative",
+      "largest: white",
+      "no inferred cause"
+    ],
+    "family": "comparison"
+  },
+  {
+    "id": "B020",
+    "mode": "brief",
+    "intent": "comparison",
+    "prompt": "Harvest baskets: illustrative counts apple=11, pear=24, plum=24. Show exact values, largest including ties; no cause.",
+    "invariants": [
+      "apple=11",
+      "pear=24",
+      "plum=24",
+      "illustrative",
+      "largest: pear and plum",
+      "no inferred cause"
+    ],
+    "family": "comparison"
+  },
+  {
+    "id": "B021",
+    "mode": "story",
+    "intent": "change",
+    "prompt": "Night-sky observations: four equally spaced illustrative periods 4, 9, 6, 11. Explain changes in order with exact values, no inferred cause or dates.",
+    "invariants": [
+      "period 1=4",
+      "period 2=9",
+      "period 3=6",
+      "period 4=11",
+      "illustrative",
+      "ordered",
+      "no inferred cause"
+    ],
+    "family": "time-series"
+  },
+  {
+    "id": "B022",
+    "mode": "story",
+    "intent": "change",
+    "prompt": "Library returns: four equally spaced illustrative periods 15, 13, 8, 8. Explain changes in order with exact values, no inferred cause or dates.",
+    "invariants": [
+      "period 1=15",
+      "period 2=13",
+      "period 3=8",
+      "period 4=8",
+      "illustrative",
+      "ordered",
+      "no inferred cause"
+    ],
+    "family": "time-series"
+  },
+  {
+    "id": "B023",
+    "mode": "story",
+    "intent": "change",
+    "prompt": "Ferry arrivals: four equally spaced illustrative periods 0, 3, 0, 6. Explain changes in order with exact values, no inferred cause or dates.",
+    "invariants": [
+      "period 1=0",
+      "period 2=3",
+      "period 3=0",
+      "period 4=6",
+      "illustrative",
+      "ordered",
+      "no inferred cause"
+    ],
+    "family": "time-series"
+  },
+  {
+    "id": "B024",
+    "mode": "story",
+    "intent": "change",
+    "prompt": "Repair orders: four equally spaced illustrative periods 14, 18, 18, 10. Explain changes in order with exact values, no inferred cause or dates.",
+    "invariants": [
+      "period 1=14",
+      "period 2=18",
+      "period 3=18",
+      "period 4=10",
+      "illustrative",
+      "ordered",
+      "no inferred cause"
+    ],
+    "family": "time-series"
+  },
+  {
+    "id": "B025",
+    "mode": "story",
+    "intent": "change",
+    "prompt": "Garden blooms: four equally spaced illustrative periods 2, 5, 9, 12. Explain changes in order with exact values, no inferred cause or dates.",
+    "invariants": [
+      "period 1=2",
+      "period 2=5",
+      "period 3=9",
+      "period 4=12",
+      "illustrative",
+      "ordered",
+      "no inferred cause"
+    ],
+    "family": "time-series"
+  },
+  {
+    "id": "B026",
+    "mode": "story",
+    "intent": "change",
+    "prompt": "Workshop visits: four equally spaced illustrative periods 9, 6, 3, 1. Explain changes in order with exact values, no inferred cause or dates.",
+    "invariants": [
+      "period 1=9",
+      "period 2=6",
+      "period 3=3",
+      "period 4=1",
+      "illustrative",
+      "ordered",
+      "no inferred cause"
+    ],
+    "family": "time-series"
+  },
+  {
+    "id": "B027",
+    "mode": "story",
+    "intent": "change",
+    "prompt": "Rainfall readings: four equally spaced illustrative periods 8, 2, 10, 5. Explain changes in order with exact values, no inferred cause or dates.",
+    "invariants": [
+      "period 1=8",
+      "period 2=2",
+      "period 3=10",
+      "period 4=5",
+      "illustrative",
+      "ordered",
+      "no inferred cause"
+    ],
+    "family": "time-series"
+  },
+  {
+    "id": "B028",
+    "mode": "story",
+    "intent": "change",
+    "prompt": "Archived letters: four equally spaced illustrative periods 12, 12, 12, 12. Explain changes in order with exact values, no inferred cause or dates.",
+    "invariants": [
+      "period 1=12",
+      "period 2=12",
+      "period 3=12",
+      "period 4=12",
+      "illustrative",
+      "ordered",
+      "no inferred cause"
+    ],
+    "family": "time-series"
+  },
+  {
+    "id": "B029",
+    "mode": "brief",
+    "intent": "uncertainty",
+    "prompt": "Survey estimates: illustrative A estimate 20 interval 15–25, B estimate 23 interval 19–27. Use common scale; no significance or confidence level inferred.",
+    "invariants": [
+      "A=20,15,25",
+      "B=23,19,27",
+      "illustrative",
+      "no statistical significance"
+    ],
+    "family": "interval"
+  },
+  {
+    "id": "B030",
+    "mode": "brief",
+    "intent": "uncertainty",
+    "prompt": "Transit duration: illustrative A estimate 12 interval 10–14, B estimate 17 interval 14–20. Use common scale; no significance or confidence level inferred.",
+    "invariants": [
+      "A=12,10,14",
+      "B=17,14,20",
+      "illustrative",
+      "no statistical significance"
+    ],
+    "family": "interval"
+  },
+  {
+    "id": "B031",
+    "mode": "brief",
+    "intent": "uncertainty",
+    "prompt": "Crop yield: illustrative A estimate 50 interval 40–60, B estimate 30 interval 25–35. Use common scale; no significance or confidence level inferred.",
+    "invariants": [
+      "A=50,40,60",
+      "B=30,25,35",
+      "illustrative",
+      "no statistical significance"
+    ],
+    "family": "interval"
+  },
+  {
+    "id": "B032",
+    "mode": "brief",
+    "intent": "uncertainty",
+    "prompt": "Workshop temperature: illustrative A estimate 18 interval 16–20, B estimate 18 interval 17–19. Use common scale; no significance or confidence level inferred.",
+    "invariants": [
+      "A=18,16,20",
+      "B=18,17,19",
+      "illustrative",
+      "no statistical significance"
+    ],
+    "family": "interval"
+  },
+  {
+    "id": "B033",
+    "mode": "brief",
+    "intent": "uncertainty",
+    "prompt": "Response times: illustrative A estimate 10 interval 8–12, B estimate 9 interval 6–13. Use common scale; no significance or confidence level inferred.",
+    "invariants": [
+      "A=10,8,12",
+      "B=9,6,13",
+      "illustrative",
+      "no statistical significance"
+    ],
+    "family": "interval"
+  },
+  {
+    "id": "B034",
+    "mode": "brief",
+    "intent": "uncertainty",
+    "prompt": "Visitor range: illustrative A estimate 100 interval 80–120, B estimate 110 interval 105–115. Use common scale; no significance or confidence level inferred.",
+    "invariants": [
+      "A=100,80,120",
+      "B=110,105,115",
+      "illustrative",
+      "no statistical significance"
+    ],
+    "family": "interval"
+  },
+  {
+    "id": "B035",
+    "mode": "brief",
+    "intent": "uncertainty",
+    "prompt": "Battery estimate: illustrative A estimate 70 interval 60–80, B estimate 80 interval 70–90. Use common scale; no significance or confidence level inferred.",
+    "invariants": [
+      "A=70,60,80",
+      "B=80,70,90",
+      "illustrative",
+      "no statistical significance"
+    ],
+    "family": "interval"
+  },
+  {
+    "id": "B036",
+    "mode": "brief",
+    "intent": "uncertainty",
+    "prompt": "Model forecasts: illustrative A estimate 4 interval 2–6, B estimate 5 interval 3–7. Use common scale; no significance or confidence level inferred.",
+    "invariants": [
+      "A=4,2,6",
+      "B=5,3,7",
+      "illustrative",
+      "no statistical significance"
+    ],
+    "family": "interval"
+  },
+  {
+    "id": "B037",
+    "mode": "brief",
+    "intent": "relationship",
+    "prompt": "Trail intersections: fictional links A-B,B-C,C-D. Show only these undirected links. No weights, positions or arrows inferred.",
+    "invariants": [
+      "A-B",
+      "B-C",
+      "C-D",
+      "undirected",
+      "no extra edges or weights"
+    ],
+    "family": "topology"
+  },
+  {
+    "id": "B038",
+    "mode": "brief",
+    "intent": "relationship",
+    "prompt": "Book exchanges: fictional links A-B,A-C,A-D. Show only these undirected links. No weights, positions or arrows inferred.",
+    "invariants": [
+      "A-B",
+      "A-C",
+      "A-D",
+      "undirected",
+      "no extra edges or weights"
+    ],
+    "family": "topology"
+  },
+  {
+    "id": "B039",
+    "mode": "brief",
+    "intent": "relationship",
+    "prompt": "Workshop contacts: fictional links A-B,B-C,C-A. Show only these undirected links. No weights, positions or arrows inferred.",
+    "invariants": [
+      "A-B",
+      "B-C",
+      "C-A",
+      "undirected",
+      "no extra edges or weights"
+    ],
+    "family": "topology"
+  },
+  {
+    "id": "B040",
+    "mode": "brief",
+    "intent": "relationship",
+    "prompt": "Museum rooms: fictional links A-B,C-D. Show only these undirected links. No weights, positions or arrows inferred.",
+    "invariants": [
+      "A-B",
+      "C-D",
+      "undirected",
+      "no extra edges or weights"
+    ],
+    "family": "topology"
+  },
+  {
+    "id": "B041",
+    "mode": "brief",
+    "intent": "relationship",
+    "prompt": "Communication graph: fictional links A-B,A-C,B-D,C-D. Show only these undirected links. No weights, positions or arrows inferred.",
+    "invariants": [
+      "A-B",
+      "A-C",
+      "B-D",
+      "C-D",
+      "undirected",
+      "no extra edges or weights"
+    ],
+    "family": "topology"
+  },
+  {
+    "id": "B042",
+    "mode": "brief",
+    "intent": "relationship",
+    "prompt": "Circuit connections: fictional links A-B,B-C,C-D,D-A. Show only these undirected links. No weights, positions or arrows inferred.",
+    "invariants": [
+      "A-B",
+      "B-C",
+      "C-D",
+      "D-A",
+      "undirected",
+      "no extra edges or weights"
+    ],
+    "family": "topology"
+  },
+  {
+    "id": "B043",
+    "mode": "brief",
+    "intent": "relationship",
+    "prompt": "Friendship network: fictional links A-B,A-C,A-D,B-C. Show only these undirected links. No weights, positions or arrows inferred.",
+    "invariants": [
+      "A-B",
+      "A-C",
+      "A-D",
+      "B-C",
+      "undirected",
+      "no extra edges or weights"
+    ],
+    "family": "topology"
+  },
+  {
+    "id": "B044",
+    "mode": "brief",
+    "intent": "relationship",
+    "prompt": "Island bridges: fictional links A-B,B-C,B-D,D-E. Show only these undirected links. No weights, positions or arrows inferred.",
+    "invariants": [
+      "A-B",
+      "B-C",
+      "B-D",
+      "D-E",
+      "undirected",
+      "no extra edges or weights"
+    ],
+    "family": "topology"
+  },
+  {
+    "id": "B045",
+    "mode": "brief",
+    "intent": "hierarchy",
+    "prompt": "Archive: fictional hierarchy Maps: Coastal / Inland; Letters: Personal / Official. Show exact nesting, no quantities.",
+    "invariants": [
+      "Maps: Coastal / Inland",
+      "Letters: Personal / Official",
+      "fictional",
+      "no quantitative sizes"
+    ],
+    "family": "hierarchy"
+  },
+  {
+    "id": "B046",
+    "mode": "brief",
+    "intent": "hierarchy",
+    "prompt": "Workshop: fictional hierarchy Tools: Hand / Power; Materials: Wood / Metal. Show exact nesting, no quantities.",
+    "invariants": [
+      "Tools: Hand / Power",
+      "Materials: Wood / Metal",
+      "fictional",
+      "no quantitative sizes"
+    ],
+    "family": "hierarchy"
+  },
+  {
+    "id": "B047",
+    "mode": "brief",
+    "intent": "hierarchy",
+    "prompt": "Library: fictional hierarchy Fiction: Mystery / Fantasy; Nonfiction: Science / History. Show exact nesting, no quantities.",
+    "invariants": [
+      "Fiction: Mystery / Fantasy",
+      "Nonfiction: Science / History",
+      "fictional",
+      "no quantitative sizes"
+    ],
+    "family": "hierarchy"
+  },
+  {
+    "id": "B048",
+    "mode": "brief",
+    "intent": "hierarchy",
+    "prompt": "Collection: fictional hierarchy Plants: Trees / Herbs; Animals: Birds / Fish. Show exact nesting, no quantities.",
+    "invariants": [
+      "Plants: Trees / Herbs",
+      "Animals: Birds / Fish",
+      "fictional",
+      "no quantitative sizes"
+    ],
+    "family": "hierarchy"
+  },
+  {
+    "id": "B049",
+    "mode": "brief",
+    "intent": "hierarchy",
+    "prompt": "Festival: fictional hierarchy Music: Choir / Band; Art: Painting / Sculpture. Show exact nesting, no quantities.",
+    "invariants": [
+      "Music: Choir / Band",
+      "Art: Painting / Sculpture",
+      "fictional",
+      "no quantitative sizes"
+    ],
+    "family": "hierarchy"
+  },
+  {
+    "id": "B050",
+    "mode": "brief",
+    "intent": "hierarchy",
+    "prompt": "School: fictional hierarchy Courses: Math / Language; Clubs: Chess / Garden. Show exact nesting, no quantities.",
+    "invariants": [
+      "Courses: Math / Language",
+      "Clubs: Chess / Garden",
+      "fictional",
+      "no quantitative sizes"
+    ],
+    "family": "hierarchy"
+  },
+  {
+    "id": "B051",
+    "mode": "brief",
+    "intent": "hierarchy",
+    "prompt": "Museum: fictional hierarchy Objects: Ceramics / Glass; Records: Audio / Photos. Show exact nesting, no quantities.",
+    "invariants": [
+      "Objects: Ceramics / Glass",
+      "Records: Audio / Photos",
+      "fictional",
+      "no quantitative sizes"
+    ],
+    "family": "hierarchy"
+  },
+  {
+    "id": "B052",
+    "mode": "brief",
+    "intent": "hierarchy",
+    "prompt": "Garden: fictional hierarchy Edibles: Fruit / Vegetables; Flowers: Annual / Perennial. Show exact nesting, no quantities.",
+    "invariants": [
+      "Edibles: Fruit / Vegetables",
+      "Flowers: Annual / Perennial",
+      "fictional",
+      "no quantitative sizes"
+    ],
+    "family": "hierarchy"
+  },
+  {
+    "id": "B053",
+    "mode": "story",
+    "intent": "mechanism",
+    "prompt": "Paper recycling: conceptual illustration of sort paper then mix into pulp then form a sheet. No invented dimensions, speed or efficiency.",
+    "invariants": [
+      "sort paper",
+      "mix into pulp",
+      "form a sheet",
+      "conceptual",
+      "no quantitative physics inferred"
+    ],
+    "family": "mechanism"
+  },
+  {
+    "id": "B054",
+    "mode": "story",
+    "intent": "mechanism",
+    "prompt": "Clock: conceptual illustration of spring releases then gear turns then hand moves. No invented dimensions, speed or efficiency.",
+    "invariants": [
+      "spring releases",
+      "gear turns",
+      "hand moves",
+      "conceptual",
+      "no quantitative physics inferred"
+    ],
+    "family": "mechanism"
+  },
+  {
+    "id": "B055",
+    "mode": "story",
+    "intent": "mechanism",
+    "prompt": "Camera: conceptual illustration of light enters lens then light reaches sensor then image recorded. No invented dimensions, speed or efficiency.",
+    "invariants": [
+      "light enters lens",
+      "light reaches sensor",
+      "image recorded",
+      "conceptual",
+      "no quantitative physics inferred"
+    ],
+    "family": "mechanism"
+  },
+  {
+    "id": "B056",
+    "mode": "story",
+    "intent": "mechanism",
+    "prompt": "Lever: conceptual illustration of force applied then beam pivots then load rises. No invented dimensions, speed or efficiency.",
+    "invariants": [
+      "force applied",
+      "beam pivots",
+      "load rises",
+      "conceptual",
+      "no quantitative physics inferred"
+    ],
+    "family": "mechanism"
+  },
+  {
+    "id": "B057",
+    "mode": "story",
+    "intent": "mechanism",
+    "prompt": "Water treatment: conceptual illustration of screen catches debris then fine filter catches smaller particles then water exits. No invented dimensions, speed or efficiency.",
+    "invariants": [
+      "screen catches debris",
+      "fine filter catches smaller particles",
+      "water exits",
+      "conceptual",
+      "no quantitative physics inferred"
+    ],
+    "family": "mechanism"
+  },
+  {
+    "id": "B058",
+    "mode": "story",
+    "intent": "mechanism",
+    "prompt": "Seed dispersal: conceptual illustration of seed detaches then travels in wind then lands. No invented dimensions, speed or efficiency.",
+    "invariants": [
+      "seed detaches",
+      "travels in wind",
+      "lands",
+      "conceptual",
+      "no quantitative physics inferred"
+    ],
+    "family": "mechanism"
+  },
+  {
+    "id": "B059",
+    "mode": "story",
+    "intent": "mechanism",
+    "prompt": "Lock: conceptual illustration of key enters then pins align then plug turns. No invented dimensions, speed or efficiency.",
+    "invariants": [
+      "key enters",
+      "pins align",
+      "plug turns",
+      "conceptual",
+      "no quantitative physics inferred"
+    ],
+    "family": "mechanism"
+  },
+  {
+    "id": "B060",
+    "mode": "story",
+    "intent": "mechanism",
+    "prompt": "Bicycle chain: conceptual illustration of pedal turns then chain moves then wheel turns. No invented dimensions, speed or efficiency.",
+    "invariants": [
+      "pedal turns",
+      "chain moves",
+      "wheel turns",
+      "conceptual",
+      "no quantitative physics inferred"
+    ],
+    "family": "mechanism"
+  },
+  {
+    "id": "B061",
+    "mode": "story",
+    "intent": "sequence",
+    "prompt": "Theatre: fictional visual narrative of curtain opens, actor enters, curtain closes. Preserve identity; no stated duration or extra events.",
+    "invariants": [
+      "curtain opens",
+      "actor enters",
+      "curtain closes",
+      "fictional",
+      "no duration claim"
+    ],
+    "family": "narrative"
+  },
+  {
+    "id": "B062",
+    "mode": "story",
+    "intent": "sequence",
+    "prompt": "Parcel: fictional visual narrative of packed, carried, delivered. Preserve identity; no stated duration or extra events.",
+    "invariants": [
+      "packed",
+      "carried",
+      "delivered",
+      "fictional",
+      "no duration claim"
+    ],
+    "family": "narrative"
+  },
+  {
+    "id": "B063",
+    "mode": "story",
+    "intent": "sequence",
+    "prompt": "Ink drawing: fictional visual narrative of blank sheet, ink stroke, finished motif. Preserve identity; no stated duration or extra events.",
+    "invariants": [
+      "blank sheet",
+      "ink stroke",
+      "finished motif",
+      "fictional",
+      "no duration claim"
+    ],
+    "family": "narrative"
+  },
+  {
+    "id": "B064",
+    "mode": "story",
+    "intent": "sequence",
+    "prompt": "Ceramic craft: fictional visual narrative of clay lump, shaped bowl, fired bowl. Preserve identity; no stated duration or extra events.",
+    "invariants": [
+      "clay lump",
+      "shaped bowl",
+      "fired bowl",
+      "fictional",
+      "no duration claim"
+    ],
+    "family": "narrative"
+  },
+  {
+    "id": "B065",
+    "mode": "story",
+    "intent": "sequence",
+    "prompt": "Tea ritual: fictional visual narrative of empty cup, tea poured, cup offered. Preserve identity; no stated duration or extra events.",
+    "invariants": [
+      "empty cup",
+      "tea poured",
+      "cup offered",
+      "fictional",
+      "no duration claim"
+    ],
+    "family": "narrative"
+  },
+  {
+    "id": "B066",
+    "mode": "story",
+    "intent": "sequence",
+    "prompt": "Lantern: fictional visual narrative of unlit lantern, flame appears, light spreads. Preserve identity; no stated duration or extra events.",
+    "invariants": [
+      "unlit lantern",
+      "flame appears",
+      "light spreads",
+      "fictional",
+      "no duration claim"
+    ],
+    "family": "narrative"
+  },
+  {
+    "id": "B067",
+    "mode": "story",
+    "intent": "sequence",
+    "prompt": "Letter: fictional visual narrative of written, sealed, received. Preserve identity; no stated duration or extra events.",
+    "invariants": [
+      "written",
+      "sealed",
+      "received",
+      "fictional",
+      "no duration claim"
+    ],
+    "family": "narrative"
+  },
+  {
+    "id": "B068",
+    "mode": "story",
+    "intent": "sequence",
+    "prompt": "Morning ritual: fictional visual narrative of window opens, table set, breakfast served. Preserve identity; no stated duration or extra events.",
+    "invariants": [
+      "window opens",
+      "table set",
+      "breakfast served",
+      "fictional",
+      "no duration claim"
+    ],
+    "family": "narrative"
+  },
+  {
+    "id": "B069",
+    "mode": "brief",
+    "intent": "space",
+    "prompt": "Reading room: imaginary arrangement with only these relationships: door to aisle; aisle to desk; desk to shelves. No dimensions or additional adjacency.",
+    "invariants": [
+      "door to aisle",
+      "aisle to desk",
+      "desk to shelves",
+      "imaginary",
+      "no inferred measurements"
+    ],
+    "family": "spatial"
+  },
+  {
+    "id": "B070",
+    "mode": "brief",
+    "intent": "space",
+    "prompt": "Courtyard: imaginary arrangement with only these relationships: gate to courtyard; courtyard to fountain; courtyard to studio. No dimensions or additional adjacency.",
+    "invariants": [
+      "gate to courtyard",
+      "courtyard to fountain",
+      "courtyard to studio",
+      "imaginary",
+      "no inferred measurements"
+    ],
+    "family": "spatial"
+  },
+  {
+    "id": "B071",
+    "mode": "brief",
+    "intent": "space",
+    "prompt": "Exhibit: imaginary arrangement with only these relationships: entry to hall; hall to gallery A; hall to gallery B. No dimensions or additional adjacency.",
+    "invariants": [
+      "entry to hall",
+      "hall to gallery A",
+      "hall to gallery B",
+      "imaginary",
+      "no inferred measurements"
+    ],
+    "family": "spatial"
+  },
+  {
+    "id": "B072",
+    "mode": "brief",
+    "intent": "space",
+    "prompt": "Train: imaginary arrangement with only these relationships: front car to middle car; middle car to rear car. No dimensions or additional adjacency.",
+    "invariants": [
+      "front car to middle car",
+      "middle car to rear car",
+      "imaginary",
+      "no inferred measurements"
+    ],
+    "family": "spatial"
+  },
+  {
+    "id": "B073",
+    "mode": "brief",
+    "intent": "space",
+    "prompt": "Machine: imaginary arrangement with only these relationships: input to housing; housing to output; motor inside housing. No dimensions or additional adjacency.",
+    "invariants": [
+      "input to housing",
+      "housing to output",
+      "motor inside housing",
+      "imaginary",
+      "no inferred measurements"
+    ],
+    "family": "spatial"
+  },
+  {
+    "id": "B074",
+    "mode": "brief",
+    "intent": "space",
+    "prompt": "Greenhouse: imaginary arrangement with only these relationships: entrance to path; path to bed A; path to bed B. No dimensions or additional adjacency.",
+    "invariants": [
+      "entrance to path",
+      "path to bed A",
+      "path to bed B",
+      "imaginary",
+      "no inferred measurements"
+    ],
+    "family": "spatial"
+  },
+  {
+    "id": "B075",
+    "mode": "brief",
+    "intent": "space",
+    "prompt": "Theatre: imaginary arrangement with only these relationships: foyer to auditorium; auditorium to stage. No dimensions or additional adjacency.",
+    "invariants": [
+      "foyer to auditorium",
+      "auditorium to stage",
+      "imaginary",
+      "no inferred measurements"
+    ],
+    "family": "spatial"
+  },
+  {
+    "id": "B076",
+    "mode": "brief",
+    "intent": "space",
+    "prompt": "Layered sculpture: imaginary arrangement with only these relationships: base supports stem; stem supports top. No dimensions or additional adjacency.",
+    "invariants": [
+      "base supports stem",
+      "stem supports top",
+      "imaginary",
+      "no inferred measurements"
+    ],
+    "family": "spatial"
+  },
+  {
+    "id": "B077",
+    "mode": "brief",
+    "intent": "culture",
+    "prompt": "Family bread ritual: fictional editorial artwork showing Sunday; kneading dough together. No claims about actual cultures, histories or statistics.",
+    "invariants": [
+      "Sunday",
+      "kneading dough together",
+      "fictional",
+      "no historical or statistical claim"
+    ],
+    "family": "editorial"
+  },
+  {
+    "id": "B078",
+    "mode": "brief",
+    "intent": "culture",
+    "prompt": "Neighbourhood craft fair: fictional editorial artwork showing shared tables; pottery and weaving. No claims about actual cultures, histories or statistics.",
+    "invariants": [
+      "shared tables",
+      "pottery and weaving",
+      "fictional",
+      "no historical or statistical claim"
+    ],
+    "family": "editorial"
+  },
+  {
+    "id": "B079",
+    "mode": "brief",
+    "intent": "culture",
+    "prompt": "Music club: fictional editorial artwork showing friends; shared sheet music. No claims about actual cultures, histories or statistics.",
+    "invariants": [
+      "friends",
+      "shared sheet music",
+      "fictional",
+      "no historical or statistical claim"
+    ],
+    "family": "editorial"
+  },
+  {
+    "id": "B080",
+    "mode": "brief",
+    "intent": "culture",
+    "prompt": "Summer festival: fictional editorial artwork showing paper lanterns; evening gathering. No claims about actual cultures, histories or statistics.",
+    "invariants": [
+      "paper lanterns",
+      "evening gathering",
+      "fictional",
+      "no historical or statistical claim"
+    ],
+    "family": "editorial"
+  },
+  {
+    "id": "B081",
+    "mode": "brief",
+    "intent": "culture",
+    "prompt": "Library tradition: fictional editorial artwork showing reading aloud; weekly gathering. No claims about actual cultures, histories or statistics.",
+    "invariants": [
+      "reading aloud",
+      "weekly gathering",
+      "fictional",
+      "no historical or statistical claim"
+    ],
+    "family": "editorial"
+  },
+  {
+    "id": "B082",
+    "mode": "brief",
+    "intent": "culture",
+    "prompt": "Dance rehearsal: fictional editorial artwork showing pair of dancers; shared rhythm. No claims about actual cultures, histories or statistics.",
+    "invariants": [
+      "pair of dancers",
+      "shared rhythm",
+      "fictional",
+      "no historical or statistical claim"
+    ],
+    "family": "editorial"
+  },
+  {
+    "id": "B083",
+    "mode": "brief",
+    "intent": "culture",
+    "prompt": "Tea gathering: fictional editorial artwork showing tea poured; three friends. No claims about actual cultures, histories or statistics.",
+    "invariants": [
+      "tea poured",
+      "three friends",
+      "fictional",
+      "no historical or statistical claim"
+    ],
+    "family": "editorial"
+  },
+  {
+    "id": "B084",
+    "mode": "brief",
+    "intent": "culture",
+    "prompt": "Garden tradition: fictional editorial artwork showing seed exchange; spring gathering. No claims about actual cultures, histories or statistics.",
+    "invariants": [
+      "seed exchange",
+      "spring gathering",
+      "fictional",
+      "no historical or statistical claim"
+    ],
+    "family": "editorial"
+  },
+  {
+    "id": "B085",
+    "mode": "explorer",
+    "intent": "interaction",
+    "prompt": "Studio hours: hypothetical total 20. Adjust integer drawing from 0 to 20; editing = 20 minus input. Stable units and visible exact totals.",
+    "invariants": [
+      "total=20",
+      "drawing integer 0–20",
+      "editing complement",
+      "hypothetical",
+      "both endpoints"
+    ],
+    "family": "allocation"
+  },
+  {
+    "id": "B086",
+    "mode": "explorer",
+    "intent": "interaction",
+    "prompt": "Battery capacity units: hypothetical total 16. Adjust integer used from 0 to 16; remaining = 16 minus input. Stable units and visible exact totals.",
+    "invariants": [
+      "total=16",
+      "used integer 0–16",
+      "remaining complement",
+      "hypothetical",
+      "both endpoints"
+    ],
+    "family": "allocation"
+  },
+  {
+    "id": "B087",
+    "mode": "explorer",
+    "intent": "interaction",
+    "prompt": "Flower pots: hypothetical total 18. Adjust integer planted from 0 to 18; empty = 18 minus input. Stable units and visible exact totals.",
+    "invariants": [
+      "total=18",
+      "planted integer 0–18",
+      "empty complement",
+      "hypothetical",
+      "both endpoints"
+    ],
+    "family": "allocation"
+  },
+  {
+    "id": "B088",
+    "mode": "explorer",
+    "intent": "interaction",
+    "prompt": "Tickets: hypothetical total 30. Adjust integer reserved from 0 to 30; available = 30 minus input. Stable units and visible exact totals.",
+    "invariants": [
+      "total=30",
+      "reserved integer 0–30",
+      "available complement",
+      "hypothetical",
+      "both endpoints"
+    ],
+    "family": "allocation"
+  },
+  {
+    "id": "B089",
+    "mode": "explorer",
+    "intent": "interaction",
+    "prompt": "Workshop seats: hypothetical total 24. Adjust integer occupied from 0 to 24; free = 24 minus input. Stable units and visible exact totals.",
+    "invariants": [
+      "total=24",
+      "occupied integer 0–24",
+      "free complement",
+      "hypothetical",
+      "both endpoints"
+    ],
+    "family": "allocation"
+  },
+  {
+    "id": "B090",
+    "mode": "explorer",
+    "intent": "interaction",
+    "prompt": "Reading tokens: hypothetical total 15. Adjust integer spent from 0 to 15; unused = 15 minus input. Stable units and visible exact totals.",
+    "invariants": [
+      "total=15",
+      "spent integer 0–15",
+      "unused complement",
+      "hypothetical",
+      "both endpoints"
+    ],
+    "family": "allocation"
+  },
+  {
+    "id": "B091",
+    "mode": "explorer",
+    "intent": "interaction",
+    "prompt": "Storage boxes: hypothetical total 10. Adjust integer filled from 0 to 10; empty = 10 minus input. Stable units and visible exact totals.",
+    "invariants": [
+      "total=10",
+      "filled integer 0–10",
+      "empty complement",
+      "hypothetical",
+      "both endpoints"
+    ],
+    "family": "allocation"
+  },
+  {
+    "id": "B092",
+    "mode": "explorer",
+    "intent": "interaction",
+    "prompt": "Water allocation units: hypothetical total 40. Adjust integer tank A from 0 to 40; tank B = 40 minus input. Stable units and visible exact totals.",
+    "invariants": [
+      "total=40",
+      "tank A integer 0–40",
+      "tank B complement",
+      "hypothetical",
+      "both endpoints"
+    ],
+    "family": "allocation"
+  },
+  {
+    "id": "B093",
+    "mode": "brief",
+    "intent": "distribution",
+    "prompt": "Pebble sizes: illustrative observations 2, 3, 3, 4, 5, 5, 5, 6. Preserve all eight observations including duplicates; no population inference.",
+    "invariants": [
+      "n=8",
+      "observations=2,3,3,4,5,5,5,6",
+      "illustrative",
+      "no population inference"
+    ],
+    "family": "distribution"
+  },
+  {
+    "id": "B094",
+    "mode": "brief",
+    "intent": "distribution",
+    "prompt": "Response times: illustrative observations 1, 1, 2, 2, 3, 5, 8, 13. Preserve all eight observations including duplicates; no population inference.",
+    "invariants": [
+      "n=8",
+      "observations=1,1,2,2,3,5,8,13",
+      "illustrative",
+      "no population inference"
+    ],
+    "family": "distribution"
+  },
+  {
+    "id": "B095",
+    "mode": "brief",
+    "intent": "distribution",
+    "prompt": "Seed lengths: illustrative observations 4, 4, 4, 5, 5, 5, 6, 6. Preserve all eight observations including duplicates; no population inference.",
+    "invariants": [
+      "n=8",
+      "observations=4,4,4,5,5,5,6,6",
+      "illustrative",
+      "no population inference"
+    ],
+    "family": "distribution"
+  },
+  {
+    "id": "B096",
+    "mode": "brief",
+    "intent": "distribution",
+    "prompt": "Test scores: illustrative observations 0, 1, 1, 2, 2, 3, 3, 4. Preserve all eight observations including duplicates; no population inference.",
+    "invariants": [
+      "n=8",
+      "observations=0,1,1,2,2,3,3,4",
+      "illustrative",
+      "no population inference"
+    ],
+    "family": "distribution"
+  },
+  {
+    "id": "B097",
+    "mode": "brief",
+    "intent": "distribution",
+    "prompt": "Temperatures: illustrative observations 12, 14, 15, 15, 16, 18, 20, 21. Preserve all eight observations including duplicates; no population inference.",
+    "invariants": [
+      "n=8",
+      "observations=12,14,15,15,16,18,20,21",
+      "illustrative",
+      "no population inference"
+    ],
+    "family": "distribution"
+  },
+  {
+    "id": "B098",
+    "mode": "brief",
+    "intent": "distribution",
+    "prompt": "Wind observations: illustrative observations 0, 0, 1, 3, 3, 6, 8, 9. Preserve all eight observations including duplicates; no population inference.",
+    "invariants": [
+      "n=8",
+      "observations=0,0,1,3,3,6,8,9",
+      "illustrative",
+      "no population inference"
+    ],
+    "family": "distribution"
+  },
+  {
+    "id": "B099",
+    "mode": "brief",
+    "intent": "distribution",
+    "prompt": "Journey durations: illustrative observations 5, 6, 6, 7, 9, 10, 12, 18. Preserve all eight observations including duplicates; no population inference.",
+    "invariants": [
+      "n=8",
+      "observations=5,6,6,7,9,10,12,18",
+      "illustrative",
+      "no population inference"
+    ],
+    "family": "distribution"
+  },
+  {
+    "id": "B100",
+    "mode": "brief",
+    "intent": "distribution",
+    "prompt": "Packet sizes: illustrative observations 1, 2, 2, 2, 4, 4, 6, 8. Preserve all eight observations including duplicates; no population inference.",
+    "invariants": [
+      "n=8",
+      "observations=1,2,2,2,4,4,6,8",
+      "illustrative",
+      "no population inference"
+    ],
+    "family": "distribution"
+  }
+]

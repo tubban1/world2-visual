@@ -1,0 +1,5050 @@
+{
+  "format": "world2-reference-candidates-1",
+  "scope": "500 source-indexed links; not visually reviewed, not approved for generation, no copied assets",
+  "sources": {
+    "pudding": {
+      "index": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "indexed": 210
+    },
+    "explorables": {
+      "index": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "indexed": 180
+    },
+    "visual-cinnamon": {
+      "index": "https://www.visualcinnamon.com/portfolio/",
+      "indexed": 66
+    },
+    "visual-cinnamon-art": {
+      "index": "https://www.visualcinnamon.com/art/",
+      "indexed": 30
+    },
+    "data-sketches": {
+      "index": "https://www.datasketch.es/",
+      "indexed": 24
+    },
+    "ciechanowski": {
+      "index": "https://ciechanow.ski/archives/",
+      "indexed": 22
+    },
+    "distill": {
+      "index": "https://distill.pub/",
+      "indexed": 30
+    },
+    "three-js": {
+      "index": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "indexed": 162
+    }
+  },
+  "counts": {
+    "pudding": 132,
+    "explorables": 127,
+    "visual-cinnamon": 54,
+    "visual-cinnamon-art": 24,
+    "data-sketches": 18,
+    "ciechanowski": 13,
+    "distill": 25,
+    "three-js": 107
+  },
+  "candidates": [
+    {
+      "title": "Who believes in an afterlife?",
+      "url": "https://pudding.cool/2026/10/lifeafter",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Why some people mow a lawn better than others.",
+      "url": "https://pudding.cool/2026/06/mow",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "How the Words We Teach English Language Learners Changed",
+      "url": "https://pudding.cool/2026/07/essential-words",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Ethical NBA Championships, Ranked",
+      "url": "https://pudding.cool/2026/06/ethical-champions",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "5,000 Restaurant Menus, Years 1880-1920",
+      "url": "https://pudding.cool/2026/06/menu-collection",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "A History of Menus is a Menu of History",
+      "url": "https://pudding.cool/2026/06/menu-story",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "A Love Story",
+      "url": "https://pudding.cool/2026/06/love-story",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Growing Up with K-Pop",
+      "url": "https://pudding.cool/2026/05/kpop-generations",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Comparisons as Predictable as the Sunrise",
+      "url": "https://pudding.cool/2026/05/similes",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "A Journey Through Infertility",
+      "url": "https://pudding.cool/2026/03/ivf",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Happy Map",
+      "url": "https://pudding.cool/2026/02/happy-map",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Sizing Chaos",
+      "url": "https://pudding.cool/2026/02/womens-sizing",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Common Threads",
+      "url": "https://pudding.cool/2025/12/motifs",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "In pursuit of democracy",
+      "url": "https://pudding.cool/2025/11/democracy",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "What it’s like to walk across Massachusetts",
+      "url": "https://pudding.cool/2025/10/walk",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Dicing an Onion, the Mathematically Optimal Way",
+      "url": "https://pudding.cool/2025/08/onions",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "NYC's Urban Textscape",
+      "url": "https://pudding.cool/2025/07/street-view",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Bears Will Be Boys",
+      "url": "https://pudding.cool/2025/07/kids-books",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "30 Minutes with a Stranger",
+      "url": "https://pudding.cool/2025/06/hello-stranger",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Asian Misrepresentation",
+      "url": "https://pudding.cool/2025/05/aapi-casting",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Are you more likely to die on your birthday?",
+      "url": "https://pudding.cool/2025/04/birthday-effect",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Pour-igin of Species",
+      "url": "https://pudding.cool/2025/04/wine-animals",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Generational Legacy of Samples in Music",
+      "url": "https://pudding.cool/2025/04/music-dna",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "What we can learn from watching reality stars apologize",
+      "url": "https://pudding.cool/2025/03/housewives",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Onomatopoeia Odyssey",
+      "url": "https://pudding.cool/2025/03/language",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Middle Ages",
+      "url": "https://pudding.cool/2025/02/middle-school",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Sitters and Standers",
+      "url": "https://pudding.cool/2024/11/sitters-standers",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Is the Love Song Dying?",
+      "url": "https://pudding.cool/2024/11/love-songs",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Colors of the Court",
+      "url": "https://pudding.cool/2024/10/nba-uniforms",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The United States of Abortion Mazes",
+      "url": "https://pudding.cool/2024/10/abortion-mazes",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Greatest Game You’ve Never Heard of",
+      "url": "https://pudding.cool/2024/10/crokinole",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Defining Generations in K-pop",
+      "url": "https://pudding.cool/2024/10/kpop-survey",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Who Gets Shipped?",
+      "url": "https://pudding.cool/2024/10/fanfic",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Batting by the Numbers",
+      "url": "https://pudding.cool/2024/09/lineup",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Every Outdoor Basketball Court in the U.S.A.",
+      "url": "https://pudding.cool/2024/09/courts",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Can an AI make a data-driven, visual story?",
+      "url": "https://pudding.cool/2024/07/ai",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Is Sleep Training Harmful?",
+      "url": "https://pudding.cool/2024/07/sleep-training",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Who killed the world?",
+      "url": "https://pudding.cool/2024/07/scifi",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Climate Zones",
+      "url": "https://pudding.cool/2024/06/climate-zones",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "This is a teenager",
+      "url": "https://pudding.cool/2024/03/teenagers",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Flipbook Experiment",
+      "url": "https://pudding.cool/projects/flipbook",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "What Makes an Album the Greatest of All Time?",
+      "url": "https://pudding.cool/2024/03/greatest-music",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Diva-ness of 138 National Anthem Performances",
+      "url": "https://pudding.cool/2024/02/anthems",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "You should look at this chart about music genres.",
+      "url": "https://pudding.cool/2023/10/genre",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "What Does a Happily Ever After Look Like?",
+      "url": "https://pudding.cool/2023/10/romance-covers",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "24 hours in an invisible epidemic",
+      "url": "https://pudding.cool/2023/09/invisible-epidemic",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Mapping Record-High Heat in U.S. Cities",
+      "url": "https://pudding.cool/projects/heat-records-map",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Songwriting credits since 1958, broken down by gender",
+      "url": "https://pudding.cool/2023/07/songwriters",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Asterisking NBA Champions",
+      "url": "https://pudding.cool/2023/06/asterisks",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Wonky",
+      "url": "https://pudding.cool/2023/06/groove",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "They Won't Play A Lady-O on Country Radio",
+      "url": "https://pudding.cool/2023/05/country-radio",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The search for my kimchi",
+      "url": "https://pudding.cool/2023/05/kimchi",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "How companies use dark patterns to keep you subscribed",
+      "url": "https://pudding.cool/2023/05/dark-patterns",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "A Map of Places in the US with the Same Name",
+      "url": "https://pudding.cool/2023/03/same-name",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "What Literature Do we Study from the 1990s?",
+      "url": "https://pudding.cool/2023/01/lit-canon",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Why the Super Rich are Inevitable",
+      "url": "https://pudding.cool/2022/12/yard-sale",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "How Are You Doing?",
+      "url": "https://pudding.cool/2022/12/emotion-wheel",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Upward Mobility",
+      "url": "https://pudding.cool/2022/11/upward-mobility",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "A Visual History of WNBA Kicks",
+      "url": "https://pudding.cool/2022/09/wnba-kicks",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Sounds of CDMX",
+      "url": "https://pudding.cool/2022/09/cdmx",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Big [Censored] Theory",
+      "url": "https://pudding.cool/2022/08/censorship",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Unlikely Odds of Making it Big on TikTok",
+      "url": "https://pudding.cool/2022/07/tiktok-story",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "How Artists Get Paid From Streaming",
+      "url": "https://pudding.cool/2022/06/streaming",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "A Visual Guide to the Aztec Pantheon",
+      "url": "https://pudding.cool/2022/06/aztec-gods",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Tracking Heat Records in 400 U.S. Cities",
+      "url": "https://pudding.cool/projects/heat-records",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Help us reproduce this flawed study.",
+      "url": "https://pudding.cool/2022/04/random",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "How many days since a record-high temperature?",
+      "url": "https://pudding.cool/2022/03/weather-map",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The NBA Redrafted 2.0",
+      "url": "https://pudding.cool/2022/02/redraft",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "What Makes Writing More Readable?",
+      "url": "https://pudding.cool/2022/02/plain",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "When Women Make Headlines",
+      "url": "https://pudding.cool/2022/02/women-in-headlines",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Help a Computer Win the New Yorker Cartoon Caption Contest",
+      "url": "https://pudding.cool/projects/caption-contest",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Deepwork",
+      "url": "https://pudding.cool/2022/01/deepwork",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Hidden Risks of Sesame Allergies",
+      "url": "https://pudding.cool/2021/12/sesame",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Can Data Die? Tracking the Lenna Image",
+      "url": "https://pudding.cool/2021/10/lenna",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "How you play Spades is how you play life",
+      "url": "https://pudding.cool/2021/08/spades",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Ranking the Biggest NBA Finals Carry Jobs",
+      "url": "https://pudding.cool/2021/08/nba-carry",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "A Visual History of Rickrolling",
+      "url": "https://pudding.cool/2021/07/rickrolling",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "“I Kissed A Girl” to “Call Me By Your Name”",
+      "url": "https://pudding.cool/2021/06/same-gender-lyrics",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "How many artists overshadow their band after going solo?",
+      "url": "https://pudding.cool/2021/04/solo",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Get out of your geographic music bubble",
+      "url": "https://pudding.cool/2021/04/music-bubble",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "How Science Came Together During COVID-19",
+      "url": "https://pudding.cool/2021/03/covid-science",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Naked Truth",
+      "url": "https://pudding.cool/2021/03/foundation-names",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Wine & Math: A Model Pairing",
+      "url": "https://pudding.cool/2021/03/wine-model",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Nothing Breaks Like A.I. Heart",
+      "url": "https://pudding.cool/2021/03/love-and-ai",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Introducing the Live Music Analyst",
+      "url": "https://pudding.cool/2021/02/jukebox",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Every time someone says cool in Community",
+      "url": "https://pudding.cool/2021/01/cool",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Oreos and the Art of Crossword Puzzle Construction",
+      "url": "https://pudding.cool/2021/01/oreo",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "How Bad is Your Streaming Music?",
+      "url": "https://pudding.cool/2021/10/judge-my-music",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Historical Cost of Light",
+      "url": "https://pudding.cool/2020/12/lighting-cost",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Who’s in the Crossword?",
+      "url": "https://pudding.cool/2020/11/crossword",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Welcome to the Cloud Zoo",
+      "url": "https://pudding.cool/2020/11/cloud-zoo",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "How officer complaints are investigated",
+      "url": "https://pudding.cool/2020/10/police-misconduct",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "This is an Experiment about How We View History",
+      "url": "https://pudding.cool/2020/10/photo-history",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "A Data-Led Theory to Generationally Divide Dance Floors",
+      "url": "https://pudding.cool/2020/09/wedding-playlists",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "How rigid is the middle class in the US, really?",
+      "url": "https://pudding.cool/2020/08/income",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "How candidate diversity impacts color diversity",
+      "url": "https://pudding.cool/2020/08/campaign-colors",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Defining the ’90s Music Canon",
+      "url": "https://pudding.cool/2020/07/song-decay",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Physical Traits that Define Men and Women in Literature",
+      "url": "https://pudding.cool/2020/07/gendered-descriptions",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "You Know Karen",
+      "url": "https://pudding.cool/2020/06/karen",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "A Data-driven Trip Through the USA",
+      "url": "https://pudding.cool/2020/05/travel-local",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "An Illustrated Guide to Masked Wrestlers",
+      "url": "https://pudding.cool/2020/05/wrestling",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Identifying Generational Gaps in Music",
+      "url": "https://pudding.cool/2020/04/music-challenge",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Infinite Monkey Theorem Experiment",
+      "url": "https://pudding.cool/2020/04/infinite",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Just How Does Kidz Bop Censor Songs?",
+      "url": "https://pudding.cool/2020/04/kidz-bop",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Evolution of the American Census",
+      "url": "https://pudding.cool/2020/03/census-history",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Emotional GIF Range of Celebs",
+      "url": "https://pudding.cool/2020/03/gifs",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Where will you need your umbrella?",
+      "url": "https://pudding.cool/2020/02/rain",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Cultural Borders of Songs",
+      "url": "https://pudding.cool/2018/06/music-map",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Do Authors Write Where They Know?",
+      "url": "https://pudding.cool/2020/02/authors",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Where International Communities Cluster",
+      "url": "https://pudding.cool/2020/01/diaspora",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Aftermath of a YouTube Apology",
+      "url": "https://pudding.cool/2020/01/apology",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Worst, Highest-Paid NBA Player, Ever",
+      "url": "https://pudding.cool/2019/12/real-mvp",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Big Data of Big Hair",
+      "url": "https://pudding.cool/2019/11/big-hair",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Laughing OnLine",
+      "url": "https://pudding.cool/2019/10/laugh",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Kim Foxx Effect",
+      "url": "https://pudding.cool/2019/10/prosecutors",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Where Do Adoptable Dogs in Your State Come From?",
+      "url": "https://pudding.cool/2019/10/shelters",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Ye Olde Mad-Lib Pub Crawl Generator",
+      "url": "https://pudding.cool/2019/10/pubs",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Is “Ass” the Most Complicated Word in English?",
+      "url": "https://pudding.cool/2019/10/slang",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Millennial Question",
+      "url": "https://pudding.cool/2019/09/millennials",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Are Men Singing Higher in Pop Music?",
+      "url": "https://pudding.cool/2019/08/register",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Top-Selling Book Covers, Arranged by Visual Similarity",
+      "url": "https://pudding.cool/2019/07/book-covers",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Hipster Summer Reading List 2019",
+      "url": "https://pudding.cool/2019/06/summer-reading",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "A Chronicle of the Anti-vaccination Movement",
+      "url": "https://pudding.cool/2019/06/science_etc_2",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Best Year in Music",
+      "url": "https://pudding.cool/projects/music-history",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "A People Map of the UK",
+      "url": "https://pudding.cool/2019/06/people-map-uk",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Parable of the Polygons",
+      "url": "http://ncase.me/polygons/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "District",
+      "url": "http://polytrope.com/district/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Virus: The Beauty of the Beast",
+      "url": "http://viruspatterns.com/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Learning Music",
+      "url": "https://learningmusic.ableton.com/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "dat.gui",
+      "url": "https://workshop.chromeexperiments.com/examples/gui/#1--Basic-Usage",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Evolution of Trust",
+      "url": "http://ncase.me/trust/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The New Science of Sentencing",
+      "url": "https://www.themarshallproject.org/2015/08/04/the-new-science-of-sentencing",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Idyll",
+      "url": "https://idyll-lang.org/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Earth: A Primer",
+      "url": "http://www.earthprimer.com/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Introduction to A*",
+      "url": "http://www.redblobgames.com/pathfinding/a-star/introduction.html",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "2D Visibility",
+      "url": "http://www.redblobgames.com/articles/visibility/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Seeing Circles, Sines, and Signals",
+      "url": "https://jackschaedler.github.io/circles-sines-signals/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Invitation to Another Dimension",
+      "url": "https://maxgoldste.in/invitation-to-another-dimension/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Tangle",
+      "url": "http://worrydream.com/Tangle/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Apparatus",
+      "url": "http://aprt.us/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Emoji Simulator",
+      "url": "http://ncase.me/simulating/model/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "LOOPY",
+      "url": "http://ncase.me/loopy/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Fireflies",
+      "url": "http://ncase.me/fireflies/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Neurotic Neurons",
+      "url": "http://ncase.me/neurons/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "To Build A Better Ballot",
+      "url": "http://ncase.me/ballot/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Sight & Light",
+      "url": "http://ncase.me/sight-and-light/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Magnificent 2D Matrix",
+      "url": "http://ncase.me/matrix/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Explorable Explanations: Design Patterns",
+      "url": "http://blog.ncase.me/explorable-explanations/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "I Do And I Understand",
+      "url": "http://blog.ncase.me/i-do-and-i-understand/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Media For Thinking The Unthinkable",
+      "url": "http://worrydream.com/MediaForThinkingTheUnthinkable/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Explorable Explanations",
+      "url": "http://worrydream.com/ExplorableExplanations/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Mindstorms",
+      "url": "https://mindstorms.media.mit.edu/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Exploring Emergence",
+      "url": "http://www.playfulinvention.com/emergence/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Mathigon",
+      "url": "https://mathigon.org/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "SineRider",
+      "url": "http://web.archive.org/web/20170707110554/http://sineridergame.com/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Up & Down the Ladder of Abstraction",
+      "url": "http://worrydream.com/LadderOfAbstraction/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Scientific Communication As Sequential Art",
+      "url": "http://worrydream.com/ScientificCommunicationAsSequentialArt/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "What Can Technologists Do About Climate Change?",
+      "url": "http://worrydream.com/ClimateChange/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "LightNote.co",
+      "url": "https://www.lightnote.co/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Kill Math",
+      "url": "http://worrydream.com/KillMath/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Pink Trombone",
+      "url": "https://dood.al/pinktrombone/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "A Neural Network Playground",
+      "url": "http://playground.tensorflow.org/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Distill.pub",
+      "url": "https://distill.pub/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Seeing Theory",
+      "url": "https://seeing-theory.brown.edu/basic-probability/index.html",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Emergent Mind",
+      "url": "http://www.emergentmind.com/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Who Chose The Critters' Color?",
+      "url": "http://rupertdeese.com/critters/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "4D Toys",
+      "url": "http://4dtoys.com/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Rock n' Poll",
+      "url": "http://rocknpoll.graphics/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Explained Visually",
+      "url": "http://setosa.io/ev/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Pythagorean Theorem",
+      "url": "http://setosa.io/pythagorean/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "A Quick Puzzle to Test Your Problem Solving",
+      "url": "https://www.nytimes.com/interactive/2015/07/03/upshot/a-quick-puzzle-to-test-your-problem-solving.html",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Is It Better to Rent or Buy?",
+      "url": "https://www.nytimes.com/interactive/2014/upshot/buy-rent-calculator.html",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "You Draw It: Just How Bad Is the Drug Overdose Epidemic?",
+      "url": "https://www.nytimes.com/interactive/2017/04/14/upshot/drug-overdose-epidemic-you-draw-it.html",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "You Draw It: How Family Income Predicts Children’s College Chances",
+      "url": "https://www.nytimes.com/interactive/2015/05/28/upshot/you-draw-it-how-family-income-affects-childrens-college-chances.html",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Will Your Job Be Done By A Machine?",
+      "url": "http://www.npr.org/sections/money/2015/05/21/408234543/will-your-job-be-done-by-a-machine",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Science Isn't Broken",
+      "url": "https://fivethirtyeight.com/features/science-isnt-broken/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Moral Machine",
+      "url": "http://moralmachine.mit.edu/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Syrian Journey",
+      "url": "http://www.bbc.com/news/world-middle-east-32057601",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Philosophy Experiments",
+      "url": "https://www.philosophersmag.com/games",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Something Something Soup Something",
+      "url": "http://soup.gua-le-ni.com/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Book of Shaders",
+      "url": "https://thebookofshaders.com/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "g9",
+      "url": "http://omrelli.ug/g9/gallery/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Back to the Future of Handwriting Recognition",
+      "url": "https://jackschaedler.github.io/handwriting-recognition/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Entropy Explained, With Sheep",
+      "url": "https://aatishb.com/entropy/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Years You Have Left To Live, Probably",
+      "url": "https://flowingdata.com/2015/09/23/years-you-have-left-to-live-probably/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Monty Hall Problem",
+      "url": "http://blog.vctr.me/monty-hall/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "What Is Code?",
+      "url": "https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Simple Numbers",
+      "url": "http://polytrope.com/simplenumbers/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Gridlock vs Bottlenecks",
+      "url": "http://setosa.io/blog/2014/09/02/gridlock/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Reaction-Diffusion Simulation",
+      "url": "https://pmneila.github.io/jsexp/grayscott/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Our Programs Are Fun To Use",
+      "url": "https://blog.codinghorror.com/our-programs-are-fun-to-use/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Thought as a Technology",
+      "url": "http://cognitivemedium.com/tat/index.html",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Chaotic Pendulum",
+      "url": "http://labs.minutelabs.io/Chaotic-Pendulum/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Chaotic Planets",
+      "url": "http://labs.minutelabs.io/Chaotic-Planets/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Augmenting Human Intellect",
+      "url": "https://www.dougengelbart.org/pubs/augment-3906.html",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Making of: Line Drawing Tutorial",
+      "url": "http://www.redblobgames.com/making-of/line-drawing/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Foldit",
+      "url": "https://fold.it/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "EyeWire",
+      "url": "https://eyewire.org/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Eco",
+      "url": "https://www.strangeloopgames.com/eco/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "A Slower Speed of Light",
+      "url": "http://gamelab.mit.edu/games/a-slower-speed-of-light/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Vector Fields",
+      "url": "http://vf.rohanp.xyz/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Reinventing Explanation",
+      "url": "http://michaelnielsen.org/reinventing_explanation/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "How Uber Uses Psychological Tricks to Push Its Drivers’ Buttons",
+      "url": "https://www.nytimes.com/interactive/2017/04/02/technology/uber-drivers-psychological-tricks.html",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Visualizing Projections",
+      "url": "https://shaunlebron.github.io/visualizing-projections/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "How Exchange Traded Funds Work",
+      "url": "https://www.bloomberg.com/features/2016-etf-files/toy/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "EconGraphs",
+      "url": "http://www.econgraphs.org/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Trading Game",
+      "url": "https://www.bloomberg.com/features/2015-stock-chart-trading-game/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Exploring Histograms",
+      "url": "http://tinlizzie.org/histograms/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Numbers at Play",
+      "url": "https://www.khanacademy.org/research/reports/cantor",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "How To Win A Nuclear Standoff",
+      "url": "https://fivethirtyeight.com/features/how-to-win-a-nuclear-standoff/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Fake It To Make It",
+      "url": "http://www.fakeittomakeitgame.com/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "How I Make Explorable Explanations",
+      "url": "http://blog.ncase.me/how-i-make-an-explorable-explanation/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Euclidea",
+      "url": "https://www.euclidea.xyz/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Hooked: how slot machines are designed to be addictive",
+      "url": "https://www.theguardian.com/australia-news/datablog/ng-interactive/2017/sep/28/hooked-how-pokies-are-designed-to-be-addictive",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "How Generative Music Works",
+      "url": "https://teropa.info/loop/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Social Security Retirement Benefits, Explained Visually",
+      "url": "https://lewis500.github.io/socialsecurity/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Many Tiny Things",
+      "url": "https://manytinythings.github.io/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "MIT Collective Debate",
+      "url": "http://collectivedebate.mit.edu/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Inside Einstein's Head",
+      "url": "https://www.lucify.com/inside-einsteins-head/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Complexity Explorables",
+      "url": "https://www.complexity-explorables.org/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Joy.js",
+      "url": "http://ncase.me/joy/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Using Artiﬁcial Intelligence to Augment Human Intelligence",
+      "url": "https://distill.pub/2017/aia/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Observable",
+      "url": "https://beta.observablehq.com/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Scissors Congruence",
+      "url": "https://dmsm.github.io/scissors-congruence/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Sudoku Observer",
+      "url": "http://www.cdglabs.org/sudoku-observer/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Aaronson Oracle",
+      "url": "https://roadtolarissa.com/oracle/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Graph Theory",
+      "url": "https://mrpandey.github.io/d3graphTheory/ ",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Let's Learn About Waveforms",
+      "url": "https://pudding.cool/2018/02/waveforms/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Spot The Drowning Child",
+      "url": "http://spotthedrowningchild.com/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Biological Neural Networks",
+      "url": "http://jackterwilliger.com/biological-neural-networks-part-i-spiking-neurons/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Kernal Density Estimation",
+      "url": "https://mathisonian.github.io/kde/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Quantum Game",
+      "url": "http://quantumgame.io/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Wisdom and/or Madness of Crowds",
+      "url": "http://ncase.me/crowds/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Birthday Paradox Experiment",
+      "url": "https://pudding.cool/2018/04/birthday-paradox/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Velocity Raptor",
+      "url": "http://www.testtubegames.com/velocityraptor.html",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Ronnie's Casino and the Nature of Reality",
+      "url": "https://freelanceastro.github.io/bell/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Attractor Landscapes",
+      "url": "https://ncase.me/attractors/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Trolley Problem",
+      "url": "https://www.pippinbarr.com/games/trolleyproblem/TrolleyProblem.html",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "BBC's Crossing Divides",
+      "url": "http://crossingdivides.bbcnewslabs.co.uk/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Educate Your Child",
+      "url": "https://gabriellelamarrlemee.github.io/thesis-simulation/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Segmented Type",
+      "url": "https://aresluna.org/segmented-type/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Immersive Math",
+      "url": "http://immersivemath.com/ila/index.html",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "How To Tune A Guitar",
+      "url": "https://mathisonian.github.io/idyll/how-to-tune-a-guitar/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Etymology of Trig Functions",
+      "url": "https://mathisonian.github.io/trig/etymology/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Explorable Explanations: 4 More Design Patterns",
+      "url": "https://blog.ncase.me/explorable-explanations-4-more-design-patterns/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Searching For Birds",
+      "url": "https://www.visualcinnamon.com/portfolio/searching-for-birds/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Radius Gap",
+      "url": "https://www.visualcinnamon.com/portfolio/radius-gap/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Orca Github Commits",
+      "url": "https://www.visualcinnamon.com/portfolio/orca-github-commits/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Space Wars",
+      "url": "https://www.visualcinnamon.com/portfolio/space-wars/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Sony Music Data Art",
+      "url": "https://www.visualcinnamon.com/portfolio/sony-music-data-art/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Highly Hazardous Pesticides",
+      "url": "https://www.visualcinnamon.com/portfolio/highly-hazardous-pesticides/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "New York Times Digital Trackers",
+      "url": "https://www.visualcinnamon.com/portfolio/new-york-times-digital-trackers/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Why Do Cats And Dogs",
+      "url": "https://www.visualcinnamon.com/portfolio/why-do-cats-and-dogs/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Adyen Report 2019",
+      "url": "https://www.visualcinnamon.com/portfolio/adyen-report-2019/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Intangible Cultural Heritage",
+      "url": "https://www.visualcinnamon.com/portfolio/intangible-cultural-heritage/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Bussed Out",
+      "url": "https://www.visualcinnamon.com/portfolio/bussed-out/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Baby Spike",
+      "url": "https://www.visualcinnamon.com/portfolio/baby-spike/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Blank Bio",
+      "url": "https://www.visualcinnamon.com/portfolio/blank-bio/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Graffu Actors",
+      "url": "https://www.visualcinnamon.com/portfolio/graffu-actors/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Recitac",
+      "url": "https://www.visualcinnamon.com/portfolio/recitac/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Worldmap",
+      "url": "https://www.visualcinnamon.com/portfolio/worldmap/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Visualizing Neglect",
+      "url": "https://www.visualcinnamon.com/portfolio/visualizing-neglect/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Eu Data Stories 2025",
+      "url": "https://www.visualcinnamon.com/portfolio/eu-data-stories-2025/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Orca Top Contributors",
+      "url": "https://www.visualcinnamon.com/portfolio/orca-top-contributors/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Best Selling Nintendo Switch Games",
+      "url": "https://www.visualcinnamon.com/portfolio/best-selling-nintendo-switch-games/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Amsterdam Startup Landscape",
+      "url": "https://www.visualcinnamon.com/portfolio/amsterdam-startup-landscape/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Skyscrapers",
+      "url": "https://www.visualcinnamon.com/portfolio/skyscrapers/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Swissgrid Gencoop",
+      "url": "https://www.visualcinnamon.com/portfolio/swissgrid-gencoop/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Map Norway",
+      "url": "https://www.visualcinnamon.com/portfolio/map-norway/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Oecd Global Plastics Outlook",
+      "url": "https://www.visualcinnamon.com/portfolio/oecd-global-plastics-outlook/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Small World Of Words",
+      "url": "https://www.visualcinnamon.com/portfolio/small-world-of-words/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Landscape Of Power Flows",
+      "url": "https://www.visualcinnamon.com/portfolio/landscape-of-power-flows/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Gravitational Waves",
+      "url": "https://www.visualcinnamon.com/portfolio/gravitational-waves/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Sciam Satellite Surge",
+      "url": "https://www.visualcinnamon.com/portfolio/sciam-satellite-surge/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Hubble 30 Years",
+      "url": "https://www.visualcinnamon.com/portfolio/hubble-30-years/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Sciam Fermi Paradox",
+      "url": "https://www.visualcinnamon.com/portfolio/sciam-fermi-paradox/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Swayable Preferential Polling",
+      "url": "https://www.visualcinnamon.com/portfolio/swayable-preferential-polling/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Kantar Motivemix",
+      "url": "https://www.visualcinnamon.com/portfolio/kantar-motivemix/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Janssen Product Portfolio",
+      "url": "https://www.visualcinnamon.com/portfolio/janssen-product-portfolio/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Lighthouse Reports Frontex",
+      "url": "https://www.visualcinnamon.com/portfolio/lighthouse-reports-frontex/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Planet Globe",
+      "url": "https://www.visualcinnamon.com/portfolio/planet-globe/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Alis Os",
+      "url": "https://www.visualcinnamon.com/portfolio/alis-os/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Scenariodna",
+      "url": "https://www.visualcinnamon.com/portfolio/scenariodna/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Figures In The Stars",
+      "url": "https://www.visualcinnamon.com/portfolio/figures-in-the-stars/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "A Year In Flights",
+      "url": "https://www.visualcinnamon.com/portfolio/a-year-in-flights/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Exoplanet Neighbors",
+      "url": "https://www.visualcinnamon.com/portfolio/exoplanet-neighbors/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Cardcaptor Sakura",
+      "url": "https://www.visualcinnamon.com/portfolio/cardcaptor-sakura/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Freedom Of Expression",
+      "url": "https://www.visualcinnamon.com/portfolio/the-freedom-of-expression/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Breathing Earth",
+      "url": "https://www.visualcinnamon.com/portfolio/breathing-earth/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Beautiful In English",
+      "url": "https://www.visualcinnamon.com/portfolio/beautiful-in-english/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Fights Dragon Ball Z",
+      "url": "https://www.visualcinnamon.com/portfolio/fights-dragon-ball-z/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Top2000",
+      "url": "https://www.visualcinnamon.com/portfolio/top2000/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Magic",
+      "url": "https://www.visualcinnamon.com/portfolio/magic/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Royal Constellations",
+      "url": "https://www.visualcinnamon.com/portfolio/royal-constellations/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Olympic Feathers",
+      "url": "https://www.visualcinnamon.com/portfolio/olympic-feathers/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Words Lord Of The Rings",
+      "url": "https://www.visualcinnamon.com/portfolio/words-lord-of-the-rings/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Babynames",
+      "url": "https://www.visualcinnamon.com/portfolio/babynames/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Urbanization",
+      "url": "https://www.visualcinnamon.com/portfolio/urbanization/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Phone Brand Switching",
+      "url": "https://www.visualcinnamon.com/portfolio/phone-brand-switching/",
+      "source": "visual-cinnamon",
+      "sourceIndex": "https://www.visualcinnamon.com/portfolio/",
+      "category": "information-design",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Time For Ch4Nge",
+      "url": "https://www.visualcinnamon.com/art/time-for-ch4nge/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Gdqs",
+      "url": "https://www.visualcinnamon.com/art/gdqs/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Anhedra",
+      "url": "https://www.visualcinnamon.com/art/anhedra/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Patchwork Kingdoms",
+      "url": "https://www.visualcinnamon.com/art/patchwork-kingdoms/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Elemental Flows",
+      "url": "https://www.visualcinnamon.com/art/elemental-flows/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Art In Pi",
+      "url": "https://www.visualcinnamon.com/art/the-art-in-pi/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Rays",
+      "url": "https://www.visualcinnamon.com/art/rays/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Epfl Growing Cities",
+      "url": "https://www.visualcinnamon.com/art/epfl-growing-cities/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Dnv Wall Artwork",
+      "url": "https://www.visualcinnamon.com/art/dnv-wall-artwork/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Wav%Ca%8Cves",
+      "url": "https://www.visualcinnamon.com/art/wav%CA%8Cves/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Fleeting Thoughts",
+      "url": "https://www.visualcinnamon.com/art/fleeting-thoughts/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Axiom Space",
+      "url": "https://www.visualcinnamon.com/art/axiom-space/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Essence Of Us",
+      "url": "https://www.visualcinnamon.com/art/the-essence-of-us/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Coiling Curves",
+      "url": "https://www.visualcinnamon.com/art/coiling-curves/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Twistings Curated",
+      "url": "https://www.visualcinnamon.com/art/twistings-curated/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Twistings Explore",
+      "url": "https://www.visualcinnamon.com/art/twistings-explore/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Obscured",
+      "url": "https://www.visualcinnamon.com/art/obscured/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Dreams Of Hubble",
+      "url": "https://www.visualcinnamon.com/art/dreams-of-hubble/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Amorphous Symmetry",
+      "url": "https://www.visualcinnamon.com/art/amorphous-symmetry/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Rotae",
+      "url": "https://www.visualcinnamon.com/art/rotae/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Wanderlust",
+      "url": "https://www.visualcinnamon.com/art/wanderlust/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Wanderings Of Stars",
+      "url": "https://www.visualcinnamon.com/art/wanderings-of-stars/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Fabacademy",
+      "url": "https://www.visualcinnamon.com/art/fabacademy/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Marble Butterflies",
+      "url": "https://www.visualcinnamon.com/art/marble-butterflies/",
+      "source": "visual-cinnamon-art",
+      "sourceIndex": "https://www.visualcinnamon.com/art/",
+      "category": "data-art",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Cardcaptor Sakura",
+      "url": "https://www.datasketch.es/project/cardcaptor-sakura",
+      "source": "data-sketches",
+      "sourceIndex": "https://www.datasketch.es/",
+      "category": "creative-data",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Beautiful In English",
+      "url": "https://www.datasketch.es/project/beautiful-in-english",
+      "source": "data-sketches",
+      "sourceIndex": "https://www.datasketch.es/",
+      "category": "creative-data",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Dragon Ball Z",
+      "url": "https://www.datasketch.es/project/dragon-ball-z",
+      "source": "data-sketches",
+      "sourceIndex": "https://www.datasketch.es/",
+      "category": "creative-data",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Top 2000",
+      "url": "https://www.datasketch.es/project/top-2000",
+      "source": "data-sketches",
+      "sourceIndex": "https://www.datasketch.es/",
+      "category": "creative-data",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Magic Is Everywhere",
+      "url": "https://www.datasketch.es/project/magic-is-everywhere",
+      "source": "data-sketches",
+      "sourceIndex": "https://www.datasketch.es/",
+      "category": "creative-data",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Royal Constellations",
+      "url": "https://www.datasketch.es/project/royal-constellations",
+      "source": "data-sketches",
+      "sourceIndex": "https://www.datasketch.es/",
+      "category": "creative-data",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "My Life In Vacations",
+      "url": "https://www.datasketch.es/project/my-life-in-vacations",
+      "source": "data-sketches",
+      "sourceIndex": "https://www.datasketch.es/",
+      "category": "creative-data",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Olympic Feathers",
+      "url": "https://www.datasketch.es/project/olympic-feathers",
+      "source": "data-sketches",
+      "sourceIndex": "https://www.datasketch.es/",
+      "category": "creative-data",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Lotr",
+      "url": "https://www.datasketch.es/project/lotr",
+      "source": "data-sketches",
+      "sourceIndex": "https://www.datasketch.es/",
+      "category": "creative-data",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "One Amongst Many",
+      "url": "https://www.datasketch.es/project/one-amongst-many",
+      "source": "data-sketches",
+      "sourceIndex": "https://www.datasketch.es/",
+      "category": "creative-data",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Legends",
+      "url": "https://www.datasketch.es/project/legends",
+      "source": "data-sketches",
+      "sourceIndex": "https://www.datasketch.es/",
+      "category": "creative-data",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "655 Frustrations Doing Data Visualization",
+      "url": "https://www.datasketch.es/project/655-frustrations-doing-data-visualization",
+      "source": "data-sketches",
+      "sourceIndex": "https://www.datasketch.es/",
+      "category": "creative-data",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Explore Adventure",
+      "url": "https://www.datasketch.es/project/explore-adventure",
+      "source": "data-sketches",
+      "sourceIndex": "https://www.datasketch.es/",
+      "category": "creative-data",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Most Popular Of Them All",
+      "url": "https://www.datasketch.es/project/the-most-popular-of-them-all",
+      "source": "data-sketches",
+      "sourceIndex": "https://www.datasketch.es/",
+      "category": "creative-data",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Putting Emojis On The Presidents Face",
+      "url": "https://www.datasketch.es/project/putting-emojis-on-the-presidents-face",
+      "source": "data-sketches",
+      "sourceIndex": "https://www.datasketch.es/",
+      "category": "creative-data",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Four Years Of Vacations In 20 000 Colors",
+      "url": "https://www.datasketch.es/project/four-years-of-vacations-in-20-000-colors",
+      "source": "data-sketches",
+      "sourceIndex": "https://www.datasketch.es/",
+      "category": "creative-data",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Dive Fractals",
+      "url": "https://www.datasketch.es/project/dive-fractals",
+      "source": "data-sketches",
+      "sourceIndex": "https://www.datasketch.es/",
+      "category": "creative-data",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Film Flowers",
+      "url": "https://www.datasketch.es/project/film-flowers",
+      "source": "data-sketches",
+      "sourceIndex": "https://www.datasketch.es/",
+      "category": "creative-data",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Moon",
+      "url": "https://ciechanow.ski/moon/",
+      "source": "ciechanowski",
+      "sourceIndex": "https://ciechanow.ski/archives/",
+      "category": "science-mechanism",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "GPS",
+      "url": "https://ciechanow.ski/gps/",
+      "source": "ciechanowski",
+      "sourceIndex": "https://ciechanow.ski/archives/",
+      "category": "science-mechanism",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Naval Architecture",
+      "url": "https://ciechanow.ski/naval-architecture/",
+      "source": "ciechanowski",
+      "sourceIndex": "https://ciechanow.ski/archives/",
+      "category": "science-mechanism",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Internal Combustion Engine",
+      "url": "https://ciechanow.ski/internal-combustion-engine/",
+      "source": "ciechanowski",
+      "sourceIndex": "https://ciechanow.ski/archives/",
+      "category": "science-mechanism",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Tesseract",
+      "url": "https://ciechanow.ski/tesseract/",
+      "source": "ciechanowski",
+      "sourceIndex": "https://ciechanow.ski/archives/",
+      "category": "science-mechanism",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Alpha Compositing",
+      "url": "https://ciechanow.ski/alpha-compositing/",
+      "source": "ciechanowski",
+      "sourceIndex": "https://ciechanow.ski/archives/",
+      "category": "science-mechanism",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Color Spaces",
+      "url": "https://ciechanow.ski/color-spaces/",
+      "source": "ciechanowski",
+      "sourceIndex": "https://ciechanow.ski/archives/",
+      "category": "science-mechanism",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Exposing Floating Point",
+      "url": "https://ciechanow.ski/exposing-floating-point/",
+      "source": "ciechanowski",
+      "sourceIndex": "https://ciechanow.ski/archives/",
+      "category": "science-mechanism",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Mesh Transforms",
+      "url": "https://ciechanow.ski/mesh-transforms/",
+      "source": "ciechanowski",
+      "sourceIndex": "https://ciechanow.ski/archives/",
+      "category": "science-mechanism",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Exposing NSDictionary",
+      "url": "https://ciechanow.ski/exposing-nsdictionary/",
+      "source": "ciechanowski",
+      "sourceIndex": "https://ciechanow.ski/archives/",
+      "category": "science-mechanism",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Exposing NSMutableArray",
+      "url": "https://ciechanow.ski/exposing-nsmutablearray/",
+      "source": "ciechanowski",
+      "sourceIndex": "https://ciechanow.ski/archives/",
+      "category": "science-mechanism",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Drawing Bézier Curves",
+      "url": "https://ciechanow.ski/drawing-bezier-curves/",
+      "source": "ciechanowski",
+      "sourceIndex": "https://ciechanow.ski/archives/",
+      "category": "science-mechanism",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Exploring GPGPU on iOS",
+      "url": "https://ciechanow.ski/exploring-gpgpu-on-ios/",
+      "source": "ciechanowski",
+      "sourceIndex": "https://ciechanow.ski/archives/",
+      "category": "science-mechanism",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Understanding Convolutions on Graphs",
+      "url": "https://distill.pub/2021/understanding-gnns",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Multimodal Neurons in Artificial Neural Networks",
+      "url": "https://distill.pub/2021/multimodal-neurons",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Understanding RL Vision",
+      "url": "https://distill.pub/2020/understanding-rl-vision",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Communicating with Interactive Articles",
+      "url": "https://distill.pub/2020/communicating-with-interactive-articles",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Thread: Differentiable Self-organizing Systems",
+      "url": "https://distill.pub/2020/selforg",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Exploring Bayesian Optimization",
+      "url": "https://distill.pub/2020/bayesian-optimization",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Thread: Circuits",
+      "url": "https://distill.pub/2020/circuits",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Visualizing the Impact of Feature Attribution Baselines",
+      "url": "https://distill.pub/2020/attribution-baselines",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Computing Receptive Fields of Convolutional Neural Networks",
+      "url": "https://distill.pub/2019/computing-receptive-fields",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Paths Perspective on Value Learning",
+      "url": "https://distill.pub/2019/paths-perspective-on-value-learning",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "A Discussion of ‘Adversarial Examples Are Not Bugs, They Are Features’",
+      "url": "https://distill.pub/2019/advex-bugs-discussion",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Open Questions about Generative Adversarial Networks",
+      "url": "https://distill.pub/2019/gan-open-problems",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Visualizing memorization in RNNs",
+      "url": "https://distill.pub/2019/memorization-in-rnns",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "AI Safety Needs Social Scientists",
+      "url": "https://distill.pub/2019/safety-needs-social-scientists",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Differentiable Image Parameterizations",
+      "url": "https://distill.pub/2018/differentiable-parameterizations",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Feature-wise transformations",
+      "url": "https://distill.pub/2018/feature-wise-transformations",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Building Blocks of Interpretability",
+      "url": "https://distill.pub/2018/building-blocks",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Sequence Modeling with CTC",
+      "url": "https://distill.pub/2017/ctc",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Feature Visualization",
+      "url": "https://distill.pub/2017/feature-visualization",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Why Momentum Really Works",
+      "url": "https://distill.pub/2017/momentum",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Research Debt",
+      "url": "https://distill.pub/2017/research-debt",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Experiments in Handwriting with a Neural Network",
+      "url": "https://distill.pub/2016/handwriting",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Deconvolution and Checkerboard Artifacts",
+      "url": "https://distill.pub/2016/deconv-checkerboard",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "How to Use t-SNE Effectively",
+      "url": "https://distill.pub/2016/misread-tsne",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Attention and Augmented Recurrent Neural Networks",
+      "url": "https://distill.pub/2016/augmented-rnns",
+      "source": "distill",
+      "sourceIndex": "https://distill.pub/",
+      "category": "abstract-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl animation keyframes",
+      "url": "https://threejs.org/examples/#webgl_animation_keyframes",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl animation skinning blending",
+      "url": "https://threejs.org/examples/#webgl_animation_skinning_blending",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl animation skinning additive blending",
+      "url": "https://threejs.org/examples/#webgl_animation_skinning_additive_blending",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl animation skinning ik",
+      "url": "https://threejs.org/examples/#webgl_animation_skinning_ik",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl animation skinning morph",
+      "url": "https://threejs.org/examples/#webgl_animation_skinning_morph",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl animation multiple",
+      "url": "https://threejs.org/examples/#webgl_animation_multiple",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl animation walk",
+      "url": "https://threejs.org/examples/#webgl_animation_walk",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl camera",
+      "url": "https://threejs.org/examples/#webgl_camera",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl camera array",
+      "url": "https://threejs.org/examples/#webgl_camera_array",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl camera logarithmicdepthbuffer",
+      "url": "https://threejs.org/examples/#webgl_camera_logarithmicdepthbuffer",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl clipping",
+      "url": "https://threejs.org/examples/#webgl_clipping",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl clipping advanced",
+      "url": "https://threejs.org/examples/#webgl_clipping_advanced",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl clipping intersection",
+      "url": "https://threejs.org/examples/#webgl_clipping_intersection",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl clipping stencil",
+      "url": "https://threejs.org/examples/#webgl_clipping_stencil",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl depth texture",
+      "url": "https://threejs.org/examples/#webgl_depth_texture",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl framebuffer texture",
+      "url": "https://threejs.org/examples/#webgl_framebuffer_texture",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl geometry colors",
+      "url": "https://threejs.org/examples/#webgl_geometry_colors",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl geometry colors lookuptable",
+      "url": "https://threejs.org/examples/#webgl_geometry_colors_lookuptable",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl geometry convex",
+      "url": "https://threejs.org/examples/#webgl_geometry_convex",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl geometry csg",
+      "url": "https://threejs.org/examples/#webgl_geometry_csg",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl geometry cube",
+      "url": "https://threejs.org/examples/#webgl_geometry_cube",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl geometry extrude shapes",
+      "url": "https://threejs.org/examples/#webgl_geometry_extrude_shapes",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl geometry extrude splines",
+      "url": "https://threejs.org/examples/#webgl_geometry_extrude_splines",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl geometry minecraft",
+      "url": "https://threejs.org/examples/#webgl_geometry_minecraft",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl geometry nurbs",
+      "url": "https://threejs.org/examples/#webgl_geometry_nurbs",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl geometry shapes",
+      "url": "https://threejs.org/examples/#webgl_geometry_shapes",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl geometry spline editor",
+      "url": "https://threejs.org/examples/#webgl_geometry_spline_editor",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl geometry teapot",
+      "url": "https://threejs.org/examples/#webgl_geometry_teapot",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl geometry terrain",
+      "url": "https://threejs.org/examples/#webgl_geometry_terrain",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl geometry terrain raycast",
+      "url": "https://threejs.org/examples/#webgl_geometry_terrain_raycast",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl geometry text",
+      "url": "https://threejs.org/examples/#webgl_geometry_text",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl geometry text shapes",
+      "url": "https://threejs.org/examples/#webgl_geometry_text_shapes",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl geometry text stroke",
+      "url": "https://threejs.org/examples/#webgl_geometry_text_stroke",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl instancing morph",
+      "url": "https://threejs.org/examples/#webgl_instancing_morph",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl instancing dynamic",
+      "url": "https://threejs.org/examples/#webgl_instancing_dynamic",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl instancing performance",
+      "url": "https://threejs.org/examples/#webgl_instancing_performance",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl instancing raycast",
+      "url": "https://threejs.org/examples/#webgl_instancing_raycast",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl instancing scatter",
+      "url": "https://threejs.org/examples/#webgl_instancing_scatter",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl interactive buffergeometry",
+      "url": "https://threejs.org/examples/#webgl_interactive_buffergeometry",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl interactive points",
+      "url": "https://threejs.org/examples/#webgl_interactive_points",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl interactive raycasting points",
+      "url": "https://threejs.org/examples/#webgl_interactive_raycasting_points",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl lightprobe",
+      "url": "https://threejs.org/examples/#webgl_lightprobe",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl lightprobe cubecamera",
+      "url": "https://threejs.org/examples/#webgl_lightprobe_cubecamera",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl lights hemisphere",
+      "url": "https://threejs.org/examples/#webgl_lights_hemisphere",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl lights physical",
+      "url": "https://threejs.org/examples/#webgl_lights_physical",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl lights spotlight",
+      "url": "https://threejs.org/examples/#webgl_lights_spotlight",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl lights spotlights",
+      "url": "https://threejs.org/examples/#webgl_lights_spotlights",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl lights rectarealight",
+      "url": "https://threejs.org/examples/#webgl_lights_rectarealight",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl loader 3mf materials",
+      "url": "https://threejs.org/examples/#webgl_loader_3mf_materials",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl loader gltf instancing",
+      "url": "https://threejs.org/examples/#webgl_loader_gltf_instancing",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl loader texture dds",
+      "url": "https://threejs.org/examples/#webgl_loader_texture_dds",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl loader texture exr",
+      "url": "https://threejs.org/examples/#webgl_loader_texture_exr",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl loader texture ultrahdr",
+      "url": "https://threejs.org/examples/#webgl_loader_texture_ultrahdr",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl loader texture hdr",
+      "url": "https://threejs.org/examples/#webgl_loader_texture_hdr",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl loader texture ktx",
+      "url": "https://threejs.org/examples/#webgl_loader_texture_ktx",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl loader texture ktx2",
+      "url": "https://threejs.org/examples/#webgl_loader_texture_ktx2",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl loader texture lottie",
+      "url": "https://threejs.org/examples/#webgl_loader_texture_lottie",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl loader texture pvrtc",
+      "url": "https://threejs.org/examples/#webgl_loader_texture_pvrtc",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl loader texture rgbm",
+      "url": "https://threejs.org/examples/#webgl_loader_texture_rgbm",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl loader texture tga",
+      "url": "https://threejs.org/examples/#webgl_loader_texture_tga",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl loader texture tiff",
+      "url": "https://threejs.org/examples/#webgl_loader_texture_tiff",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials alphahash",
+      "url": "https://threejs.org/examples/#webgl_materials_alphahash",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials blending",
+      "url": "https://threejs.org/examples/#webgl_materials_blending",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials blending custom",
+      "url": "https://threejs.org/examples/#webgl_materials_blending_custom",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials bumpmap",
+      "url": "https://threejs.org/examples/#webgl_materials_bumpmap",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials car",
+      "url": "https://threejs.org/examples/#webgl_materials_car",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials channels",
+      "url": "https://threejs.org/examples/#webgl_materials_channels",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials cubemap",
+      "url": "https://threejs.org/examples/#webgl_materials_cubemap",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials cubemap dynamic",
+      "url": "https://threejs.org/examples/#webgl_materials_cubemap_dynamic",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials cubemap refraction",
+      "url": "https://threejs.org/examples/#webgl_materials_cubemap_refraction",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials cubemap mipmaps",
+      "url": "https://threejs.org/examples/#webgl_materials_cubemap_mipmaps",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials cubemap render to mipmaps",
+      "url": "https://threejs.org/examples/#webgl_materials_cubemap_render_to_mipmaps",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials displacementmap",
+      "url": "https://threejs.org/examples/#webgl_materials_displacementmap",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials envmaps",
+      "url": "https://threejs.org/examples/#webgl_materials_envmaps",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials envmaps exr",
+      "url": "https://threejs.org/examples/#webgl_materials_envmaps_exr",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials envmaps groundprojected",
+      "url": "https://threejs.org/examples/#webgl_materials_envmaps_groundprojected",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials envmaps hdr",
+      "url": "https://threejs.org/examples/#webgl_materials_envmaps_hdr",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials matcap",
+      "url": "https://threejs.org/examples/#webgl_materials_matcap",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials normalmap",
+      "url": "https://threejs.org/examples/#webgl_materials_normalmap",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials normalmap object space",
+      "url": "https://threejs.org/examples/#webgl_materials_normalmap_object_space",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials physical clearcoat",
+      "url": "https://threejs.org/examples/#webgl_materials_physical_clearcoat",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials physical transmission",
+      "url": "https://threejs.org/examples/#webgl_materials_physical_transmission",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials physical transmission alpha",
+      "url": "https://threejs.org/examples/#webgl_materials_physical_transmission_alpha",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials subsurface scattering",
+      "url": "https://threejs.org/examples/#webgl_materials_subsurface_scattering",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials texture anisotropy",
+      "url": "https://threejs.org/examples/#webgl_materials_texture_anisotropy",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials texture canvas",
+      "url": "https://threejs.org/examples/#webgl_materials_texture_canvas",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials texture filters",
+      "url": "https://threejs.org/examples/#webgl_materials_texture_filters",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials texture manualmipmap",
+      "url": "https://threejs.org/examples/#webgl_materials_texture_manualmipmap",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials texture partialupdate",
+      "url": "https://threejs.org/examples/#webgl_materials_texture_partialupdate",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials texture rotation",
+      "url": "https://threejs.org/examples/#webgl_materials_texture_rotation",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials toon",
+      "url": "https://threejs.org/examples/#webgl_materials_toon",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials video",
+      "url": "https://threejs.org/examples/#webgl_materials_video",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials video webcam",
+      "url": "https://threejs.org/examples/#webgl_materials_video_webcam",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl materials wireframe",
+      "url": "https://threejs.org/examples/#webgl_materials_wireframe",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl modifier curve",
+      "url": "https://threejs.org/examples/#webgl_modifier_curve",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl modifier curve instanced",
+      "url": "https://threejs.org/examples/#webgl_modifier_curve_instanced",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl morphtargets",
+      "url": "https://threejs.org/examples/#webgl_morphtargets",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl morphtargets face",
+      "url": "https://threejs.org/examples/#webgl_morphtargets_face",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl morphtargets horse",
+      "url": "https://threejs.org/examples/#webgl_morphtargets_horse",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl morphtargets sphere",
+      "url": "https://threejs.org/examples/#webgl_morphtargets_sphere",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "A People Map of the US",
+      "url": "https://pudding.cool/2019/05/people-map",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Fuzzyset",
+      "url": "http://glench.github.io/fuzzyset.js/ui/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl morphtargets webcam",
+      "url": "https://threejs.org/examples/#webgl_morphtargets_webcam",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "How Often Names are in Songs",
+      "url": "https://pudding.cool/2019/05/names-in-songs",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Game Designer's Vow of Silence",
+      "url": "https://www.youtube.com/watch?v=xrDZ--AuiL8",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl points billboards",
+      "url": "https://threejs.org/examples/#webgl_points_billboards",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "How Much Data Lies Behind the Paper You’re Reading?",
+      "url": "https://pudding.cool/2019/05/science_etc_1",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Terence Tao's Q.E.D.",
+      "url": "http://www.math.ucla.edu/~tao/QED/QED.html",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl points dynamic",
+      "url": "https://threejs.org/examples/#webgl_points_dynamic",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Rise of Hyphenated Last Names in Pro Sports",
+      "url": "https://pudding.cool/2019/05/hyphens",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Polyhedra Viewer",
+      "url": "https://polyhedra.tessera.li/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl points sprites",
+      "url": "https://threejs.org/examples/#webgl_points_sprites",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The NBA Has a Defensive Three Seconds Problem",
+      "url": "https://pudding.cool/2019/05/three-seconds",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Strange Attractors",
+      "url": "https://syntopia.github.io/StrangeAttractors/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl points waves",
+      "url": "https://threejs.org/examples/#webgl_points_waves",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Colorism in High Fashion",
+      "url": "https://pudding.cool/2019/04/vogue",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "From Cells to Systems",
+      "url": "https://spaciecat.github.io/cells/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl raycaster texture",
+      "url": "https://threejs.org/examples/#webgl_raycaster_texture",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "Why Budapest, Warsaw, and Lithuania split themselves in two",
+      "url": "https://pudding.cool/2019/04/eu-regions",
+      "source": "pudding",
+      "sourceIndex": "https://raw.githubusercontent.com/the-pudding/website/main/docs/assets/data/stories.json",
+      "category": "visual-story",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "The Taxicab Problem",
+      "url": "https://galgreen.com/TaxiCabProblem/",
+      "source": "explorables",
+      "sourceIndex": "https://raw.githubusercontent.com/explorableexplanations/explorableexplanations.github.io/master/-data/explorables.csv",
+      "category": "interactive-explanation",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    },
+    {
+      "title": "webgl shader",
+      "url": "https://threejs.org/examples/#webgl_shader",
+      "source": "three-js",
+      "sourceIndex": "https://raw.githubusercontent.com/mrdoob/three.js/r179/examples/files.json",
+      "category": "spatial-technique",
+      "status": "indexed",
+      "visualReview": "pending",
+      "rights": "not-cleared"
+    }
+  ]
+}

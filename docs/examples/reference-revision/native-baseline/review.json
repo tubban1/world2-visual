@@ -1,0 +1,54 @@
+{
+  "scope": "One static task only; independent Codex direct SVG baseline compared to developer-authored World2 MCP result, a separate reviewer saw only anonymized actual images. Not a claim of general superiority or a ChatGPT/Claude comparison.",
+  "key": {
+    "A": "native-codex",
+    "B": "world2"
+  },
+  "weights": {
+    "accuracy": 20,
+    "originality": 20,
+    "composition": 15,
+    "impact": 15,
+    "clarity": 10,
+    "narrative": 10,
+    "modeValue": 5,
+    "technical": 5
+  },
+  "scores": {
+    "native-codex": 86,
+    "world2": 93
+  },
+  "preferred": "native-codex",
+  "rawReview": {
+    "A": {
+      "scores": {
+        "accuracy": 5,
+        "originality": 4,
+        "composition": 4,
+        "impact": 4,
+        "clarity": 5,
+        "narrative": 4,
+        "modeValue": 4,
+        "technical": 4
+      },
+      "reason": "Shows the exact loan counts, labels Science as largest, and uses distinct colors and bars to compare categories. Text and values are legible. The book illustrations suit the library theme.",
+      "factError": ""
+    },
+    "B": {
+      "scores": {
+        "accuracy": 4,
+        "originality": 5,
+        "composition": 5,
+        "impact": 5,
+        "clarity": 4,
+        "narrative": 5,
+        "modeValue": 5,
+        "technical": 4
+      },
+      "reason": "The shelves of book spines make the lending comparison immediately illustrative, and the closing line correctly identifies Science as the leader. Exact values are shown and readable. The subtitle explicitly says the spines represent borrowed books.",
+      "factError": "The spine counts do not match the values: Poetry has 18 marks and History 24, but Science appears to have 30, not 31."
+    },
+    "preferred": "A",
+    "reason": "A encodes the exact counts consistently with labeled bars. B has a stronger visual story, but its Science marks conflict with the stated total."
+  }
+}

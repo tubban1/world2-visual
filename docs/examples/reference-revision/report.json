@@ -1,0 +1,59 @@
+{
+  "scope": "Developer-authored benchmark examples; technical browser evidence only; no aesthetic score",
+  "results": [
+    {
+      "id": "B01",
+      "file": "B01.png",
+      "sha256": "ca396b3cd58e8fd840d4528855134e537ae9eb20ea23928ebf4de7f11ce2b839",
+      "mode": "brief",
+      "counts": [
+        18,
+        31,
+        24
+      ],
+      "equalSize": true
+    },
+    {
+      "id": "B02-first",
+      "file": "B02-first.png",
+      "sha256": "6e5c0e3bc941f8a957e3b7a46b40f832cb94137758e8deda4f15abd0807d08d3",
+      "mode": "story",
+      "state": "first"
+    },
+    {
+      "id": "B02-mid",
+      "file": "B02-mid.png",
+      "sha256": "2f0d86f20445ca34e9b85004b7a2cdc1bf249baeddc45ab8a1bc37ca3007bf19",
+      "mode": "story",
+      "state": "moving"
+    },
+    {
+      "id": "B02-second",
+      "file": "B02-second.png",
+      "sha256": "c81fbdfa8bf2eb8603da24008c6c96ac31c67f1bcd52e82db0e7a5e232e956af",
+      "mode": "story",
+      "state": "second"
+    },
+    {
+      "id": "B03-initial",
+      "file": "B03-initial.png",
+      "sha256": "02f6451e7d89af4a0ef3b1886da11058b550803b419e1845df0079ab3bf7d4db",
+      "mode": "explorer",
+      "counts": [
+        5,
+        7
+      ]
+    },
+    {
+      "id": "B03-all",
+      "file": "B03-all.png",
+      "sha256": "452e02a8b8c02997e1a38cbc925c1494b019a21db756295349cf5fc97ce5d4e2",
+      "mode": "explorer",
+      "counts": [
+        12,
+        0
+      ]
+    }
+  ],
+  "errors": []
+}
