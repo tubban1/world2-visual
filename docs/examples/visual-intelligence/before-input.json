@@ -1,0 +1,169 @@
+{
+  "document": {
+    "title": "Mac 存储：空间去了哪里？",
+    "summary": "2026.11.11—12.11；用户报告中的可见数据。各类别为近期新建文件；清理后可用空间、已删除镜像和近期新建文件不是同一个总量的组成部分。",
+    "language": "zh",
+    "style": "clean",
+    "canvas": {
+      "width": 960,
+      "height": 980
+    },
+    "elements": [
+      {
+        "kind": "text",
+        "id": "headline",
+        "x": 40,
+        "y": 24,
+        "w": 880,
+        "h": 70,
+        "text": "最近一个月，空间去了哪里？",
+        "size": 38
+      },
+      {
+        "kind": "text",
+        "id": "period",
+        "x": 40,
+        "y": 99,
+        "w": 880,
+        "h": 30,
+        "text": "2026.11.11—12.11｜报告可见数据",
+        "size": 22
+      },
+      {
+        "kind": "text",
+        "id": "metric-0",
+        "x": 40,
+        "y": 140,
+        "w": 270,
+        "h": 52,
+        "text": "34.8 GB",
+        "size": 36,
+        "weight": "bold"
+      },
+      {
+        "kind": "text",
+        "id": "label-0",
+        "x": 40,
+        "y": 196,
+        "w": 270,
+        "h": 44,
+        "text": "清理后可用空间（实测）",
+        "size": 21
+      },
+      {
+        "kind": "text",
+        "id": "metric-1",
+        "x": 330,
+        "y": 140,
+        "w": 270,
+        "h": 52,
+        "text": "19.4 GB",
+        "size": 36,
+        "weight": "bold"
+      },
+      {
+        "kind": "text",
+        "id": "label-1",
+        "x": 330,
+        "y": 196,
+        "w": 270,
+        "h": 44,
+        "text": "已删除镜像",
+        "size": 21
+      },
+      {
+        "kind": "text",
+        "id": "metric-2",
+        "x": 620,
+        "y": 140,
+        "w": 270,
+        "h": 52,
+        "text": "37.4 GB",
+        "size": 36,
+        "weight": "bold"
+      },
+      {
+        "kind": "text",
+        "id": "label-2",
+        "x": 620,
+        "y": 196,
+        "w": 270,
+        "h": 44,
+        "text": "近期新建文件（约）",
+        "size": 21
+      },
+      {
+        "kind": "chart",
+        "id": "bars",
+        "x": 40,
+        "y": 250,
+        "w": 880,
+        "h": 700,
+        "chart": "horizontal",
+        "unit": "GB",
+        "data": [
+          {
+            "label": "发布及工作树",
+            "value": 8.31,
+            "tone": "muted"
+          },
+          {
+            "label": "浏览器缓存及网站数据",
+            "value": 5.41,
+            "tone": "muted"
+          },
+          {
+            "label": "代码助手项目历史",
+            "value": 3.58,
+            "tone": "muted"
+          },
+          {
+            "label": "代码助手及运行环境",
+            "value": 3.42,
+            "tone": "muted"
+          },
+          {
+            "label": "npm 缓存",
+            "value": 3.25,
+            "tone": "muted"
+          },
+          {
+            "label": "Python 缓存",
+            "value": 3.08,
+            "tone": "muted"
+          },
+          {
+            "label": "Downloads",
+            "value": 2.76,
+            "tone": "muted"
+          },
+          {
+            "label": "模型缓存",
+            "value": 2.4,
+            "tone": "muted"
+          },
+          {
+            "label": "视频剪辑数据",
+            "value": 1.78,
+            "tone": "muted"
+          },
+          {
+            "label": "桌面助手",
+            "value": 1.71,
+            "tone": "muted"
+          },
+          {
+            "label": "Playwright",
+            "value": 1.2,
+            "tone": "muted"
+          },
+          {
+            "label": "其他日志及运行数据",
+            "value": 0.47,
+            "tone": "muted"
+          }
+        ]
+      }
+    ]
+  }
+}

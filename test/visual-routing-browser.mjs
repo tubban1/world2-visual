@@ -8,7 +8,7 @@ async function show(page,result){assert.ok(result&&!result.isError,JSON.stringif
 try{
  if(baseline)await server(baseline,async()=>{
  const p=await browser.newPage({viewport:{width:1120,height:2000},reducedMotion:"reduce"});const a=storageDirector;
- const els=[{kind:"text",id:"headline",x:40,y:24,w:880,h:70,text:a.takeaway,size:38},...a.context.flatMap((m,i)=>[{kind:"text",id:"metric-"+i,x:40+i*290,y:120,w:270,h:52,text:m.value,size:36,weight:"bold"},{kind:"text",id:"label-"+i,x:40+i*290,y:176,w:270,h:44,text:m.label,size:21}]),{kind:"chart",id:"bars",x:40,y:230,w:880,h:700,chart:"horizontal",unit:"GB",data:a.dataset.rows.map(r=>({label:r.label,value:r.value,tone:"muted"}))}];
+ const els=[{kind:"text",id:"headline",x:40,y:24,w:880,h:70,text:a.takeaway,size:38},{kind:"text",id:"period",x:40,y:99,w:880,h:30,text:a.scopeLabel,size:22},...a.context.flatMap((m,i)=>[{kind:"text",id:"metric-"+i,x:40+i*290,y:140,w:270,h:52,text:m.value,size:36,weight:"bold"},{kind:"text",id:"label-"+i,x:40+i*290,y:196,w:270,h:44,text:m.label,size:21}]),{kind:"chart",id:"bars",x:40,y:250,w:880,h:700,chart:"horizontal",unit:"GB",data:a.dataset.rows.map(r=>({label:r.label,value:r.value,tone:"muted"}))}];
  const document={title:a.title,summary:a.summary,language:"zh",style:"clean",canvas:{width:960,height:980},elements:els};const result=await rpc("tools/call",{name:"create_brief",arguments:{document}});await show(p,result);report.baseline={scope:"Reconstructed conventional chart from the same visible data, not original plugin input",version:(await rpc("initialize",{protocolVersion:"2025-11-25",capabilities:{},clientInfo:{name:"regression",version:"1"}})).serverInfo.version,frame:await capture(p,"storage-before.png")};await writeFile(join(out,"before-input.json"),JSON.stringify({document},null,2));await p.close();
  });
  await server(process.cwd(),async()=>{
@@ -21,7 +21,7 @@ try{
  for(const c of pres.candidateSet){await page.getByRole("button",{name:c.concept,exact:true}).click();const marks=page.locator('[data-data-role="atlas"]');await marks.first().waitFor();assert.equal(await marks.count(),12);
  const found=await marks.evaluateAll(ns=>ns.map(n=>[n.dataset.dataMark,Number(n.dataset.atlasValue),n.tagName.toLowerCase()]));assert.deepEqual(found.map(([id,v])=>[id,v]).sort(),storageDirector.dataset.rows.map(r=>[r.id,r.value]).sort());
  const shape=c.id.endsWith("grid")?"rect":c.id.endsWith("radial")?"circle":"path";assert.ok(found.every(m=>m[2]===shape));const labels=await view.locator("text").allTextContents();for(const row of storageDirector.dataset.rows){assert.ok(labels.includes(String(row.value)+" GB"));assert.ok(labels.includes(row.label))}
- for(const m of storageDirector.context)assert.ok(labels.includes(m.value));assert.equal(await page.locator('[data-text-truncated="true"]').count(),0);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+ for(const m of storageDirector.context)assert.ok(labels.includes(m.value));assert.ok(labels.includes(storageDirector.scopeLabel));assert.equal(await page.locator('[data-text-truncated="true"]').count(),0);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
  const frame=await capture(page,"storage-"+c.id+"-"+width+".png");report.cases.push({width,id:c.id,shape,exactMarks:found.length,frame});
  }
  assert.deepEqual(errors,[]);await page.close();}

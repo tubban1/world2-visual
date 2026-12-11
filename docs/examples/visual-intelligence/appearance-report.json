@@ -1,0 +1,251 @@
+{
+  "scope": "Two separate AI sessions per domain; actual digest-verified stills/keyframes. Not human, full motion, independent holdout or native baseline acceptance. All tasks retained.",
+  "total": 1,
+  "pass": 0,
+  "complete": 1,
+  "formalStatus": "INCOMPLETE",
+  "byDomain": {
+    "data": {
+      "total": 1,
+      "rated": 1,
+      "pass": 0,
+      "mean": 75
+    }
+  },
+  "rows": [
+    {
+      "id": "VR01",
+      "domain": "data",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "VR01",
+          "origin": "current",
+          "digest": "2314110de0daa0863526302b8387171d9e886ea1cda20999cc761fb6c7523cec",
+          "status": "REVISE",
+          "mean": 75,
+          "min": 74,
+          "weak": [
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "data-critic-2",
+              "digest": "2314110de0daa0863526302b8387171d9e886ea1cda20999cc761fb6c7523cec",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 3,
+                "depth": 3,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "All three independent headline metrics and all 12 category values are present and legible; categories appear ordered by value and distinguished from the headline metrics. The layered wave graphic adds visual identity, though it does not clearly encode the category magnitudes and is more decorative than explanatory.",
+              "repair": "Keep the distinct headline row and complete ranked list, but replace the unscaled wave bands with a subject-specific visual that maps each category to its exact value, such as a compact proportional strip or nested storage layers."
+            },
+            {
+              "reviewerId": "data-critic-1",
+              "digest": "2314110de0daa0863526302b8387171d9e886ea1cda20999cc761fb6c7523cec",
+              "scores": {
+                "accuracy": 4,
+                "originality": 4,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 3,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 2,
+                "depth": 3,
+                "rhythm": 4,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "The dark palette, flowing bands, and numbered two-column legend make this more distinctive, while all headline metrics and category values remain visible. The bands do not clearly encode the stated amounts, so their prominence can suggest a quantitative comparison the legend carries more reliably.",
+              "repair": "Make category sizes visibly proportional to their values, or reduce the bands to a clearly decorative accent and state that they are not to scale beside the graphic. Retain the complete legend and keep the headline metrics visually independent."
+            }
+          ]
+        },
+        {
+          "id": "VR01",
+          "origin": "prior",
+          "digest": "f38b6b41ee705a72dff043809bdd26630a70e52dd02b95a47ecc25cab958f4f2",
+          "status": "REVISE",
+          "mean": 72.5,
+          "min": 67,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "data-critic-2",
+              "digest": "f38b6b41ee705a72dff043809bdd26630a70e52dd02b95a47ecc25cab958f4f2",
+              "scores": {
+                "accuracy": 5,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 5
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 3,
+                "form": 4,
+                "material": 3,
+                "depth": 2,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The three independent headline metrics are clearly separated from the ranked horizontal bars, and all 12 category names and exact values are visible. The chart makes relative sizes easy to compare, but the restrained, conventional bar-chart treatment feels generic and has little visual depth or subject-specific character.",
+              "repair": "Retain the readable ranked bars and metric header, while adding a restrained storage-specific visual motif or editorial structure that gives the display a more distinctive identity without obscuring labels or values."
+            },
+            {
+              "reviewerId": "data-critic-1",
+              "digest": "f38b6b41ee705a72dff043809bdd26630a70e52dd02b95a47ecc25cab958f4f2",
+              "scores": {
+                "accuracy": 5,
+                "originality": 2,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 2,
+                "form": 2,
+                "material": 1,
+                "depth": 1,
+                "rhythm": 3,
+                "originality": 2
+              },
+              "factError": false,
+              "reason": "All three independent headline metrics and all 12 category values are visible, and the category bars are ordered by value. The direct horizontal-bar layout makes comparisons easy, though it feels conventional and the small labels and values have limited visual emphasis.",
+              "repair": "Keep the accurate ranked bars and headline metrics, but strengthen the type hierarchy and add a subject-specific visual detail or restrained accent color. Preserve the clear separation between the three independent metrics and the category list."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "VR01",
+        "origin": "current",
+        "digest": "2314110de0daa0863526302b8387171d9e886ea1cda20999cc761fb6c7523cec",
+        "status": "REVISE",
+        "mean": 75,
+        "min": 74,
+        "weak": [
+          "originality"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "data-critic-2",
+            "digest": "2314110de0daa0863526302b8387171d9e886ea1cda20999cc761fb6c7523cec",
+            "scores": {
+              "accuracy": 4,
+              "originality": 3,
+              "composition": 4,
+              "impact": 4,
+              "clarity": 4,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 4,
+              "material": 3,
+              "depth": 3,
+              "rhythm": 4,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "All three independent headline metrics and all 12 category values are present and legible; categories appear ordered by value and distinguished from the headline metrics. The layered wave graphic adds visual identity, though it does not clearly encode the category magnitudes and is more decorative than explanatory.",
+            "repair": "Keep the distinct headline row and complete ranked list, but replace the unscaled wave bands with a subject-specific visual that maps each category to its exact value, such as a compact proportional strip or nested storage layers."
+          },
+          {
+            "reviewerId": "data-critic-1",
+            "digest": "2314110de0daa0863526302b8387171d9e886ea1cda20999cc761fb6c7523cec",
+            "scores": {
+              "accuracy": 4,
+              "originality": 4,
+              "composition": 4,
+              "impact": 4,
+              "clarity": 3,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 4,
+              "material": 2,
+              "depth": 3,
+              "rhythm": 4,
+              "originality": 4
+            },
+            "factError": false,
+            "reason": "The dark palette, flowing bands, and numbered two-column legend make this more distinctive, while all headline metrics and category values remain visible. The bands do not clearly encode the stated amounts, so their prominence can suggest a quantitative comparison the legend carries more reliably.",
+            "repair": "Make category sizes visibly proportional to their values, or reduce the bands to a clearly decorative accent and state that they are not to scale beside the graphic. Retain the complete legend and keep the headline metrics visually independent."
+          }
+        ]
+      },
+      "status": "REVISE"
+    }
+  ],
+  "reviewErrors": []
+}

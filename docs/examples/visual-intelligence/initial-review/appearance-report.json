@@ -1,0 +1,178 @@
+{
+  "scope": "Two separate AI sessions per domain; actual digest-verified stills/keyframes. Not human, full motion, independent holdout or native baseline acceptance. All tasks retained.",
+  "total": 1,
+  "pass": 0,
+  "complete": 0,
+  "formalStatus": "INCOMPLETE",
+  "byDomain": {
+    "data": {
+      "total": 1,
+      "rated": 0,
+      "pass": 0,
+      "mean": null
+    }
+  },
+  "rows": [
+    {
+      "id": "VR01",
+      "domain": "data",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "VR01",
+          "origin": "current",
+          "digest": "1850ae556f1553ec245a30e6c107c8eb599859f41d52ffb8f11b8d159f808144",
+          "status": "REJECTED",
+          "mean": 64.5,
+          "min": 62,
+          "weak": [
+            "composition"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": true,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "data-critic-2",
+              "digest": "1850ae556f1553ec245a30e6c107c8eb599859f41d52ffb8f11b8d159f808144",
+              "scores": {
+                "accuracy": 2,
+                "originality": 4,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 3,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 3,
+                "depth": 3,
+                "rhythm": 4,
+                "originality": 4
+              },
+              "factError": true,
+              "reason": "The dark palette and flowing layered form make the page distinctive, and all three independent headline metrics and all 12 category values appear. The required date range is missing. The caption says band area is proportional to value, but the bands look similarly thick despite values ranging from 8.31 GB to 0.47 GB, so the visual encoding contradicts that claim.",
+              "repair": "Add “2026.11.11–12.11” and replace the proportional-area claim with a clear note that the curves are decorative, or scale band thickness/area faithfully to each value."
+            },
+            {
+              "reviewerId": "data-critic-1",
+              "digest": "1850ae556f1553ec245a30e6c107c8eb599859f41d52ffb8f11b8d159f808144",
+              "scores": {
+                "accuracy": 2,
+                "originality": 4,
+                "composition": 3,
+                "impact": 4,
+                "clarity": 2,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 4,
+                "form": 4,
+                "material": 3,
+                "depth": 3,
+                "rhythm": 4,
+                "originality": 4
+              },
+              "factError": true,
+              "reason": "The flowing layered form is distinctive and the independent headline metrics and all 12 category values appear. But the chart says band area is proportional to the values, while the visible band widths do not clearly encode those values; the 8.31 GB band, for example, is not visibly scaled against the smaller categories. The required date range is also absent from the artwork.",
+              "repair": "Add “2026.11.11–12.11.” Make the bands accurately proportional and label their scale, or remove the proportionality claim and present the categories as a clearly non-quantitative visual alongside a precise bar chart."
+            }
+          ]
+        },
+        {
+          "id": "VR01",
+          "origin": "prior",
+          "digest": "bce57c6df5155ae9b04ab99220da27266d4456d5436e22e5a22350e026763177",
+          "status": "REJECTED",
+          "mean": 65.5,
+          "min": 65,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": true,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "data-critic-2",
+              "digest": "bce57c6df5155ae9b04ab99220da27266d4456d5436e22e5a22350e026763177",
+              "scores": {
+                "accuracy": 4,
+                "originality": 2,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 3,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 2,
+                "form": 3,
+                "material": 2,
+                "depth": 2,
+                "rhythm": 3,
+                "originality": 2
+              },
+              "factError": true,
+              "reason": "The sorted horizontal bars communicate the category ranking and values clearly, and all three independent headline metrics are separated above them. The required date range is missing. The plain gray bars on white are legible but generic and give the subject little visual character.",
+              "repair": "Add “2026.11.11–12.11” and give the chart a restrained storage-specific visual treatment while keeping the direct bar-to-value comparison."
+            },
+            {
+              "reviewerId": "data-critic-1",
+              "digest": "bce57c6df5155ae9b04ab99220da27266d4456d5436e22e5a22350e026763177",
+              "scores": {
+                "accuracy": 4,
+                "originality": 2,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 3,
+                "form": 3,
+                "material": 2,
+                "depth": 2,
+                "rhythm": 4,
+                "originality": 2
+              },
+              "factError": true,
+              "reason": "The independent headline figures are clearly separated, and all 12 category names and exact values are present in a readable, plausibly scaled bar chart. The required date range is missing. The conventional bars are effective and orderly but give the subject little visual character.",
+              "repair": "Add “2026.11.11–12.11.” Keep the accurate bar lengths and values, and introduce a restrained storage or file-organization motif that adds subject specificity without implying the independent headline metrics are part of the category total."
+            }
+          ]
+        }
+      ],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    }
+  ],
+  "reviewErrors": []
+}

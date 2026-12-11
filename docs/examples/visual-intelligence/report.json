@@ -1,0 +1,87 @@
+{
+  "cases": [
+    {
+      "width": 1120,
+      "id": "atlas-organic",
+      "shape": "path",
+      "exactMarks": 12,
+      "frame": {
+        "file": "storage-atlas-organic-1120.png",
+        "sha256": "7b0d7135646a26ab13d3034e2f34c84af6f4352c8fbe460679566651a0528881",
+        "width": 980,
+        "height": 1083
+      }
+    },
+    {
+      "width": 1120,
+      "id": "atlas-grid",
+      "shape": "rect",
+      "exactMarks": 12,
+      "frame": {
+        "file": "storage-atlas-grid-1120.png",
+        "sha256": "557cb8655ddf773e691bc932842aa0b8910ae9acdc1f4746ca660727c35995f1",
+        "width": 980,
+        "height": 1083
+      }
+    },
+    {
+      "width": 1120,
+      "id": "atlas-radial",
+      "shape": "circle",
+      "exactMarks": 12,
+      "frame": {
+        "file": "storage-atlas-radial-1120.png",
+        "sha256": "edb027946bf0206055caeaca3b8cac09565fafba4642bb5d6fd29ef986b16d1d",
+        "width": 980,
+        "height": 1083
+      }
+    },
+    {
+      "width": 390,
+      "id": "atlas-organic",
+      "shape": "path",
+      "exactMarks": 12,
+      "frame": {
+        "file": "storage-atlas-organic-390.png",
+        "sha256": "eb3949c720c688aa3e4c0fca251a0d1ca2821a5d8a4f063698f82cc403e6f1b6",
+        "width": 366,
+        "height": 867
+      }
+    },
+    {
+      "width": 390,
+      "id": "atlas-grid",
+      "shape": "rect",
+      "exactMarks": 12,
+      "frame": {
+        "file": "storage-atlas-grid-390.png",
+        "sha256": "87e12d2e83cb572b574b2c925cde99ae6fd0c1b8c94e372cd906b6e8a905cf95",
+        "width": 366,
+        "height": 867
+      }
+    },
+    {
+      "width": 390,
+      "id": "atlas-radial",
+      "shape": "circle",
+      "exactMarks": 12,
+      "frame": {
+        "file": "storage-atlas-radial-390.png",
+        "sha256": "52497d4418fc033dbbf9c8ab7ff0c415f351ceb9367ba810ae92859c7b89b635",
+        "width": 366,
+        "height": 867
+      }
+    }
+  ],
+  "baseline": {
+    "scope": "Reconstructed conventional chart from the same visible data, not original plugin input",
+    "version": "0.28.0",
+    "frame": {
+      "file": "storage-before.png",
+      "sha256": "dd96e7803de66db5fae082f97c4247fc6c613115c15d1965c6b70dbe56e50346",
+      "width": 980,
+      "height": 1001
+    }
+  },
+  "retiredPlan": true
+}

@@ -1,0 +1,8 @@
+[
+  {
+    "id": "VR01",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "Visualize the following supplied storage analysis (not total disk capacity, no unprovided causal claims). 2026.11.11–12.11. Independent metrics: 清理后可用空间（实测） 34.8 GB; 已删除镜像 19.4 GB; 近期新建文件（约） 37.4 GB. Recent file categories and exact GB values: 发布及工作树 8.31; 浏览器缓存及网站数据 5.41; 代码助手项目历史 3.58; 代码助手及运行环境 3.42; npm 缓存 3.25; Python 缓存 3.08; Downloads 2.76; 模型缓存 2.4; 视频剪辑数据 1.78; 桌面助手 1.71; Playwright 1.2; 其他日志及运行数据 0.47. Make a professional clear original visual, preserve every value and distinguish independent headline metrics."
+  }
+]

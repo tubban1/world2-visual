@@ -1,0 +1,2593 @@
+{
+  "mode": "brief",
+  "document": {
+    "title": "Mac 存储：空间去了哪里？",
+    "summary": "2026.11.11—12.11；用户报告中的可见数据。各类别为近期新建文件；清理后可用空间、已删除镜像和近期新建文件不是同一个总量的组成部分。",
+    "language": "zh",
+    "style": "clean",
+    "art": {
+      "paper": "#10252F",
+      "ink": "#F0E7D6",
+      "font": "system",
+      "texture": "none",
+      "textureStrength": 0.035,
+      "seed": 1
+    },
+    "datasets": [
+      {
+        "id": "recent",
+        "type": "series",
+        "label": "最近一个月新增文件",
+        "unit": "GB",
+        "status": "supplied",
+        "ordered": false,
+        "rows": [
+          {
+            "id": "r1",
+            "label": "发布及工作树",
+            "value": 8.31,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r2",
+            "label": "浏览器缓存及网站数据",
+            "value": 5.41,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r3",
+            "label": "代码助手项目历史",
+            "value": 3.58,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r4",
+            "label": "代码助手及运行环境",
+            "value": 3.42,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r5",
+            "label": "npm 缓存",
+            "value": 3.25,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r6",
+            "label": "Python 缓存",
+            "value": 3.08,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r7",
+            "label": "Downloads",
+            "value": 2.76,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r8",
+            "label": "模型缓存",
+            "value": 2.4,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r9",
+            "label": "视频剪辑数据",
+            "value": 1.78,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r10",
+            "label": "桌面助手",
+            "value": 1.71,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r11",
+            "label": "Playwright",
+            "value": 1.2,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r12",
+            "label": "其他日志及运行数据",
+            "value": 0.47,
+            "refs": [
+              "report"
+            ]
+          }
+        ],
+        "refs": []
+      }
+    ],
+    "channels": [],
+    "canvas": {
+      "width": 960,
+      "height": 1060
+    },
+    "elements": [
+      {
+        "id": "visual-claim",
+        "x": 40,
+        "y": 24,
+        "w": 880,
+        "h": 82,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "最近一个月，空间去了哪里？",
+        "size": 38,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "scope-label",
+        "x": 40,
+        "y": 102,
+        "w": 880,
+        "h": 32,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "2026.11.11—12.11｜报告可见数据",
+        "size": 22,
+        "weight": "regular",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "context-value-0",
+        "x": 40,
+        "y": 153,
+        "w": 283.3333333333333,
+        "h": 53,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "34.8 GB",
+        "size": 36,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "context-label-0",
+        "x": 40,
+        "y": 208,
+        "w": 283.3333333333333,
+        "h": 43,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "清理后可用空间（实测）",
+        "size": 22,
+        "weight": "medium",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "context-value-1",
+        "x": 333.3333333333333,
+        "y": 153,
+        "w": 283.3333333333333,
+        "h": 53,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "19.4 GB",
+        "size": 36,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "context-label-1",
+        "x": 333.3333333333333,
+        "y": 208,
+        "w": 283.3333333333333,
+        "h": 43,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "已删除镜像",
+        "size": 22,
+        "weight": "medium",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "context-value-2",
+        "x": 626.6666666666666,
+        "y": 153,
+        "w": 283.3333333333333,
+        "h": 53,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "37.4 GB",
+        "size": 36,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "context-label-2",
+        "x": 626.6666666666666,
+        "y": 208,
+        "w": 283.3333333333333,
+        "h": 43,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "近期新建文件（约）",
+        "size": 22,
+        "weight": "medium",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "dataset-title",
+        "x": 40,
+        "y": 256,
+        "w": 880,
+        "h": 33,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "最近一个月新增文件",
+        "size": 26,
+        "weight": "medium",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "data",
+        "x": 40,
+        "y": 294,
+        "w": 880,
+        "h": 700,
+        "tone": "ink",
+        "refs": [],
+        "kind": "dataArt",
+        "label": "最近一个月新增文件",
+        "dataset": "recent",
+        "mapping": "magnitude_atlas",
+        "showChanges": true,
+        "fiberStyle": "orbit",
+        "colors": [
+          "#3C999B",
+          "#C38E57",
+          "#648EB1",
+          "#9F7896",
+          "#719A80",
+          "#BDA17B",
+          "#7C86AF",
+          "#83AAB1"
+        ],
+        "layout": "organic",
+        "animate": false,
+        "seed": 1
+      },
+      {
+        "id": "reading-note",
+        "x": 40,
+        "y": 1004,
+        "w": 880,
+        "h": 42,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "仅比较所列数值，不推断完整总体。",
+        "size": 20,
+        "weight": "regular",
+        "align": "left",
+        "accent": "none"
+      }
+    ],
+    "steps": [],
+    "sources": [
+      {
+        "id": "report",
+        "label": "用户提供的存储分析图（可见部分，分类名称已泛化）"
+      }
+    ]
+  },
+  "directorReport": {
+    "method": "magnitude-atlas-routing",
+    "selected": "atlas-organic",
+    "candidates": [
+      {
+        "id": "atlas-organic",
+        "mapping": "magnitude_atlas",
+        "concept": "空间流层",
+        "score": 10,
+        "fit": 12,
+        "preference": 0,
+        "warnings": 2,
+        "repairChanges": 0
+      },
+      {
+        "id": "atlas-grid",
+        "mapping": "magnitude_atlas",
+        "concept": "空间分区图",
+        "score": 8,
+        "fit": 12,
+        "preference": 0,
+        "warnings": 2,
+        "repairChanges": 0
+      },
+      {
+        "id": "atlas-radial",
+        "mapping": "magnitude_atlas",
+        "concept": "聚合星群",
+        "score": 6,
+        "fit": 12,
+        "preference": 0,
+        "warnings": 2,
+        "repairChanges": 0
+      }
+    ],
+    "limits": "Three distinct exact magnitude encodings. Layout fit is not an aesthetic score. All supplied rows and independent context values retained; no inferred total capacity. Actual render review required."
+  },
+  "candidateSet": [
+    {
+      "id": "atlas-organic",
+      "concept": "空间流层",
+      "document": {
+        "title": "Mac 存储：空间去了哪里？",
+        "summary": "2026.11.11—12.11；用户报告中的可见数据。各类别为近期新建文件；清理后可用空间、已删除镜像和近期新建文件不是同一个总量的组成部分。",
+        "language": "zh",
+        "style": "clean",
+        "art": {
+          "paper": "#10252F",
+          "ink": "#F0E7D6",
+          "font": "system",
+          "texture": "none",
+          "textureStrength": 0.035,
+          "seed": 1
+        },
+        "datasets": [
+          {
+            "id": "recent",
+            "type": "series",
+            "label": "最近一个月新增文件",
+            "unit": "GB",
+            "status": "supplied",
+            "ordered": false,
+            "rows": [
+              {
+                "id": "r1",
+                "label": "发布及工作树",
+                "value": 8.31,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r2",
+                "label": "浏览器缓存及网站数据",
+                "value": 5.41,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r3",
+                "label": "代码助手项目历史",
+                "value": 3.58,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r4",
+                "label": "代码助手及运行环境",
+                "value": 3.42,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r5",
+                "label": "npm 缓存",
+                "value": 3.25,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r6",
+                "label": "Python 缓存",
+                "value": 3.08,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r7",
+                "label": "Downloads",
+                "value": 2.76,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r8",
+                "label": "模型缓存",
+                "value": 2.4,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r9",
+                "label": "视频剪辑数据",
+                "value": 1.78,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r10",
+                "label": "桌面助手",
+                "value": 1.71,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r11",
+                "label": "Playwright",
+                "value": 1.2,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r12",
+                "label": "其他日志及运行数据",
+                "value": 0.47,
+                "refs": [
+                  "report"
+                ]
+              }
+            ],
+            "refs": []
+          }
+        ],
+        "channels": [],
+        "canvas": {
+          "width": 960,
+          "height": 1060
+        },
+        "elements": [
+          {
+            "id": "visual-claim",
+            "x": 40,
+            "y": 24,
+            "w": 880,
+            "h": 82,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "最近一个月，空间去了哪里？",
+            "size": 38,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "scope-label",
+            "x": 40,
+            "y": 102,
+            "w": 880,
+            "h": 32,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "2026.11.11—12.11｜报告可见数据",
+            "size": 22,
+            "weight": "regular",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-value-0",
+            "x": 40,
+            "y": 153,
+            "w": 283.3333333333333,
+            "h": 53,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "34.8 GB",
+            "size": 36,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-label-0",
+            "x": 40,
+            "y": 208,
+            "w": 283.3333333333333,
+            "h": 43,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "清理后可用空间（实测）",
+            "size": 22,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-value-1",
+            "x": 333.3333333333333,
+            "y": 153,
+            "w": 283.3333333333333,
+            "h": 53,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "19.4 GB",
+            "size": 36,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-label-1",
+            "x": 333.3333333333333,
+            "y": 208,
+            "w": 283.3333333333333,
+            "h": 43,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "已删除镜像",
+            "size": 22,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-value-2",
+            "x": 626.6666666666666,
+            "y": 153,
+            "w": 283.3333333333333,
+            "h": 53,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "37.4 GB",
+            "size": 36,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-label-2",
+            "x": 626.6666666666666,
+            "y": 208,
+            "w": 283.3333333333333,
+            "h": 43,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "近期新建文件（约）",
+            "size": 22,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "dataset-title",
+            "x": 40,
+            "y": 256,
+            "w": 880,
+            "h": 33,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "最近一个月新增文件",
+            "size": 26,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "data",
+            "x": 40,
+            "y": 294,
+            "w": 880,
+            "h": 700,
+            "tone": "ink",
+            "refs": [],
+            "kind": "dataArt",
+            "label": "最近一个月新增文件",
+            "dataset": "recent",
+            "mapping": "magnitude_atlas",
+            "showChanges": true,
+            "fiberStyle": "orbit",
+            "colors": [
+              "#3C999B",
+              "#C38E57",
+              "#648EB1",
+              "#9F7896",
+              "#719A80",
+              "#BDA17B",
+              "#7C86AF",
+              "#83AAB1"
+            ],
+            "layout": "organic",
+            "animate": false,
+            "seed": 1
+          },
+          {
+            "id": "reading-note",
+            "x": 40,
+            "y": 1004,
+            "w": 880,
+            "h": 42,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "仅比较所列数值，不推断完整总体。",
+            "size": 20,
+            "weight": "regular",
+            "align": "left",
+            "accent": "none"
+          }
+        ],
+        "steps": [],
+        "sources": [
+          {
+            "id": "report",
+            "label": "用户提供的存储分析图（可见部分，分类名称已泛化）"
+          }
+        ]
+      },
+      "portrait": {
+        "title": "Mac 存储：空间去了哪里？",
+        "summary": "2026.11.11—12.11；用户报告中的可见数据。各类别为近期新建文件；清理后可用空间、已删除镜像和近期新建文件不是同一个总量的组成部分。",
+        "language": "zh",
+        "style": "clean",
+        "art": {
+          "paper": "#10252F",
+          "ink": "#F0E7D6",
+          "font": "system",
+          "texture": "none",
+          "textureStrength": 0.035,
+          "seed": 1
+        },
+        "datasets": [
+          {
+            "id": "recent",
+            "type": "series",
+            "label": "最近一个月新增文件",
+            "unit": "GB",
+            "status": "supplied",
+            "ordered": false,
+            "rows": [
+              {
+                "id": "r1",
+                "label": "发布及工作树",
+                "value": 8.31,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r2",
+                "label": "浏览器缓存及网站数据",
+                "value": 5.41,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r3",
+                "label": "代码助手项目历史",
+                "value": 3.58,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r4",
+                "label": "代码助手及运行环境",
+                "value": 3.42,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r5",
+                "label": "npm 缓存",
+                "value": 3.25,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r6",
+                "label": "Python 缓存",
+                "value": 3.08,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r7",
+                "label": "Downloads",
+                "value": 2.76,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r8",
+                "label": "模型缓存",
+                "value": 2.4,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r9",
+                "label": "视频剪辑数据",
+                "value": 1.78,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r10",
+                "label": "桌面助手",
+                "value": 1.71,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r11",
+                "label": "Playwright",
+                "value": 1.2,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r12",
+                "label": "其他日志及运行数据",
+                "value": 0.47,
+                "refs": [
+                  "report"
+                ]
+              }
+            ],
+            "refs": []
+          }
+        ],
+        "channels": [],
+        "canvas": {
+          "width": 600,
+          "height": 1420
+        },
+        "elements": [
+          {
+            "id": "visual-claim",
+            "x": 24,
+            "y": 24,
+            "w": 552,
+            "h": 82,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "最近一个月，空间去了哪里？",
+            "size": 32,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "scope-label",
+            "x": 24,
+            "y": 102,
+            "w": 552,
+            "h": 32,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "2026.11.11—12.11｜报告可见数据",
+            "size": 20,
+            "weight": "regular",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-value-0",
+            "x": 24,
+            "y": 153,
+            "w": 174,
+            "h": 53,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "34.8 GB",
+            "size": 28,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-label-0",
+            "x": 24,
+            "y": 208,
+            "w": 174,
+            "h": 43,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "清理后可用空间（实测）",
+            "size": 19,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-value-1",
+            "x": 208,
+            "y": 153,
+            "w": 174,
+            "h": 53,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "19.4 GB",
+            "size": 28,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-label-1",
+            "x": 208,
+            "y": 208,
+            "w": 174,
+            "h": 43,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "已删除镜像",
+            "size": 19,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-value-2",
+            "x": 392,
+            "y": 153,
+            "w": 174,
+            "h": 53,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "37.4 GB",
+            "size": 28,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-label-2",
+            "x": 392,
+            "y": 208,
+            "w": 174,
+            "h": 43,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "近期新建文件（约）",
+            "size": 19,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "dataset-title",
+            "x": 24,
+            "y": 256,
+            "w": 552,
+            "h": 33,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "最近一个月新增文件",
+            "size": 22,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "data",
+            "x": 24,
+            "y": 294,
+            "w": 552,
+            "h": 1060,
+            "tone": "ink",
+            "refs": [],
+            "kind": "dataArt",
+            "label": "最近一个月新增文件",
+            "dataset": "recent",
+            "mapping": "magnitude_atlas",
+            "showChanges": true,
+            "fiberStyle": "orbit",
+            "colors": [
+              "#3C999B",
+              "#C38E57",
+              "#648EB1",
+              "#9F7896",
+              "#719A80",
+              "#BDA17B",
+              "#7C86AF",
+              "#83AAB1"
+            ],
+            "layout": "organic",
+            "animate": false,
+            "seed": 1
+          },
+          {
+            "id": "reading-note",
+            "x": 24,
+            "y": 1364,
+            "w": 552,
+            "h": 42,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "仅比较所列数值，不推断完整总体。",
+            "size": 19,
+            "weight": "regular",
+            "align": "left",
+            "accent": "none"
+          }
+        ],
+        "steps": [],
+        "sources": [
+          {
+            "id": "report",
+            "label": "用户提供的存储分析图（可见部分，分类名称已泛化）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "atlas-grid",
+      "concept": "空间分区图",
+      "document": {
+        "title": "Mac 存储：空间去了哪里？",
+        "summary": "2026.11.11—12.11；用户报告中的可见数据。各类别为近期新建文件；清理后可用空间、已删除镜像和近期新建文件不是同一个总量的组成部分。",
+        "language": "zh",
+        "style": "clean",
+        "art": {
+          "paper": "#F3EEE3",
+          "ink": "#243A40",
+          "font": "system",
+          "texture": "none",
+          "textureStrength": 0.035,
+          "seed": 1
+        },
+        "datasets": [
+          {
+            "id": "recent",
+            "type": "series",
+            "label": "最近一个月新增文件",
+            "unit": "GB",
+            "status": "supplied",
+            "ordered": false,
+            "rows": [
+              {
+                "id": "r1",
+                "label": "发布及工作树",
+                "value": 8.31,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r2",
+                "label": "浏览器缓存及网站数据",
+                "value": 5.41,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r3",
+                "label": "代码助手项目历史",
+                "value": 3.58,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r4",
+                "label": "代码助手及运行环境",
+                "value": 3.42,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r5",
+                "label": "npm 缓存",
+                "value": 3.25,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r6",
+                "label": "Python 缓存",
+                "value": 3.08,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r7",
+                "label": "Downloads",
+                "value": 2.76,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r8",
+                "label": "模型缓存",
+                "value": 2.4,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r9",
+                "label": "视频剪辑数据",
+                "value": 1.78,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r10",
+                "label": "桌面助手",
+                "value": 1.71,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r11",
+                "label": "Playwright",
+                "value": 1.2,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r12",
+                "label": "其他日志及运行数据",
+                "value": 0.47,
+                "refs": [
+                  "report"
+                ]
+              }
+            ],
+            "refs": []
+          }
+        ],
+        "channels": [],
+        "canvas": {
+          "width": 960,
+          "height": 1060
+        },
+        "elements": [
+          {
+            "id": "visual-claim",
+            "x": 40,
+            "y": 24,
+            "w": 880,
+            "h": 82,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "最近一个月，空间去了哪里？",
+            "size": 38,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "scope-label",
+            "x": 40,
+            "y": 102,
+            "w": 880,
+            "h": 32,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "2026.11.11—12.11｜报告可见数据",
+            "size": 22,
+            "weight": "regular",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-value-0",
+            "x": 40,
+            "y": 153,
+            "w": 283.3333333333333,
+            "h": 53,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "34.8 GB",
+            "size": 36,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-label-0",
+            "x": 40,
+            "y": 208,
+            "w": 283.3333333333333,
+            "h": 43,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "清理后可用空间（实测）",
+            "size": 22,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-value-1",
+            "x": 333.3333333333333,
+            "y": 153,
+            "w": 283.3333333333333,
+            "h": 53,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "19.4 GB",
+            "size": 36,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-label-1",
+            "x": 333.3333333333333,
+            "y": 208,
+            "w": 283.3333333333333,
+            "h": 43,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "已删除镜像",
+            "size": 22,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-value-2",
+            "x": 626.6666666666666,
+            "y": 153,
+            "w": 283.3333333333333,
+            "h": 53,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "37.4 GB",
+            "size": 36,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-label-2",
+            "x": 626.6666666666666,
+            "y": 208,
+            "w": 283.3333333333333,
+            "h": 43,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "近期新建文件（约）",
+            "size": 22,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "dataset-title",
+            "x": 40,
+            "y": 256,
+            "w": 880,
+            "h": 33,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "最近一个月新增文件",
+            "size": 26,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "data",
+            "x": 40,
+            "y": 294,
+            "w": 880,
+            "h": 700,
+            "tone": "ink",
+            "refs": [],
+            "kind": "dataArt",
+            "label": "最近一个月新增文件",
+            "dataset": "recent",
+            "mapping": "magnitude_atlas",
+            "showChanges": true,
+            "fiberStyle": "orbit",
+            "colors": [
+              "#3C999B",
+              "#C38E57",
+              "#648EB1",
+              "#9F7896",
+              "#719A80",
+              "#BDA17B",
+              "#7C86AF",
+              "#83AAB1"
+            ],
+            "layout": "grid",
+            "animate": false,
+            "seed": 1
+          },
+          {
+            "id": "reading-note",
+            "x": 40,
+            "y": 1004,
+            "w": 880,
+            "h": 42,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "仅比较所列数值，不推断完整总体。",
+            "size": 20,
+            "weight": "regular",
+            "align": "left",
+            "accent": "none"
+          }
+        ],
+        "steps": [],
+        "sources": [
+          {
+            "id": "report",
+            "label": "用户提供的存储分析图（可见部分，分类名称已泛化）"
+          }
+        ]
+      },
+      "portrait": {
+        "title": "Mac 存储：空间去了哪里？",
+        "summary": "2026.11.11—12.11；用户报告中的可见数据。各类别为近期新建文件；清理后可用空间、已删除镜像和近期新建文件不是同一个总量的组成部分。",
+        "language": "zh",
+        "style": "clean",
+        "art": {
+          "paper": "#F3EEE3",
+          "ink": "#243A40",
+          "font": "system",
+          "texture": "none",
+          "textureStrength": 0.035,
+          "seed": 1
+        },
+        "datasets": [
+          {
+            "id": "recent",
+            "type": "series",
+            "label": "最近一个月新增文件",
+            "unit": "GB",
+            "status": "supplied",
+            "ordered": false,
+            "rows": [
+              {
+                "id": "r1",
+                "label": "发布及工作树",
+                "value": 8.31,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r2",
+                "label": "浏览器缓存及网站数据",
+                "value": 5.41,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r3",
+                "label": "代码助手项目历史",
+                "value": 3.58,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r4",
+                "label": "代码助手及运行环境",
+                "value": 3.42,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r5",
+                "label": "npm 缓存",
+                "value": 3.25,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r6",
+                "label": "Python 缓存",
+                "value": 3.08,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r7",
+                "label": "Downloads",
+                "value": 2.76,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r8",
+                "label": "模型缓存",
+                "value": 2.4,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r9",
+                "label": "视频剪辑数据",
+                "value": 1.78,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r10",
+                "label": "桌面助手",
+                "value": 1.71,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r11",
+                "label": "Playwright",
+                "value": 1.2,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r12",
+                "label": "其他日志及运行数据",
+                "value": 0.47,
+                "refs": [
+                  "report"
+                ]
+              }
+            ],
+            "refs": []
+          }
+        ],
+        "channels": [],
+        "canvas": {
+          "width": 600,
+          "height": 1420
+        },
+        "elements": [
+          {
+            "id": "visual-claim",
+            "x": 24,
+            "y": 24,
+            "w": 552,
+            "h": 82,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "最近一个月，空间去了哪里？",
+            "size": 32,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "scope-label",
+            "x": 24,
+            "y": 102,
+            "w": 552,
+            "h": 32,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "2026.11.11—12.11｜报告可见数据",
+            "size": 20,
+            "weight": "regular",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-value-0",
+            "x": 24,
+            "y": 153,
+            "w": 174,
+            "h": 53,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "34.8 GB",
+            "size": 28,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-label-0",
+            "x": 24,
+            "y": 208,
+            "w": 174,
+            "h": 43,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "清理后可用空间（实测）",
+            "size": 19,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-value-1",
+            "x": 208,
+            "y": 153,
+            "w": 174,
+            "h": 53,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "19.4 GB",
+            "size": 28,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-label-1",
+            "x": 208,
+            "y": 208,
+            "w": 174,
+            "h": 43,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "已删除镜像",
+            "size": 19,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-value-2",
+            "x": 392,
+            "y": 153,
+            "w": 174,
+            "h": 53,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "37.4 GB",
+            "size": 28,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-label-2",
+            "x": 392,
+            "y": 208,
+            "w": 174,
+            "h": 43,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "近期新建文件（约）",
+            "size": 19,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "dataset-title",
+            "x": 24,
+            "y": 256,
+            "w": 552,
+            "h": 33,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "最近一个月新增文件",
+            "size": 22,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "data",
+            "x": 24,
+            "y": 294,
+            "w": 552,
+            "h": 1060,
+            "tone": "ink",
+            "refs": [],
+            "kind": "dataArt",
+            "label": "最近一个月新增文件",
+            "dataset": "recent",
+            "mapping": "magnitude_atlas",
+            "showChanges": true,
+            "fiberStyle": "orbit",
+            "colors": [
+              "#3C999B",
+              "#C38E57",
+              "#648EB1",
+              "#9F7896",
+              "#719A80",
+              "#BDA17B",
+              "#7C86AF",
+              "#83AAB1"
+            ],
+            "layout": "grid",
+            "animate": false,
+            "seed": 1
+          },
+          {
+            "id": "reading-note",
+            "x": 24,
+            "y": 1364,
+            "w": 552,
+            "h": 42,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "仅比较所列数值，不推断完整总体。",
+            "size": 19,
+            "weight": "regular",
+            "align": "left",
+            "accent": "none"
+          }
+        ],
+        "steps": [],
+        "sources": [
+          {
+            "id": "report",
+            "label": "用户提供的存储分析图（可见部分，分类名称已泛化）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "atlas-radial",
+      "concept": "聚合星群",
+      "document": {
+        "title": "Mac 存储：空间去了哪里？",
+        "summary": "2026.11.11—12.11；用户报告中的可见数据。各类别为近期新建文件；清理后可用空间、已删除镜像和近期新建文件不是同一个总量的组成部分。",
+        "language": "zh",
+        "style": "clean",
+        "art": {
+          "paper": "#F3EEE3",
+          "ink": "#243A40",
+          "font": "system",
+          "texture": "none",
+          "textureStrength": 0.035,
+          "seed": 1
+        },
+        "datasets": [
+          {
+            "id": "recent",
+            "type": "series",
+            "label": "最近一个月新增文件",
+            "unit": "GB",
+            "status": "supplied",
+            "ordered": false,
+            "rows": [
+              {
+                "id": "r1",
+                "label": "发布及工作树",
+                "value": 8.31,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r2",
+                "label": "浏览器缓存及网站数据",
+                "value": 5.41,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r3",
+                "label": "代码助手项目历史",
+                "value": 3.58,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r4",
+                "label": "代码助手及运行环境",
+                "value": 3.42,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r5",
+                "label": "npm 缓存",
+                "value": 3.25,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r6",
+                "label": "Python 缓存",
+                "value": 3.08,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r7",
+                "label": "Downloads",
+                "value": 2.76,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r8",
+                "label": "模型缓存",
+                "value": 2.4,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r9",
+                "label": "视频剪辑数据",
+                "value": 1.78,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r10",
+                "label": "桌面助手",
+                "value": 1.71,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r11",
+                "label": "Playwright",
+                "value": 1.2,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r12",
+                "label": "其他日志及运行数据",
+                "value": 0.47,
+                "refs": [
+                  "report"
+                ]
+              }
+            ],
+            "refs": []
+          }
+        ],
+        "channels": [],
+        "canvas": {
+          "width": 960,
+          "height": 1060
+        },
+        "elements": [
+          {
+            "id": "visual-claim",
+            "x": 40,
+            "y": 24,
+            "w": 880,
+            "h": 82,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "最近一个月，空间去了哪里？",
+            "size": 38,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "scope-label",
+            "x": 40,
+            "y": 102,
+            "w": 880,
+            "h": 32,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "2026.11.11—12.11｜报告可见数据",
+            "size": 22,
+            "weight": "regular",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-value-0",
+            "x": 40,
+            "y": 153,
+            "w": 283.3333333333333,
+            "h": 53,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "34.8 GB",
+            "size": 36,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-label-0",
+            "x": 40,
+            "y": 208,
+            "w": 283.3333333333333,
+            "h": 43,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "清理后可用空间（实测）",
+            "size": 22,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-value-1",
+            "x": 333.3333333333333,
+            "y": 153,
+            "w": 283.3333333333333,
+            "h": 53,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "19.4 GB",
+            "size": 36,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-label-1",
+            "x": 333.3333333333333,
+            "y": 208,
+            "w": 283.3333333333333,
+            "h": 43,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "已删除镜像",
+            "size": 22,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-value-2",
+            "x": 626.6666666666666,
+            "y": 153,
+            "w": 283.3333333333333,
+            "h": 53,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "37.4 GB",
+            "size": 36,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-label-2",
+            "x": 626.6666666666666,
+            "y": 208,
+            "w": 283.3333333333333,
+            "h": 43,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "近期新建文件（约）",
+            "size": 22,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "dataset-title",
+            "x": 40,
+            "y": 256,
+            "w": 880,
+            "h": 33,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "最近一个月新增文件",
+            "size": 26,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "data",
+            "x": 40,
+            "y": 294,
+            "w": 880,
+            "h": 700,
+            "tone": "ink",
+            "refs": [],
+            "kind": "dataArt",
+            "label": "最近一个月新增文件",
+            "dataset": "recent",
+            "mapping": "magnitude_atlas",
+            "showChanges": true,
+            "fiberStyle": "orbit",
+            "colors": [
+              "#3C999B",
+              "#C38E57",
+              "#648EB1",
+              "#9F7896",
+              "#719A80",
+              "#BDA17B",
+              "#7C86AF",
+              "#83AAB1"
+            ],
+            "layout": "radial",
+            "animate": false,
+            "seed": 1
+          },
+          {
+            "id": "reading-note",
+            "x": 40,
+            "y": 1004,
+            "w": 880,
+            "h": 42,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "仅比较所列数值，不推断完整总体。",
+            "size": 20,
+            "weight": "regular",
+            "align": "left",
+            "accent": "none"
+          }
+        ],
+        "steps": [],
+        "sources": [
+          {
+            "id": "report",
+            "label": "用户提供的存储分析图（可见部分，分类名称已泛化）"
+          }
+        ]
+      },
+      "portrait": {
+        "title": "Mac 存储：空间去了哪里？",
+        "summary": "2026.11.11—12.11；用户报告中的可见数据。各类别为近期新建文件；清理后可用空间、已删除镜像和近期新建文件不是同一个总量的组成部分。",
+        "language": "zh",
+        "style": "clean",
+        "art": {
+          "paper": "#F3EEE3",
+          "ink": "#243A40",
+          "font": "system",
+          "texture": "none",
+          "textureStrength": 0.035,
+          "seed": 1
+        },
+        "datasets": [
+          {
+            "id": "recent",
+            "type": "series",
+            "label": "最近一个月新增文件",
+            "unit": "GB",
+            "status": "supplied",
+            "ordered": false,
+            "rows": [
+              {
+                "id": "r1",
+                "label": "发布及工作树",
+                "value": 8.31,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r2",
+                "label": "浏览器缓存及网站数据",
+                "value": 5.41,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r3",
+                "label": "代码助手项目历史",
+                "value": 3.58,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r4",
+                "label": "代码助手及运行环境",
+                "value": 3.42,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r5",
+                "label": "npm 缓存",
+                "value": 3.25,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r6",
+                "label": "Python 缓存",
+                "value": 3.08,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r7",
+                "label": "Downloads",
+                "value": 2.76,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r8",
+                "label": "模型缓存",
+                "value": 2.4,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r9",
+                "label": "视频剪辑数据",
+                "value": 1.78,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r10",
+                "label": "桌面助手",
+                "value": 1.71,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r11",
+                "label": "Playwright",
+                "value": 1.2,
+                "refs": [
+                  "report"
+                ]
+              },
+              {
+                "id": "r12",
+                "label": "其他日志及运行数据",
+                "value": 0.47,
+                "refs": [
+                  "report"
+                ]
+              }
+            ],
+            "refs": []
+          }
+        ],
+        "channels": [],
+        "canvas": {
+          "width": 600,
+          "height": 1420
+        },
+        "elements": [
+          {
+            "id": "visual-claim",
+            "x": 24,
+            "y": 24,
+            "w": 552,
+            "h": 82,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "最近一个月，空间去了哪里？",
+            "size": 32,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "scope-label",
+            "x": 24,
+            "y": 102,
+            "w": 552,
+            "h": 32,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "2026.11.11—12.11｜报告可见数据",
+            "size": 20,
+            "weight": "regular",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-value-0",
+            "x": 24,
+            "y": 153,
+            "w": 174,
+            "h": 53,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "34.8 GB",
+            "size": 28,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-label-0",
+            "x": 24,
+            "y": 208,
+            "w": 174,
+            "h": 43,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "清理后可用空间（实测）",
+            "size": 19,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-value-1",
+            "x": 208,
+            "y": 153,
+            "w": 174,
+            "h": 53,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "19.4 GB",
+            "size": 28,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-label-1",
+            "x": 208,
+            "y": 208,
+            "w": 174,
+            "h": 43,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "已删除镜像",
+            "size": 19,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-value-2",
+            "x": 392,
+            "y": 153,
+            "w": 174,
+            "h": 53,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "37.4 GB",
+            "size": 28,
+            "weight": "bold",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "context-label-2",
+            "x": 392,
+            "y": 208,
+            "w": 174,
+            "h": 43,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "近期新建文件（约）",
+            "size": 19,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "dataset-title",
+            "x": 24,
+            "y": 256,
+            "w": 552,
+            "h": 33,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "最近一个月新增文件",
+            "size": 22,
+            "weight": "medium",
+            "align": "left",
+            "accent": "none"
+          },
+          {
+            "id": "data",
+            "x": 24,
+            "y": 294,
+            "w": 552,
+            "h": 1060,
+            "tone": "ink",
+            "refs": [],
+            "kind": "dataArt",
+            "label": "最近一个月新增文件",
+            "dataset": "recent",
+            "mapping": "magnitude_atlas",
+            "showChanges": true,
+            "fiberStyle": "orbit",
+            "colors": [
+              "#3C999B",
+              "#C38E57",
+              "#648EB1",
+              "#9F7896",
+              "#719A80",
+              "#BDA17B",
+              "#7C86AF",
+              "#83AAB1"
+            ],
+            "layout": "radial",
+            "animate": false,
+            "seed": 1
+          },
+          {
+            "id": "reading-note",
+            "x": 24,
+            "y": 1364,
+            "w": 552,
+            "h": 42,
+            "tone": "ink",
+            "refs": [],
+            "kind": "text",
+            "text": "仅比较所列数值，不推断完整总体。",
+            "size": 19,
+            "weight": "regular",
+            "align": "left",
+            "accent": "none"
+          }
+        ],
+        "steps": [],
+        "sources": [
+          {
+            "id": "report",
+            "label": "用户提供的存储分析图（可见部分，分类名称已泛化）"
+          }
+        ]
+      }
+    }
+  ],
+  "portrait": {
+    "title": "Mac 存储：空间去了哪里？",
+    "summary": "2026.11.11—12.11；用户报告中的可见数据。各类别为近期新建文件；清理后可用空间、已删除镜像和近期新建文件不是同一个总量的组成部分。",
+    "language": "zh",
+    "style": "clean",
+    "art": {
+      "paper": "#10252F",
+      "ink": "#F0E7D6",
+      "font": "system",
+      "texture": "none",
+      "textureStrength": 0.035,
+      "seed": 1
+    },
+    "datasets": [
+      {
+        "id": "recent",
+        "type": "series",
+        "label": "最近一个月新增文件",
+        "unit": "GB",
+        "status": "supplied",
+        "ordered": false,
+        "rows": [
+          {
+            "id": "r1",
+            "label": "发布及工作树",
+            "value": 8.31,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r2",
+            "label": "浏览器缓存及网站数据",
+            "value": 5.41,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r3",
+            "label": "代码助手项目历史",
+            "value": 3.58,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r4",
+            "label": "代码助手及运行环境",
+            "value": 3.42,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r5",
+            "label": "npm 缓存",
+            "value": 3.25,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r6",
+            "label": "Python 缓存",
+            "value": 3.08,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r7",
+            "label": "Downloads",
+            "value": 2.76,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r8",
+            "label": "模型缓存",
+            "value": 2.4,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r9",
+            "label": "视频剪辑数据",
+            "value": 1.78,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r10",
+            "label": "桌面助手",
+            "value": 1.71,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r11",
+            "label": "Playwright",
+            "value": 1.2,
+            "refs": [
+              "report"
+            ]
+          },
+          {
+            "id": "r12",
+            "label": "其他日志及运行数据",
+            "value": 0.47,
+            "refs": [
+              "report"
+            ]
+          }
+        ],
+        "refs": []
+      }
+    ],
+    "channels": [],
+    "canvas": {
+      "width": 600,
+      "height": 1420
+    },
+    "elements": [
+      {
+        "id": "visual-claim",
+        "x": 24,
+        "y": 24,
+        "w": 552,
+        "h": 82,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "最近一个月，空间去了哪里？",
+        "size": 32,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "scope-label",
+        "x": 24,
+        "y": 102,
+        "w": 552,
+        "h": 32,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "2026.11.11—12.11｜报告可见数据",
+        "size": 20,
+        "weight": "regular",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "context-value-0",
+        "x": 24,
+        "y": 153,
+        "w": 174,
+        "h": 53,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "34.8 GB",
+        "size": 28,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "context-label-0",
+        "x": 24,
+        "y": 208,
+        "w": 174,
+        "h": 43,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "清理后可用空间（实测）",
+        "size": 19,
+        "weight": "medium",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "context-value-1",
+        "x": 208,
+        "y": 153,
+        "w": 174,
+        "h": 53,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "19.4 GB",
+        "size": 28,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "context-label-1",
+        "x": 208,
+        "y": 208,
+        "w": 174,
+        "h": 43,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "已删除镜像",
+        "size": 19,
+        "weight": "medium",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "context-value-2",
+        "x": 392,
+        "y": 153,
+        "w": 174,
+        "h": 53,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "37.4 GB",
+        "size": 28,
+        "weight": "bold",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "context-label-2",
+        "x": 392,
+        "y": 208,
+        "w": 174,
+        "h": 43,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "近期新建文件（约）",
+        "size": 19,
+        "weight": "medium",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "dataset-title",
+        "x": 24,
+        "y": 256,
+        "w": 552,
+        "h": 33,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "最近一个月新增文件",
+        "size": 22,
+        "weight": "medium",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "data",
+        "x": 24,
+        "y": 294,
+        "w": 552,
+        "h": 1060,
+        "tone": "ink",
+        "refs": [],
+        "kind": "dataArt",
+        "label": "最近一个月新增文件",
+        "dataset": "recent",
+        "mapping": "magnitude_atlas",
+        "showChanges": true,
+        "fiberStyle": "orbit",
+        "colors": [
+          "#3C999B",
+          "#C38E57",
+          "#648EB1",
+          "#9F7896",
+          "#719A80",
+          "#BDA17B",
+          "#7C86AF",
+          "#83AAB1"
+        ],
+        "layout": "organic",
+        "animate": false,
+        "seed": 1
+      },
+      {
+        "id": "reading-note",
+        "x": 24,
+        "y": 1364,
+        "w": 552,
+        "h": 42,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "text": "仅比较所列数值，不推断完整总体。",
+        "size": 19,
+        "weight": "regular",
+        "align": "left",
+        "accent": "none"
+      }
+    ],
+    "steps": [],
+    "sources": [
+      {
+        "id": "report",
+        "label": "用户提供的存储分析图（可见部分，分类名称已泛化）"
+      }
+    ]
+  },
+  "quality": {
+    "peakVisibleLabels": 10,
+    "peakWeightedCharacters": 177,
+    "warnings": [
+      {
+        "code": "small_text",
+        "ids": [
+          "reading-note"
+        ],
+        "message": "Small label at normal reading width: reading-note"
+      }
+    ]
+  },
+  "routingReport": {
+    "templateBias": [],
+    "route": "data-director",
+    "conventionalElements": [],
+    "limits": "Routing checks the submitted structure, not the original user intent or subjective beauty. Candidate ranking is not pixel review."
+  }
+}

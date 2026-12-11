@@ -1,0 +1,27 @@
+[
+  {
+    "file": "planner-browser.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "protocol-modern.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "protocol.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "research-browser.mjs",
+    "exit": 0,
+    "timedOut": false
+  },
+  {
+    "file": "visual-plan-browser.mjs",
+    "exit": 0,
+    "timedOut": false
+  }
+]
