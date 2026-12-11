@@ -48,3 +48,5 @@
 .candidate-choices{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 14px}
 .candidate-choices p{flex-basis:100%;margin:0 0 2px;font-size:12px}
 .candidate-choices button{max-width:100%;white-space:normal;text-align:left}
+
+.profile-reading{display:none}.profile-reading[hidden]{display:none!important}@media(max-width:600px){.profile-reading:not([hidden]){display:block;padding:8px 0}.profile-reading .exact-data{width:100%;font-size:14px;line-height:1.45;table-layout:fixed;overflow-wrap:anywhere}.profile-reading .exact-data caption{text-align:left;font-weight:650;padding:0 0 8px}.profile-reading th,.profile-reading td{padding:7px 4px;text-align:left;vertical-align:top}.profile-reading thead th{font-size:12px}}

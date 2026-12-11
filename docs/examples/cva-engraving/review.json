@@ -1,0 +1,42 @@
+{
+  "ratings": [
+    {
+      "id": "signal",
+      "factError": false,
+      "scores": {
+        "novelty": 3,
+        "impact": 3,
+        "integration": 4,
+        "composition": 4,
+        "detail": 4,
+        "clarity": 4
+      },
+      "reason": "All six labels and values match the supplied facts, with marker distances reflecting their individual scale fractions. The radial layout is orderly and readable, and the fine ribbon lines add care, but the petals function mainly as decoration around a conventional radial chart; the dark palette and oversized title give it polish without making it especially memorable.",
+      "weightedScore": 71.0
+    },
+    {
+      "id": "portrait",
+      "factError": false,
+      "scores": {
+        "novelty": 4,
+        "impact": 4,
+        "integration": 4,
+        "composition": 4,
+        "detail": 4,
+        "clarity": 3
+      },
+      "reason": "All six labels and values match the supplied facts, with marker distances reflecting their individual scale fractions. The overlapping, fan-like ribbons make a more distinctive collectible image, and the cream-and-ink palette and typography are well integrated. However, the shared origin and overlaps make the individual scales harder to compare, while the distant endpoint guide dots leave the visual encoding less immediate.",
+      "weightedScore": 78.0
+    }
+  ],
+  "weights": {
+    "novelty": 25,
+    "impact": 20,
+    "integration": 20,
+    "composition": 15,
+    "detail": 10,
+    "clarity": 10
+  },
+  "mean": 74.5,
+  "scope": "Two developer-authored static images reviewed in one independent Codex session; not an independent author holdout or human/motion assessment."
+}

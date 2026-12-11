@@ -1,0 +1,131 @@
+{
+  "name": "webkit",
+  "width": 1250,
+  "report": [
+    {
+      "id": "signal",
+      "marks": [
+        {
+          "id": "light",
+          "value": 84,
+          "max": 100,
+          "fraction": 0.84,
+          "cx": 548.80946288835,
+          "cy": 98.21977535863633,
+          "highlight": "0"
+        },
+        {
+          "id": "heat",
+          "value": 35,
+          "max": 50,
+          "fraction": 0.7,
+          "cx": 651.1665616494001,
+          "cy": 262.5979577292618,
+          "highlight": "0"
+        },
+        {
+          "id": "charge",
+          "value": 64,
+          "max": 100,
+          "fraction": 0.64,
+          "cx": 579.8038713234847,
+          "cy": 419.9220026912366,
+          "highlight": "0"
+        },
+        {
+          "id": "signal",
+          "value": 7,
+          "max": 10,
+          "fraction": 0.7,
+          "cx": 411.0805965992264,
+          "cy": 457.0157388211071,
+          "highlight": "0"
+        },
+        {
+          "id": "drift",
+          "value": 12,
+          "max": 40,
+          "fraction": 0.3,
+          "cx": 376.7126640065264,
+          "cy": 306.06718470231607,
+          "highlight": "0"
+        },
+        {
+          "id": "pressure",
+          "value": 80,
+          "max": 120,
+          "fraction": 0.6666666666666666,
+          "cx": 366.88800115423,
+          "cy": 156.99280003803793,
+          "highlight": "0"
+        }
+      ],
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "id": "portrait",
+      "marks": [
+        {
+          "id": "light",
+          "value": 84,
+          "max": 100,
+          "fraction": 0.84,
+          "cx": 208.62,
+          "cy": 184.0608,
+          "highlight": "0"
+        },
+        {
+          "id": "heat",
+          "value": 35,
+          "max": 50,
+          "fraction": 0.7,
+          "cx": 402.8,
+          "cy": 153.96500000000003,
+          "highlight": "0"
+        },
+        {
+          "id": "charge",
+          "value": 64,
+          "max": 100,
+          "fraction": 0.64,
+          "cx": 608,
+          "cy": 195.21599999999998,
+          "highlight": "0"
+        },
+        {
+          "id": "signal",
+          "value": 7,
+          "max": 10,
+          "fraction": 0.7,
+          "cx": 741.95,
+          "cy": 280.04200000000003,
+          "highlight": "0"
+        },
+        {
+          "id": "drift",
+          "value": 12,
+          "max": 40,
+          "fraction": 0.3,
+          "cx": 561.45,
+          "cy": 425.292,
+          "highlight": "0"
+        },
+        {
+          "id": "pressure",
+          "value": 80,
+          "max": 120,
+          "fraction": 0.6666666666666666,
+          "cx": 221.66666666666669,
+          "cy": 391.20666666666665,
+          "highlight": "0"
+        }
+      ],
+      "issues": [],
+      "warnings": []
+    }
+  ],
+  "errors": [],
+  "explorer": true,
+  "story": true
+}
