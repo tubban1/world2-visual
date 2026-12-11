@@ -19,4 +19,4 @@ for(const options of [{},{enableRenderWork:false,renderArtifact:async()=>{throw 
  }finally{await c.close();await s.close()}
  });
 }
-test("health reports patch version",()=>{let result;health({}, {setHeader(){},status(n){assert.equal(n,200);return this},json(v){result=v;return v}});assert.equal(result.version,"0.29.1")});
+test("health reports patch version",()=>{let result;health({}, {setHeader(){},status(n){assert.equal(n,200);return this},json(v){result=v;return v}});assert.equal(result.version,"0.29.2")});
