@@ -1,0 +1,53 @@
+{
+  "scope": "Actual 5-second continuous browser playback, silent captions, software WebGL, no physical GPU FPS claim",
+  "frames": [
+    {
+      "tag": "start",
+      "state": {
+        "time": 0,
+        "running": "false",
+        "morph": 0,
+        "frame": 5,
+        "count": 28000,
+        "caption": "1 / 2FormA decorative torus of particles."
+      },
+      "sha256": "799a48b0cf550a7e49b891932efc95b9fdd030de9ec75cb7c5b1648c9aefccf8"
+    },
+    {
+      "tag": "playing-a",
+      "state": {
+        "time": 1.0465,
+        "running": "true",
+        "morph": 0.20930000002861018,
+        "frame": 28,
+        "count": 28000,
+        "caption": "1 / 2FormA decorative torus of particles."
+      },
+      "sha256": "eee898f551b9042b37588fcc4ff47cebb63b25fd346d740f89d96bfaf97e13c9"
+    },
+    {
+      "tag": "playing-b",
+      "state": {
+        "time": 3.0798,
+        "running": "true",
+        "morph": 0.6159600000286103,
+        "frame": 57,
+        "count": 28000,
+        "caption": "2 / 2TransitionThe same particles become an abstract shell."
+      },
+      "sha256": "15f2d1c6d4c311d5d661353f4a7c067fb04721f4d7bfd158f0899927fb5a7959"
+    },
+    {
+      "tag": "end",
+      "state": {
+        "time": 5,
+        "running": "false",
+        "morph": 1,
+        "frame": 75,
+        "count": 28000,
+        "caption": "2 / 2TransitionThe same particles become an abstract shell."
+      },
+      "sha256": "20005288941fc3fb45c1b974d52953894427164724a67c606eaddb40c1290a2f"
+    }
+  ]
+}
