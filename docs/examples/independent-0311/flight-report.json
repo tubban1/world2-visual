@@ -1,0 +1,33 @@
+{
+  "version": "0.30.11",
+  "pre": {
+    "ok": true,
+    "mode": "brief",
+    "route": "artboard",
+    "elementCount": 22,
+    "operators": [
+      "vector"
+    ],
+    "warnings": [],
+    "structure": "[[[\"vector\",null,[{\"op\":\"M\",\"to\":[0,58.59375]},{\"op\":\"L\",\"to\":[81.52011922503726,0]},{\"op\":\"L\",\"to\":[100,16.927083333333332]},{\"op\":\"L\",\"to\":[45.75260804769002,100]},{\"op\":\"Z\"}],null,null,null,null,null,null,null,null,null],2,2,2],[[\"vector\",null,[{\"op\":\"M\",\"to\":[72.43401759530792,100]},{\"op\":\"L\",\"to\":[0,0]},{\"op\":\"L\",\"to\":[100,78.09330628803245]},{\"op\":\"Z\"}],null,null,null,null,null,null,null,null,null],-1,1,1],[[\"vector\",null,[{\"op\":\"M\",\"to\":[100,100]},{\"op\":\"L\",\"to\":[0,0]},{\"op\":\"L\",\"to\":[79.35222672064778,82.75862068965517]},{\"op\":\"Z\"}],null,null,null,null,null,null,null,null,null],-2,1,1]",
+    "next": "Render and inspect the real work. No aesthetic or fact verification is implied."
+  },
+  "preview": {
+    "available": true,
+    "status": "frame-rendered",
+    "scope": "single-frame",
+    "mode": "brief",
+    "sha256": "33a6e9435617aecbdf107d52460302bcf87fcb819be8f9324ae94bde4093d3bd",
+    "width": 432,
+    "height": 540,
+    "bytes": 234065,
+    "frame": {},
+    "warnings": [],
+    "limits": "Pixels captured; not a visual review or proof of facts/behavior."
+  },
+  "quality": {
+    "peakVisibleLabels": 0,
+    "peakWeightedCharacters": 0,
+    "warnings": []
+  }
+}

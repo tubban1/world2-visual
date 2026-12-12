@@ -1,0 +1,33 @@
+{
+  "version": "0.30.11",
+  "pre": {
+    "ok": true,
+    "mode": "brief",
+    "route": "artboard",
+    "elementCount": 49,
+    "operators": [
+      "vector"
+    ],
+    "warnings": [],
+    "structure": "[[[\"vector\",null,[{\"op\":\"M\",\"to\":[100,50]},{\"op\":\"C\",\"control\":[100,77.61423749153967],\"control2\":[77.61423749153965,100],\"to\":[50,100]},{\"op\":\"C\",\"control\":[22.38576250846032,100],\"control2\":[0,77.61423749153967],\"to\":[0,50]},{\"op\":\"C\",\"control\":[0,22.38576250846032],\"control2\":[22.38576250846032,0],\"to\":[50,0]},{\"op\":\"C\",\"control\":[77.61423749153965,0],\"control2\":[100,22.38576250846032],\"to\":[100,50]},{\"op\":\"Z\"}],null,null,null,null,null,null,null,null,null],0,2,1],[[\"vector\",null,[{\"op\":\"M\",\"to\":[0.08845084660096034,15.111044417767102]},{\"op\":\"C\",\"control\":[23.4647460197119,0.10504201680672",
+    "next": "Render and inspect the real work. No aesthetic or fact verification is implied."
+  },
+  "preview": {
+    "available": true,
+    "status": "frame-rendered",
+    "scope": "single-frame",
+    "mode": "brief",
+    "sha256": "59a81e283f2dfe1d85b95cd865b5814b01871ee56b66c5b7c625c6e877d47c89",
+    "width": 576,
+    "height": 720,
+    "bytes": 311094,
+    "frame": {},
+    "warnings": [],
+    "limits": "Pixels captured; not a visual review or proof of facts/behavior."
+  },
+  "quality": {
+    "peakVisibleLabels": 0,
+    "peakWeightedCharacters": 0,
+    "warnings": []
+  }
+}

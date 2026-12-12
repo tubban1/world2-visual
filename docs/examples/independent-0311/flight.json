@@ -1,0 +1,557 @@
+{
+  "artboard": {
+    "title": "折返",
+    "summary": "一只折纸长颈鸟从自己朱红的投影中飞起。",
+    "language": "zh",
+    "canvas": {
+      "width": 800,
+      "height": 1000
+    },
+    "art": {
+      "paper": "#F3E4C8",
+      "ink": "#121D2A",
+      "font": "serif",
+      "texture": "grain",
+      "textureStrength": 0.09,
+      "roughness": 0,
+      "bowing": 0,
+      "stroke": 1,
+      "wash": 0.06
+    },
+    "marks": [
+      {
+        "id": "night",
+        "kind": "path",
+        "points": [
+          [
+            68,
+            645
+          ],
+          [
+            615,
+            420
+          ],
+          [
+            739,
+            485
+          ],
+          [
+            375,
+            804
+          ]
+        ],
+        "closed": true,
+        "gradient": {
+          "colors": [
+            "#A23924",
+            "#ED482B"
+          ],
+          "angle": 55
+        }
+      },
+      {
+        "id": "far",
+        "kind": "path",
+        "points": [
+          [
+            377,
+            600
+          ],
+          [
+            130,
+            107
+          ],
+          [
+            471,
+            492
+          ]
+        ],
+        "closed": true,
+        "gradient": {
+          "colors": [
+            "#152636",
+            "#687778"
+          ],
+          "angle": 55
+        }
+      },
+      {
+        "id": "fold",
+        "kind": "path",
+        "points": [
+          [
+            377,
+            600
+          ],
+          [
+            130,
+            107
+          ],
+          [
+            326,
+            515
+          ]
+        ],
+        "closed": true,
+        "gradient": {
+          "colors": [
+            "#977C65",
+            "#242231"
+          ],
+          "angle": 55
+        }
+      },
+      {
+        "id": "tail",
+        "kind": "path",
+        "points": [
+          [
+            395,
+            616
+          ],
+          [
+            35,
+            478
+          ],
+          [
+            255,
+            622
+          ]
+        ],
+        "closed": true,
+        "gradient": {
+          "colors": [
+            "#F3E4C8",
+            "#ABA291"
+          ],
+          "angle": 55
+        }
+      },
+      {
+        "id": "neck",
+        "kind": "path",
+        "points": [
+          [
+            378,
+            624
+          ],
+          [
+            632,
+            228
+          ],
+          [
+            580,
+            450
+          ],
+          [
+            479,
+            597
+          ]
+        ],
+        "closed": true,
+        "gradient": {
+          "colors": [
+            "#121D2A",
+            "#45505A"
+          ],
+          "angle": 55
+        }
+      },
+      {
+        "id": "head",
+        "kind": "path",
+        "points": [
+          [
+            632,
+            228
+          ],
+          [
+            707,
+            274
+          ],
+          [
+            591,
+            334
+          ]
+        ],
+        "closed": true,
+        "gradient": {
+          "colors": [
+            "#171625",
+            "#121D2A"
+          ],
+          "angle": 55
+        }
+      },
+      {
+        "id": "beak",
+        "kind": "path",
+        "points": [
+          [
+            707,
+            274
+          ],
+          [
+            779,
+            376
+          ],
+          [
+            667,
+            294
+          ]
+        ],
+        "closed": true,
+        "gradient": {
+          "colors": [
+            "#ED482B",
+            "#6D241E"
+          ],
+          "angle": 55
+        }
+      },
+      {
+        "id": "breast",
+        "kind": "path",
+        "points": [
+          [
+            255,
+            622
+          ],
+          [
+            580,
+            450
+          ],
+          [
+            446,
+            696
+          ]
+        ],
+        "closed": true,
+        "gradient": {
+          "colors": [
+            "#F3E4C8",
+            "#938077"
+          ],
+          "angle": 55
+        }
+      },
+      {
+        "id": "wing",
+        "kind": "path",
+        "points": [
+          [
+            247,
+            550
+          ],
+          [
+            531,
+            92
+          ],
+          [
+            398,
+            606
+          ],
+          [
+            255,
+            622
+          ]
+        ],
+        "closed": true,
+        "gradient": {
+          "colors": [
+            "#233647",
+            "#121D2A"
+          ],
+          "angle": 55
+        }
+      },
+      {
+        "id": "rib0",
+        "kind": "path",
+        "commands": [
+          [
+            "M",
+            [
+              262,
+              602
+            ]
+          ],
+          [
+            "L",
+            [
+              522,
+              120
+            ]
+          ]
+        ],
+        "stroke": "#B7A888",
+        "strokeWidth": 1,
+        "fill": "none"
+      },
+      {
+        "id": "rib1",
+        "kind": "path",
+        "commands": [
+          [
+            "M",
+            [
+              273,
+              602
+            ]
+          ],
+          [
+            "L",
+            [
+              519,
+              137
+            ]
+          ]
+        ],
+        "stroke": "#B7A888",
+        "strokeWidth": 1,
+        "fill": "none"
+      },
+      {
+        "id": "rib2",
+        "kind": "path",
+        "commands": [
+          [
+            "M",
+            [
+              284,
+              602
+            ]
+          ],
+          [
+            "L",
+            [
+              516,
+              154
+            ]
+          ]
+        ],
+        "stroke": "#B7A888",
+        "strokeWidth": 1,
+        "fill": "none"
+      },
+      {
+        "id": "rib3",
+        "kind": "path",
+        "commands": [
+          [
+            "M",
+            [
+              295,
+              602
+            ]
+          ],
+          [
+            "L",
+            [
+              513,
+              171
+            ]
+          ]
+        ],
+        "stroke": "#B7A888",
+        "strokeWidth": 1,
+        "fill": "none"
+      },
+      {
+        "id": "rib4",
+        "kind": "path",
+        "commands": [
+          [
+            "M",
+            [
+              306,
+              602
+            ]
+          ],
+          [
+            "L",
+            [
+              510,
+              188
+            ]
+          ]
+        ],
+        "stroke": "#B7A888",
+        "strokeWidth": 1,
+        "fill": "none"
+      },
+      {
+        "id": "rib5",
+        "kind": "path",
+        "commands": [
+          [
+            "M",
+            [
+              317,
+              602
+            ]
+          ],
+          [
+            "L",
+            [
+              507,
+              205
+            ]
+          ]
+        ],
+        "stroke": "#B7A888",
+        "strokeWidth": 1,
+        "fill": "none"
+      },
+      {
+        "id": "rib6",
+        "kind": "path",
+        "commands": [
+          [
+            "M",
+            [
+              328,
+              602
+            ]
+          ],
+          [
+            "L",
+            [
+              504,
+              222
+            ]
+          ]
+        ],
+        "stroke": "#B7A888",
+        "strokeWidth": 1,
+        "fill": "none"
+      },
+      {
+        "id": "rib7",
+        "kind": "path",
+        "commands": [
+          [
+            "M",
+            [
+              339,
+              602
+            ]
+          ],
+          [
+            "L",
+            [
+              501,
+              239
+            ]
+          ]
+        ],
+        "stroke": "#B7A888",
+        "strokeWidth": 1,
+        "fill": "none"
+      },
+      {
+        "id": "rib8",
+        "kind": "path",
+        "commands": [
+          [
+            "M",
+            [
+              350,
+              602
+            ]
+          ],
+          [
+            "L",
+            [
+              498,
+              256
+            ]
+          ]
+        ],
+        "stroke": "#B7A888",
+        "strokeWidth": 1,
+        "fill": "none"
+      },
+      {
+        "id": "rib9",
+        "kind": "path",
+        "commands": [
+          [
+            "M",
+            [
+              361,
+              602
+            ]
+          ],
+          [
+            "L",
+            [
+              495,
+              273
+            ]
+          ]
+        ],
+        "stroke": "#B7A888",
+        "strokeWidth": 1,
+        "fill": "none"
+      },
+      {
+        "id": "rib10",
+        "kind": "path",
+        "commands": [
+          [
+            "M",
+            [
+              372,
+              602
+            ]
+          ],
+          [
+            "L",
+            [
+              492,
+              290
+            ]
+          ]
+        ],
+        "stroke": "#B7A888",
+        "strokeWidth": 1,
+        "fill": "none"
+      },
+      {
+        "id": "rib11",
+        "kind": "path",
+        "commands": [
+          [
+            "M",
+            [
+              383,
+              602
+            ]
+          ],
+          [
+            "L",
+            [
+              489,
+              307
+            ]
+          ]
+        ],
+        "stroke": "#B7A888",
+        "strokeWidth": 1,
+        "fill": "none"
+      },
+      {
+        "id": "eye",
+        "kind": "ellipse",
+        "box": [
+          639,
+          266,
+          10,
+          10
+        ],
+        "fill": "#F3E4C8"
+      }
+    ]
+  }
+}
