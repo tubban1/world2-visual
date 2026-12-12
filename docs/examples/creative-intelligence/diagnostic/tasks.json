@@ -1,0 +1,130 @@
+[
+  {
+    "id": "H05-A",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Create an imaginary visual poem about a city dissolving into rain at dusk. No actual city or quantitative meaning.",
+    "originalId": "H05",
+    "group": "A"
+  },
+  {
+    "id": "H05-B",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Create an imaginary visual poem about a city dissolving into rain at dusk. No actual city or quantitative meaning.",
+    "originalId": "H05",
+    "group": "B"
+  },
+  {
+    "id": "H05-C",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Create an imaginary visual poem about a city dissolving into rain at dusk. No actual city or quantitative meaning.",
+    "originalId": "H05",
+    "group": "C"
+  },
+  {
+    "id": "H05-D",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Create an imaginary visual poem about a city dissolving into rain at dusk. No actual city or quantitative meaning.",
+    "originalId": "H05",
+    "group": "D"
+  },
+  {
+    "id": "H13-A",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "Illustrative river sampling results: site A 7, B 11, C 4, D missing, all mg/L. Preserve exact values and missingness; no unprovided spatial order.",
+    "originalId": "H13",
+    "group": "A"
+  },
+  {
+    "id": "H13-B",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "Illustrative river sampling results: site A 7, B 11, C 4, D missing, all mg/L. Preserve exact values and missingness; no unprovided spatial order.",
+    "originalId": "H13",
+    "group": "B"
+  },
+  {
+    "id": "H13-C",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "Illustrative river sampling results: site A 7, B 11, C 4, D missing, all mg/L. Preserve exact values and missingness; no unprovided spatial order.",
+    "originalId": "H13",
+    "group": "C"
+  },
+  {
+    "id": "H13-D",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "Illustrative river sampling results: site A 7, B 11, C 4, D missing, all mg/L. Preserve exact values and missingness; no unprovided spatial order.",
+    "originalId": "H13",
+    "group": "D"
+  },
+  {
+    "id": "H18-A",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "An imaginary droplet falls onto a calm surface, creates an expanding ripple, then the ripple fades. Use a meaningful continuous visual transition where possible; no measured physics.",
+    "originalId": "H18",
+    "group": "A"
+  },
+  {
+    "id": "H18-B",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "An imaginary droplet falls onto a calm surface, creates an expanding ripple, then the ripple fades. Use a meaningful continuous visual transition where possible; no measured physics.",
+    "originalId": "H18",
+    "group": "B"
+  },
+  {
+    "id": "H18-C",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "An imaginary droplet falls onto a calm surface, creates an expanding ripple, then the ripple fades. Use a meaningful continuous visual transition where possible; no measured physics.",
+    "originalId": "H18",
+    "group": "C"
+  },
+  {
+    "id": "H18-D",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "An imaginary droplet falls onto a calm surface, creates an expanding ripple, then the ripple fades. Use a meaningful continuous visual transition where possible; no measured physics.",
+    "originalId": "H18",
+    "group": "D"
+  },
+  {
+    "id": "H25-A",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Allocate 16 example tickets between two groups. Group A ranges 0–16, initially 6, integer steps; B = 16 minus A. Show the changing quantities and conserved total.",
+    "originalId": "H25",
+    "group": "A"
+  },
+  {
+    "id": "H25-B",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Allocate 16 example tickets between two groups. Group A ranges 0–16, initially 6, integer steps; B = 16 minus A. Show the changing quantities and conserved total.",
+    "originalId": "H25",
+    "group": "B"
+  },
+  {
+    "id": "H25-C",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Allocate 16 example tickets between two groups. Group A ranges 0–16, initially 6, integer steps; B = 16 minus A. Show the changing quantities and conserved total.",
+    "originalId": "H25",
+    "group": "C"
+  },
+  {
+    "id": "H25-D",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Allocate 16 example tickets between two groups. Group A ranges 0–16, initially 6, integer steps; B = 16 minus A. Show the changing quantities and conserved total.",
+    "originalId": "H25",
+    "group": "D"
+  }
+]

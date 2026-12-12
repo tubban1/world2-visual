@@ -1,0 +1,61 @@
+{
+  "scope": "Full frozen developer-authored 100-task suite; real MCP and browser, keyframes and scenario endpoints; not generalization or aesthetic acceptance",
+  "rows": [
+    {
+      "id": "H05-D",
+      "domain": "art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H05-D-main.png",
+          "sha256": "2fd541be22cae1c6181c6d4eac5bff698eedec10f95836742ccacbfc6d6804a0",
+          "visible": [
+            "buildings",
+            "street_break",
+            "falling_roof",
+            "falling_tower",
+            "falling_window",
+            "falling_east",
+            "rain_a",
+            "rain_b",
+            "rain_c",
+            "poem",
+            "lower_poem",
+            "puddle",
+            "ripple_outer",
+            "ripple_inner",
+            "closing_line"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "node_label_overlap",
+          "ids": [
+            "poem",
+            "rain_b"
+          ],
+          "message": "Separate label poem from node rain_b; check rendered glyphs. Compact mark bounds overlap the label box."
+        }
+      ]
+    },
+    {
+      "id": "H13-C",
+      "domain": "data",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "author exit null"
+      ]
+    }
+  ]
+}

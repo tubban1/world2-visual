@@ -20,7 +20,7 @@ export async function renderWork(raw,{executablePath=process.env.CHROME_PATH,tim
  await ctx.route("**/*",async route=>{const u=new URL(route.request().url());if(u.origin!==origin||u.search)return route.abort();
  const path=u.pathname;let mime;
  if(path==="/")mime="text/html";
- else if(/^\/assets\/v0291\/(echarts|p5|konva|three|math|video)\.js$/.test(path))mime="application/javascript";
+ else if(/^\/assets\/v0291\/(echarts|p5|konva|three|math|video|shader-field)\.js$/.test(path))mime="application/javascript";
  else if(/^\/(favicon\.ico|apple-touch-icon\.png|brand\/favicon-32\.png)$/.test(path))mime=path.endsWith(".ico")?"image/x-icon":"image/png";
  else return route.abort();
  try{return await route.fulfill({contentType:mime,body:await readFile(join(root,path==="/"?"index.html":path.slice(1)))})}catch{return route.abort()}

@@ -1,0 +1,141 @@
+{
+  "scope": "Frozen ordinary synthetic prompts across ten domains; independent Codex sessions, actual MCP kit and preflight, no topic-specific author code or fallback; not hidden holdout or actual ChatGPT host.",
+  "total": 40,
+  "attempted": 40,
+  "valid": 17,
+  "attempts": [
+    {
+      "batch": 3,
+      "attempt": 1,
+      "total": 4,
+      "valid": 3,
+      "failure": null
+    },
+    {
+      "batch": 1,
+      "attempt": 1,
+      "total": 4,
+      "valid": 4,
+      "failure": null
+    },
+    {
+      "batch": 2,
+      "attempt": 1,
+      "total": 4,
+      "valid": 0,
+      "failure": "Author exit null \"\",\"code\":\"semantic_validation\",\"message\":\"Authored tone blue must have at least 4.5:1 contrast with paper\"}],\"next\":\"Correct the reported field or semantic invariant. Retrieve authoring-kit with the exact operator if needed. Resubmit the full draft; do not replace facts to make validation pass.\"}\n\n"
+    },
+    {
+      "batch": 0,
+      "attempt": 1,
+      "total": 4,
+      "valid": 0,
+      "failure": "Author exit null issues\":[{\"path\":\"art\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected object, received undefined\"}],\"next\":\"Correct the reported field or semantic invariant. Retrieve authoring-kit with the exact operator if needed. Resubmit the full draft; do not replace facts to make validation pass.\"}\n\n"
+    },
+    {
+      "batch": 3,
+      "attempt": 2,
+      "total": 1,
+      "valid": 1,
+      "failure": null
+    },
+    {
+      "batch": 4,
+      "attempt": 1,
+      "total": 4,
+      "valid": 0,
+      "failure": "Author exit null \"art.font\",\"code\":\"invalid_value\",\"message\":\"Invalid option: expected one of \\\"system\\\"|\\\"serif\\\"|\\\"mono\\\"\"}],\"next\":\"Correct the reported field or semantic invariant. Retrieve authoring-kit with the exact operator if needed. Resubmit the full draft; do not replace facts to make validation pass.\"}\n\n"
+    },
+    {
+      "batch": 0,
+      "attempt": 2,
+      "total": 4,
+      "valid": 0,
+      "failure": "Author exit null 2.385762508460314,0],\\\"to\\\":[50,0]},{\\\"op\\\":\\\"C\\\",\\\"control\\\":[77.6142374915397,0],\\\"control2\\\":[100,22.385762508460303],\\\"to\\\":[100,50]},{\\\"op\\\":\\\"Z\\\"}],null,null,null,null,null,null,null,null,null],1,2,3]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+    },
+    {
+      "batch": 2,
+      "attempt": 2,
+      "total": 4,
+      "valid": 0,
+      "failure": "Author exit null ,null],0,2,1],[[\\\"vector\\\",null,[{\\\"op\\\":\\\"M\\\",\\\"to\\\":[5.128205128205129,92.45283018867924]},{\\\"op\\\":\\\"L\\\",\\\"to\\\":[94.87179487179488,7.547169811320755]}],null,null,null,null,null,null,null,null,null],1,1,1]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+    },
+    {
+      "batch": 5,
+      "attempt": 1,
+      "total": 4,
+      "valid": 0,
+      "failure": "Author exit null ,null,null,null,null,null,null,null],0,3,1],[[\\\"vector\\\",null,[{\\\"op\\\":\\\"M\\\",\\\"to\\\":[1.048951048951049,50]},{\\\"op\\\":\\\"L\\\",\\\"to\\\":[98.95104895104895,50]}],null,null,null,null,null,null,null,null,null],8,2,3]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+    },
+    {
+      "batch": 7,
+      "attempt": 1,
+      "total": 4,
+      "valid": 0,
+      "failure": null
+    },
+    {
+      "batch": 4,
+      "attempt": 2,
+      "total": 4,
+      "valid": 4,
+      "failure": null
+    },
+    {
+      "batch": 6,
+      "attempt": 1,
+      "total": 4,
+      "valid": 1,
+      "failure": null
+    },
+    {
+      "batch": 5,
+      "attempt": 2,
+      "total": 4,
+      "valid": 4,
+      "failure": null
+    },
+    {
+      "batch": 7,
+      "attempt": 2,
+      "total": 4,
+      "valid": 0,
+      "failure": "Author exit null 3664122137404]},{\\\"op\\\":\\\"L\\\",\\\"to\\\":[23.235294117647058,99.23664122137404]},{\\\"op\\\":\\\"L\\\",\\\"to\\\":[23.235294117647058,39.69465648854962]},{\\\"op\\\":\\\"Z\\\"}],null,null,null,null,null,null,null,null,null],3,1,2]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+    },
+    {
+      "batch": 6,
+      "attempt": 2,
+      "total": 3,
+      "valid": 0,
+      "failure": null
+    },
+    {
+      "batch": 8,
+      "attempt": 1,
+      "total": 4,
+      "valid": 0,
+      "failure": "Author exit null 6)\"}]}\n\n exited 1 in 646ms:\n{\"ok\":false,\"issues\":[{\"message\":\"Expected ',' or '}' after property value in JSON at position 2608 (line 1 column 2609)\"}]}\n\n exited 1 in 771ms:\n{\"ok\":false,\"issues\":[{\"message\":\"Expected ',' or '}' after property value in JSON at position 2059 (line 1 column 2060)\"}]}\n\n"
+    },
+    {
+      "batch": 9,
+      "attempt": 1,
+      "total": 4,
+      "valid": 0,
+      "failure": "Author exit null ull,null,null,null,null,null,null],-6,2,2],[[\\\"shape\\\",\\\"ellipse\\\",null,null,null,null,null,null,null,null,null,null],2,1,1],[[\\\"shape\\\",\\\"ellipse\\\",null,null,null,null,null,null,null,null,null,null],2,2,1]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+    },
+    {
+      "batch": 8,
+      "attempt": 2,
+      "total": 4,
+      "valid": 0,
+      "failure": "Author exit null red paper or explicit background. Use the canvas ink, or set both lettering.fill and lettering.background.\"}],\"next\":\"Correct the reported field or semantic invariant. Retrieve authoring-kit with the exact operator if needed. Resubmit the full draft; do not replace facts to make validation pass.\"}\n\n"
+    },
+    {
+      "batch": 9,
+      "attempt": 2,
+      "total": 4,
+      "valid": 0,
+      "failure": "Author exit null ,null,null,null,null,null,null,null],1,2,2],[[\\\"shape\\\",\\\"rect\\\",null,null,null,null,null,null,null,null,null,null],0,3,2],[[\\\"shape\\\",\\\"trapezoid\\\",null,null,null,null,null,null,null,null,null,null],2,3,1]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+    }
+  ]
+}

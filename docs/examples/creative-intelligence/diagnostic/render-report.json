@@ -1,0 +1,436 @@
+{
+  "scope": "Full frozen developer-authored 100-task suite; real MCP and browser, keyframes and scenario endpoints; not generalization or aesthetic acceptance",
+  "rows": [
+    {
+      "id": "H05-A",
+      "domain": "art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H05-A-main.png",
+          "sha256": "e1cd49d73a027cae928fc01d15fe03e814e1335b54feb1c4990ed4db3881cadd",
+          "visible": [
+            "dusk-haze",
+            "last-light",
+            "roofline",
+            "vanishing-street",
+            "rain",
+            "poem"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "H05-B",
+      "domain": "art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H05-B-main.png",
+          "sha256": "47902881618f30c9e13e2005be238b7d0a41d77c1cfd3e6a08cc4021888e322d",
+          "visible": [
+            "dusk",
+            "horizon-glow",
+            "far-roofline",
+            "tower-left",
+            "tower-center",
+            "tower-right",
+            "warm-window",
+            "falling-architecture",
+            "rain-left",
+            "rain-near",
+            "title",
+            "poem"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "H05-C",
+      "domain": "art",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "No valid response after diagnostic transport/palette-only repair"
+      ]
+    },
+    {
+      "id": "H05-D",
+      "domain": "art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H05-D-main.png",
+          "sha256": "8047efd7654aff960b6846eba9a9a619ff4232a6dbcd760c538d71e981d86b25",
+          "visible": [
+            "horizon",
+            "buildings",
+            "falling_roofs",
+            "falling_tower",
+            "falling_window",
+            "rain_a",
+            "rain_b",
+            "rain_c",
+            "poem",
+            "lower_poem",
+            "puddle",
+            "closing_line"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "node_label_overlap",
+          "ids": [
+            "poem",
+            "rain_a"
+          ],
+          "message": "Separate label poem from node rain_a; check rendered glyphs. Compact mark bounds overlap the label box."
+        },
+        {
+          "code": "node_label_overlap",
+          "ids": [
+            "poem",
+            "rain_b"
+          ],
+          "message": "Separate label poem from node rain_b; check rendered glyphs. Compact mark bounds overlap the label box."
+        },
+        {
+          "code": "node_label_overlap",
+          "ids": [
+            "poem",
+            "rain_c"
+          ],
+          "message": "Separate label poem from node rain_c; check rendered glyphs. Compact mark bounds overlap the label box."
+        }
+      ]
+    },
+    {
+      "id": "H13-A",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H13-A-main.png",
+          "sha256": "5a2b69c6c7883404f4bdfb932de661d700ac8ca8d477cc96d0e073d465683f24",
+          "visible": [
+            "title",
+            "units",
+            "river-curve",
+            "card-a",
+            "site-a",
+            "value-a",
+            "card-b",
+            "site-b",
+            "value-b",
+            "card-c",
+            "site-c",
+            "value-c",
+            "card-d",
+            "site-d",
+            "value-d"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "text_fit",
+          "ids": [
+            "site-a"
+          ],
+          "message": "Text may need more room: site-a"
+        },
+        {
+          "code": "text_fit",
+          "ids": [
+            "site-b"
+          ],
+          "message": "Text may need more room: site-b"
+        },
+        {
+          "code": "text_fit",
+          "ids": [
+            "site-c"
+          ],
+          "message": "Text may need more room: site-c"
+        },
+        {
+          "code": "text_fit",
+          "ids": [
+            "site-d"
+          ],
+          "message": "Text may need more room: site-d"
+        },
+        {
+          "code": "template_bias",
+          "ids": [
+            "card-a",
+            "card-b",
+            "card-c",
+            "card-d"
+          ],
+          "message": "Repeated same-sized text panels dominate this composition. If the user did not request a card grid, revise toward a subject-specific visual structure. This is a structural heuristic, not an aesthetic verdict."
+        }
+      ]
+    },
+    {
+      "id": "H13-B",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H13-B-main.png",
+          "sha256": "ba5a391ddad21c37f0c45a563e079885e3cfff9a99bcf0a7e5f51c088fd86704",
+          "visible": [
+            "river-motif",
+            "title",
+            "unit-note",
+            "site-a",
+            "site-b",
+            "site-c",
+            "site-d"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "H13-C",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H13-C-main.png",
+          "sha256": "823675c5261513b35fb2e3023748fde13191d1327ce0b06cd5e557ce70a2c11a",
+          "visible": [
+            "title",
+            "subtitle",
+            "tile_a",
+            "label_a",
+            "value_a",
+            "tile_b",
+            "label_b",
+            "value_b",
+            "tile_c",
+            "label_c",
+            "value_c",
+            "tile_d",
+            "label_d",
+            "value_d",
+            "footnote"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "label_a"
+          ],
+          "message": "Small label at normal reading width: label_a"
+        },
+        {
+          "code": "small_text",
+          "ids": [
+            "label_b"
+          ],
+          "message": "Small label at normal reading width: label_b"
+        },
+        {
+          "code": "small_text",
+          "ids": [
+            "label_c"
+          ],
+          "message": "Small label at normal reading width: label_c"
+        },
+        {
+          "code": "small_text",
+          "ids": [
+            "label_d"
+          ],
+          "message": "Small label at normal reading width: label_d"
+        },
+        {
+          "code": "small_text",
+          "ids": [
+            "footnote"
+          ],
+          "message": "Small label at normal reading width: footnote"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        },
+        {
+          "code": "template_bias",
+          "ids": [
+            "tile_a",
+            "tile_b",
+            "tile_c"
+          ],
+          "message": "Repeated same-sized text panels dominate this composition. If the user did not request a card grid, revise toward a subject-specific visual structure. This is a structural heuristic, not an aesthetic verdict."
+        }
+      ]
+    },
+    {
+      "id": "H13-D",
+      "domain": "data",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "No valid response after diagnostic transport/palette-only repair"
+      ]
+    },
+    {
+      "id": "H18-A",
+      "domain": "motion",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "No valid response after diagnostic transport/palette-only repair"
+      ]
+    },
+    {
+      "id": "H18-B",
+      "domain": "motion",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "No valid response after diagnostic transport/palette-only repair"
+      ]
+    },
+    {
+      "id": "H18-C",
+      "domain": "motion",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "No valid response after diagnostic transport/palette-only repair"
+      ]
+    },
+    {
+      "id": "H18-D",
+      "domain": "motion",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "No valid response after diagnostic transport/palette-only repair"
+      ]
+    },
+    {
+      "id": "H25-A",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "No valid response after diagnostic transport/palette-only repair"
+      ]
+    },
+    {
+      "id": "H25-B",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "No valid response after diagnostic transport/palette-only repair"
+      ]
+    },
+    {
+      "id": "H25-C",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "No valid response after diagnostic transport/palette-only repair"
+      ]
+    },
+    {
+      "id": "H25-D",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "No valid response after diagnostic transport/palette-only repair"
+      ]
+    }
+  ]
+}

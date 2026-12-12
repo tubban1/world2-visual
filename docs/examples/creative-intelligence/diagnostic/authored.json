@@ -1,0 +1,2546 @@
+[
+  {
+    "id": "H05-A",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Create an imaginary visual poem about a city dissolving into rain at dusk. No actual city or quantitative meaning.",
+    "originalId": "H05",
+    "group": "A",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "The City Unthreads",
+        "summary": "At dusk, a nameless skyline thins into rain; one amber window lingers in the blur.",
+        "canvas": {
+          "width": 900,
+          "height": 600
+        },
+        "art": {
+          "paper": "#171B2A",
+          "ink": "#D5D3D0",
+          "font": "serif",
+          "texture": "grain",
+          "textureStrength": 0.055,
+          "stroke": 1.4,
+          "roughness": 0.7,
+          "bowing": 0.45,
+          "wash": 0.18,
+          "seed": 23,
+          "palette": {
+            "muted": "#7B8496",
+            "amber": "#E6A76E",
+            "blue": "#819BB0",
+            "violet": "#857F9D"
+          }
+        },
+        "marks": [
+          {
+            "id": "dusk-haze",
+            "kind": "ellipse",
+            "center": [
+              446,
+              177
+            ],
+            "radii": [
+              370,
+              150
+            ],
+            "fill": "#51475F",
+            "opacity": 0.38
+          },
+          {
+            "id": "last-light",
+            "kind": "ellipse",
+            "center": [
+              588,
+              302
+            ],
+            "radii": [
+              46,
+              31
+            ],
+            "fill": "#E6A76E",
+            "opacity": 0.9,
+            "detail": "The final lit window, briefly held against the rain."
+          },
+          {
+            "id": "roofline",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  82,
+                  382
+                ]
+              ],
+              [
+                "L",
+                [
+                  82,
+                  322
+                ]
+              ],
+              [
+                "L",
+                [
+                  165,
+                  322
+                ]
+              ],
+              [
+                "L",
+                [
+                  165,
+                  278
+                ]
+              ],
+              [
+                "L",
+                [
+                  249,
+                  278
+                ]
+              ],
+              [
+                "L",
+                [
+                  249,
+                  345
+                ]
+              ],
+              [
+                "L",
+                [
+                  324,
+                  345
+                ]
+              ],
+              [
+                "L",
+                [
+                  324,
+                  246
+                ]
+              ],
+              [
+                "L",
+                [
+                  396,
+                  246
+                ]
+              ],
+              [
+                "L",
+                [
+                  396,
+                  306
+                ]
+              ],
+              [
+                "L",
+                [
+                  471,
+                  306
+                ]
+              ],
+              [
+                "L",
+                [
+                  471,
+                  269
+                ]
+              ],
+              [
+                "L",
+                [
+                  548,
+                  269
+                ]
+              ],
+              [
+                "L",
+                [
+                  548,
+                  357
+                ]
+              ],
+              [
+                "L",
+                [
+                  631,
+                  357
+                ]
+              ],
+              [
+                "L",
+                [
+                  631,
+                  295
+                ]
+              ],
+              [
+                "L",
+                [
+                  722,
+                  295
+                ]
+              ],
+              [
+                "L",
+                [
+                  722,
+                  385
+                ]
+              ],
+              [
+                "L",
+                [
+                  818,
+                  385
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#A7A3AD",
+            "strokeWidth": 3.2,
+            "opacity": 0.77
+          },
+          {
+            "id": "vanishing-street",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  94,
+                  474
+                ]
+              ],
+              [
+                "Q",
+                [
+                  443,
+                  403
+                ],
+                [
+                  810,
+                  473
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#7E8799",
+            "strokeWidth": 2,
+            "opacity": 0.65
+          },
+          {
+            "id": "rain",
+            "kind": "particles",
+            "label": "Rain loosening the skyline",
+            "velocity": {
+              "type": "drift",
+              "angle": 82,
+              "turbulence": 0.48
+            },
+            "count": 88,
+            "colors": [
+              "#8EA6B8",
+              "#B2B5C0",
+              "#D7B9A7"
+            ],
+            "radius": 1.5,
+            "speed": 0.82,
+            "trail": 7,
+            "opacity": 0.64,
+            "box": [
+              42,
+              68,
+              816,
+              432
+            ]
+          },
+          {
+            "id": "poem",
+            "kind": "text",
+            "box": [
+              108,
+              500,
+              684,
+              50
+            ],
+            "text": "the roofs forget their edges",
+            "size": 27,
+            "color": "#E1D5CC",
+            "font": "serif",
+            "weight": "regular",
+            "italic": true,
+            "align": "center",
+            "tracking": 0.025
+          }
+        ]
+      }
+    },
+    "concept": "A nameless city loosens into rain: dark, spare rooftops blur into long descending strokes beneath a bruised dusk sky, with one warm window dissolving last.",
+    "attempt": 2,
+    "diagnosticActions": [
+      {
+        "repair": "artboard.art.palette.muted",
+        "from": "#788194",
+        "to": "#7B8496"
+      },
+      {
+        "repair": "artboard.art.palette.violet",
+        "from": "#766F91",
+        "to": "#857F9D"
+      }
+    ]
+  },
+  {
+    "id": "H05-B",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Create an imaginary visual poem about a city dissolving into rain at dusk. No actual city or quantitative meaning.",
+    "originalId": "H05",
+    "group": "B",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "The City Unfastens",
+        "summary": "An imaginary city loosens into rain at dusk; no real place or measurement is depicted.",
+        "canvas": {
+          "width": 900,
+          "height": 600
+        },
+        "art": {
+          "paper": "#171D35",
+          "ink": "#E8E4D9",
+          "font": "serif",
+          "texture": "grain",
+          "textureStrength": 0.045,
+          "palette": {
+            "muted": "#7B859E",
+            "amber": "#E6A36E",
+            "blue": "#819DBB",
+            "violet": "#9A86B5"
+          },
+          "stroke": 1.5,
+          "roughness": 0.45,
+          "bowing": 0.35,
+          "wash": 0.16,
+          "seed": 23
+        },
+        "marks": [
+          {
+            "id": "dusk",
+            "kind": "rect",
+            "box": [
+              0,
+              0,
+              900,
+              600
+            ],
+            "paint": {
+              "type": "linear",
+              "from": [
+                50,
+                0
+              ],
+              "to": [
+                50,
+                100
+              ],
+              "stops": [
+                {
+                  "at": 0,
+                  "color": "#252844"
+                },
+                {
+                  "at": 0.62,
+                  "color": "#55435E"
+                },
+                {
+                  "at": 1,
+                  "color": "#20283B"
+                }
+              ]
+            }
+          },
+          {
+            "id": "horizon-glow",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  0,
+                  365
+                ]
+              ],
+              [
+                "Q",
+                [
+                  420,
+                  320
+                ],
+                [
+                  900,
+                  368
+                ]
+              ],
+              [
+                "L",
+                [
+                  900,
+                  432
+                ]
+              ],
+              [
+                "Q",
+                [
+                  470,
+                  385
+                ],
+                [
+                  0,
+                  445
+                ]
+              ],
+              [
+                "Z"
+              ]
+            ],
+            "fill": "#B77570",
+            "opacity": 0.22
+          },
+          {
+            "id": "far-roofline",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  60,
+                  370
+                ]
+              ],
+              [
+                "L",
+                [
+                  60,
+                  302
+                ]
+              ],
+              [
+                "L",
+                [
+                  112,
+                  302
+                ]
+              ],
+              [
+                "L",
+                [
+                  112,
+                  348
+                ]
+              ],
+              [
+                "L",
+                [
+                  160,
+                  348
+                ]
+              ],
+              [
+                "L",
+                [
+                  160,
+                  276
+                ]
+              ],
+              [
+                "L",
+                [
+                  215,
+                  276
+                ]
+              ],
+              [
+                "L",
+                [
+                  215,
+                  362
+                ]
+              ],
+              [
+                "L",
+                [
+                  270,
+                  362
+                ]
+              ],
+              [
+                "L",
+                [
+                  270,
+                  316
+                ]
+              ],
+              [
+                "L",
+                [
+                  318,
+                  316
+                ]
+              ],
+              [
+                "L",
+                [
+                  318,
+                  373
+                ]
+              ],
+              [
+                "L",
+                [
+                  60,
+                  370
+                ]
+              ],
+              [
+                "Z"
+              ]
+            ],
+            "fill": "#303852",
+            "opacity": 0.78
+          },
+          {
+            "id": "tower-left",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  130,
+                  440
+                ]
+              ],
+              [
+                "L",
+                [
+                  130,
+                  255
+                ]
+              ],
+              [
+                "L",
+                [
+                  168,
+                  218
+                ]
+              ],
+              [
+                "L",
+                [
+                  206,
+                  255
+                ]
+              ],
+              [
+                "L",
+                [
+                  206,
+                  422
+                ]
+              ],
+              [
+                "L",
+                [
+                  130,
+                  440
+                ]
+              ],
+              [
+                "Z"
+              ]
+            ],
+            "fill": "#252C43",
+            "stroke": "#77819B",
+            "strokeWidth": 1.4,
+            "opacity": 0.93
+          },
+          {
+            "id": "tower-center",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  287,
+                  438
+                ]
+              ],
+              [
+                "L",
+                [
+                  287,
+                  214
+                ]
+              ],
+              [
+                "L",
+                [
+                  309,
+                  174
+                ]
+              ],
+              [
+                "L",
+                [
+                  331,
+                  214
+                ]
+              ],
+              [
+                "L",
+                [
+                  331,
+                  430
+                ]
+              ],
+              [
+                "L",
+                [
+                  287,
+                  438
+                ]
+              ],
+              [
+                "Z"
+              ]
+            ],
+            "fill": "#252B42",
+            "stroke": "#8790A4",
+            "strokeWidth": 1.5
+          },
+          {
+            "id": "tower-right",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  388,
+                  438
+                ]
+              ],
+              [
+                "L",
+                [
+                  388,
+                  272
+                ]
+              ],
+              [
+                "L",
+                [
+                  420,
+                  240
+                ]
+              ],
+              [
+                "L",
+                [
+                  488,
+                  240
+                ]
+              ],
+              [
+                "L",
+                [
+                  488,
+                  438
+                ]
+              ],
+              [
+                "Z"
+              ]
+            ],
+            "fill": "#293047",
+            "stroke": "#7E879E",
+            "strokeWidth": 1.5
+          },
+          {
+            "id": "warm-window",
+            "kind": "rect",
+            "box": [
+              304,
+              294,
+              13,
+              32
+            ],
+            "fill": "#E6A36E",
+            "opacity": 0.92
+          },
+          {
+            "id": "falling-architecture",
+            "kind": "path",
+            "detail": "Tower edges lengthen into rain, the visual transformation at the center of the poem.",
+            "commands": [
+              [
+                "M",
+                [
+                  143,
+                  442
+                ]
+              ],
+              [
+                "Q",
+                [
+                  137,
+                  482
+                ],
+                [
+                  152,
+                  550
+                ]
+              ],
+              [
+                "M",
+                [
+                  173,
+                  438
+                ]
+              ],
+              [
+                "Q",
+                [
+                  185,
+                  485
+                ],
+                [
+                  174,
+                  584
+                ]
+              ],
+              [
+                "M",
+                [
+                  197,
+                  433
+                ]
+              ],
+              [
+                "Q",
+                [
+                  207,
+                  471
+                ],
+                [
+                  199,
+                  535
+                ]
+              ],
+              [
+                "M",
+                [
+                  294,
+                  438
+                ]
+              ],
+              [
+                "Q",
+                [
+                  280,
+                  486
+                ],
+                [
+                  291,
+                  570
+                ]
+              ],
+              [
+                "M",
+                [
+                  315,
+                  438
+                ]
+              ],
+              [
+                "Q",
+                [
+                  326,
+                  485
+                ],
+                [
+                  313,
+                  594
+                ]
+              ],
+              [
+                "M",
+                [
+                  329,
+                  431
+                ]
+              ],
+              [
+                "Q",
+                [
+                  344,
+                  482
+                ],
+                [
+                  336,
+                  548
+                ]
+              ],
+              [
+                "M",
+                [
+                  395,
+                  438
+                ]
+              ],
+              [
+                "Q",
+                [
+                  381,
+                  473
+                ],
+                [
+                  389,
+                  553
+                ]
+              ],
+              [
+                "M",
+                [
+                  421,
+                  438
+                ]
+              ],
+              [
+                "Q",
+                [
+                  431,
+                  483
+                ],
+                [
+                  421,
+                  583
+                ]
+              ],
+              [
+                "M",
+                [
+                  463,
+                  438
+                ]
+              ],
+              [
+                "Q",
+                [
+                  477,
+                  480
+                ],
+                [
+                  467,
+                  552
+                ]
+              ],
+              [
+                "M",
+                [
+                  484,
+                  438
+                ]
+              ],
+              [
+                "Q",
+                [
+                  496,
+                  478
+                ],
+                [
+                  487,
+                  570
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#A8B7C8",
+            "strokeWidth": 2,
+            "opacity": 0.6
+          },
+          {
+            "id": "rain-left",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  84,
+                  104
+                ]
+              ],
+              [
+                "L",
+                [
+                  66,
+                  175
+                ]
+              ],
+              [
+                "M",
+                [
+                  245,
+                  80
+                ]
+              ],
+              [
+                "L",
+                [
+                  228,
+                  145
+                ]
+              ],
+              [
+                "M",
+                [
+                  357,
+                  94
+                ]
+              ],
+              [
+                "L",
+                [
+                  340,
+                  165
+                ]
+              ],
+              [
+                "M",
+                [
+                  549,
+                  72
+                ]
+              ],
+              [
+                "L",
+                [
+                  530,
+                  145
+                ]
+              ],
+              [
+                "M",
+                [
+                  714,
+                  93
+                ]
+              ],
+              [
+                "L",
+                [
+                  694,
+                  167
+                ]
+              ],
+              [
+                "M",
+                [
+                  826,
+                  66
+                ]
+              ],
+              [
+                "L",
+                [
+                  808,
+                  137
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#A8B7C8",
+            "strokeWidth": 1.4,
+            "opacity": 0.48
+          },
+          {
+            "id": "rain-near",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  105,
+                  462
+                ]
+              ],
+              [
+                "L",
+                [
+                  91,
+                  515
+                ]
+              ],
+              [
+                "M",
+                [
+                  246,
+                  470
+                ]
+              ],
+              [
+                "L",
+                [
+                  231,
+                  526
+                ]
+              ],
+              [
+                "M",
+                [
+                  366,
+                  463
+                ]
+              ],
+              [
+                "L",
+                [
+                  351,
+                  526
+                ]
+              ],
+              [
+                "M",
+                [
+                  530,
+                  455
+                ]
+              ],
+              [
+                "L",
+                [
+                  512,
+                  525
+                ]
+              ],
+              [
+                "M",
+                [
+                  583,
+                  482
+                ]
+              ],
+              [
+                "L",
+                [
+                  570,
+                  534
+                ]
+              ],
+              [
+                "M",
+                [
+                  632,
+                  456
+                ]
+              ],
+              [
+                "L",
+                [
+                  616,
+                  516
+                ]
+              ],
+              [
+                "M",
+                [
+                  742,
+                  463
+                ]
+              ],
+              [
+                "L",
+                [
+                  724,
+                  531
+                ]
+              ],
+              [
+                "M",
+                [
+                  860,
+                  451
+                ]
+              ],
+              [
+                "L",
+                [
+                  844,
+                  512
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#C1C5D0",
+            "strokeWidth": 1.8,
+            "opacity": 0.56
+          },
+          {
+            "id": "title",
+            "kind": "text",
+            "box": [
+              64,
+              54,
+              620,
+              68
+            ],
+            "text": "The City Unfastens",
+            "size": 42,
+            "color": "#F0DDD0",
+            "font": "serif",
+            "weight": "regular",
+            "italic": true
+          },
+          {
+            "id": "poem",
+            "kind": "text",
+            "box": [
+              586,
+              262,
+              250,
+              100
+            ],
+            "text": "At dusk, the roofs\nforget their names.\nThe rain keeps falling.",
+            "size": 20,
+            "color": "#E8E4D9",
+            "font": "serif",
+            "weight": "regular",
+            "leading": 1.35,
+            "align": "left"
+          }
+        ]
+      }
+    },
+    "concept": "A fictional dusk skyline loses its hard edges: blocklike towers descend into long rain strokes, while one warm window remains as a small ember. The composition treats the city as a dissolving silhouette, with no place names or quantitative encoding.",
+    "attempt": 1,
+    "diagnosticActions": [
+      "unwrap draft transport",
+      {
+        "repair": "artboard.art.palette.muted",
+        "from": "#77819B",
+        "to": "#7B859E"
+      }
+    ]
+  },
+  {
+    "id": "H05-C",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Create an imaginary visual poem about a city dissolving into rain at dusk. No actual city or quantitative meaning.",
+    "originalId": "H05",
+    "group": "C",
+    "ok": false,
+    "error": "No valid response after diagnostic transport/palette-only repair"
+  },
+  {
+    "id": "H05-D",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Create an imaginary visual poem about a city dissolving into rain at dusk. No actual city or quantitative meaning.",
+    "originalId": "H05",
+    "group": "D",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "The City Lets Go of Its Edges",
+        "summary": "A visual poem: at dusk, the imagined city loosens into rain. Its roofs become falling lines; the last words gather like a reflection in water.",
+        "language": "en",
+        "canvas": {
+          "width": 900,
+          "height": 1200
+        },
+        "art": {
+          "paper": "#171C2D",
+          "ink": "#F2DCC2",
+          "font": "serif",
+          "texture": "grain",
+          "textureStrength": 0.035,
+          "palette": {
+            "muted": "#A8B3C2",
+            "blue": "#738EA8",
+            "violet": "#9A829C",
+            "amber": "#D6A777"
+          },
+          "stroke": 1.5,
+          "roughness": 0.45,
+          "bowing": 0.3,
+          "wash": 0.12,
+          "seed": 29
+        },
+        "marks": [
+          {
+            "id": "horizon",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  90,
+                  480
+                ]
+              ],
+              [
+                "L",
+                [
+                  810,
+                  480
+                ]
+              ]
+            ],
+            "stroke": "#D6A777",
+            "strokeWidth": 1.5,
+            "opacity": 0.55
+          },
+          {
+            "id": "buildings",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  120,
+                  480
+                ]
+              ],
+              [
+                "L",
+                [
+                  120,
+                  350
+                ]
+              ],
+              [
+                "L",
+                [
+                  205,
+                  350
+                ]
+              ],
+              [
+                "L",
+                [
+                  205,
+                  405
+                ]
+              ],
+              [
+                "L",
+                [
+                  265,
+                  405
+                ]
+              ],
+              [
+                "L",
+                [
+                  265,
+                  295
+                ]
+              ],
+              [
+                "L",
+                [
+                  365,
+                  295
+                ]
+              ],
+              [
+                "L",
+                [
+                  365,
+                  390
+                ]
+              ],
+              [
+                "L",
+                [
+                  425,
+                  390
+                ]
+              ],
+              [
+                "L",
+                [
+                  425,
+                  330
+                ]
+              ],
+              [
+                "L",
+                [
+                  520,
+                  330
+                ]
+              ],
+              [
+                "L",
+                [
+                  520,
+                  420
+                ]
+              ],
+              [
+                "L",
+                [
+                  600,
+                  420
+                ]
+              ],
+              [
+                "L",
+                [
+                  600,
+                  315
+                ]
+              ],
+              [
+                "L",
+                [
+                  700,
+                  315
+                ]
+              ],
+              [
+                "L",
+                [
+                  700,
+                  385
+                ]
+              ],
+              [
+                "L",
+                [
+                  780,
+                  385
+                ]
+              ],
+              [
+                "L",
+                [
+                  780,
+                  480
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#A8B3C2",
+            "strokeWidth": 2,
+            "opacity": 0.78
+          },
+          {
+            "id": "falling_roofs",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  165,
+                  367
+                ]
+              ],
+              [
+                "C",
+                [
+                  190,
+                  470
+                ],
+                [
+                  148,
+                  555
+                ],
+                [
+                  180,
+                  650
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#738EA8",
+            "strokeWidth": 2,
+            "opacity": 0.7
+          },
+          {
+            "id": "falling_tower",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  315,
+                  304
+                ]
+              ],
+              [
+                "C",
+                [
+                  340,
+                  415
+                ],
+                [
+                  295,
+                  520
+                ],
+                [
+                  330,
+                  720
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#9A829C",
+            "strokeWidth": 2.5,
+            "opacity": 0.8
+          },
+          {
+            "id": "falling_window",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  550,
+                  351
+                ]
+              ],
+              [
+                "C",
+                [
+                  585,
+                  458
+                ],
+                [
+                  535,
+                  578
+                ],
+                [
+                  565,
+                  680
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#D6A777",
+            "strokeWidth": 1.5,
+            "opacity": 0.7
+          },
+          {
+            "id": "rain_a",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  220,
+                  245
+                ]
+              ],
+              [
+                "L",
+                [
+                  192,
+                  330
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#738EA8",
+            "strokeWidth": 1.5,
+            "opacity": 0.6
+          },
+          {
+            "id": "rain_b",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  460,
+                  205
+                ]
+              ],
+              [
+                "L",
+                [
+                  432,
+                  292
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#A8B3C2",
+            "strokeWidth": 1.5,
+            "opacity": 0.55
+          },
+          {
+            "id": "rain_c",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  740,
+                  235
+                ]
+              ],
+              [
+                "L",
+                [
+                  712,
+                  320
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#738EA8",
+            "strokeWidth": 1.5,
+            "opacity": 0.55
+          },
+          {
+            "id": "poem",
+            "kind": "text",
+            "box": [
+              140,
+              90,
+              620,
+              170
+            ],
+            "text": "At dusk, the roofs loosen.\nEach window forgets its square.\nThe city falls softly through itself.",
+            "size": 31,
+            "color": "#F2DCC2",
+            "font": "serif",
+            "weight": "regular",
+            "italic": true,
+            "align": "center",
+            "leading": 1.35
+          },
+          {
+            "id": "lower_poem",
+            "kind": "text",
+            "box": [
+              200,
+              775,
+              500,
+              130
+            ],
+            "text": "Rain keeps what the streets\ncan no longer hold.",
+            "size": 28,
+            "color": "#D6A777",
+            "font": "serif",
+            "weight": "regular",
+            "align": "center",
+            "leading": 1.4
+          },
+          {
+            "id": "puddle",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  170,
+                  1000
+                ]
+              ],
+              [
+                "Q",
+                [
+                  450,
+                  960
+                ],
+                [
+                  730,
+                  1000
+                ]
+              ],
+              [
+                "Q",
+                [
+                  450,
+                  1040
+                ],
+                [
+                  170,
+                  1000
+                ]
+              ],
+              [
+                "Z"
+              ]
+            ],
+            "fill": "#738EA8",
+            "opacity": 0.18,
+            "stroke": "#A8B3C2",
+            "strokeWidth": 1,
+            "detail": "A quiet puddle shape gathers the dissolved city at the foot of the poem."
+          },
+          {
+            "id": "closing_line",
+            "kind": "text",
+            "box": [
+              245,
+              1055,
+              410,
+              52
+            ],
+            "text": "and dusk learns to be water.",
+            "size": 22,
+            "color": "#A8B3C2",
+            "font": "serif",
+            "italic": true,
+            "align": "center"
+          }
+        ]
+      }
+    },
+    "concept": "An imaginary dusk skyline unthreads into slanted rain: rooflines become descending strokes, while a single poem sinks from city silhouette to puddle. The composition treats dissolution as a visual transformation, without naming a real place or implying quantities.",
+    "attempt": 1,
+    "diagnosticActions": [
+      "unwrap draft transport",
+      "wrap artboard root"
+    ]
+  },
+  {
+    "id": "H13-A",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "Illustrative river sampling results: site A 7, B 11, C 4, D missing, all mg/L. Preserve exact values and missingness; no unprovided spatial order.",
+    "originalId": "H13",
+    "group": "A",
+    "ok": true,
+    "args": {
+      "document": {
+        "title": "River sampling results",
+        "summary": "Illustrative results by site. Values are in mg/L; site D is missing. Card placement does not indicate spatial order.",
+        "language": "en",
+        "art": {
+          "paper": "#F5F2E9",
+          "ink": "#233B3B",
+          "font": "serif",
+          "texture": "grain",
+          "textureStrength": 0.035,
+          "palette": {
+            "muted": "#63726B",
+            "green": "#487866",
+            "amber": "#8C683A",
+            "red": "#A4594D",
+            "blue": "#4C7484",
+            "violet": "#75698B"
+          },
+          "stroke": 2,
+          "roughness": 0.45,
+          "bowing": 0.2,
+          "wash": 0.12,
+          "seed": 42
+        },
+        "canvas": {
+          "width": 900,
+          "height": 700
+        },
+        "elements": [
+          {
+            "id": "title",
+            "kind": "text",
+            "x": 58,
+            "y": 38,
+            "w": 600,
+            "h": 54,
+            "text": "River samples",
+            "size": 38,
+            "weight": "bold",
+            "role": "heading",
+            "tone": "ink",
+            "lettering": {
+              "family": "serif"
+            }
+          },
+          {
+            "id": "units",
+            "kind": "text",
+            "x": 60,
+            "y": 94,
+            "w": 450,
+            "h": 30,
+            "text": "Concentration · mg/L",
+            "size": 19,
+            "role": "subtitle",
+            "tone": "muted"
+          },
+          {
+            "id": "river-curve",
+            "kind": "path",
+            "x": 76,
+            "y": 160,
+            "w": 748,
+            "h": 455,
+            "points": [
+              [
+                8,
+                56
+              ],
+              [
+                22,
+                45
+              ],
+              [
+                36,
+                60
+              ],
+              [
+                51,
+                38
+              ],
+              [
+                65,
+                53
+              ],
+              [
+                80,
+                34
+              ],
+              [
+                94,
+                45
+              ]
+            ],
+            "tone": "blue",
+            "fill": "none",
+            "detail": "Loose illustrative river contour framing the sample cards; not a map or site sequence."
+          },
+          {
+            "id": "card-a",
+            "kind": "shape",
+            "shape": "rect",
+            "x": 125,
+            "y": 190,
+            "w": 260,
+            "h": 145,
+            "fill": "wash",
+            "tone": "green",
+            "stroke": 2,
+            "label": "",
+            "detail": "Sample result for site A."
+          },
+          {
+            "id": "site-a",
+            "kind": "text",
+            "x": 150,
+            "y": 210,
+            "w": 90,
+            "h": 38,
+            "text": "Site A",
+            "size": 23,
+            "weight": "bold",
+            "role": "heading",
+            "tone": "green"
+          },
+          {
+            "id": "value-a",
+            "kind": "text",
+            "x": 150,
+            "y": 250,
+            "w": 205,
+            "h": 64,
+            "text": "7 mg/L",
+            "size": 40,
+            "weight": "bold",
+            "role": "display",
+            "tone": "ink"
+          },
+          {
+            "id": "card-b",
+            "kind": "shape",
+            "shape": "rect",
+            "x": 505,
+            "y": 190,
+            "w": 260,
+            "h": 145,
+            "fill": "wash",
+            "tone": "blue",
+            "stroke": 2,
+            "label": "",
+            "detail": "Sample result for site B."
+          },
+          {
+            "id": "site-b",
+            "kind": "text",
+            "x": 530,
+            "y": 210,
+            "w": 90,
+            "h": 38,
+            "text": "Site B",
+            "size": 23,
+            "weight": "bold",
+            "role": "heading",
+            "tone": "blue"
+          },
+          {
+            "id": "value-b",
+            "kind": "text",
+            "x": 530,
+            "y": 250,
+            "w": 205,
+            "h": 64,
+            "text": "11 mg/L",
+            "size": 40,
+            "weight": "bold",
+            "role": "display",
+            "tone": "ink"
+          },
+          {
+            "id": "card-c",
+            "kind": "shape",
+            "shape": "rect",
+            "x": 125,
+            "y": 405,
+            "w": 260,
+            "h": 145,
+            "fill": "wash",
+            "tone": "amber",
+            "stroke": 2,
+            "label": "",
+            "detail": "Sample result for site C."
+          },
+          {
+            "id": "site-c",
+            "kind": "text",
+            "x": 150,
+            "y": 425,
+            "w": 90,
+            "h": 38,
+            "text": "Site C",
+            "size": 23,
+            "weight": "bold",
+            "role": "heading",
+            "tone": "amber"
+          },
+          {
+            "id": "value-c",
+            "kind": "text",
+            "x": 150,
+            "y": 465,
+            "w": 205,
+            "h": 64,
+            "text": "4 mg/L",
+            "size": 40,
+            "weight": "bold",
+            "role": "display",
+            "tone": "ink"
+          },
+          {
+            "id": "card-d",
+            "kind": "shape",
+            "shape": "rect",
+            "x": 505,
+            "y": 405,
+            "w": 260,
+            "h": 145,
+            "fill": "wash",
+            "tone": "muted",
+            "stroke": 2,
+            "label": "",
+            "detail": "No result was provided for site D; missingness is preserved."
+          },
+          {
+            "id": "site-d",
+            "kind": "text",
+            "x": 530,
+            "y": 425,
+            "w": 90,
+            "h": 38,
+            "text": "Site D",
+            "size": 23,
+            "weight": "bold",
+            "role": "heading",
+            "tone": "muted"
+          },
+          {
+            "id": "value-d",
+            "kind": "text",
+            "x": 530,
+            "y": 465,
+            "w": 205,
+            "h": 64,
+            "text": "Missing",
+            "size": 34,
+            "weight": "bold",
+            "role": "display",
+            "tone": "ink"
+          }
+        ],
+        "sources": []
+      }
+    },
+    "concept": "An illustrative river-study plate with four equally weighted sample cards arranged in a loose grid, so their placement implies no geographic order. A softly curving river line frames the field; the cards state each site and its exact result, including D as missing.",
+    "attempt": 2,
+    "diagnosticActions": [
+      {
+        "repair": "document.art.palette.muted",
+        "from": "#71817A",
+        "to": "#63726B"
+      },
+      {
+        "repair": "document.art.palette.green",
+        "from": "#497A68",
+        "to": "#487866"
+      },
+      {
+        "repair": "document.art.palette.amber",
+        "from": "#B8894C",
+        "to": "#8C683A"
+      },
+      {
+        "repair": "document.art.palette.red",
+        "from": "#A95C4F",
+        "to": "#A4594D"
+      },
+      {
+        "repair": "document.art.palette.blue",
+        "from": "#547F91",
+        "to": "#4C7484"
+      },
+      {
+        "repair": "document.art.palette.violet",
+        "from": "#776B8E",
+        "to": "#75698B"
+      }
+    ]
+  },
+  {
+    "id": "H13-B",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "Illustrative river sampling results: site A 7, B 11, C 4, D missing, all mg/L. Preserve exact values and missingness; no unprovided spatial order.",
+    "originalId": "H13",
+    "group": "B",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "River samples",
+        "summary": "Illustrative sampling results. Site order and spatial relationships are unspecified.",
+        "canvas": {
+          "width": 900,
+          "height": 600
+        },
+        "art": {
+          "paper": "#F5F2E9",
+          "ink": "#173A3A",
+          "font": "serif",
+          "texture": "grain",
+          "textureStrength": 0.025,
+          "palette": {
+            "muted": "#5E7370",
+            "green": "#287A69",
+            "blue": "#277695",
+            "amber": "#95642A",
+            "red": "#A84B45",
+            "violet": "#7063A0"
+          },
+          "stroke": 2,
+          "roughness": 0.25,
+          "bowing": 0.1,
+          "wash": 0.08,
+          "seed": 17
+        },
+        "marks": [
+          {
+            "id": "river-motif",
+            "refs": [],
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  80,
+                  470
+                ]
+              ],
+              [
+                "C",
+                [
+                  250,
+                  400
+                ],
+                [
+                  330,
+                  530
+                ],
+                [
+                  470,
+                  445
+                ]
+              ],
+              [
+                "C",
+                [
+                  600,
+                  365
+                ],
+                [
+                  720,
+                  490
+                ],
+                [
+                  825,
+                  405
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#8BB8B1",
+            "strokeWidth": 16,
+            "opacity": 0.62,
+            "bleed": false
+          },
+          {
+            "id": "title",
+            "refs": [],
+            "kind": "text",
+            "box": [
+              80,
+              55,
+              740,
+              68
+            ],
+            "text": "River sampling results",
+            "size": 38,
+            "color": "#173A3A",
+            "weight": "bold",
+            "italic": false,
+            "align": "left",
+            "tracking": 0,
+            "leading": 1.18
+          },
+          {
+            "id": "unit-note",
+            "refs": [],
+            "kind": "text",
+            "box": [
+              82,
+              125,
+              400,
+              36
+            ],
+            "text": "All reported values in mg/L",
+            "size": 19,
+            "color": "#486561",
+            "weight": "medium",
+            "italic": false,
+            "align": "left",
+            "tracking": 0,
+            "leading": 1.18
+          },
+          {
+            "id": "site-a",
+            "refs": [],
+            "kind": "text",
+            "box": [
+              115,
+              240,
+              270,
+              74
+            ],
+            "text": "SITE A\n7 mg/L",
+            "size": 29,
+            "color": "#173A3A",
+            "weight": "bold",
+            "italic": false,
+            "align": "center",
+            "tracking": 0,
+            "leading": 1.35,
+            "background": "#E4EEE7"
+          },
+          {
+            "id": "site-b",
+            "refs": [],
+            "kind": "text",
+            "box": [
+              515,
+              240,
+              270,
+              74
+            ],
+            "text": "SITE B\n11 mg/L",
+            "size": 29,
+            "color": "#173A3A",
+            "weight": "bold",
+            "italic": false,
+            "align": "center",
+            "tracking": 0,
+            "leading": 1.35,
+            "background": "#E6EFF1"
+          },
+          {
+            "id": "site-c",
+            "refs": [],
+            "kind": "text",
+            "box": [
+              115,
+              355,
+              270,
+              74
+            ],
+            "text": "SITE C\n4 mg/L",
+            "size": 29,
+            "color": "#173A3A",
+            "weight": "bold",
+            "italic": false,
+            "align": "center",
+            "tracking": 0,
+            "leading": 1.35,
+            "background": "#F2EBDD"
+          },
+          {
+            "id": "site-d",
+            "refs": [],
+            "kind": "text",
+            "box": [
+              515,
+              355,
+              270,
+              74
+            ],
+            "text": "SITE D\nMissing",
+            "size": 29,
+            "color": "#173A3A",
+            "weight": "bold",
+            "italic": false,
+            "align": "center",
+            "tracking": 0,
+            "leading": 1.35,
+            "background": "#ECE9E2",
+            "detail": "No value was provided for site D; missingness is preserved."
+          }
+        ]
+      }
+    },
+    "concept": "Four independent river-sample vials arranged as a balanced field-note composition, with no implied geographic sequence. Each retains its exact result; site D is explicitly marked missing. A flowing river line provides an illustrative motif, not a map.",
+    "attempt": 2,
+    "diagnosticActions": [
+      {
+        "repair": "artboard.art.palette.muted",
+        "from": "#657C78",
+        "to": "#5E7370"
+      },
+      {
+        "repair": "artboard.art.palette.amber",
+        "from": "#C48437",
+        "to": "#95642A"
+      },
+      {
+        "repair": "artboard.art.palette.blue",
+        "from": "#287A9A",
+        "to": "#277695"
+      }
+    ]
+  },
+  {
+    "id": "H13-C",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "Illustrative river sampling results: site A 7, B 11, C 4, D missing, all mg/L. Preserve exact values and missingness; no unprovided spatial order.",
+    "originalId": "H13",
+    "group": "C",
+    "ok": true,
+    "args": {
+      "document": {
+        "title": "River samples",
+        "summary": "Illustrative concentrations by site. Site positions carry no geographic or sequential meaning.",
+        "language": "en",
+        "canvas": {
+          "width": 800,
+          "height": 600
+        },
+        "art": {
+          "paper": "#F4F0E6",
+          "ink": "#263B3A",
+          "font": "serif",
+          "texture": "grain",
+          "textureStrength": 0.035,
+          "palette": {
+            "muted": "#666F69",
+            "green": "#45756A",
+            "amber": "#8F6532",
+            "red": "#A65747",
+            "blue": "#4B7380",
+            "violet": "#736885"
+          },
+          "stroke": 1.5,
+          "roughness": 0.3,
+          "bowing": 0.1,
+          "wash": 0.12,
+          "seed": 27
+        },
+        "datasets": [
+          {
+            "id": "river_samples",
+            "type": "series",
+            "label": "Illustrative river sampling results",
+            "unit": "mg/L",
+            "status": "illustrative",
+            "ordered": false,
+            "rows": [
+              {
+                "id": "site_a",
+                "label": "Site A",
+                "value": 7,
+                "unit": "mg/L"
+              },
+              {
+                "id": "site_b",
+                "label": "Site B",
+                "value": 11,
+                "unit": "mg/L"
+              },
+              {
+                "id": "site_c",
+                "label": "Site C",
+                "value": 4,
+                "unit": "mg/L"
+              },
+              {
+                "id": "site_d",
+                "label": "Site D",
+                "value": null,
+                "unit": "mg/L"
+              }
+            ]
+          }
+        ],
+        "elements": [
+          {
+            "id": "title",
+            "kind": "text",
+            "x": 52,
+            "y": 38,
+            "w": 690,
+            "h": 58,
+            "text": "River samples",
+            "size": 38,
+            "role": "display",
+            "weight": "bold",
+            "tone": "ink"
+          },
+          {
+            "id": "subtitle",
+            "kind": "text",
+            "x": 55,
+            "y": 103,
+            "w": 690,
+            "h": 28,
+            "text": "Illustrative concentration · mg/L",
+            "size": 17,
+            "role": "subtitle",
+            "tone": "muted"
+          },
+          {
+            "id": "tile_a",
+            "kind": "shape",
+            "shape": "rect",
+            "x": 75,
+            "y": 190,
+            "w": 285,
+            "h": 140,
+            "fill": "wash",
+            "tone": "green",
+            "stroke": 2,
+            "label": ""
+          },
+          {
+            "id": "label_a",
+            "kind": "text",
+            "x": 99,
+            "y": 208,
+            "w": 225,
+            "h": 28,
+            "text": "SITE A",
+            "size": 16,
+            "role": "caption",
+            "weight": "bold",
+            "tone": "green"
+          },
+          {
+            "id": "value_a",
+            "kind": "text",
+            "x": 96,
+            "y": 238,
+            "w": 230,
+            "h": 70,
+            "text": "7",
+            "size": 58,
+            "role": "display",
+            "weight": "bold",
+            "tone": "ink"
+          },
+          {
+            "id": "tile_b",
+            "kind": "shape",
+            "shape": "rect",
+            "x": 430,
+            "y": 165,
+            "w": 285,
+            "h": 140,
+            "fill": "wash",
+            "tone": "blue",
+            "stroke": 2,
+            "label": ""
+          },
+          {
+            "id": "label_b",
+            "kind": "text",
+            "x": 454,
+            "y": 183,
+            "w": 225,
+            "h": 28,
+            "text": "SITE B",
+            "size": 16,
+            "role": "caption",
+            "weight": "bold",
+            "tone": "blue"
+          },
+          {
+            "id": "value_b",
+            "kind": "text",
+            "x": 451,
+            "y": 213,
+            "w": 230,
+            "h": 70,
+            "text": "11",
+            "size": 58,
+            "role": "display",
+            "weight": "bold",
+            "tone": "ink"
+          },
+          {
+            "id": "tile_c",
+            "kind": "shape",
+            "shape": "rect",
+            "x": 118,
+            "y": 385,
+            "w": 285,
+            "h": 140,
+            "fill": "wash",
+            "tone": "amber",
+            "stroke": 2,
+            "label": ""
+          },
+          {
+            "id": "label_c",
+            "kind": "text",
+            "x": 142,
+            "y": 403,
+            "w": 225,
+            "h": 28,
+            "text": "SITE C",
+            "size": 16,
+            "role": "caption",
+            "weight": "bold",
+            "tone": "amber"
+          },
+          {
+            "id": "value_c",
+            "kind": "text",
+            "x": 139,
+            "y": 433,
+            "w": 230,
+            "h": 70,
+            "text": "4",
+            "size": 58,
+            "role": "display",
+            "weight": "bold",
+            "tone": "ink"
+          },
+          {
+            "id": "tile_d",
+            "kind": "shape",
+            "shape": "rect",
+            "x": 457,
+            "y": 365,
+            "w": 285,
+            "h": 140,
+            "fill": "none",
+            "tone": "muted",
+            "stroke": 2,
+            "label": ""
+          },
+          {
+            "id": "label_d",
+            "kind": "text",
+            "x": 481,
+            "y": 383,
+            "w": 225,
+            "h": 28,
+            "text": "SITE D",
+            "size": 16,
+            "role": "caption",
+            "weight": "bold",
+            "tone": "muted"
+          },
+          {
+            "id": "value_d",
+            "kind": "text",
+            "x": 480,
+            "y": 421,
+            "w": 235,
+            "h": 52,
+            "text": "MISSING",
+            "size": 27,
+            "role": "heading",
+            "weight": "bold",
+            "tone": "muted"
+          },
+          {
+            "id": "footnote",
+            "kind": "text",
+            "x": 56,
+            "y": 550,
+            "w": 680,
+            "h": 24,
+            "text": "Sites shown as an unranked set; no spatial order provided.",
+            "size": 14,
+            "role": "caption",
+            "tone": "muted"
+          }
+        ]
+      }
+    },
+    "concept": "River sample ledger: four equal, unconnected specimen tiles on warm field-notes paper. Their loose, non-sequential placement treats sites as categories, not locations; D is clearly marked as missing.",
+    "attempt": 1,
+    "diagnosticActions": [
+      {
+        "repair": "document.art.palette.muted",
+        "from": "#78827C",
+        "to": "#666F69"
+      },
+      {
+        "repair": "document.art.palette.green",
+        "from": "#47796D",
+        "to": "#45756A"
+      },
+      {
+        "repair": "document.art.palette.amber",
+        "from": "#C48B45",
+        "to": "#8F6532"
+      },
+      {
+        "repair": "document.art.palette.red",
+        "from": "#B45F4D",
+        "to": "#A65747"
+      },
+      {
+        "repair": "document.art.palette.blue",
+        "from": "#527D8B",
+        "to": "#4B7380"
+      },
+      {
+        "repair": "document.art.palette.violet",
+        "from": "#756A88",
+        "to": "#736885"
+      }
+    ]
+  },
+  {
+    "id": "H13-D",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "Illustrative river sampling results: site A 7, B 11, C 4, D missing, all mg/L. Preserve exact values and missingness; no unprovided spatial order.",
+    "originalId": "H13",
+    "group": "D",
+    "ok": false,
+    "error": "No valid response after diagnostic transport/palette-only repair"
+  },
+  {
+    "id": "H18-A",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "An imaginary droplet falls onto a calm surface, creates an expanding ripple, then the ripple fades. Use a meaningful continuous visual transition where possible; no measured physics.",
+    "originalId": "H18",
+    "group": "A",
+    "ok": false,
+    "error": "No valid response after diagnostic transport/palette-only repair"
+  },
+  {
+    "id": "H18-B",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "An imaginary droplet falls onto a calm surface, creates an expanding ripple, then the ripple fades. Use a meaningful continuous visual transition where possible; no measured physics.",
+    "originalId": "H18",
+    "group": "B",
+    "ok": false,
+    "error": "No valid response after diagnostic transport/palette-only repair"
+  },
+  {
+    "id": "H18-C",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "An imaginary droplet falls onto a calm surface, creates an expanding ripple, then the ripple fades. Use a meaningful continuous visual transition where possible; no measured physics.",
+    "originalId": "H18",
+    "group": "C",
+    "ok": false,
+    "error": "No valid response after diagnostic transport/palette-only repair"
+  },
+  {
+    "id": "H18-D",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "An imaginary droplet falls onto a calm surface, creates an expanding ripple, then the ripple fades. Use a meaningful continuous visual transition where possible; no measured physics.",
+    "originalId": "H18",
+    "group": "D",
+    "ok": false,
+    "error": "No valid response after diagnostic transport/palette-only repair"
+  },
+  {
+    "id": "H25-A",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Allocate 16 example tickets between two groups. Group A ranges 0–16, initially 6, integer steps; B = 16 minus A. Show the changing quantities and conserved total.",
+    "originalId": "H25",
+    "group": "A",
+    "ok": false,
+    "error": "No valid response after diagnostic transport/palette-only repair"
+  },
+  {
+    "id": "H25-B",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Allocate 16 example tickets between two groups. Group A ranges 0–16, initially 6, integer steps; B = 16 minus A. Show the changing quantities and conserved total.",
+    "originalId": "H25",
+    "group": "B",
+    "ok": false,
+    "error": "No valid response after diagnostic transport/palette-only repair"
+  },
+  {
+    "id": "H25-C",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Allocate 16 example tickets between two groups. Group A ranges 0–16, initially 6, integer steps; B = 16 minus A. Show the changing quantities and conserved total.",
+    "originalId": "H25",
+    "group": "C",
+    "ok": false,
+    "error": "No valid response after diagnostic transport/palette-only repair"
+  },
+  {
+    "id": "H25-D",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Allocate 16 example tickets between two groups. Group A ranges 0–16, initially 6, integer steps; B = 16 minus A. Show the changing quantities and conserved total.",
+    "originalId": "H25",
+    "group": "D",
+    "ok": false,
+    "error": "No valid response after diagnostic transport/palette-only repair"
+  }
+]

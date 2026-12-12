@@ -1,0 +1,681 @@
+[
+  {
+    "id": "H05-D",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Create an imaginary visual poem about a city dissolving into rain at dusk. No actual city or quantitative meaning.",
+    "originalId": "H05",
+    "group": "D",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "The City Lets Go of Its Edges",
+        "summary": "A visual poem: at dusk, the imagined skyline loosens into rain. Broken rooflines and falling strokes gather in a rippling basin beneath the words.",
+        "language": "en",
+        "canvas": {
+          "width": 900,
+          "height": 1200
+        },
+        "art": {
+          "paper": "#171C2D",
+          "ink": "#F2DCC2",
+          "font": "serif",
+          "texture": "grain",
+          "textureStrength": 0.035,
+          "stroke": 1.5,
+          "roughness": 0.45,
+          "bowing": 0.3,
+          "wash": 0.12,
+          "seed": 29
+        },
+        "marks": [
+          {
+            "id": "buildings",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  120,
+                  430
+                ]
+              ],
+              [
+                "L",
+                [
+                  120,
+                  355
+                ]
+              ],
+              [
+                "L",
+                [
+                  205,
+                  355
+                ]
+              ],
+              [
+                "L",
+                [
+                  205,
+                  410
+                ]
+              ],
+              [
+                "L",
+                [
+                  265,
+                  410
+                ]
+              ],
+              [
+                "L",
+                [
+                  265,
+                  300
+                ]
+              ],
+              [
+                "L",
+                [
+                  365,
+                  300
+                ]
+              ],
+              [
+                "L",
+                [
+                  365,
+                  395
+                ]
+              ],
+              [
+                "L",
+                [
+                  425,
+                  395
+                ]
+              ],
+              [
+                "L",
+                [
+                  425,
+                  335
+                ]
+              ],
+              [
+                "L",
+                [
+                  520,
+                  335
+                ]
+              ],
+              [
+                "L",
+                [
+                  520,
+                  415
+                ]
+              ],
+              [
+                "L",
+                [
+                  600,
+                  415
+                ]
+              ],
+              [
+                "L",
+                [
+                  600,
+                  320
+                ]
+              ],
+              [
+                "L",
+                [
+                  700,
+                  320
+                ]
+              ],
+              [
+                "L",
+                [
+                  700,
+                  390
+                ]
+              ],
+              [
+                "L",
+                [
+                  780,
+                  390
+                ]
+              ],
+              [
+                "L",
+                [
+                  780,
+                  430
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#A8B3C2",
+            "strokeWidth": 2,
+            "opacity": 0.78
+          },
+          {
+            "id": "street_break",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  120,
+                  430
+                ]
+              ],
+              [
+                "L",
+                [
+                  225,
+                  430
+                ]
+              ],
+              [
+                "M",
+                [
+                  265,
+                  430
+                ]
+              ],
+              [
+                "L",
+                [
+                  380,
+                  430
+                ]
+              ],
+              [
+                "M",
+                [
+                  425,
+                  430
+                ]
+              ],
+              [
+                "L",
+                [
+                  555,
+                  430
+                ]
+              ],
+              [
+                "M",
+                [
+                  600,
+                  430
+                ]
+              ],
+              [
+                "L",
+                [
+                  780,
+                  430
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#D6A777",
+            "strokeWidth": 1.5,
+            "opacity": 0.48
+          },
+          {
+            "id": "falling_roof",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  165,
+                  372
+                ]
+              ],
+              [
+                "C",
+                [
+                  190,
+                  470
+                ],
+                [
+                  148,
+                  550
+                ],
+                [
+                  183,
+                  655
+                ]
+              ],
+              [
+                "C",
+                [
+                  193,
+                  687
+                ],
+                [
+                  226,
+                  708
+                ],
+                [
+                  278,
+                  739
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#738EA8",
+            "strokeWidth": 2,
+            "opacity": 0.72
+          },
+          {
+            "id": "falling_tower",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  315,
+                  305
+                ]
+              ],
+              [
+                "C",
+                [
+                  340,
+                  415
+                ],
+                [
+                  295,
+                  520
+                ],
+                [
+                  330,
+                  650
+                ]
+              ],
+              [
+                "C",
+                [
+                  339,
+                  687
+                ],
+                [
+                  373,
+                  711
+                ],
+                [
+                  420,
+                  741
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#9A829C",
+            "strokeWidth": 2.5,
+            "opacity": 0.8
+          },
+          {
+            "id": "falling_window",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  550,
+                  350
+                ]
+              ],
+              [
+                "C",
+                [
+                  585,
+                  458
+                ],
+                [
+                  535,
+                  560
+                ],
+                [
+                  565,
+                  650
+                ]
+              ],
+              [
+                "C",
+                [
+                  576,
+                  686
+                ],
+                [
+                  550,
+                  710
+                ],
+                [
+                  518,
+                  740
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#D6A777",
+            "strokeWidth": 1.7,
+            "opacity": 0.72
+          },
+          {
+            "id": "falling_east",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  745,
+                  393
+                ]
+              ],
+              [
+                "C",
+                [
+                  730,
+                  495
+                ],
+                [
+                  768,
+                  575
+                ],
+                [
+                  718,
+                  670
+                ]
+              ],
+              [
+                "C",
+                [
+                  702,
+                  702
+                ],
+                [
+                  673,
+                  721
+                ],
+                [
+                  634,
+                  740
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#738EA8",
+            "strokeWidth": 1.7,
+            "opacity": 0.68
+          },
+          {
+            "id": "rain_a",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  220,
+                  260
+                ]
+              ],
+              [
+                "L",
+                [
+                  194,
+                  335
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#738EA8",
+            "strokeWidth": 1.5,
+            "opacity": 0.6
+          },
+          {
+            "id": "rain_b",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  460,
+                  225
+                ]
+              ],
+              [
+                "L",
+                [
+                  435,
+                  300
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#A8B3C2",
+            "strokeWidth": 1.5,
+            "opacity": 0.55
+          },
+          {
+            "id": "rain_c",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  740,
+                  260
+                ]
+              ],
+              [
+                "L",
+                [
+                  713,
+                  335
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#738EA8",
+            "strokeWidth": 1.5,
+            "opacity": 0.55
+          },
+          {
+            "id": "poem",
+            "kind": "text",
+            "box": [
+              140,
+              82,
+              620,
+              170
+            ],
+            "text": "At dusk, the roofs loosen.\nEach window forgets its square.\nThe city falls softly through itself.",
+            "size": 31,
+            "color": "#F2DCC2",
+            "font": "serif",
+            "weight": "regular",
+            "italic": true,
+            "align": "center",
+            "leading": 1.35
+          },
+          {
+            "id": "lower_poem",
+            "kind": "text",
+            "box": [
+              195,
+              748,
+              510,
+              88
+            ],
+            "text": "Rain keeps what the streets\ncan no longer hold.",
+            "size": 28,
+            "color": "#D6A777",
+            "font": "serif",
+            "weight": "regular",
+            "align": "center",
+            "leading": 1.3
+          },
+          {
+            "id": "puddle",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  205,
+                  930
+                ]
+              ],
+              [
+                "Q",
+                [
+                  450,
+                  894
+                ],
+                [
+                  695,
+                  930
+                ]
+              ],
+              [
+                "Q",
+                [
+                  450,
+                  970
+                ],
+                [
+                  205,
+                  930
+                ]
+              ],
+              [
+                "Z"
+              ]
+            ],
+            "fill": "#738EA8",
+            "opacity": 0.18,
+            "stroke": "#A8B3C2",
+            "strokeWidth": 1.2,
+            "detail": "A shallow basin gathers the rain where the city’s descending lines converge."
+          },
+          {
+            "id": "ripple_outer",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  252,
+                  918
+                ]
+              ],
+              [
+                "Q",
+                [
+                  450,
+                  888
+                ],
+                [
+                  648,
+                  918
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#A8B3C2",
+            "strokeWidth": 1,
+            "opacity": 0.42
+          },
+          {
+            "id": "ripple_inner",
+            "kind": "path",
+            "commands": [
+              [
+                "M",
+                [
+                  318,
+                  932
+                ]
+              ],
+              [
+                "Q",
+                [
+                  450,
+                  913
+                ],
+                [
+                  582,
+                  932
+                ]
+              ]
+            ],
+            "fill": "none",
+            "stroke": "#D6A777",
+            "strokeWidth": 1,
+            "opacity": 0.55
+          },
+          {
+            "id": "closing_line",
+            "kind": "text",
+            "box": [
+              210,
+              1000,
+              480,
+              56
+            ],
+            "text": "and dusk learns to be water.",
+            "size": 22,
+            "color": "#A8B3C2",
+            "font": "serif",
+            "italic": true,
+            "align": "center"
+          }
+        ]
+      }
+    },
+    "concept": "The city’s straight street edge breaks into descending rain that gathers in a shallow basin. Bring the middle couplet nearer to the falling lines, and let a few ripples carry that motion into the final line while keeping the poem’s quiet negative space.",
+    "preflight": {
+      "ok": true,
+      "mode": "brief",
+      "route": "artboard",
+      "elementCount": 15,
+      "operators": [
+        "vector",
+        "text"
+      ],
+      "warnings": [
+        {
+          "code": "node_label_overlap",
+          "ids": [
+            "poem",
+            "rain_b"
+          ],
+          "message": "Separate label poem from node rain_b; check rendered glyphs. Compact mark bounds overlap the label box."
+        }
+      ],
+      "structure": "[[[\"vector\",null,[{\"op\":\"M\",\"to\":[0.1510574018126888,99.24242424242425]},{\"op\":\"L\",\"to\":[0.1510574018126888,42.42424242424242]},{\"op\":\"L\",\"to\":[12.990936555891238,42.42424242424242]},{\"op\":\"L\",\"to\":[12.990936555891238,84.0909090909091]},{\"op\":\"L\",\"to\":[22.05438066465257,84.0909090909091]},{\"op\":\"L\",\"to\":[22.05438066465257,0.7575757575757576]},{\"op\":\"L\",\"to\":[37.16012084592145,0.7575757575757576]},{\"op\":\"L\",\"to\":[37.16012084592145,72.72727272727273]},{\"op\":\"L\",\"to\":[46.22356495468278,72.72727272727273]},{\"op\":\"L\",\"to\":[46.22356495468278,27.272727272727273]},{\"op\":\"L\",\"to\":[60.57401812688822,27.",
+      "next": "Render and inspect the real work. No aesthetic or fact verification is implied."
+    }
+  },
+  {
+    "id": "H13-C",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "Illustrative river sampling results: site A 7, B 11, C 4, D missing, all mg/L. Preserve exact values and missingness; no unprovided spatial order.",
+    "originalId": "H13",
+    "group": "C",
+    "ok": false,
+    "error": "author exit null"
+  }
+]

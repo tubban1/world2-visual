@@ -1,0 +1,242 @@
+[
+  {
+    "id": "H01",
+    "domain": "information",
+    "mode": "brief",
+    "prompt": "Explain a community tool library: join once, reserve an available tool, collect it, and return it before the agreed deadline. No fees or timings given. Make the process memorable."
+  },
+  {
+    "id": "H02",
+    "domain": "information",
+    "mode": "brief",
+    "prompt": "A museum has three independent access options: stairs, elevator, ramp. The elevator and ramp are wheelchair accessible; stairs are not. Show the choices clearly without inventing floor positions."
+  },
+  {
+    "id": "H03",
+    "domain": "information",
+    "mode": "brief",
+    "prompt": "Visualize a policy: a draft may be changed, a signed agreement is binding, and a proposed amendment requires both parties' approval. Do not imply that all drafts become agreements."
+  },
+  {
+    "id": "H04",
+    "domain": "information",
+    "mode": "brief",
+    "prompt": "A seed exchange asks visitors to label seeds with species and harvest year, keep varieties separate, and take only what they will plant. Create a compelling visual instruction."
+  },
+  {
+    "id": "H05",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Create an imaginary visual poem about a city dissolving into rain at dusk. No actual city or quantitative meaning."
+  },
+  {
+    "id": "H06",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "An abstract study of silence interrupted by a distant pulse; imaginative, no numerical meaning. Make the tension visible."
+  },
+  {
+    "id": "H07",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "An imaginary sculpture of folded light caught between two dark surfaces. Explore dimensionality and material, not a literal scientific diagram."
+  },
+  {
+    "id": "H08",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "An original visual work about a forest remembered through fragments of color after waking. No geographical claims."
+  },
+  {
+    "id": "H09",
+    "domain": "science",
+    "mode": "brief",
+    "prompt": "Explain why a spoon appears bent at the boundary between air and water: light refracts at the interface. A qualitative schematic, no measured angles."
+  },
+  {
+    "id": "H10",
+    "domain": "science",
+    "mode": "brief",
+    "prompt": "Illustrate evaporation at the surface of a liquid and condensation on a cooler surface. Do not imply that every molecule follows a single path or give invented temperatures."
+  },
+  {
+    "id": "H11",
+    "domain": "science",
+    "mode": "story",
+    "prompt": "Show a magnet moving toward a coil, then moving away. Explain that changing magnetic flux induces voltage, with opposite polarity for reversed motion. No invented magnitudes."
+  },
+  {
+    "id": "H12",
+    "domain": "science",
+    "mode": "brief",
+    "prompt": "Show a simple series electrical circuit containing one cell, one switch and one lamp. A closed switch completes the circuit; an open switch interrupts it. No current values."
+  },
+  {
+    "id": "H13",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "Illustrative river sampling results: site A 7, B 11, C 4, D missing, all mg/L. Preserve exact values and missingness; no unprovided spatial order."
+  },
+  {
+    "id": "H14",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "An example collection contains 14 red, 9 amber and 5 blue glass beads. Show the exact quantities and total 28; make the visual structure itself communicate counts."
+  },
+  {
+    "id": "H15",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "Example monthly net changes: May -4, June +7, July 0, August -2, in units. Compare direction and size, without inferring stock levels or reasons."
+  },
+  {
+    "id": "H16",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "Three fictional project estimates: A 8–12 days, B 5–9 days, C 11–15 days. Show the supplied intervals, no probability distributions or invented central estimates."
+  },
+  {
+    "id": "H17",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "A fictional paper fan opens from a compact fold to a broad arc, then closes. Keep its identity recognizable across the three states. No measured speed."
+  },
+  {
+    "id": "H18",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "An imaginary droplet falls onto a calm surface, creates an expanding ripple, then the ripple fades. Use a meaningful continuous visual transition where possible; no measured physics."
+  },
+  {
+    "id": "H19",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "Show a stylized mechanical latch sliding from locked to unlocked and back. The same latch should visibly move, not just change its label. No dimensions supplied."
+  },
+  {
+    "id": "H20",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "An abstract red thread passes through an opening in a sheet and emerges on the other side. Keep the same thread and sheet throughout."
+  },
+  {
+    "id": "H21",
+    "domain": "knowledge",
+    "mode": "brief",
+    "prompt": "A fictional network has only these undirected links: A–B, A–C, C–D, B–D, D–E. Show the exact topology without adding weights or hierarchy."
+  },
+  {
+    "id": "H22",
+    "domain": "knowledge",
+    "mode": "brief",
+    "prompt": "Explain the distinction between an observation, a hypothesis and a test: the observation motivates the hypothesis; the test checks the hypothesis. A test can lead to revision. No invented outcomes."
+  },
+  {
+    "id": "H23",
+    "domain": "knowledge",
+    "mode": "brief",
+    "prompt": "A small archive contains photographs, letters and maps; photographs and letters can both relate to a person, maps can relate to a place. Do not invent specific records or associations."
+  },
+  {
+    "id": "H24",
+    "domain": "knowledge",
+    "mode": "brief",
+    "prompt": "Explain encryption versus a digital signature: encryption protects confidentiality; signatures support authenticity and integrity. Neither automatically guarantees the other. No algorithm or strength claims."
+  },
+  {
+    "id": "H25",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Allocate 16 example tickets between two groups. Group A ranges 0–16, initially 6, integer steps; B = 16 minus A. Show the changing quantities and conserved total."
+  },
+  {
+    "id": "H26",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Adjust a rectangular banner's height from 1 to 5 metres in whole steps, initially 2. Width fixed 4 metres. Show area and the actual changing rectangle."
+  },
+  {
+    "id": "H27",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "An illustrative shop sells notebooks at 3 CHF each. Choose quantity 0–10, initially 4, whole steps. Show quantity and cost = 3 times quantity. No discounts or taxes."
+  },
+  {
+    "id": "H28",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Compare a fixed example of 12 litres with a variable amount from 0 to 12 litres, initially 8. Show the difference 12 minus amount and changing geometry, not just numbers."
+  },
+  {
+    "id": "H29",
+    "domain": "space",
+    "mode": "brief",
+    "prompt": "Show two measured spheres of diameter 1 metre, centers (0,0,0) and (0,0,3) metres. Allow viewpoint rotation if supported. No extra measured objects."
+  },
+  {
+    "id": "H30",
+    "domain": "space",
+    "mode": "brief",
+    "prompt": "A fictional gallery installation consists of suspended interlocking abstract rings. No measured dimensions. Create a spatially convincing study."
+  },
+  {
+    "id": "H31",
+    "domain": "space",
+    "mode": "brief",
+    "prompt": "Show an imaginary layered geological sculpture with a cutaway revealing its inner strata. Artistic object, not actual geological evidence."
+  },
+  {
+    "id": "H32",
+    "domain": "space",
+    "mode": "brief",
+    "prompt": "A qualitative exploded view of a simple wooden box with a removable lid. Show the lid, cavity and base as recognizable spatial parts; no dimensions supplied."
+  },
+  {
+    "id": "H33",
+    "domain": "simulation",
+    "mode": "explorer",
+    "prompt": "A fictional tank starts with 18 litres and loses 2 litres each step. Step 0–8, initially 3, whole steps. Show remaining volume = 18−2t and changing fill; no fluid dynamics."
+  },
+  {
+    "id": "H34",
+    "domain": "simulation",
+    "mode": "explorer",
+    "prompt": "A model garden has 20 planting spaces. At each step 3 more spaces are planted, starting from 2, t=0–6 initially 2. Show planted = 2+3t and remaining = 20−planted."
+  },
+  {
+    "id": "H35",
+    "domain": "simulation",
+    "mode": "explorer",
+    "prompt": "A toy moves at constant illustrative speed 2 metres per second for 0–8 seconds, initially 3, integer steps. Show position = 2t metres and actual changing position on a common scale."
+  },
+  {
+    "id": "H36",
+    "domain": "simulation",
+    "mode": "explorer",
+    "prompt": "An illustrative 10-unit budget is split between savings and spending. Savings 0–10 initially 4, integer steps, spending = 10 minus savings. Show the invariant total."
+  },
+  {
+    "id": "H37",
+    "domain": "multimedia",
+    "mode": "story",
+    "prompt": "A short captioned visual story: a fictional sealed parcel is opened, its contents revealed, then the same parcel is closed. Preserve object identity; no invented delivery claims."
+  },
+  {
+    "id": "H38",
+    "domain": "multimedia",
+    "mode": "story",
+    "prompt": "Teach how a key turns in a simple lock through a short captioned schematic sequence: insert, turn, withdraw. Keep the key and lock consistent; no claims about real lock internals."
+  },
+  {
+    "id": "H39",
+    "domain": "multimedia",
+    "mode": "story",
+    "prompt": "A tiny fictional seed becomes a sprout and then a leaf-bearing plant. Use captions and a recognizable progression; no growth times or real botanical species."
+  },
+  {
+    "id": "H40",
+    "domain": "multimedia",
+    "mode": "story",
+    "prompt": "Make a captioned visual explanation of a paper sheet being folded into an envelope and the flap being closed. The same material should visibly transform; no claim of a particular folding standard."
+  }
+]

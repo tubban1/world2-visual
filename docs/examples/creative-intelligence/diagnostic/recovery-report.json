@@ -1,0 +1,633 @@
+{
+  "scope": "Post-hoc diagnostic recovery; not independent skill effect. No geometry/data repair.",
+  "attempts": [
+    {
+      "id": "H05-A",
+      "attempt": 1,
+      "actions": [
+        "wrap artboard root"
+      ],
+      "ok": false,
+      "issues": [
+        {
+          "path": "marks.0.center",
+          "code": "invalid_union",
+          "message": "Invalid input"
+        },
+        {
+          "path": "marks.0.radii",
+          "code": "invalid_type",
+          "message": "Invalid input: expected tuple, received undefined"
+        },
+        {
+          "path": "marks.0",
+          "code": "unrecognized_keys",
+          "message": "Unrecognized key: \"box\""
+        }
+      ]
+    },
+    {
+      "id": "H05-A",
+      "attempt": 2,
+      "actions": [
+        {
+          "repair": "artboard.art.palette.muted",
+          "from": "#788194",
+          "to": "#7B8496"
+        },
+        {
+          "repair": "artboard.art.palette.violet",
+          "from": "#766F91",
+          "to": "#857F9D"
+        }
+      ],
+      "ok": true,
+      "issues": []
+    },
+    {
+      "id": "H05-B",
+      "attempt": 1,
+      "actions": [
+        "unwrap draft transport",
+        {
+          "repair": "artboard.art.palette.muted",
+          "from": "#77819B",
+          "to": "#7B859E"
+        }
+      ],
+      "ok": true,
+      "issues": []
+    },
+    {
+      "id": "H05-B",
+      "attempt": 2,
+      "actions": [],
+      "ok": false,
+      "error": "Expected ',' or ']' after array element in JSON at position 1718 (line 1 column 1719)"
+    },
+    {
+      "id": "H05-C",
+      "attempt": 1,
+      "actions": [],
+      "ok": false,
+      "issues": [
+        {
+          "path": "",
+          "code": "semantic_validation",
+          "message": "Drawing extent outside canvas: last-light"
+        }
+      ]
+    },
+    {
+      "id": "H05-C",
+      "attempt": 2,
+      "actions": [],
+      "ok": false,
+      "issues": [
+        {
+          "path": "",
+          "code": "semantic_validation",
+          "message": "Drawing extent outside canvas: last-light"
+        }
+      ]
+    },
+    {
+      "id": "H05-D",
+      "attempt": 1,
+      "actions": [
+        "unwrap draft transport",
+        "wrap artboard root"
+      ],
+      "ok": true,
+      "issues": []
+    },
+    {
+      "id": "H05-D",
+      "attempt": 2,
+      "actions": [
+        "unwrap draft transport",
+        "wrap artboard root"
+      ],
+      "ok": false,
+      "issues": [
+        {
+          "path": "",
+          "code": "semantic_validation",
+          "message": "Drawing extent outside canvas: horizon"
+        }
+      ]
+    },
+    {
+      "id": "H13-A",
+      "attempt": 1,
+      "actions": [
+        "wrap artboard root",
+        {
+          "repair": "artboard.art.palette.muted",
+          "from": "#829397",
+          "to": "#637073"
+        },
+        {
+          "repair": "artboard.art.palette.green",
+          "from": "#447D68",
+          "to": "#417864"
+        },
+        {
+          "repair": "artboard.art.palette.amber",
+          "from": "#C58A3A",
+          "to": "#90652A"
+        },
+        {
+          "repair": "artboard.art.palette.blue",
+          "from": "#287A88",
+          "to": "#277885"
+        }
+      ],
+      "ok": false,
+      "issues": [
+        {
+          "path": "",
+          "code": "semantic_validation",
+          "message": "Conventional chart requires an explicit chartDecision (user-requested, precise-axis-reading or domain-standard). For a normal visual request choose director or a subject-specific artboard. Read creative/route."
+        }
+      ]
+    },
+    {
+      "id": "H13-A",
+      "attempt": 2,
+      "actions": [
+        {
+          "repair": "document.art.palette.muted",
+          "from": "#71817A",
+          "to": "#63726B"
+        },
+        {
+          "repair": "document.art.palette.green",
+          "from": "#497A68",
+          "to": "#487866"
+        },
+        {
+          "repair": "document.art.palette.amber",
+          "from": "#B8894C",
+          "to": "#8C683A"
+        },
+        {
+          "repair": "document.art.palette.red",
+          "from": "#A95C4F",
+          "to": "#A4594D"
+        },
+        {
+          "repair": "document.art.palette.blue",
+          "from": "#547F91",
+          "to": "#4C7484"
+        },
+        {
+          "repair": "document.art.palette.violet",
+          "from": "#776B8E",
+          "to": "#75698B"
+        }
+      ],
+      "ok": true,
+      "issues": []
+    },
+    {
+      "id": "H13-B",
+      "attempt": 1,
+      "actions": [
+        "unwrap draft transport",
+        "wrap artboard root",
+        {
+          "repair": "artboard.art.palette.muted",
+          "from": "#667A7D",
+          "to": "#5E7073"
+        },
+        {
+          "repair": "artboard.art.palette.green",
+          "from": "#397C70",
+          "to": "#37786D"
+        },
+        {
+          "repair": "artboard.art.palette.amber",
+          "from": "#B77B3E",
+          "to": "#926232"
+        }
+      ],
+      "ok": false,
+      "issues": [
+        {
+          "path": "",
+          "code": "semantic_validation",
+          "message": "Text subhead requires at least 4.5:1 contrast against its declared paper or explicit background. Use the canvas ink, or set both lettering.fill and lettering.background."
+        }
+      ]
+    },
+    {
+      "id": "H13-B",
+      "attempt": 2,
+      "actions": [
+        {
+          "repair": "artboard.art.palette.muted",
+          "from": "#657C78",
+          "to": "#5E7370"
+        },
+        {
+          "repair": "artboard.art.palette.amber",
+          "from": "#C48437",
+          "to": "#95642A"
+        },
+        {
+          "repair": "artboard.art.palette.blue",
+          "from": "#287A9A",
+          "to": "#277695"
+        }
+      ],
+      "ok": true,
+      "issues": []
+    },
+    {
+      "id": "H13-C",
+      "attempt": 1,
+      "actions": [
+        {
+          "repair": "document.art.palette.muted",
+          "from": "#78827C",
+          "to": "#666F69"
+        },
+        {
+          "repair": "document.art.palette.green",
+          "from": "#47796D",
+          "to": "#45756A"
+        },
+        {
+          "repair": "document.art.palette.amber",
+          "from": "#C48B45",
+          "to": "#8F6532"
+        },
+        {
+          "repair": "document.art.palette.red",
+          "from": "#B45F4D",
+          "to": "#A65747"
+        },
+        {
+          "repair": "document.art.palette.blue",
+          "from": "#527D8B",
+          "to": "#4B7380"
+        },
+        {
+          "repair": "document.art.palette.violet",
+          "from": "#756A88",
+          "to": "#736885"
+        }
+      ],
+      "ok": true,
+      "issues": []
+    },
+    {
+      "id": "H13-C",
+      "attempt": 2,
+      "actions": [
+        {
+          "repair": "document.art.palette.green",
+          "from": "#47796D",
+          "to": "#45756A"
+        },
+        {
+          "repair": "document.art.palette.amber",
+          "from": "#C48B45",
+          "to": "#8F6532"
+        },
+        {
+          "repair": "document.art.palette.red",
+          "from": "#B45F4D",
+          "to": "#A65747"
+        },
+        {
+          "repair": "document.art.palette.blue",
+          "from": "#527D8B",
+          "to": "#4B7380"
+        },
+        {
+          "repair": "document.art.palette.violet",
+          "from": "#756A88",
+          "to": "#736885"
+        }
+      ],
+      "ok": true,
+      "issues": []
+    },
+    {
+      "id": "H13-D",
+      "attempt": 1,
+      "actions": [
+        "unwrap draft transport",
+        "wrap artboard root"
+      ],
+      "ok": false,
+      "issues": [
+        {
+          "path": "marks.2.box.3",
+          "code": "too_small",
+          "message": "Too small: expected number to be >=8"
+        }
+      ]
+    },
+    {
+      "id": "H13-D",
+      "attempt": 2,
+      "actions": [
+        "unwrap draft transport",
+        "wrap artboard root",
+        {
+          "repair": "artboard.art.palette.muted",
+          "from": "#6D7973",
+          "to": "#65716B"
+        },
+        {
+          "repair": "artboard.art.palette.amber",
+          "from": "#C17A36",
+          "to": "#9A622B"
+        },
+        {
+          "repair": "artboard.art.palette.blue",
+          "from": "#4B8290",
+          "to": "#447683"
+        }
+      ],
+      "ok": false,
+      "issues": [
+        {
+          "path": "",
+          "code": "semantic_validation",
+          "message": "Conventional chart requires an explicit chartDecision (user-requested, precise-axis-reading or domain-standard). For a normal visual request choose director or a subject-specific artboard. Read creative/route."
+        }
+      ]
+    },
+    {
+      "id": "H18-A",
+      "attempt": 1,
+      "actions": [],
+      "ok": false,
+      "issues": [
+        {
+          "path": "",
+          "code": "semantic_validation",
+          "message": "Choose either fill or paint: droplet"
+        }
+      ]
+    },
+    {
+      "id": "H18-A",
+      "attempt": 2,
+      "actions": [],
+      "ok": false,
+      "issues": [
+        {
+          "path": "",
+          "code": "semantic_validation",
+          "message": "Unknown creation field: args"
+        }
+      ]
+    },
+    {
+      "id": "H18-B",
+      "attempt": 1,
+      "actions": [
+        "unwrap draft transport",
+        "wrap artboard root"
+      ],
+      "ok": false,
+      "issues": [
+        {
+          "path": "",
+          "code": "unrecognized_keys",
+          "message": "Unrecognized key: \"story\""
+        }
+      ]
+    },
+    {
+      "id": "H18-B",
+      "attempt": 2,
+      "actions": [],
+      "ok": false,
+      "issues": [
+        {
+          "path": "art.texture",
+          "code": "invalid_value",
+          "message": "Invalid option: expected one of \"none\"|\"dot\"|\"hatch\"|\"grain\""
+        },
+        {
+          "path": "art.palette",
+          "code": "invalid_type",
+          "message": "Invalid input: expected object, received array"
+        },
+        {
+          "path": "",
+          "code": "unrecognized_keys",
+          "message": "Unrecognized key: \"story\""
+        }
+      ]
+    },
+    {
+      "id": "H18-C",
+      "attempt": 1,
+      "actions": [],
+      "ok": false,
+      "issues": [
+        {
+          "path": "arguments",
+          "code": "envelope",
+          "message": "Pass the create envelope inside draft.arguments, not another draft. Example shape: draft:{mode,arguments:{artboard:ROOT}}."
+        }
+      ]
+    },
+    {
+      "id": "H18-C",
+      "attempt": 2,
+      "actions": [],
+      "ok": false,
+      "error": "Expected ',' or '}' after property value in JSON at position 2197 (line 1 column 2198)"
+    },
+    {
+      "id": "H18-D",
+      "attempt": 1,
+      "actions": [
+        "unwrap draft transport",
+        {
+          "repair": "artboard.art.palette.muted",
+          "from": "#78949A",
+          "to": "#5E7378"
+        },
+        {
+          "repair": "artboard.art.palette.blue",
+          "from": "#4D9BA8",
+          "to": "#3B7781"
+        },
+        {
+          "repair": "artboard.art.palette.violet",
+          "from": "#788DA7",
+          "to": "#5F6F84"
+        }
+      ],
+      "ok": false,
+      "issues": [
+        {
+          "path": "",
+          "code": "semantic_validation",
+          "message": "Story direction cannot be combined with manual timeline"
+        }
+      ]
+    },
+    {
+      "id": "H18-D",
+      "attempt": 2,
+      "actions": [
+        {
+          "repair": "artboard.art.palette.muted",
+          "from": "#AABAB7",
+          "to": "#687170"
+        },
+        {
+          "repair": "artboard.art.palette.blue",
+          "from": "#4A8790",
+          "to": "#427880"
+        }
+      ],
+      "ok": false,
+      "issues": [
+        {
+          "path": "",
+          "code": "semantic_validation",
+          "message": "Story direction cannot be combined with manual timeline"
+        }
+      ]
+    },
+    {
+      "id": "H25-A",
+      "attempt": 1,
+      "actions": [],
+      "ok": false,
+      "issues": [
+        {
+          "path": "arguments",
+          "code": "envelope",
+          "message": "Pass the create envelope inside draft.arguments, not another draft. Example shape: draft:{mode,arguments:{artboard:ROOT}}."
+        }
+      ]
+    },
+    {
+      "id": "H25-A",
+      "attempt": 2,
+      "actions": [],
+      "ok": false,
+      "issues": [
+        {
+          "path": "marks.2.box.3",
+          "code": "too_small",
+          "message": "Too small: expected number to be >=8"
+        }
+      ]
+    },
+    {
+      "id": "H25-B",
+      "attempt": 1,
+      "actions": [
+        "unwrap draft transport",
+        "wrap artboard root"
+      ],
+      "ok": false,
+      "issues": [
+        {
+          "path": "marks.6.box.3",
+          "code": "too_small",
+          "message": "Too small: expected number to be >=8"
+        },
+        {
+          "path": "",
+          "code": "unrecognized_keys",
+          "message": "Unrecognized key: \"explorer\""
+        }
+      ]
+    },
+    {
+      "id": "H25-B",
+      "attempt": 2,
+      "actions": [
+        "wrap artboard root"
+      ],
+      "ok": false,
+      "issues": [
+        {
+          "path": "marks.8.box.3",
+          "code": "too_small",
+          "message": "Too small: expected number to be >=8"
+        },
+        {
+          "path": "",
+          "code": "unrecognized_keys",
+          "message": "Unrecognized key: \"explorer\""
+        }
+      ]
+    },
+    {
+      "id": "H25-C",
+      "attempt": 1,
+      "actions": [],
+      "ok": false,
+      "issues": [
+        {
+          "path": "marks.8.box.2",
+          "code": "too_small",
+          "message": "Too small: expected number to be >=8"
+        },
+        {
+          "path": "marks.9.box.3",
+          "code": "too_small",
+          "message": "Too small: expected number to be >=8"
+        }
+      ]
+    },
+    {
+      "id": "H25-C",
+      "attempt": 2,
+      "actions": [],
+      "ok": false,
+      "issues": [
+        {
+          "path": "",
+          "code": "semantic_validation",
+          "message": "Unknown creation field: args"
+        }
+      ]
+    },
+    {
+      "id": "H25-D",
+      "attempt": 1,
+      "actions": [
+        "unwrap draft transport",
+        "wrap artboard root"
+      ],
+      "ok": false,
+      "issues": [
+        {
+          "path": "marks.6.box.2",
+          "code": "too_small",
+          "message": "Too small: expected number to be >=8"
+        },
+        {
+          "path": "",
+          "code": "unrecognized_keys",
+          "message": "Unrecognized key: \"explorer\""
+        }
+      ]
+    },
+    {
+      "id": "H25-D",
+      "attempt": 2,
+      "actions": [],
+      "ok": false,
+      "error": "ENOENT: no such file or directory, open '/Users/wahaha/Documents/Me/Project/cursor/world2-visual-quality-baseline/.skill-pilot/authors/H25-D/attempt-2/response.json'"
+    }
+  ],
+  "valid": 6,
+  "total": 16
+}

@@ -1,0 +1,1006 @@
+{
+  "scope": "Full frozen developer-authored 100-task suite; real MCP and browser, keyframes and scenario endpoints; not generalization or aesthetic acceptance",
+  "rows": [
+    {
+      "id": "H01",
+      "domain": "information",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Author exit null 2.385762508460314,0],\\\"to\\\":[50,0]},{\\\"op\\\":\\\"C\\\",\\\"control\\\":[77.6142374915397,0],\\\"control2\\\":[100,22.385762508460303],\\\"to\\\":[100,50]},{\\\"op\\\":\\\"Z\\\"}],null,null,null,null,null,null,null,null,null],1,2,3]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+      ]
+    },
+    {
+      "id": "H02",
+      "domain": "information",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Author exit null 2.385762508460314,0],\\\"to\\\":[50,0]},{\\\"op\\\":\\\"C\\\",\\\"control\\\":[77.6142374915397,0],\\\"control2\\\":[100,22.385762508460303],\\\"to\\\":[100,50]},{\\\"op\\\":\\\"Z\\\"}],null,null,null,null,null,null,null,null,null],1,2,3]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+      ]
+    },
+    {
+      "id": "H03",
+      "domain": "information",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Author exit null 2.385762508460314,0],\\\"to\\\":[50,0]},{\\\"op\\\":\\\"C\\\",\\\"control\\\":[77.6142374915397,0],\\\"control2\\\":[100,22.385762508460303],\\\"to\\\":[100,50]},{\\\"op\\\":\\\"Z\\\"}],null,null,null,null,null,null,null,null,null],1,2,3]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+      ]
+    },
+    {
+      "id": "H04",
+      "domain": "information",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Author exit null 2.385762508460314,0],\\\"to\\\":[50,0]},{\\\"op\\\":\\\"C\\\",\\\"control\\\":[77.6142374915397,0],\\\"control2\\\":[100,22.385762508460303],\\\"to\\\":[100,50]},{\\\"op\\\":\\\"Z\\\"}],null,null,null,null,null,null,null,null,null],1,2,3]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+      ]
+    },
+    {
+      "id": "H05",
+      "domain": "art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H05-main.png",
+          "sha256": "f036c2f9badd4a07d171069c5a7ae21a00271b07303f6249e5f6e8a23ec86b35",
+          "visible": [
+            "horizon",
+            "rain",
+            "window",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "H06",
+      "domain": "art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H06-main.png",
+          "sha256": "9beb56b94894074d0f82ab90a525bdbc1bee74bdabb6afefe2577b919db75e08",
+          "visible": [
+            "field",
+            "pulse",
+            "echo1",
+            "echo2",
+            "quietline",
+            "label"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "H07",
+      "domain": "art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H07-main.png",
+          "sha256": "057e5221fa033e1b4538865b78c33b073157b622eaf2a0082d9ffc0f02d96094",
+          "visible": [
+            "upper",
+            "lower",
+            "fold",
+            "crease",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "H08",
+      "domain": "art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H08-main.png",
+          "sha256": "dd75228854f8cf8b2f3fdab99a03c43d433dd10f84a10fb295f5f7318c91e670",
+          "visible": [
+            "canopy",
+            "fragmentA",
+            "fragmentB",
+            "fragmentC",
+            "flecks",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "H09",
+      "domain": "science",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Author exit null ,null],0,2,1],[[\\\"vector\\\",null,[{\\\"op\\\":\\\"M\\\",\\\"to\\\":[5.128205128205129,92.45283018867924]},{\\\"op\\\":\\\"L\\\",\\\"to\\\":[94.87179487179488,7.547169811320755]}],null,null,null,null,null,null,null,null,null],1,1,1]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+      ]
+    },
+    {
+      "id": "H10",
+      "domain": "science",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Author exit null ,null],0,2,1],[[\\\"vector\\\",null,[{\\\"op\\\":\\\"M\\\",\\\"to\\\":[5.128205128205129,92.45283018867924]},{\\\"op\\\":\\\"L\\\",\\\"to\\\":[94.87179487179488,7.547169811320755]}],null,null,null,null,null,null,null,null,null],1,1,1]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+      ]
+    },
+    {
+      "id": "H11",
+      "domain": "science",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Author exit null ,null],0,2,1],[[\\\"vector\\\",null,[{\\\"op\\\":\\\"M\\\",\\\"to\\\":[5.128205128205129,92.45283018867924]},{\\\"op\\\":\\\"L\\\",\\\"to\\\":[94.87179487179488,7.547169811320755]}],null,null,null,null,null,null,null,null,null],1,1,1]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+      ]
+    },
+    {
+      "id": "H12",
+      "domain": "science",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Author exit null ,null],0,2,1],[[\\\"vector\\\",null,[{\\\"op\\\":\\\"M\\\",\\\"to\\\":[5.128205128205129,92.45283018867924]},{\\\"op\\\":\\\"L\\\",\\\"to\\\":[94.87179487179488,7.547169811320755]}],null,null,null,null,null,null,null,null,null],1,1,1]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+      ]
+    },
+    {
+      "id": "H13",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H13-main.png",
+          "sha256": "2f6b03ef628d989e8138e042aa3cacdb1c2d8e9d8be5f57a6acb210f78e62fd1",
+          "visible": [
+            "riverArt",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "H14",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H14-main.png",
+          "sha256": "b662c5e962aa7fe2b4ced535c74f4509d733f11499ec6332803d3d8062e906ab",
+          "visible": [
+            "beadArt",
+            "heading"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "H15",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H15-main.png",
+          "sha256": "fa8f825c3d03d5b01f6c4ac7ef7bee4e3b2eaac8938d50742e42e9d948d7290b",
+          "visible": [
+            "changeArt",
+            "heading"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "H16",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H16-main.png",
+          "sha256": "f73cf587034af0a2519da7b45adbe7c6830fd1ebbe792f56b3c0ea8eb94097ec",
+          "visible": [
+            "title",
+            "subtitle",
+            "scaleLine",
+            "scaleLabels",
+            "projectA",
+            "spanA",
+            "projectB",
+            "spanB",
+            "projectC",
+            "spanC",
+            "note"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "subtitle"
+          ],
+          "message": "Small label at normal reading width: subtitle"
+        },
+        {
+          "code": "small_text",
+          "ids": [
+            "scaleLabels"
+          ],
+          "message": "Small label at normal reading width: scaleLabels"
+        },
+        {
+          "code": "small_text",
+          "ids": [
+            "note"
+          ],
+          "message": "Small label at normal reading width: note"
+        }
+      ]
+    },
+    {
+      "id": "H17",
+      "domain": "motion",
+      "mode": "story",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "step-1",
+          "file": "H17-step-1.png",
+          "sha256": "d5db2f2c6913154e2c6a4da05bb9641eb9b509dd3423d0714bc8c3efb20403ac",
+          "visible": [
+            "fan",
+            "hinge",
+            "caption"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "step-2",
+          "file": "H17-step-2.png",
+          "sha256": "8ee5b72a4cffc43d510e2954e281ef02a3644ed3c244cb8b7c47f0188e97745e",
+          "visible": [
+            "fan",
+            "hinge",
+            "caption"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "step-3",
+          "file": "H17-step-3.png",
+          "sha256": "3e64a765dec7270b48ddfbc4ee9798d07c6ab17cebc48811edf865297584be14",
+          "visible": [
+            "fan",
+            "hinge",
+            "caption"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "seek",
+          "pass": true,
+          "times": [
+            4.09,
+            9.06,
+            14.483333333333334
+          ],
+          "distinct": 3
+        }
+      ],
+      "errors": [],
+      "warnings": [],
+      "duration": 14.483333333333334
+    },
+    {
+      "id": "H18",
+      "domain": "motion",
+      "mode": "story",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "step-1",
+          "file": "H18-step-1.png",
+          "sha256": "b334b5ea4737528b0f76d7271ab53d9a56a6948e9738f8f9db1e5252d8c29e45",
+          "visible": [
+            "plane",
+            "drop",
+            "caption"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "step-2",
+          "file": "H18-step-2.png",
+          "sha256": "2d58138a20f6d7addb510161b312cea2f36b629709fa815fd31709a57b4afc5a",
+          "visible": [
+            "plane",
+            "drop",
+            "ring",
+            "caption"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "step-3",
+          "file": "H18-step-3.png",
+          "sha256": "6089f2c47eb5ade9cf2a0893c27ceac71d74ffc8ffc15ea2d4aa5c65f1d36538",
+          "visible": [
+            "plane",
+            "caption"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "seek",
+          "pass": true,
+          "times": [
+            4.51,
+            9.47,
+            14.483333333333333
+          ],
+          "distinct": 3
+        }
+      ],
+      "errors": [],
+      "warnings": [],
+      "duration": 14.483333333333333
+    },
+    {
+      "id": "H19",
+      "domain": "motion",
+      "mode": "story",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "step-1",
+          "file": "H19-step-1.png",
+          "sha256": "c794d988f006aad2c0c102bcf225804896d499b2f754f0d5bf5512eedb17af3f",
+          "visible": [
+            "plate",
+            "slot",
+            "bolt",
+            "caption"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "step-2",
+          "file": "H19-step-2.png",
+          "sha256": "f7671be85f20b95901fa3d2747339b5122f27f05c117890fa2237d1bdf66a3b5",
+          "visible": [
+            "plate",
+            "slot",
+            "bolt",
+            "caption"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "step-3",
+          "file": "H19-step-3.png",
+          "sha256": "353690bbd7e6a0e2101fc5205296c7424ffc5e9d825a2aff73d798b8c367b13d",
+          "visible": [
+            "plate",
+            "slot",
+            "bolt",
+            "caption"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "seek",
+          "pass": true,
+          "times": [
+            5.34,
+            10.72,
+            15.316666666666666
+          ],
+          "distinct": 3
+        }
+      ],
+      "errors": [],
+      "warnings": [],
+      "duration": 15.316666666666666
+    },
+    {
+      "id": "H20",
+      "domain": "motion",
+      "mode": "story",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "step-1",
+          "file": "H20-step-1.png",
+          "sha256": "3a872e419884341d8cd0e504befedf2b949084da6b5c7611c617256fa2b17862",
+          "visible": [
+            "sheet",
+            "slit",
+            "thread",
+            "caption"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "step-2",
+          "file": "H20-step-2.png",
+          "sha256": "753fa05ae6486b156538dc2ffff160aeef696753cee3dd461eda85e1ae49887d",
+          "visible": [
+            "sheet",
+            "slit",
+            "thread",
+            "caption"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "step-3",
+          "file": "H20-step-3.png",
+          "sha256": "4ee890125cf828f0ac49b2dc375acac6c57e4a6e6e3aa1ead16857d0746340af",
+          "visible": [
+            "sheet",
+            "slit",
+            "thread",
+            "caption"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "seek",
+          "pass": true,
+          "times": [
+            4.92,
+            10.72,
+            16.983333333333334
+          ],
+          "distinct": 3
+        }
+      ],
+      "errors": [],
+      "warnings": [],
+      "duration": 16.983333333333334
+    },
+    {
+      "id": "H21",
+      "domain": "knowledge",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H21-main.png",
+          "sha256": "1117cb09b6ca90c18c04d10dbf16813262152e5217671d5d300109b022903f2b",
+          "visible": [
+            "links",
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "t"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "H22",
+      "domain": "knowledge",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H22-main.png",
+          "sha256": "ad198abfd2b00ae8ce5de27d08af2fd1d631385aa29664a1af7e9c9474c77b15",
+          "visible": [
+            "obs",
+            "hyp",
+            "test",
+            "flow",
+            "labels",
+            "labelh",
+            "labelt",
+            "roles"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "roles"
+          ],
+          "message": "Small label at normal reading width: roles"
+        }
+      ]
+    },
+    {
+      "id": "H23",
+      "domain": "knowledge",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H23-main.png",
+          "sha256": "b888dd7ed65ddec937a0dca465927f257f7679e4e91846480097d7e32cc1b99b",
+          "visible": [
+            "photo",
+            "letter",
+            "map",
+            "person",
+            "place",
+            "r1",
+            "names",
+            "name2",
+            "name3",
+            "personlabel",
+            "placelabel"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "H24",
+      "domain": "knowledge",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H24-main.png",
+          "sha256": "b7fae7550df409169185d4d2ad5dfc4197e2ced0f243c14a18161b738dee2158",
+          "visible": [
+            "panel1",
+            "panel2",
+            "env",
+            "sigil",
+            "sig",
+            "t1",
+            "t2",
+            "d1",
+            "d2",
+            "ind"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "ind"
+          ],
+          "message": "Small label at normal reading width: ind"
+        }
+      ]
+    },
+    {
+      "id": "H25",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "initial",
+          "file": "H25-initial.png",
+          "sha256": "9e567006ebbc8de939b627481ee165aab1830b6d73484ba8dab8630f4ec1ddc5",
+          "visible": [
+            "a-tickets",
+            "b-tickets",
+            "head",
+            "a-label",
+            "b-label",
+            "sum",
+            "bridge"
+          ],
+          "actualRepeat": [
+            {
+              "id": "a-tickets",
+              "expected": "6",
+              "actual": 6
+            },
+            {
+              "id": "b-tickets",
+              "expected": "10",
+              "actual": 10
+            }
+          ]
+        },
+        {
+          "tag": "min",
+          "file": "H25-min.png",
+          "sha256": "c2cfede1f6216c5521eb4172ff37d27c51c96d99252c18bcc142647213fe1109",
+          "visible": [
+            "a-tickets",
+            "b-tickets",
+            "head",
+            "a-label",
+            "b-label",
+            "sum",
+            "bridge"
+          ],
+          "actualRepeat": [
+            {
+              "id": "a-tickets",
+              "expected": "0",
+              "actual": 0
+            },
+            {
+              "id": "b-tickets",
+              "expected": "16",
+              "actual": 16
+            }
+          ]
+        },
+        {
+          "tag": "max",
+          "file": "H25-max.png",
+          "sha256": "8abc326ab151c95abdd550f469f5bcd19b8f528e479c19d6d285e40486c1c1a4",
+          "visible": [
+            "a-tickets",
+            "b-tickets",
+            "head",
+            "a-label",
+            "b-label",
+            "sum",
+            "bridge"
+          ],
+          "actualRepeat": [
+            {
+              "id": "a-tickets",
+              "expected": "16",
+              "actual": 16
+            },
+            {
+              "id": "b-tickets",
+              "expected": "0",
+              "actual": 0
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "scenario",
+          "tag": "initial",
+          "values": {
+            "a": 6
+          },
+          "expected": [
+            "10",
+            "16"
+          ],
+          "actual": [
+            "10",
+            "16"
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "min",
+          "values": {
+            "a": 0
+          },
+          "expected": [
+            "16",
+            "16"
+          ],
+          "actual": [
+            "16",
+            "16"
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "max",
+          "values": {
+            "a": 16
+          },
+          "expected": [
+            "0",
+            "16"
+          ],
+          "actual": [
+            "0",
+            "16"
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "H26",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.0.arrangement\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected object, received undefined\"}]"
+      ]
+    },
+    {
+      "id": "H27",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.0.arrangement\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected object, received undefined\"}]"
+      ]
+    },
+    {
+      "id": "H28",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.0.arrangement\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected object, received undefined\"},{\"path\":\"marks.1.arrangement\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected object, received undefined\"}]"
+      ]
+    },
+    {
+      "id": "H29",
+      "domain": "space",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Author exit null 3664122137404]},{\\\"op\\\":\\\"L\\\",\\\"to\\\":[23.235294117647058,99.23664122137404]},{\\\"op\\\":\\\"L\\\",\\\"to\\\":[23.235294117647058,39.69465648854962]},{\\\"op\\\":\\\"Z\\\"}],null,null,null,null,null,null,null,null,null],3,1,2]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+      ]
+    },
+    {
+      "id": "H30",
+      "domain": "space",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Author exit null 3664122137404]},{\\\"op\\\":\\\"L\\\",\\\"to\\\":[23.235294117647058,99.23664122137404]},{\\\"op\\\":\\\"L\\\",\\\"to\\\":[23.235294117647058,39.69465648854962]},{\\\"op\\\":\\\"Z\\\"}],null,null,null,null,null,null,null,null,null],3,1,2]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+      ]
+    },
+    {
+      "id": "H31",
+      "domain": "space",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Author exit null 3664122137404]},{\\\"op\\\":\\\"L\\\",\\\"to\\\":[23.235294117647058,99.23664122137404]},{\\\"op\\\":\\\"L\\\",\\\"to\\\":[23.235294117647058,39.69465648854962]},{\\\"op\\\":\\\"Z\\\"}],null,null,null,null,null,null,null,null,null],3,1,2]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+      ]
+    },
+    {
+      "id": "H32",
+      "domain": "space",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Author exit null 3664122137404]},{\\\"op\\\":\\\"L\\\",\\\"to\\\":[23.235294117647058,99.23664122137404]},{\\\"op\\\":\\\"L\\\",\\\"to\\\":[23.235294117647058,39.69465648854962]},{\\\"op\\\":\\\"Z\\\"}],null,null,null,null,null,null,null,null,null],3,1,2]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+      ]
+    },
+    {
+      "id": "H33",
+      "domain": "simulation",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Author exit null red paper or explicit background. Use the canvas ink, or set both lettering.fill and lettering.background.\"}],\"next\":\"Correct the reported field or semantic invariant. Retrieve authoring-kit with the exact operator if needed. Resubmit the full draft; do not replace facts to make validation pass.\"}\n\n"
+      ]
+    },
+    {
+      "id": "H34",
+      "domain": "simulation",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Author exit null red paper or explicit background. Use the canvas ink, or set both lettering.fill and lettering.background.\"}],\"next\":\"Correct the reported field or semantic invariant. Retrieve authoring-kit with the exact operator if needed. Resubmit the full draft; do not replace facts to make validation pass.\"}\n\n"
+      ]
+    },
+    {
+      "id": "H35",
+      "domain": "simulation",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Author exit null red paper or explicit background. Use the canvas ink, or set both lettering.fill and lettering.background.\"}],\"next\":\"Correct the reported field or semantic invariant. Retrieve authoring-kit with the exact operator if needed. Resubmit the full draft; do not replace facts to make validation pass.\"}\n\n"
+      ]
+    },
+    {
+      "id": "H36",
+      "domain": "simulation",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Author exit null red paper or explicit background. Use the canvas ink, or set both lettering.fill and lettering.background.\"}],\"next\":\"Correct the reported field or semantic invariant. Retrieve authoring-kit with the exact operator if needed. Resubmit the full draft; do not replace facts to make validation pass.\"}\n\n"
+      ]
+    },
+    {
+      "id": "H37",
+      "domain": "multimedia",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Author exit null ,null,null,null,null,null,null,null],1,2,2],[[\\\"shape\\\",\\\"rect\\\",null,null,null,null,null,null,null,null,null,null],0,3,2],[[\\\"shape\\\",\\\"trapezoid\\\",null,null,null,null,null,null,null,null,null,null],2,3,1]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+      ]
+    },
+    {
+      "id": "H38",
+      "domain": "multimedia",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Author exit null ,null,null,null,null,null,null,null],1,2,2],[[\\\"shape\\\",\\\"rect\\\",null,null,null,null,null,null,null,null,null,null],0,3,2],[[\\\"shape\\\",\\\"trapezoid\\\",null,null,null,null,null,null,null,null,null,null],2,3,1]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+      ]
+    },
+    {
+      "id": "H39",
+      "domain": "multimedia",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Author exit null ,null,null,null,null,null,null,null],1,2,2],[[\\\"shape\\\",\\\"rect\\\",null,null,null,null,null,null,null,null,null,null],0,3,2],[[\\\"shape\\\",\\\"trapezoid\\\",null,null,null,null,null,null,null,null,null,null],2,3,1]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+      ]
+    },
+    {
+      "id": "H40",
+      "domain": "multimedia",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Author exit null ,null,null,null,null,null,null,null],1,2,2],[[\\\"shape\\\",\\\"rect\\\",null,null,null,null,null,null,null,null,null,null],0,3,2],[[\\\"shape\\\",\\\"trapezoid\\\",null,null,null,null,null,null,null,null,null,null],2,3,1]]\",\"next\":\"Render and inspect the real work. No aesthetic or fact verification is implied.\"}\n\n"
+      ]
+    }
+  ]
+}

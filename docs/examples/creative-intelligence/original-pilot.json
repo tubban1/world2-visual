@@ -1,0 +1,510 @@
+[
+  {
+    "id": "H05-A",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Create an imaginary visual poem about a city dissolving into rain at dusk. No actual city or quantitative meaning.",
+    "originalId": "H05",
+    "group": "A",
+    "ok": false,
+    "error": "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Authored tone muted must have at least 4.5:1 contrast with paper\"}]",
+    "history": [
+      {
+        "attempt": 1,
+        "error": "Missing original artwork"
+      },
+      {
+        "attempt": 2,
+        "elapsedMs": 41270,
+        "valid": false,
+        "issues": [
+          {
+            "path": "",
+            "code": "semantic_validation",
+            "message": "Authored tone muted must have at least 4.5:1 contrast with paper"
+          }
+        ]
+      },
+      {
+        "attempt": 2,
+        "error": "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Authored tone muted must have at least 4.5:1 contrast with paper\"}]"
+      }
+    ]
+  },
+  {
+    "id": "H05-B",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Create an imaginary visual poem about a city dissolving into rain at dusk. No actual city or quantitative meaning.",
+    "originalId": "H05",
+    "group": "B",
+    "ok": false,
+    "error": "Expected ',' or ']' after array element in JSON at position 1718 (line 1 column 1719)",
+    "history": [
+      {
+        "attempt": 1,
+        "error": "Missing original artwork"
+      },
+      {
+        "attempt": 2,
+        "error": "Expected ',' or ']' after array element in JSON at position 1718 (line 1 column 1719)"
+      }
+    ]
+  },
+  {
+    "id": "H05-C",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Create an imaginary visual poem about a city dissolving into rain at dusk. No actual city or quantitative meaning.",
+    "originalId": "H05",
+    "group": "C",
+    "ok": false,
+    "error": "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Drawing extent outside canvas: last-light\"}]",
+    "history": [
+      {
+        "attempt": 1,
+        "elapsedMs": 60694,
+        "valid": false,
+        "issues": [
+          {
+            "path": "",
+            "code": "semantic_validation",
+            "message": "Drawing extent outside canvas: last-light"
+          }
+        ]
+      },
+      {
+        "attempt": 1,
+        "error": "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Drawing extent outside canvas: last-light\"}]"
+      },
+      {
+        "attempt": 2,
+        "elapsedMs": 46386,
+        "valid": false,
+        "issues": [
+          {
+            "path": "",
+            "code": "semantic_validation",
+            "message": "Drawing extent outside canvas: last-light"
+          }
+        ]
+      },
+      {
+        "attempt": 2,
+        "error": "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Drawing extent outside canvas: last-light\"}]"
+      }
+    ]
+  },
+  {
+    "id": "H05-D",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Create an imaginary visual poem about a city dissolving into rain at dusk. No actual city or quantitative meaning.",
+    "originalId": "H05",
+    "group": "D",
+    "ok": false,
+    "error": "Missing original artwork",
+    "history": [
+      {
+        "attempt": 1,
+        "error": "Missing original artwork"
+      },
+      {
+        "attempt": 2,
+        "error": "Missing original artwork"
+      }
+    ]
+  },
+  {
+    "id": "H13-A",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "Illustrative river sampling results: site A 7, B 11, C 4, D missing, all mg/L. Preserve exact values and missingness; no unprovided spatial order.",
+    "originalId": "H13",
+    "group": "A",
+    "ok": false,
+    "error": "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Authored tone muted must have at least 4.5:1 contrast with paper\"}]",
+    "history": [
+      {
+        "attempt": 1,
+        "error": "Missing original artwork"
+      },
+      {
+        "attempt": 2,
+        "elapsedMs": 53635,
+        "valid": false,
+        "issues": [
+          {
+            "path": "",
+            "code": "semantic_validation",
+            "message": "Authored tone muted must have at least 4.5:1 contrast with paper"
+          }
+        ]
+      },
+      {
+        "attempt": 2,
+        "error": "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Authored tone muted must have at least 4.5:1 contrast with paper\"}]"
+      }
+    ]
+  },
+  {
+    "id": "H13-B",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "Illustrative river sampling results: site A 7, B 11, C 4, D missing, all mg/L. Preserve exact values and missingness; no unprovided spatial order.",
+    "originalId": "H13",
+    "group": "B",
+    "ok": false,
+    "error": "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Authored tone muted must have at least 4.5:1 contrast with paper\"}]",
+    "history": [
+      {
+        "attempt": 1,
+        "error": "Missing original artwork"
+      },
+      {
+        "attempt": 2,
+        "elapsedMs": 40503,
+        "valid": false,
+        "issues": [
+          {
+            "path": "",
+            "code": "semantic_validation",
+            "message": "Authored tone muted must have at least 4.5:1 contrast with paper"
+          }
+        ]
+      },
+      {
+        "attempt": 2,
+        "error": "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Authored tone muted must have at least 4.5:1 contrast with paper\"}]"
+      }
+    ]
+  },
+  {
+    "id": "H13-C",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "Illustrative river sampling results: site A 7, B 11, C 4, D missing, all mg/L. Preserve exact values and missingness; no unprovided spatial order.",
+    "originalId": "H13",
+    "group": "C",
+    "ok": false,
+    "error": "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Authored tone green must have at least 4.5:1 contrast with paper\"}]",
+    "history": [
+      {
+        "attempt": 1,
+        "elapsedMs": 52601,
+        "valid": false,
+        "issues": [
+          {
+            "path": "",
+            "code": "semantic_validation",
+            "message": "Authored tone muted must have at least 4.5:1 contrast with paper"
+          }
+        ]
+      },
+      {
+        "attempt": 1,
+        "error": "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Authored tone muted must have at least 4.5:1 contrast with paper\"}]"
+      },
+      {
+        "attempt": 2,
+        "elapsedMs": 35639,
+        "valid": false,
+        "issues": [
+          {
+            "path": "",
+            "code": "semantic_validation",
+            "message": "Authored tone green must have at least 4.5:1 contrast with paper"
+          }
+        ]
+      },
+      {
+        "attempt": 2,
+        "error": "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Authored tone green must have at least 4.5:1 contrast with paper\"}]"
+      }
+    ]
+  },
+  {
+    "id": "H13-D",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "Illustrative river sampling results: site A 7, B 11, C 4, D missing, all mg/L. Preserve exact values and missingness; no unprovided spatial order.",
+    "originalId": "H13",
+    "group": "D",
+    "ok": false,
+    "error": "Missing original artwork",
+    "history": [
+      {
+        "attempt": 1,
+        "error": "Missing original artwork"
+      },
+      {
+        "attempt": 2,
+        "error": "Missing original artwork"
+      }
+    ]
+  },
+  {
+    "id": "H18-A",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "An imaginary droplet falls onto a calm surface, creates an expanding ripple, then the ripple fades. Use a meaningful continuous visual transition where possible; no measured physics.",
+    "originalId": "H18",
+    "group": "A",
+    "ok": false,
+    "error": "Missing original artwork",
+    "history": [
+      {
+        "attempt": 1,
+        "elapsedMs": 47189,
+        "valid": false,
+        "issues": [
+          {
+            "path": "",
+            "code": "semantic_validation",
+            "message": "Choose either fill or paint: droplet"
+          }
+        ]
+      },
+      {
+        "attempt": 1,
+        "error": "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Choose either fill or paint: droplet\"}]"
+      },
+      {
+        "attempt": 2,
+        "error": "Missing original artwork"
+      }
+    ]
+  },
+  {
+    "id": "H18-B",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "An imaginary droplet falls onto a calm surface, creates an expanding ripple, then the ripple fades. Use a meaningful continuous visual transition where possible; no measured physics.",
+    "originalId": "H18",
+    "group": "B",
+    "ok": false,
+    "error": "[{\"path\":\"art.texture\",\"code\":\"invalid_value\",\"message\":\"Invalid option: expected one of \\\"none\\\"|\\\"dot\\\"|\\\"hatch\\\"|\\\"grain\\\"\"},{\"path\":\"art.palette\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected object, received array\"},{\"path\":\"\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized key: \\\"story\\\"\"}]",
+    "history": [
+      {
+        "attempt": 1,
+        "error": "Missing original artwork"
+      },
+      {
+        "attempt": 2,
+        "elapsedMs": 58915,
+        "valid": false,
+        "issues": [
+          {
+            "path": "art.texture",
+            "code": "invalid_value",
+            "message": "Invalid option: expected one of \"none\"|\"dot\"|\"hatch\"|\"grain\""
+          },
+          {
+            "path": "art.palette",
+            "code": "invalid_type",
+            "message": "Invalid input: expected object, received array"
+          },
+          {
+            "path": "",
+            "code": "unrecognized_keys",
+            "message": "Unrecognized key: \"story\""
+          }
+        ]
+      },
+      {
+        "attempt": 2,
+        "error": "[{\"path\":\"art.texture\",\"code\":\"invalid_value\",\"message\":\"Invalid option: expected one of \\\"none\\\"|\\\"dot\\\"|\\\"hatch\\\"|\\\"grain\\\"\"},{\"path\":\"art.palette\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected object, received array\"},{\"path\":\"\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized key: \\\"story\\\"\"}]"
+      }
+    ]
+  },
+  {
+    "id": "H18-C",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "An imaginary droplet falls onto a calm surface, creates an expanding ripple, then the ripple fades. Use a meaningful continuous visual transition where possible; no measured physics.",
+    "originalId": "H18",
+    "group": "C",
+    "ok": false,
+    "error": "Expected ',' or '}' after property value in JSON at position 2197 (line 1 column 2198)",
+    "history": [
+      {
+        "attempt": 1,
+        "error": "Missing original artwork"
+      },
+      {
+        "attempt": 2,
+        "error": "Expected ',' or '}' after property value in JSON at position 2197 (line 1 column 2198)"
+      }
+    ]
+  },
+  {
+    "id": "H18-D",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "An imaginary droplet falls onto a calm surface, creates an expanding ripple, then the ripple fades. Use a meaningful continuous visual transition where possible; no measured physics.",
+    "originalId": "H18",
+    "group": "D",
+    "ok": false,
+    "error": "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Authored tone muted must have at least 4.5:1 contrast with paper\"}]",
+    "history": [
+      {
+        "attempt": 1,
+        "error": "Missing original artwork"
+      },
+      {
+        "attempt": 2,
+        "elapsedMs": 49818,
+        "valid": false,
+        "issues": [
+          {
+            "path": "",
+            "code": "semantic_validation",
+            "message": "Authored tone muted must have at least 4.5:1 contrast with paper"
+          }
+        ]
+      },
+      {
+        "attempt": 2,
+        "error": "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Authored tone muted must have at least 4.5:1 contrast with paper\"}]"
+      }
+    ]
+  },
+  {
+    "id": "H25-A",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Allocate 16 example tickets between two groups. Group A ranges 0–16, initially 6, integer steps; B = 16 minus A. Show the changing quantities and conserved total.",
+    "originalId": "H25",
+    "group": "A",
+    "ok": false,
+    "error": "[{\"path\":\"marks.2.box.3\",\"code\":\"too_small\",\"message\":\"Too small: expected number to be >=8\"}]",
+    "history": [
+      {
+        "attempt": 1,
+        "elapsedMs": 47230,
+        "valid": false,
+        "issues": [
+          {
+            "path": "",
+            "code": "semantic_validation",
+            "message": "Unknown creation field: mode"
+          }
+        ]
+      },
+      {
+        "attempt": 1,
+        "error": "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Unknown creation field: mode\"}]"
+      },
+      {
+        "attempt": 2,
+        "elapsedMs": 34978,
+        "valid": false,
+        "issues": [
+          {
+            "path": "marks.2.box.3",
+            "code": "too_small",
+            "message": "Too small: expected number to be >=8"
+          }
+        ]
+      },
+      {
+        "attempt": 2,
+        "error": "[{\"path\":\"marks.2.box.3\",\"code\":\"too_small\",\"message\":\"Too small: expected number to be >=8\"}]"
+      }
+    ]
+  },
+  {
+    "id": "H25-B",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Allocate 16 example tickets between two groups. Group A ranges 0–16, initially 6, integer steps; B = 16 minus A. Show the changing quantities and conserved total.",
+    "originalId": "H25",
+    "group": "B",
+    "ok": false,
+    "error": "Missing original artwork",
+    "history": [
+      {
+        "attempt": 1,
+        "error": "Missing original artwork"
+      },
+      {
+        "attempt": 2,
+        "error": "Missing original artwork"
+      }
+    ]
+  },
+  {
+    "id": "H25-C",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Allocate 16 example tickets between two groups. Group A ranges 0–16, initially 6, integer steps; B = 16 minus A. Show the changing quantities and conserved total.",
+    "originalId": "H25",
+    "group": "C",
+    "ok": false,
+    "error": "Missing original artwork",
+    "history": [
+      {
+        "attempt": 1,
+        "elapsedMs": 45208,
+        "valid": false,
+        "issues": [
+          {
+            "path": "marks.8.box.2",
+            "code": "too_small",
+            "message": "Too small: expected number to be >=8"
+          },
+          {
+            "path": "marks.9.box.3",
+            "code": "too_small",
+            "message": "Too small: expected number to be >=8"
+          }
+        ]
+      },
+      {
+        "attempt": 1,
+        "error": "[{\"path\":\"marks.8.box.2\",\"code\":\"too_small\",\"message\":\"Too small: expected number to be >=8\"},{\"path\":\"marks.9.box.3\",\"code\":\"too_small\",\"message\":\"Too small: expected number to be >=8\"}]"
+      },
+      {
+        "attempt": 2,
+        "error": "Missing original artwork"
+      }
+    ]
+  },
+  {
+    "id": "H25-D",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Allocate 16 example tickets between two groups. Group A ranges 0–16, initially 6, integer steps; B = 16 minus A. Show the changing quantities and conserved total.",
+    "originalId": "H25",
+    "group": "D",
+    "ok": false,
+    "error": "[{\"path\":\"marks.8.box.3\",\"code\":\"too_small\",\"message\":\"Too small: expected number to be >=8\"},{\"path\":\"marks.9.box.3\",\"code\":\"too_small\",\"message\":\"Too small: expected number to be >=8\"}]",
+    "history": [
+      {
+        "attempt": 1,
+        "error": "Missing original artwork"
+      },
+      {
+        "attempt": 2,
+        "elapsedMs": 37447,
+        "valid": false,
+        "issues": [
+          {
+            "path": "marks.8.box.3",
+            "code": "too_small",
+            "message": "Too small: expected number to be >=8"
+          },
+          {
+            "path": "marks.9.box.3",
+            "code": "too_small",
+            "message": "Too small: expected number to be >=8"
+          }
+        ]
+      },
+      {
+        "attempt": 2,
+        "error": "[{\"path\":\"marks.8.box.3\",\"code\":\"too_small\",\"message\":\"Too small: expected number to be >=8\"},{\"path\":\"marks.9.box.3\",\"code\":\"too_small\",\"message\":\"Too small: expected number to be >=8\"}]"
+      }
+    ]
+  }
+]

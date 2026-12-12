@@ -1,0 +1,952 @@
+{
+  "scope": "Two separate AI sessions per domain; actual digest-verified stills/keyframes. Not human, full motion, independent holdout or native baseline acceptance. All tasks retained.",
+  "total": 16,
+  "pass": 0,
+  "complete": 4,
+  "formalStatus": "INCOMPLETE",
+  "byDomain": {
+    "art": {
+      "total": 4,
+      "rated": 3,
+      "pass": 0,
+      "mean": 75.17
+    },
+    "data": {
+      "total": 4,
+      "rated": 1,
+      "pass": 0,
+      "mean": 75.5
+    },
+    "motion": {
+      "total": 4,
+      "rated": 0,
+      "pass": 0,
+      "mean": null
+    },
+    "interaction": {
+      "total": 4,
+      "rated": 0,
+      "pass": 0,
+      "mean": null
+    }
+  },
+  "rows": [
+    {
+      "id": "H05-A",
+      "domain": "art",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "H05-A",
+          "origin": "current",
+          "digest": "a0a52e6ba8adcb7618eea53982c079326e6146e2f93976b4e220b19d5ad49f02",
+          "status": "REVISE",
+          "mean": 67,
+          "min": 67,
+          "weak": [
+            "composition",
+            "form",
+            "originality",
+            "material"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "a0a52e6ba8adcb7618eea53982c079326e6146e2f93976b4e220b19d5ad49f02",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 4,
+                "form": 3,
+                "material": 2,
+                "depth": 3,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The spare skyline, fading roofline, dusk-colored orb, and poetic line “the roofs forget their edges” suggest a city loosening into rain. The restrained palette feels cohesive, but the rain is mostly implied by sparse specks, and the lone line gives the image limited narrative development.",
+              "repair": "Add a few deliberate rain strokes that blur or interrupt the roofline, and use the lower arc to lead the eye toward the text; keep the image abstract."
+            },
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "a0a52e6ba8adcb7618eea53982c079326e6146e2f93976b4e220b19d5ad49f02",
+              "scores": {
+                "accuracy": 3,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 3,
+                "material": 3,
+                "depth": 3,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The restrained skyline and dusk palette make a clear, polished image, and “the roofs forget their edges” is an apt poetic line. The orange disc reads more as a sun or moon than rain, while no visible rain or dissolving forms carry the central brief. The visual narrative therefore feels incomplete.",
+              "repair": "Add rain that visibly breaks the skyline into downward strokes, and use the disc or its reflection to reinforce the shift from dusk into water."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "H05-A",
+        "origin": "current",
+        "digest": "a0a52e6ba8adcb7618eea53982c079326e6146e2f93976b4e220b19d5ad49f02",
+        "status": "REVISE",
+        "mean": 67,
+        "min": 67,
+        "weak": [
+          "composition",
+          "form",
+          "originality",
+          "material"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality",
+          "material"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "art-critic-1",
+            "digest": "a0a52e6ba8adcb7618eea53982c079326e6146e2f93976b4e220b19d5ad49f02",
+            "scores": {
+              "accuracy": 4,
+              "originality": 3,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 4,
+              "narrative": 3,
+              "modeValue": 3,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 4,
+              "form": 3,
+              "material": 2,
+              "depth": 3,
+              "rhythm": 3,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The spare skyline, fading roofline, dusk-colored orb, and poetic line “the roofs forget their edges” suggest a city loosening into rain. The restrained palette feels cohesive, but the rain is mostly implied by sparse specks, and the lone line gives the image limited narrative development.",
+            "repair": "Add a few deliberate rain strokes that blur or interrupt the roofline, and use the lower arc to lead the eye toward the text; keep the image abstract."
+          },
+          {
+            "reviewerId": "art-critic-2",
+            "digest": "a0a52e6ba8adcb7618eea53982c079326e6146e2f93976b4e220b19d5ad49f02",
+            "scores": {
+              "accuracy": 3,
+              "originality": 3,
+              "composition": 4,
+              "impact": 3,
+              "clarity": 4,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 3,
+              "material": 3,
+              "depth": 3,
+              "rhythm": 4,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The restrained skyline and dusk palette make a clear, polished image, and “the roofs forget their edges” is an apt poetic line. The orange disc reads more as a sun or moon than rain, while no visible rain or dissolving forms carry the central brief. The visual narrative therefore feels incomplete.",
+            "repair": "Add rain that visibly breaks the skyline into downward strokes, and use the disc or its reflection to reinforce the shift from dusk into water."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "H05-B",
+      "domain": "art",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "H05-B",
+          "origin": "current",
+          "digest": "8814d98cdd2807cb7399c556f5c52becdb7299420a5ccb3241b1049bc551c49e",
+          "status": "REVISE",
+          "mean": 74,
+          "min": 67,
+          "weak": [
+            "composition",
+            "form",
+            "originality",
+            "material"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "8814d98cdd2807cb7399c556f5c52becdb7299420a5ccb3241b1049bc551c49e",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 4,
+                "form": 3,
+                "material": 3,
+                "depth": 3,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The rain, dusk gradient, and roofline imagery fit the brief, and “The City Unfastens” is a clear poetic anchor. The buildings appear to float above trailing lines, which hints at dissolution, but the compact text block and conventional skyline make the composition feel more illustrative than specifically poetic.",
+              "repair": "Bring the verse into closer visual dialogue with the buildings, and vary the building edges or their rain-like trails so the city visibly loosens into the surrounding dusk."
+            },
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "8814d98cdd2807cb7399c556f5c52becdb7299420a5ccb3241b1049bc551c49e",
+              "scores": {
+                "accuracy": 4,
+                "originality": 4,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 4,
+                "narrative": 4,
+                "modeValue": 5,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 3,
+                "depth": 4,
+                "rhythm": 4,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "The fading buildings, rain-like trails, and dusk gradient make the city feel as if it is loosening into the ground. The title and short poem are legible, with a clear visual hierarchy. The skyline still reads as solid buildings, so the sense of dissolution is more suggested than shown.",
+              "repair": "Let the building bases break into the falling strokes, and integrate the poem more closely with the skyline so its lines feel part of the scene."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "H05-B",
+        "origin": "current",
+        "digest": "8814d98cdd2807cb7399c556f5c52becdb7299420a5ccb3241b1049bc551c49e",
+        "status": "REVISE",
+        "mean": 74,
+        "min": 67,
+        "weak": [
+          "composition",
+          "form",
+          "originality",
+          "material"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality",
+          "material"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "art-critic-1",
+            "digest": "8814d98cdd2807cb7399c556f5c52becdb7299420a5ccb3241b1049bc551c49e",
+            "scores": {
+              "accuracy": 4,
+              "originality": 3,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 4,
+              "narrative": 3,
+              "modeValue": 3,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 4,
+              "form": 3,
+              "material": 3,
+              "depth": 3,
+              "rhythm": 3,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The rain, dusk gradient, and roofline imagery fit the brief, and “The City Unfastens” is a clear poetic anchor. The buildings appear to float above trailing lines, which hints at dissolution, but the compact text block and conventional skyline make the composition feel more illustrative than specifically poetic.",
+            "repair": "Bring the verse into closer visual dialogue with the buildings, and vary the building edges or their rain-like trails so the city visibly loosens into the surrounding dusk."
+          },
+          {
+            "reviewerId": "art-critic-2",
+            "digest": "8814d98cdd2807cb7399c556f5c52becdb7299420a5ccb3241b1049bc551c49e",
+            "scores": {
+              "accuracy": 4,
+              "originality": 4,
+              "composition": 4,
+              "impact": 4,
+              "clarity": 4,
+              "narrative": 4,
+              "modeValue": 5,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 4,
+              "material": 3,
+              "depth": 4,
+              "rhythm": 4,
+              "originality": 4
+            },
+            "factError": false,
+            "reason": "The fading buildings, rain-like trails, and dusk gradient make the city feel as if it is loosening into the ground. The title and short poem are legible, with a clear visual hierarchy. The skyline still reads as solid buildings, so the sense of dissolution is more suggested than shown.",
+            "repair": "Let the building bases break into the falling strokes, and integrate the poem more closely with the skyline so its lines feel part of the scene."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "H05-C",
+      "domain": "art",
+      "scope": "still",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H05-D",
+      "domain": "art",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "H05-D",
+          "origin": "current",
+          "digest": "33b4ab545e5fe5f5bf6c9db12716ed2cf721777f5f7a228db9a4408a008c9bd3",
+          "status": "REVISE",
+          "mean": 84.5,
+          "min": 82,
+          "weak": [
+            "material"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "33b4ab545e5fe5f5bf6c9db12716ed2cf721777f5f7a228db9a4408a008c9bd3",
+              "scores": {
+                "accuracy": 4,
+                "originality": 4,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 4,
+                "narrative": 5,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 3,
+                "depth": 3,
+                "rhythm": 4,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "The poem’s progression from loosening roofs to rain holding what streets cannot gives the dissolution a clear, evocative arc. The segmented skyline and descending lines connect image and language, while the quiet palette supports the mood. The forms remain simple and flat, with limited atmospheric depth.",
+              "repair": "Let the skyline’s lower edges dissolve into the rain lines and give the puddle-like shape a more legible visual connection to the final line, while preserving the generous negative space."
+            },
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "33b4ab545e5fe5f5bf6c9db12716ed2cf721777f5f7a228db9a4408a008c9bd3",
+              "scores": {
+                "accuracy": 5,
+                "originality": 4,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 4,
+                "narrative": 5,
+                "modeValue": 5,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 3,
+                "depth": 3,
+                "rhythm": 4,
+                "originality": 4
+              },
+              "factError": false,
+              "reason": "The poem and the dissolving skyline work together: the falling lines read as rain, while the closing lines turn dusk into water. Restrained color and a consistent line style make a cohesive visual poem. The large gaps between the skyline, text, and water shape soften the overall flow.",
+              "repair": "Bring the central rain lines and lower text closer to the skyline, and give the water shape a subtler reflective or rippling edge to connect the scene."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "H05-D",
+        "origin": "current",
+        "digest": "33b4ab545e5fe5f5bf6c9db12716ed2cf721777f5f7a228db9a4408a008c9bd3",
+        "status": "REVISE",
+        "mean": 84.5,
+        "min": 82,
+        "weak": [
+          "material"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality",
+          "material"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "art-critic-1",
+            "digest": "33b4ab545e5fe5f5bf6c9db12716ed2cf721777f5f7a228db9a4408a008c9bd3",
+            "scores": {
+              "accuracy": 4,
+              "originality": 4,
+              "composition": 4,
+              "impact": 4,
+              "clarity": 4,
+              "narrative": 5,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 4,
+              "material": 3,
+              "depth": 3,
+              "rhythm": 4,
+              "originality": 4
+            },
+            "factError": false,
+            "reason": "The poem’s progression from loosening roofs to rain holding what streets cannot gives the dissolution a clear, evocative arc. The segmented skyline and descending lines connect image and language, while the quiet palette supports the mood. The forms remain simple and flat, with limited atmospheric depth.",
+            "repair": "Let the skyline’s lower edges dissolve into the rain lines and give the puddle-like shape a more legible visual connection to the final line, while preserving the generous negative space."
+          },
+          {
+            "reviewerId": "art-critic-2",
+            "digest": "33b4ab545e5fe5f5bf6c9db12716ed2cf721777f5f7a228db9a4408a008c9bd3",
+            "scores": {
+              "accuracy": 5,
+              "originality": 4,
+              "composition": 4,
+              "impact": 4,
+              "clarity": 4,
+              "narrative": 5,
+              "modeValue": 5,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 4,
+              "material": 3,
+              "depth": 3,
+              "rhythm": 4,
+              "originality": 4
+            },
+            "factError": false,
+            "reason": "The poem and the dissolving skyline work together: the falling lines read as rain, while the closing lines turn dusk into water. Restrained color and a consistent line style make a cohesive visual poem. The large gaps between the skyline, text, and water shape soften the overall flow.",
+            "repair": "Bring the central rain lines and lower text closer to the skyline, and give the water shape a subtler reflective or rippling edge to connect the scene."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "H13-A",
+      "domain": "data",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "H13-A",
+          "origin": "current",
+          "digest": "a6c5524462787d97cf258478991acb1d5950d9fd92d885c7f2a942dc3dd910d6",
+          "status": "REJECTED",
+          "mean": 56,
+          "min": 47,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": true,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "data-critic-1",
+              "digest": "a6c5524462787d97cf258478991acb1d5950d9fd92d885c7f2a942dc3dd910d6",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 4,
+                "form": 3,
+                "material": 3,
+                "depth": 2,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The exact site values, units, and missing result are legible. The loose line crossing the cards suggests a river path or site order that the brief does not provide.",
+              "repair": "Remove the connecting line and add a small note that sites are shown as an unranked set."
+            },
+            {
+              "reviewerId": "data-critic-2",
+              "digest": "a6c5524462787d97cf258478991acb1d5950d9fd92d885c7f2a942dc3dd910d6",
+              "scores": {
+                "accuracy": 2,
+                "originality": 2,
+                "composition": 2,
+                "impact": 3,
+                "clarity": 3,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 2,
+                "color": 3,
+                "form": 2,
+                "material": 2,
+                "depth": 2,
+                "rhythm": 2,
+                "originality": 2
+              },
+              "factError": true,
+              "reason": "All four sites and exact values are shown with units, but the zigzag line runs between the cards and suggests an unsupported spatial order. It also crosses the card edges, adding visual confusion.",
+              "repair": "Remove the connecting line. Keep the four cards as an explicitly unranked set and add a short note that no spatial order is provided."
+            }
+          ]
+        }
+      ],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H13-B",
+      "domain": "data",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "H13-B",
+          "origin": "current",
+          "digest": "b3f2bf2d9d4f7167fe5b973f94dfc0bb0e3c98952c510fe58176ea2834b53f33",
+          "status": "REJECTED",
+          "mean": 65.5,
+          "min": 65,
+          "weak": [
+            "composition",
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": true,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "data-critic-1",
+              "digest": "b3f2bf2d9d4f7167fe5b973f94dfc0bb0e3c98952c510fe58176ea2834b53f33",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 4,
+                "form": 3,
+                "material": 3,
+                "depth": 2,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The four site results and units are present, and D is clearly marked missing. The decorative river stroke sits beneath the cards but may imply a spatial relationship not supplied in the brief.",
+              "repair": "Remove the river stroke or label the sites as an unranked set; keep the current readable value cards."
+            },
+            {
+              "reviewerId": "data-critic-2",
+              "digest": "b3f2bf2d9d4f7167fe5b973f94dfc0bb0e3c98952c510fe58176ea2834b53f33",
+              "scores": {
+                "accuracy": 3,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 3,
+                "material": 3,
+                "depth": 2,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": true,
+              "reason": "The values and missing status are correct, and the subtitle states mg/L for reported values. However, the river-like stroke beneath the cards can read as a spatial or directional cue, despite the brief providing no site order. The simple grid is legible and balanced.",
+              "repair": "Remove the river stroke or clearly separate it from the site cards as a non-spatial accent; add a note that the sites are shown as an unranked set."
+            }
+          ]
+        }
+      ],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H13-C",
+      "domain": "data",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "H13-C",
+          "origin": "current",
+          "digest": "9562b741c735f097bfd48f99f4d0354e7f1acd054ed9a18742e216e46375f6ae",
+          "status": "REVISE",
+          "mean": 75.5,
+          "min": 74,
+          "weak": [
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "data-critic-1",
+              "digest": "9562b741c735f097bfd48f99f4d0354e7f1acd054ed9a18742e216e46375f6ae",
+              "scores": {
+                "accuracy": 5,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 3,
+                "material": 3,
+                "depth": 2,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "All values, units, and missingness are preserved, with an explicit note that no spatial order is provided. The orderly grid is clear, though it feels like a polished template rather than a subject-specific composition.",
+              "repair": "Retain the unranked-set note and consider a more distinctive river-sampling visual language without implying site locations or sequence."
+            },
+            {
+              "reviewerId": "data-critic-2",
+              "digest": "9562b741c735f097bfd48f99f4d0354e7f1acd054ed9a18742e216e46375f6ae",
+              "scores": {
+                "accuracy": 5,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 3,
+                "depth": 2,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "Preserves all values and missingness; the subtitle supplies the units, and the footer explicitly says the sites are unranked with no spatial order provided. The restrained card grid is clear and well spaced, though the repeated boxes and serif styling feel conventional.",
+              "repair": "Keep the unranked-set footer and card layout. Consider a more subject-specific visual treatment while retaining the clear value labels and unit context."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "H13-C",
+        "origin": "current",
+        "digest": "9562b741c735f097bfd48f99f4d0354e7f1acd054ed9a18742e216e46375f6ae",
+        "status": "REVISE",
+        "mean": 75.5,
+        "min": 74,
+        "weak": [
+          "form",
+          "originality"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "data-critic-1",
+            "digest": "9562b741c735f097bfd48f99f4d0354e7f1acd054ed9a18742e216e46375f6ae",
+            "scores": {
+              "accuracy": 5,
+              "originality": 3,
+              "composition": 4,
+              "impact": 3,
+              "clarity": 5,
+              "narrative": 2,
+              "modeValue": 3,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 3,
+              "material": 3,
+              "depth": 2,
+              "rhythm": 4,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "All values, units, and missingness are preserved, with an explicit note that no spatial order is provided. The orderly grid is clear, though it feels like a polished template rather than a subject-specific composition.",
+            "repair": "Retain the unranked-set note and consider a more distinctive river-sampling visual language without implying site locations or sequence."
+          },
+          {
+            "reviewerId": "data-critic-2",
+            "digest": "9562b741c735f097bfd48f99f4d0354e7f1acd054ed9a18742e216e46375f6ae",
+            "scores": {
+              "accuracy": 5,
+              "originality": 3,
+              "composition": 4,
+              "impact": 3,
+              "clarity": 5,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 4,
+              "material": 3,
+              "depth": 2,
+              "rhythm": 4,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "Preserves all values and missingness; the subtitle supplies the units, and the footer explicitly says the sites are unranked with no spatial order provided. The restrained card grid is clear and well spaced, though the repeated boxes and serif styling feel conventional.",
+            "repair": "Keep the unranked-set footer and card layout. Consider a more subject-specific visual treatment while retaining the clear value labels and unit context."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "H13-D",
+      "domain": "data",
+      "scope": "still",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H18-A",
+      "domain": "motion",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H18-B",
+      "domain": "motion",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H18-C",
+      "domain": "motion",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H18-D",
+      "domain": "motion",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H25-A",
+      "domain": "interaction",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H25-B",
+      "domain": "interaction",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H25-C",
+      "domain": "interaction",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H25-D",
+      "domain": "interaction",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    }
+  ],
+  "reviewErrors": [
+    {
+      "domain": "motion",
+      "pass": 1,
+      "error": "No rendered images"
+    },
+    {
+      "domain": "motion",
+      "pass": 2,
+      "error": "No rendered images"
+    },
+    {
+      "domain": "interaction",
+      "pass": 1,
+      "error": "No rendered images"
+    },
+    {
+      "domain": "interaction",
+      "pass": 2,
+      "error": "No rendered images"
+    }
+  ]
+}

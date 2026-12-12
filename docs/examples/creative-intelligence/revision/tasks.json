@@ -1,0 +1,18 @@
+[
+  {
+    "id": "H05-D",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Create an imaginary visual poem about a city dissolving into rain at dusk. No actual city or quantitative meaning.",
+    "originalId": "H05",
+    "group": "D"
+  },
+  {
+    "id": "H13-C",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "Illustrative river sampling results: site A 7, B 11, C 4, D missing, all mg/L. Preserve exact values and missingness; no unprovided spatial order.",
+    "originalId": "H13",
+    "group": "C"
+  }
+]
