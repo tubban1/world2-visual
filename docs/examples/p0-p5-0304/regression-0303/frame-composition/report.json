@@ -1,0 +1,50 @@
+{
+  "version": "0.30.3",
+  "scope": "P1 developer fixture: compositional frame equivalence, not aesthetic acceptance",
+  "rows": [
+    {
+      "id": "nested",
+      "available": true,
+      "status": "frame-rendered",
+      "scope": "single-frame",
+      "mode": "brief",
+      "sha256": "5fa99e12f157c226510926822cf7d3165f8d305c18402e523cf8a991b6dbca7c",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 62926,
+      "frame": {},
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "label"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "limits": "Pixels captured; not a visual review or proof of facts/behavior."
+    },
+    {
+      "id": "absolute",
+      "available": true,
+      "status": "frame-rendered",
+      "scope": "single-frame",
+      "mode": "brief",
+      "sha256": "5fa99e12f157c226510926822cf7d3165f8d305c18402e523cf8a991b6dbca7c",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 62926,
+      "frame": {},
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "label"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "limits": "Pixels captured; not a visual review or proof of facts/behavior."
+    }
+  ]
+}

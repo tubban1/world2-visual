@@ -1,0 +1,112 @@
+[
+  {
+    "id": "square-regression",
+    "domain": "education",
+    "mode": "explorer",
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "Square area",
+        "summary": "Illustrative square. Side is adjustable in cm.",
+        "canvas": {
+          "width": 900,
+          "height": 640
+        },
+        "art": {
+          "paper": "#F4F0E5",
+          "ink": "#23333A"
+        },
+        "datasets": [
+          {
+            "id": "dimensions",
+            "type": "series",
+            "label": "Illustrative side",
+            "unit": "cm",
+            "status": "scenario",
+            "rows": [
+              {
+                "id": "side",
+                "label": "Side",
+                "value": 4
+              }
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "id": "heading",
+            "kind": "text",
+            "box": [
+              40,
+              20,
+              820,
+              45
+            ],
+            "text": "Area = side × side",
+            "size": 32
+          },
+          {
+            "id": "square",
+            "kind": "dataArt",
+            "box": [
+              55,
+              90,
+              790,
+              480
+            ],
+            "label": "Square dimensions",
+            "dataset": "dimensions",
+            "mapping": "model_geometry",
+            "model": {
+              "type": "square",
+              "side": "side",
+              "maxSide": 9
+            },
+            "colors": [
+              "#386C77",
+              "#A76B4C"
+            ]
+          }
+        ]
+      },
+      "explorer": {
+        "variables": [
+          {
+            "id": "s",
+            "label": "Side",
+            "min": 1,
+            "max": 9,
+            "step": 1,
+            "initial": 4,
+            "unit": "cm"
+          }
+        ],
+        "formulas": [
+          {
+            "id": "area",
+            "label": "Area",
+            "op": "multiply",
+            "a": {
+              "kind": "variable",
+              "id": "s"
+            },
+            "b": {
+              "kind": "variable",
+              "id": "s"
+            },
+            "unit": "cm²",
+            "decimals": 0
+          }
+        ],
+        "bindings": [
+          {
+            "element": "square",
+            "field": "datasetValue",
+            "index": 0,
+            "value": "s"
+          }
+        ]
+      }
+    }
+  }
+]

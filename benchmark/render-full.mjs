@@ -1,4 +1,4 @@
-import {chromium} from "playwright-core";import {spawn} from "node:child_process";import {mkdir,readFile,writeFile} from "node:fs/promises";import {join,resolve} from "node:path";import {createHash} from "node:crypto";import {project} from "../lib/presentation.mjs";import {compileSemantic} from "../lib/semantic-story.mjs";import assert from "node:assert/strict";
+import {chromium} from "playwright-core";import {spawn} from "node:child_process";import {mkdir,readFile,writeFile} from "node:fs/promises";import {join,resolve} from "node:path";import {createHash} from "node:crypto";import {artGeometry} from "../lib/data-art.mjs";import {project} from "../lib/presentation.mjs";import {compileSemantic} from "../lib/semantic-story.mjs";import assert from "node:assert/strict";
 const out=resolve(process.argv[2]||".full-eval"),rows=JSON.parse(await readFile(join(out,"authored.json"))),base="http://127.0.0.1:4182";
 const child=spawn(process.execPath,["scripts/dev.mjs"],{stdio:["ignore","pipe","pipe"]});let browser;const report=[];
 const sha=b=>createHash("sha256").update(b).digest("hex");
@@ -55,8 +55,16 @@ try{
      await capture(tag);const expected=project(p.document,p.explorer,values),actual=await page.locator(".explorer-result strong").allTextContents();
      const expectedResults=p.explorer.formulas.map(f=>{const n=expected.values[f.id];return n===null?"—":Number(n.toFixed(f.decimals)).toLocaleString(p.document.language)+(f.unit?" "+f.unit:"")});
      assert.deepEqual(actual,expectedResults,"Live formula output differs");record.checks.push({type:"scenario",tag,values,expected:expectedResults,actual,pass:true});
+     for(const e of expected.document.elements.filter(e=>e.kind==="dataArt"&&e.mapping==="model_geometry")){
+      const d=expected.document.datasets.find(d=>d.id===e.dataset),marks=artGeometry(e,d).marks;
+      const rendered=await page.locator('.canvas-viewport [data-element="'+e.id+'"] [data-data-role^="model-"]').evaluateAll(ns=>ns.map(n=>({role:n.dataset.dataRole,body:n.querySelector("[data-model-body]")?.getAttribute("width"),bodyH:n.querySelector("[data-model-body]")?.getAttribute("height"),x1:n.querySelector("[data-model-body]")?.getAttribute("x1"),x2:n.querySelector("[data-model-body]")?.getAttribute("x2"),y1:n.querySelector("[data-model-body]")?.getAttribute("y1"),y2:n.querySelector("[data-model-body]")?.getAttribute("y2"),position:n.querySelector("[data-model-position]")?.getAttribute("cx"),fill:n.querySelector("[data-model-fill]")?.getAttribute("height")})));
+      const near=(a,b)=>assert.ok(a!==undefined&&a!==null&&Math.abs(Number(a)-b)<1e-6,"Actual geometry differs from projected dimensions: "+e.id);
+      assert.equal(rendered.length,marks.length,"Rendered model mark count");
+      marks.forEach((m,i)=>{const r=rendered[i];assert.equal(r.role,m.kind);if(m.kind==="model-rect"){if(m.w&&m.h){near(r.body,m.w);near(r.bodyH,m.h);}else{near(r.x2,Number(r.x1)+m.w);near(r.y2,Number(r.y1)+m.h);}}else if(m.kind==="model-track"&&m.x!==null)near(r.position,m.x);else if(m.kind==="model-reservoir"&&m.fillHeight!==null&&m.fillHeight>0)near(r.fill,m.fillHeight);});
+      record.checks.push({type:"actual-model-geometry",tag,element:e.id,pass:true});
+     }
      if(/^M0[1-3]$/.test(item.id)){
-      const geometry=await page.locator('.canvas-viewport [data-data-role^="model-"]').evaluateAll(ns=>ns.map(n=>({role:n.dataset.dataRole,width:Number(n.dataset.modelWidth),height:Number(n.dataset.modelHeight),scale:Number(n.dataset.modelScale),value:Number(n.dataset.modelValue),max:Number(n.dataset.modelMax),body:n.querySelector("[data-model-body]")?.getAttribute("width"),bodyH:n.querySelector("[data-model-body]")?.getAttribute("height"),position:n.querySelector("[data-model-position]")?.getAttribute("cx"),fill:n.querySelector("[data-model-fill]")?.getAttribute("height")})));
+      const geometry=await page.locator('.canvas-viewport [data-data-role^="model-"]').evaluateAll(ns=>ns.map(n=>({role:n.dataset.dataRole,width:Number(n.dataset.modelWidth),height:Number(n.dataset.modelHeight),scale:Number(n.dataset.modelScale),value:Number(n.dataset.modelValue),max:Number(n.dataset.modelMax),body:n.querySelector("[data-model-body]")?.getAttribute("width"),bodyH:n.querySelector("[data-model-body]")?.getAttribute("height"),x1:n.querySelector("[data-model-body]")?.getAttribute("x1"),x2:n.querySelector("[data-model-body]")?.getAttribute("x2"),y1:n.querySelector("[data-model-body]")?.getAttribute("y1"),y2:n.querySelector("[data-model-body]")?.getAttribute("y2"),position:n.querySelector("[data-model-position]")?.getAttribute("cx"),fill:n.querySelector("[data-model-fill]")?.getAttribute("height")})));
       const row=expected.document.datasets[0].rows;
       if(item.id==="M01"){const m=geometry[0];assert.equal(m.width,row[0].value);assert.equal(m.height,row[1].value);if(m.width&&m.height){assert.ok(Math.abs(Number(m.body)/Number(m.bodyH)-m.width/m.height)<1e-9);}}
       if(item.id==="M02"){const m=geometry[0];assert.equal(m.value,row[0].value);assert.ok(Math.abs(Number(m.position)-(58+784*m.value/40))<1e-9);}
@@ -80,7 +88,7 @@ try{
    record.status="rendered";
    await writeFile(join(out,"evidence",item.id+"-presentation.json"),JSON.stringify(p,null,2));
   }catch(e){record.errors.push(e.message.slice(0,1200));try{await page.reload({timeout:5000})}catch{}}
-  report.push(record);await writeFile(join(out,"render-report.json"),JSON.stringify({scope:"Full frozen developer-authored 100-task suite; real MCP and browser, keyframes and scenario endpoints; not generalization or aesthetic acceptance",rows:report},null,2));console.log(report.length+"/"+rows.length,item.id,record.status,record.frames.length,"frames",record.issues.length,"issues",record.errors[0]??"");
+  report.push(record);await writeFile(join(out,"render-report.json"),JSON.stringify({scope:"Actual MCP/browser frames and declared geometry checks; not independent aesthetic acceptance",rows:report},null,2));console.log(report.length+"/"+rows.length,item.id,record.status,record.frames.length,"frames",record.issues.length,"issues",record.errors[0]??"");
  }
  console.log("FULL RENDER",report.filter(r=>r.status==="rendered").length,"/",report.length,"frames",report.reduce((n,r)=>n+r.frames.length,0));
 }finally{await browser?.close();child.kill()}

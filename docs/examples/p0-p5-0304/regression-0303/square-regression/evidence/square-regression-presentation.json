@@ -1,0 +1,145 @@
+{
+  "mode": "explorer",
+  "document": {
+    "title": "Square area",
+    "summary": "Illustrative square. Side is adjustable in cm.",
+    "language": "en",
+    "style": "clean",
+    "art": {
+      "paper": "#F4F0E5",
+      "ink": "#23333A",
+      "font": "system",
+      "texture": "none",
+      "textureStrength": 0.035,
+      "seed": 1
+    },
+    "datasets": [
+      {
+        "id": "dimensions",
+        "type": "series",
+        "label": "Illustrative side",
+        "unit": "cm",
+        "status": "scenario",
+        "ordered": false,
+        "rows": [
+          {
+            "id": "side",
+            "label": "Side",
+            "value": 4,
+            "refs": []
+          }
+        ],
+        "refs": []
+      }
+    ],
+    "channels": [],
+    "canvas": {
+      "width": 900,
+      "height": 640
+    },
+    "elements": [
+      {
+        "id": "heading",
+        "x": 40,
+        "y": 20,
+        "w": 820,
+        "h": 45,
+        "tone": "ink",
+        "refs": [],
+        "kind": "text",
+        "lettering": {
+          "leading": 1.18,
+          "italic": false,
+          "tracking": 0,
+          "strokeWidth": 0
+        },
+        "text": "Area = side × side",
+        "size": 32,
+        "weight": "medium",
+        "align": "left",
+        "accent": "none"
+      },
+      {
+        "id": "square",
+        "x": 55,
+        "y": 90,
+        "w": 790,
+        "h": 480,
+        "tone": "ink",
+        "refs": [],
+        "kind": "dataArt",
+        "model": {
+          "type": "square",
+          "side": "side",
+          "maxSide": 9
+        },
+        "label": "Square dimensions",
+        "dataset": "dimensions",
+        "mapping": "model_geometry",
+        "showChanges": true,
+        "fiberStyle": "orbit",
+        "colors": [
+          "#386C77",
+          "#A76B4C"
+        ],
+        "layout": "radial",
+        "animate": false,
+        "seed": 1
+      }
+    ],
+    "steps": [],
+    "sources": []
+  },
+  "explorer": {
+    "variables": [
+      {
+        "id": "s",
+        "label": "Side",
+        "min": 1,
+        "max": 9,
+        "step": 1,
+        "initial": 4,
+        "unit": "cm"
+      }
+    ],
+    "formulas": [
+      {
+        "id": "area",
+        "label": "Area",
+        "op": "multiply",
+        "a": {
+          "kind": "variable",
+          "id": "s"
+        },
+        "b": {
+          "kind": "variable",
+          "id": "s"
+        },
+        "unit": "cm²",
+        "decimals": 0
+      }
+    ],
+    "bindings": [
+      {
+        "element": "square",
+        "field": "datasetValue",
+        "value": "s",
+        "index": 0,
+        "prefix": "",
+        "suffix": ""
+      }
+    ],
+    "assumptions": []
+  },
+  "quality": {
+    "peakVisibleLabels": 1,
+    "peakWeightedCharacters": 18,
+    "warnings": []
+  },
+  "routingReport": {
+    "templateBias": [],
+    "route": "artboard",
+    "conventionalElements": [],
+    "limits": "Routing checks the submitted structure, not the original user intent or subjective beauty. Candidate ranking is not pixel review."
+  }
+}

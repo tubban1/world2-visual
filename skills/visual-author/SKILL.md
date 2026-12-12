@@ -16,3 +16,7 @@ description: Compile reliable original World2 Visual compositions using focused 
 - For straight silhouettes, use path points with closed:true; for local curves or polygons, add box:[x,y,w,h] and use numeric 0–100 coordinates. Use gradient:{colors:[hex,hex],angle:90} for simple material shading; use full paint for precise stops. These compile to existing vectors, not subject templates.
 
 - Material surfaces can use base color with derived highlights/shadows, explicit light, and local polygon points. SceneGroup parts support local boxes and polygons. Use real spatial arrangement, not generic decorations.
+
+- Prefer artboard as the authoring IR: kind/id/box, including ellipse. Use frames for named nested coordinate spaces; marks remain individually addressable. Read syntax examples and check one uncertain mark through creative/check-mark, then preflight the full artwork.
+
+For each creation mode, consult the returned `modeSyntax` fragment and exact schema. Story requires at least two artboard.steps with existing mark IDs; Explorer uses sibling explorer with declared variable/formula IDs in binding.value, never inline expressions. Brief has neither. Compact count:null is missing; count:0 is a measured zero.

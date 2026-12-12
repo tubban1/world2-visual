@@ -56,3 +56,19 @@ test("Bounded visual revision changes only target geometry and protects facts an
  b.sources=[];b.revisions[0].id="title";assert.throws(()=>compileArtboard(b),/decorative geometry/);
  b.revisions[0].id="fold";b.revisions[0].set={light:{angle:70},physics:{type:"lighting"}};assert.throws(()=>compileArtboard(b),/Ambiguous revision/);
 });
+
+test("Named nested frames compose box-based elements into canonical geometry without copying or changing facts",()=>{
+ const root={title:"Frame study",summary:"Explicit illustrative geometry",canvas:{width:800,height:600},art:{paper:"#101925",ink:"#F5EBDD"},marks:[
+ {id:"a",kind:"rect",box:[10,10,50,50],fill:"#497889",refs:["given"]},
+ {id:"b",kind:"ellipse",box:[10,10,50,50],fill:"#A76B4C"},
+ {id:"label",kind:"text",box:[20,20,500,60],text:"A label"}
+ ],sources:[{id:"given",label:"Illustrative"}],frames:[{id:"outer",box:[10,20,80,60],members:["a"]},{id:"inner",parent:"outer",box:[25,25,50,50],members:["b"]}]};
+ const d=compileArtboard(root),abs=structuredClone(root);delete abs.frames;abs.marks[0].box=[144,156,320,180];abs.marks[1].box=[272,228,160,90];
+ assert.deepEqual(d,compileArtboard(abs));assert.deepEqual(root.marks[0].box,[10,10,50,50]);assert.deepEqual(d.elements[0].refs,["given"]);
+ const bad=structuredClone(root);bad.frames[1].parent="missing";assert.throws(()=>compileArtboard(bad),/precede/);
+ bad.frames[1].parent="outer";bad.frames[1].members=["a"];assert.throws(()=>compileArtboard(bad),/unique box-based/);
+ bad.frames[1].members=["b"];bad.marks[1].center=[30,30];assert.throws(()=>compileArtboard(bad),/box only/);
+ bad.marks[1].center=undefined;bad.frames[1].box=[80,0,50,50];assert.throws(()=>compileArtboard(bad),/Invalid or duplicate frame/);
+});
+
+test("Compact count preserves missing separately from observed zero",()=>{const a=structuredClone(artboardExample);for(const [id,count] of [["missing",null],["zero",0]])a.marks.push({kind:"count",id,box:[100,100,200,246],count,label:id,unit:"seeds",color:"#E8B06C"});const d=compileArtboard(a);assert.equal(d.elements.find(e=>e.id==="missing").count,null);assert.equal(d.elements.find(e=>e.id==="zero").count,0);assert.throws(()=>compileArtboard({...a,marks:a.marks.map(m=>m.id==="missing"?{...m,count:-1}:m)}));});

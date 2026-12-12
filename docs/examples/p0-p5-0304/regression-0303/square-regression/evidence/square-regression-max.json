@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "scenarioRevision": 2,
+  "scope": "client-measured; canvas adapter geometry, not pixel-perfect or glyph-level proof",
+  "measuredAt": "2026-12-12T11:06:02.690Z",
+  "viewport": {
+    "width": 1120,
+    "height": 2400,
+    "dpr": 1
+  },
+  "canvas": {
+    "model": {
+      "width": 900,
+      "height": 640
+    },
+    "bounds": {
+      "x": 70,
+      "y": 148.5,
+      "w": 980,
+      "h": 696.88
+    },
+    "viewBox": "0 0 900 640"
+  },
+  "step": -1,
+  "elements": [
+    {
+      "id": "heading",
+      "kind": "text",
+      "visible": true,
+      "bounds": {
+        "x": 113.56,
+        "y": 168.33,
+        "w": 892.87,
+        "h": 50.94
+      }
+    },
+    {
+      "id": "square",
+      "kind": "dataArt",
+      "visible": true,
+      "bounds": {
+        "x": 129.9,
+        "y": 246.5,
+        "w": 860.21,
+        "h": 522.66
+      }
+    }
+  ],
+  "engines": [
+    {
+      "engine": "mathjax",
+      "status": "not-used",
+      "elements": []
+    },
+    {
+      "engine": "function",
+      "status": "not-used"
+    },
+    {
+      "engine": "rough",
+      "status": "not-used",
+      "paths": 0
+    },
+    {
+      "engine": "d3",
+      "status": "not-used",
+      "charts": 0,
+      "values": []
+    },
+    {
+      "engine": "gsap",
+      "status": "not-used",
+      "step": -1,
+      "progress": 0,
+      "active": false
+    }
+  ],
+  "issues": [],
+  "fontStatus": "loaded"
+}

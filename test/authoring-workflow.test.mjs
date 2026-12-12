@@ -31,3 +31,18 @@ test("public MCP authoring kit and preflight preserve four-tool contract; no tel
  const created=await c.callTool({name:"create_brief",arguments:{artboard:artboardExample}});assert.ok(!created.isError);assert.equal(records,1);
  }finally{await c.close();await s.close()}
 });
+
+test("Operator syntax examples and atomic validation use actual schemas, without storage",async()=>{
+ const k=authoringKit({operators:["ellipse","path","sceneGroup","material_surface","count"]});for(const [kind,mark] of Object.entries(k.syntax))assert.equal(mark.kind,kind);
+ const s=createServer(),c=new Client({name:"fragment-test",version:"1"}),[a,b]=InMemoryTransport.createLinkedPair();
+ try{await s.connect(a);await c.connect(b);for(const mark of Object.values(k.syntax)){const r=await c.callTool({name:"get_visual_guide",arguments:{topic:"creative",section:"check-mark",fragment:{mark}}});assert.equal(r.structuredContent.example.ok,true);}
+ const r=await c.callTool({name:"get_visual_guide",arguments:{topic:"creative",section:"check-mark",fragment:{mark:{kind:"text",id:"bad",box:[10,10,100,30],fontSize:23}}}});assert.equal(r.structuredContent.example.ok,false);assert.equal((await c.listTools()).tools.length,4);
+ }finally{await c.close();await s.close();}
+});
+
+test("Preflight aggregates independent root and local path errors without rewriting facts",()=>{
+ const a=structuredClone(artboardExample);a.kind="artboard";a.marks[0]={id:"a",kind:"path",box:[20,20,300,200],points:[[0,0],[250,180]],stroke:"#EEEEEE",refs:["given"]};a.marks[1]={id:"b",kind:"ellipse",box:[30,30,90,90],center:[20,20],fill:"#AAAAAA"};
+ const before=JSON.stringify(a),p=preflight({mode:"brief",artboard:a});assert.equal(p.ok,false);assert.ok(p.issues.some(i=>i.path==="artboard.kind"));assert.ok(p.issues.some(i=>i.path==="marks.0.box"));assert.ok(p.issues.some(i=>i.path==="marks.1.box"));assert.equal(JSON.stringify(a),before);
+});
+
+test("Mode-specific syntax fragments preflight as actual Story and Explorer envelopes",()=>{const a={title:"Syntax probe",summary:"Syntax only",canvas:{width:800,height:600},art:{paper:"#FFFFFF",ink:"#202020"},marks:[]};const k=authoringKit({mode:"story"});a.marks=[k.syntax.rect,k.syntax.text];const s=preflight({mode:"story",artboard:{...a,...k.modeSyntax.artboardFields},story:k.modeSyntax.story});assert.equal(s.ok,true,JSON.stringify(s));const e=authoringKit({mode:"explorer"});const x=preflight({mode:"explorer",artboard:{...a,marks:[e.syntax.count,e.syntax.text]},explorer:e.modeSyntax.explorer});assert.equal(x.ok,true,JSON.stringify(x));});

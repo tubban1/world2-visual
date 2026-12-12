@@ -1,0 +1,44 @@
+{
+  "model": "gpt-6-luna",
+  "effort": "low",
+  "budget": 45000,
+  "isolatedMcpCount": 4,
+  "packetCount": 28,
+  "attempted": 52,
+  "total": 52,
+  "quota": false,
+  "taskDigest": "48f79a88773246939d42475170bb6d0c00f0a43eb500cecd5a95358a7fd74fb5",
+  "scope": "Independent sessions per pilot work; holdout clustered by domain. Typed outer response with individually parsed argument strings. One bounded independent correction attempt for invalid works; no manual rescue or human review.",
+  "groups": {
+    "A": {
+      "total": 4,
+      "attempted": 4,
+      "firstValid": 0,
+      "valid": 1
+    },
+    "B": {
+      "total": 4,
+      "attempted": 4,
+      "firstValid": 2,
+      "valid": 2
+    },
+    "C": {
+      "total": 4,
+      "attempted": 4,
+      "firstValid": 0,
+      "valid": 0
+    },
+    "D": {
+      "total": 4,
+      "attempted": 4,
+      "firstValid": 1,
+      "valid": 2
+    },
+    "holdout": {
+      "total": 36,
+      "attempted": 36,
+      "firstValid": 16,
+      "valid": 23
+    }
+  }
+}

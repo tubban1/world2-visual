@@ -1,0 +1,1131 @@
+{
+  "scope": "Actual MCP/browser frames and declared geometry checks; not independent aesthetic acceptance",
+  "rows": [
+    {
+      "id": "H05-A",
+      "domain": "art",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Missing original artwork"
+      ]
+    },
+    {
+      "id": "H05-B",
+      "domain": "art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H05-B-main.png",
+          "sha256": "46ebef3ce4c75193c580624e1ee9ec14d08be2eded284cf18a4bacb1907607a6",
+          "visible": [
+            "horizon",
+            "rain1",
+            "rain2",
+            "rain3",
+            "rain4",
+            "rain5",
+            "window1",
+            "window2",
+            "title",
+            "whisper"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "H05-C",
+      "domain": "art",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Unknown creation field: story\"}]"
+      ]
+    },
+    {
+      "id": "H05-D",
+      "domain": "art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H05-D-main.png",
+          "sha256": "11f6d53a4638956f2ba3e5b5efee5933577862bb6a8c0592ce8ad061ce326f65",
+          "visible": [
+            "sky",
+            "lastlight",
+            "roofline",
+            "street",
+            "rain1",
+            "rain2",
+            "rain3",
+            "title",
+            "whisper"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "H13-A",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H13-A-main.png",
+          "sha256": "c5ed2c2798e43e7eff061e27b38afaa72e4abaca589b760f62718c57f08022df",
+          "visible": [
+            "heading",
+            "unit",
+            "site-a",
+            "site-b",
+            "site-c",
+            "site-d",
+            "note"
+          ],
+          "actualRepeat": [
+            {
+              "id": "site-a",
+              "expected": "7",
+              "actual": 7
+            },
+            {
+              "id": "site-b",
+              "expected": "11",
+              "actual": 11
+            },
+            {
+              "id": "site-c",
+              "expected": "4",
+              "actual": 4
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "H13-B",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H13-B-main.png",
+          "sha256": "daef1f8fe73c0cfed3a63ae742416090f413ecde1921842a98b868c4b5c058dd",
+          "visible": [
+            "heading",
+            "unit",
+            "site-a",
+            "site-b",
+            "site-c",
+            "site-d"
+          ],
+          "actualRepeat": [
+            {
+              "id": "site-a",
+              "expected": "7",
+              "actual": 7
+            },
+            {
+              "id": "site-b",
+              "expected": "11",
+              "actual": 11
+            },
+            {
+              "id": "site-c",
+              "expected": "4",
+              "actual": 4
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "H13-C",
+      "domain": "data",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Unknown creation field: story\"}]"
+      ]
+    },
+    {
+      "id": "H13-D",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H13-D-main.png",
+          "sha256": "8bc05daad15461da43376ff3b15d22510a9b60d3d6f09cf14f000b2bcbff35c1",
+          "visible": [
+            "title",
+            "subtitle",
+            "a-bar",
+            "a-label",
+            "b-bar",
+            "b-label",
+            "c-bar",
+            "c-label",
+            "d-mark",
+            "d-label"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "text_fit",
+          "ids": [
+            "d-label"
+          ],
+          "message": "Text may need more room: d-label"
+        }
+      ]
+    },
+    {
+      "id": "H18-A",
+      "domain": "motion",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Drawing extent outside canvas: horizon\"}]"
+      ]
+    },
+    {
+      "id": "H18-B",
+      "domain": "motion",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.3.box\",\"code\":\"semantic_validation\",\"message\":\"Box-based path points must be numeric 0–100.\",\"markId\":\"ripple-line\"}]"
+      ]
+    },
+    {
+      "id": "H18-C",
+      "domain": "motion",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Missing original artwork"
+      ]
+    },
+    {
+      "id": "H18-D",
+      "domain": "motion",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Drawing extent outside canvas: waterline\"}]"
+      ]
+    },
+    {
+      "id": "H25-A",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "MCP error -32602: Input validation error: Invalid arguments for tool get_visual_guide: Invalid input: expected record, received array at draft.story"
+      ]
+    },
+    {
+      "id": "H25-B",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Invalid binding target: a:count:0:0:\"}]"
+      ]
+    },
+    {
+      "id": "H25-C",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Unknown creation field: variables\"}]"
+      ]
+    },
+    {
+      "id": "H25-D",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"bindings.2.field\",\"code\":\"invalid_value\",\"message\":\"Invalid option: expected one of \\\"text\\\"|\\\"count\\\"|\\\"chartValue\\\"|\\\"engineValue\\\"|\\\"engineCount\\\"|\\\"plotParam\\\"|\\\"repeatCount\\\"|\\\"datasetValue\\\"\"},{\"path\":\"bindings.3.field\",\"code\":\"invalid_value\",\"message\":\"Invalid option: expected one of \\\"text\\\"|\\\"count\\\"|\\\"chartValue\\\"|\\\"engineValue\\\"|\\\"engineCount\\\"|\\\"plotParam\\\"|\\\"repeatCount\\\"|\\\"datasetValue\\\"\"}]"
+      ]
+    },
+    {
+      "id": "U01-1",
+      "domain": "science",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized key: \\\"story\\\"\"}]"
+      ]
+    },
+    {
+      "id": "U01-2",
+      "domain": "science",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U01-2-main.png",
+          "sha256": "f82d406348825d7df92731615c9362bf43f757525556785745c93087a4d5574e",
+          "visible": [
+            "leaf",
+            "midrib",
+            "co2-arrow",
+            "co2-label",
+            "o2-arrow",
+            "o2-label",
+            "light-label",
+            "light-ray-a",
+            "light-ray-b",
+            "light-ray-c"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U01-3",
+      "domain": "science",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized key: \\\"story\\\"\"}]"
+      ]
+    },
+    {
+      "id": "U02-1",
+      "domain": "business",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U02-1-main.png",
+          "sha256": "ff436381daa3cdf8cf803f2d9aa146600837f694e3191f1333180a6f6bcee16f",
+          "visible": [
+            "title",
+            "received",
+            "packed",
+            "shipped"
+          ],
+          "actualRepeat": [
+            {
+              "id": "received",
+              "expected": "8",
+              "actual": 8
+            },
+            {
+              "id": "packed",
+              "expected": "5",
+              "actual": 5
+            },
+            {
+              "id": "shipped",
+              "expected": "3",
+              "actual": 3
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U02-2",
+      "domain": "business",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U02-2-main.png",
+          "sha256": "22121c7bc667b0348e5a4fa01b1c0c7e4c1f2d3b095ebfaa31e5ad14eca3287f",
+          "visible": [
+            "heading",
+            "offerA",
+            "aPrice",
+            "offerB",
+            "bMonthly",
+            "bOnce"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U02-3",
+      "domain": "business",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Count area requires at least 100 x 100: units\"}]"
+      ]
+    },
+    {
+      "id": "U03-1",
+      "domain": "education",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U03-1-main.png",
+          "sha256": "f1b143d8a1f2c568aa7912d9a0f31789b1039b6021fc60e6be44044e3019144a",
+          "visible": [
+            "title",
+            "a",
+            "vowel",
+            "voweldef",
+            "divider",
+            "b",
+            "consonant",
+            "consdef"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U03-2",
+      "domain": "education",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Story needs at least two steps\"}]"
+      ]
+    },
+    {
+      "id": "U03-3",
+      "domain": "education",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"bindings.0.field\",\"code\":\"invalid_value\",\"message\":\"Invalid option: expected one of \\\"text\\\"|\\\"count\\\"|\\\"chartValue\\\"|\\\"engineValue\\\"|\\\"engineCount\\\"|\\\"plotParam\\\"|\\\"repeatCount\\\"|\\\"datasetValue\\\"\"}]"
+      ]
+    },
+    {
+      "id": "U04-1",
+      "domain": "architecture",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U04-1-main.png",
+          "sha256": "a87ab8cf1043f0f2633bec2a67311fa69e399c2d28e4ac20a273c6821a7f847e",
+          "visible": [
+            "roof",
+            "aperture",
+            "light",
+            "bench",
+            "caption"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U04-2",
+      "domain": "architecture",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U04-2-main.png",
+          "sha256": "e0c5d82ceff3b9e8b4f56080d6b63dbf5a0b14ecf4e271c60769c3d0e243eabb",
+          "visible": [
+            "room-a",
+            "room-b",
+            "label-a",
+            "label-b",
+            "shared"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "text_fit",
+          "ids": [
+            "label-a"
+          ],
+          "message": "Text may need more room: label-a"
+        }
+      ]
+    },
+    {
+      "id": "U04-3",
+      "domain": "architecture",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Story needs at least two steps\"}]"
+      ]
+    },
+    {
+      "id": "U05-1",
+      "domain": "art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U05-1-main.png",
+          "sha256": "5e99fbdf02c47d81f3781ebdc9342da907300f639eee2add9d2ab67c94ba9ace",
+          "visible": [
+            "pool",
+            "leaf",
+            "stem",
+            "reflection"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U05-2",
+      "domain": "art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U05-2-main.png",
+          "sha256": "0cbb6dc3f0516939044a4ab411b75824a5d5e37f64763cb234199d8bca3b97fe",
+          "visible": [
+            "core",
+            "echo-near",
+            "echo-far",
+            "vanish"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U05-3",
+      "domain": "art",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U05-3-main.png",
+          "sha256": "f97ab79e204e97ead5b7393c049ff9ffdcb4f256d193c22aaa8871cb4c9c6885",
+          "visible": [
+            "membrane",
+            "warm-edge",
+            "tear-shadow"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U06-1",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U06-1-main.png",
+          "sha256": "561af290986c19f883de49427eb1c1d9a56681a9cac71f9ae45cd79bb4ffd287",
+          "visible": [
+            "title",
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U06-2",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U06-2-main.png",
+          "sha256": "c7ae971b8f13c22737deffb8766702e0f3c830bee6f003fb91bb71cf4fce26cd",
+          "visible": [
+            "title",
+            "one",
+            "two",
+            "three",
+            "sumline",
+            "total"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U06-3",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U06-3-main.png",
+          "sha256": "e86ccf16ee96a60aefe1bb9ba1a93b959765cd6f0ef9e9cb05204d1256c0c688",
+          "visible": [
+            "title",
+            "walking",
+            "cycling",
+            "bus"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U07-1",
+      "domain": "knowledge",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U07-1-main.png",
+          "sha256": "02a66bce66cd920362bc93456decaa6aba9bcc145527eb15a742c1b139c5b231",
+          "visible": [
+            "draft",
+            "review",
+            "print",
+            "archive",
+            "draft-label",
+            "review-label",
+            "print-label",
+            "archive-label",
+            "draft-link",
+            "review-link",
+            "print-link"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U07-2",
+      "domain": "knowledge",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U07-2-main.png",
+          "sha256": "5d7dc81b5ae3d031594196989af471e578ea323d5b294b6d7dbfce25df58c54a",
+          "visible": [
+            "hypothesis",
+            "experiment",
+            "evidence",
+            "h-label",
+            "h-note",
+            "e-label",
+            "e-note",
+            "v-label",
+            "v-note",
+            "flow-one",
+            "flow-two",
+            "support",
+            "challenge",
+            "support-line",
+            "challenge-line"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "node_label_overlap",
+          "ids": [
+            "support",
+            "support-line"
+          ],
+          "message": "Separate label support from node support-line; check rendered glyphs. Compact mark bounds overlap the label box."
+        },
+        {
+          "code": "node_label_overlap",
+          "ids": [
+            "challenge",
+            "challenge-line"
+          ],
+          "message": "Separate label challenge from node challenge-line; check rendered glyphs. Compact mark bounds overlap the label box."
+        }
+      ]
+    },
+    {
+      "id": "U07-3",
+      "domain": "knowledge",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U07-3-main.png",
+          "sha256": "f60e538fa57a8b0afaedfe12ed29c157f6664117420c88d9be911f692186eeb9",
+          "visible": [
+            "fruit-zone",
+            "vegetable-zone",
+            "fruit-title",
+            "vegetable-title",
+            "pear",
+            "peach",
+            "carrot",
+            "pear-label",
+            "peach-label",
+            "carrot-label"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U08-1",
+      "domain": "motion",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Story needs at least two steps\"}]"
+      ]
+    },
+    {
+      "id": "U08-2",
+      "domain": "motion",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Story needs at least two steps\"}]"
+      ]
+    },
+    {
+      "id": "U08-3",
+      "domain": "motion",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Story needs at least two steps\"}]"
+      ]
+    },
+    {
+      "id": "U09-1",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"bindings.0.value\",\"code\":\"invalid_format\",\"message\":\"Invalid string: must match pattern /^[A-Za-z0-9_-]{1,48}$/\"},{\"path\":\"bindings.1.value\",\"code\":\"invalid_format\",\"message\":\"Invalid string: must match pattern /^[A-Za-z0-9_-]{1,48}$/\"}]"
+      ]
+    },
+    {
+      "id": "U09-2",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"bindings.0.value\",\"code\":\"invalid_format\",\"message\":\"Invalid string: must match pattern /^[A-Za-z0-9_-]{1,48}$/\"},{\"path\":\"bindings.1.field\",\"code\":\"invalid_value\",\"message\":\"Invalid option: expected one of \\\"text\\\"|\\\"count\\\"|\\\"chartValue\\\"|\\\"engineValue\\\"|\\\"engineCount\\\"|\\\"plotParam\\\"|\\\"repeatCount\\\"|\\\"datasetValue\\\"\"},{\"path\":\"bindings.2.field\",\"code\":\"invalid_value\",\"message\":\"Invalid option: expected one of \\\"text\\\"|\\\"count\\\"|\\\"chartValue\\\"|\\\"engineValue\\\"|\\\"engineCount\\\"|\\\"plotParam\\\"|\\\"repeatCount\\\"|\\\"datasetValue\\\"\"},{\"path\":\"bindings.3.value\",\"code\":\"invalid_format\",\"message\":\"Invalid string: must match pattern /^[A-Za-z0-9_-]{1,48}$/\"},{\"path\":\"bindings.4.value\",\"code\":\"invalid_format\",\"message\":\"Invalid string: must match pattern /^[A-Za-z0-9_-]{1,48}$/\"}]"
+      ]
+    },
+    {
+      "id": "U09-3",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"bindings.0.value\",\"code\":\"invalid_format\",\"message\":\"Invalid string: must match pattern /^[A-Za-z0-9_-]{1,48}$/\"},{\"path\":\"bindings.2.value\",\"code\":\"invalid_format\",\"message\":\"Invalid string: must match pattern /^[A-Za-z0-9_-]{1,48}$/\"},{\"path\":\"bindings.3.value\",\"code\":\"invalid_format\",\"message\":\"Invalid string: must match pattern /^[A-Za-z0-9_-]{1,48}$/\"}]"
+      ]
+    },
+    {
+      "id": "U10-1",
+      "domain": "generative",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U10-1-main.png",
+          "sha256": "8d7e9e3cbd81f6adf249bad1822779e8c078c59d3eb40056d9e9255090e206b1",
+          "visible": [
+            "shell",
+            "spine",
+            "vein1",
+            "vein2",
+            "vein3",
+            "vein4",
+            "vein5",
+            "vein6",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U10-2",
+      "domain": "generative",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U10-2-main.png",
+          "sha256": "fe4f96f80f7d25ce89b6ff8914e6e52b7e6580614916266520abc3d5b3f10495",
+          "visible": [
+            "threadA",
+            "threadB",
+            "threadC",
+            "threadD",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U10-3",
+      "domain": "generative",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U10-3-main.png",
+          "sha256": "d7f753c3fd85f2db6696873366ee8fa7e696171f0349a336c25bebdf50933305",
+          "visible": [
+            "outer",
+            "layer1",
+            "layer2",
+            "layer3",
+            "opening",
+            "title"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U11-1",
+      "domain": "space",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U11-1-main.png",
+          "sha256": "a399c596827110ecfdca3bb969db8cb7b0432f8c442f82d37f233f757f2a9060",
+          "visible": [
+            "plinth",
+            "plinthEdge",
+            "ribbon",
+            "light"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U11-2",
+      "domain": "space",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U11-2-main.png",
+          "sha256": "e9e7951d4cbd6a3ed00cdeb0dfe6a4ac70683dd4d0e6997b1130f460ad1a27bc",
+          "visible": [
+            "cube1top",
+            "cube1left",
+            "cube1right",
+            "label1",
+            "cube2top",
+            "cube2left",
+            "cube2right",
+            "label2"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U11-3",
+      "domain": "space",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U11-3-main.png",
+          "sha256": "2a44bc147407fb63ad3f35cbbea1db3b13b7e991528cf86f2631be97c4d147a6",
+          "visible": [
+            "fold",
+            "ring",
+            "ringCut",
+            "orb",
+            "orbLight"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U12-1",
+      "domain": "metaphor",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U12-1-main.png",
+          "sha256": "4618213fea68fbeed5c5bc47e6af599307814e0c2252f6b87968478a35bfda60",
+          "visible": [
+            "bankL",
+            "bankR",
+            "stone1",
+            "stone2",
+            "stone3",
+            "seam1",
+            "seam2"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U12-2",
+      "domain": "metaphor",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U12-2-main.png",
+          "sha256": "3a9a5a19f8d13dfc1326937c247eb1b8365a2717f467e3691029e3ea6131b973",
+          "visible": [
+            "currentA",
+            "currentB",
+            "island"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U12-3",
+      "domain": "metaphor",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Drawing extent outside canvas: light\"}]"
+      ]
+    }
+  ]
+}

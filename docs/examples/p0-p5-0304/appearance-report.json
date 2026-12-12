@@ -1,0 +1,4302 @@
+{
+  "scope": "Two separate AI sessions per domain; actual digest-verified stills/keyframes. Not human, full motion, independent holdout or native baseline acceptance. All tasks retained.",
+  "total": 52,
+  "pass": 0,
+  "complete": 21,
+  "formalStatus": "INCOMPLETE",
+  "byDomain": {
+    "art": {
+      "total": 7,
+      "rated": 5,
+      "pass": 0,
+      "mean": 62.9
+    },
+    "data": {
+      "total": 7,
+      "rated": 5,
+      "pass": 0,
+      "mean": 67.2
+    },
+    "motion": {
+      "total": 7,
+      "rated": 0,
+      "pass": 0,
+      "mean": null
+    },
+    "interaction": {
+      "total": 7,
+      "rated": 0,
+      "pass": 0,
+      "mean": null
+    },
+    "science": {
+      "total": 3,
+      "rated": 1,
+      "pass": 0,
+      "mean": 48
+    },
+    "business": {
+      "total": 3,
+      "rated": 2,
+      "pass": 0,
+      "mean": 71.75
+    },
+    "education": {
+      "total": 3,
+      "rated": 0,
+      "pass": 0,
+      "mean": null
+    },
+    "architecture": {
+      "total": 3,
+      "rated": 1,
+      "pass": 0,
+      "mean": 70
+    },
+    "knowledge": {
+      "total": 3,
+      "rated": 2,
+      "pass": 0,
+      "mean": 71.75
+    },
+    "generative": {
+      "total": 3,
+      "rated": 3,
+      "pass": 0,
+      "mean": 70.83
+    },
+    "space": {
+      "total": 3,
+      "rated": 0,
+      "pass": 0,
+      "mean": null
+    },
+    "metaphor": {
+      "total": 3,
+      "rated": 2,
+      "pass": 0,
+      "mean": 64.5
+    }
+  },
+  "rows": [
+    {
+      "id": "H05-A",
+      "domain": "art",
+      "scope": "still",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H05-B",
+      "domain": "art",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "H05-B",
+          "origin": "current",
+          "digest": "def2fd798e6e1ad6680cb90cec1420b501600fc658ce9cfc19640d52b1ecd42b",
+          "status": "REVISE",
+          "mean": 60,
+          "min": 60,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "def2fd798e6e1ad6680cb90cec1420b501600fc658ce9cfc19640d52b1ecd42b",
+              "scores": {
+                "accuracy": 3,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 3,
+                "narrative": 3,
+                "modeValue": 3,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 2,
+                "material": 2,
+                "depth": 2,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The dusk palette and rain-like vertical strokes suggest the brief, and the phrase about stone falling softly adds a poetic cue. The outlined skyline remains intact rather than dissolving, so the main transformation is understated.",
+              "repair": "Let parts of the skyline break into rain strokes or soften into the lower text area, and build a clearer dusk-to-rain transition through layered color and fading contours."
+            },
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "def2fd798e6e1ad6680cb90cec1420b501600fc658ce9cfc19640d52b1ecd42b",
+              "scores": {
+                "accuracy": 3,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 3,
+                "narrative": 3,
+                "modeValue": 3,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 3,
+                "material": 2,
+                "depth": 2,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The abstract skyline, vertical strokes and dusk colors evoke rain falling from a city, while the caption adds a gentle poetic tone. The buildings remain intact and the rain is uniform, so the central idea of the city dissolving is only weakly expressed.",
+              "repair": "Let sections of the skyline fragment into falling lines or soften into the background. Vary the strokes’ length and density, and use a gradual dusk-to-rain transition to make the city’s dissolution visible."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "H05-B",
+        "origin": "current",
+        "digest": "def2fd798e6e1ad6680cb90cec1420b501600fc658ce9cfc19640d52b1ecd42b",
+        "status": "REVISE",
+        "mean": 60,
+        "min": 60,
+        "weak": [
+          "composition",
+          "color",
+          "form",
+          "originality",
+          "material"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality",
+          "material"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "art-critic-2",
+            "digest": "def2fd798e6e1ad6680cb90cec1420b501600fc658ce9cfc19640d52b1ecd42b",
+            "scores": {
+              "accuracy": 3,
+              "originality": 3,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 3,
+              "narrative": 3,
+              "modeValue": 3,
+              "technical": 3
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 3,
+              "form": 2,
+              "material": 2,
+              "depth": 2,
+              "rhythm": 3,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The dusk palette and rain-like vertical strokes suggest the brief, and the phrase about stone falling softly adds a poetic cue. The outlined skyline remains intact rather than dissolving, so the main transformation is understated.",
+            "repair": "Let parts of the skyline break into rain strokes or soften into the lower text area, and build a clearer dusk-to-rain transition through layered color and fading contours."
+          },
+          {
+            "reviewerId": "art-critic-1",
+            "digest": "def2fd798e6e1ad6680cb90cec1420b501600fc658ce9cfc19640d52b1ecd42b",
+            "scores": {
+              "accuracy": 3,
+              "originality": 3,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 3,
+              "narrative": 3,
+              "modeValue": 3,
+              "technical": 3
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 3,
+              "form": 3,
+              "material": 2,
+              "depth": 2,
+              "rhythm": 3,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The abstract skyline, vertical strokes and dusk colors evoke rain falling from a city, while the caption adds a gentle poetic tone. The buildings remain intact and the rain is uniform, so the central idea of the city dissolving is only weakly expressed.",
+            "repair": "Let sections of the skyline fragment into falling lines or soften into the background. Vary the strokes’ length and density, and use a gradual dusk-to-rain transition to make the city’s dissolution visible."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "H05-C",
+      "domain": "art",
+      "scope": "still",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H05-D",
+      "domain": "art",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "H05-D",
+          "origin": "current",
+          "digest": "7855196d18a7a746212759f46f9573a7199cd94a0cf517e5ba69ea0438644c78",
+          "status": "REVISE",
+          "mean": 59.5,
+          "min": 56,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "7855196d18a7a746212759f46f9573a7199cd94a0cf517e5ba69ea0438644c78",
+              "scores": {
+                "accuracy": 3,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 3,
+                "narrative": 3,
+                "modeValue": 3,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 3,
+                "material": 2,
+                "depth": 3,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The repeated roof peaks and loose descending lines make the city seem to unravel into rain, with dusk conveyed by the warm disk and deep teal field. The geometry is clean but diagram-like, and the lower sweeping line does not clearly read as dissolution.",
+              "repair": "Break the roof line into irregular fragments and let rain trails carry its shape downward; make the warm dusk light interact with the dissolving contours."
+            },
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "7855196d18a7a746212759f46f9573a7199cd94a0cf517e5ba69ea0438644c78",
+              "scores": {
+                "accuracy": 3,
+                "originality": 2,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 3,
+                "narrative": 3,
+                "modeValue": 3,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 2,
+                "material": 2,
+                "depth": 2,
+                "rhythm": 3,
+                "originality": 2
+              },
+              "factError": false,
+              "reason": "The dusk palette, angular roofline and descending blue strokes suggest a city dissolving in rain. The oversized sun and sweeping lower line read more like a simple poster or diagram than a city coming apart; the title and caption carry much of the poem.",
+              "repair": "Break the roofline into fragments that trail into rain, vary the rain’s density, and give the lower sweep a more atmospheric role. Reduce the sun’s dominance so the dissolving city remains the focus."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "H05-D",
+        "origin": "current",
+        "digest": "7855196d18a7a746212759f46f9573a7199cd94a0cf517e5ba69ea0438644c78",
+        "status": "REVISE",
+        "mean": 59.5,
+        "min": 56,
+        "weak": [
+          "composition",
+          "color",
+          "form",
+          "originality",
+          "material"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality",
+          "material"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "art-critic-2",
+            "digest": "7855196d18a7a746212759f46f9573a7199cd94a0cf517e5ba69ea0438644c78",
+            "scores": {
+              "accuracy": 3,
+              "originality": 3,
+              "composition": 4,
+              "impact": 3,
+              "clarity": 3,
+              "narrative": 3,
+              "modeValue": 3,
+              "technical": 3
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 3,
+              "material": 2,
+              "depth": 3,
+              "rhythm": 4,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The repeated roof peaks and loose descending lines make the city seem to unravel into rain, with dusk conveyed by the warm disk and deep teal field. The geometry is clean but diagram-like, and the lower sweeping line does not clearly read as dissolution.",
+            "repair": "Break the roof line into irregular fragments and let rain trails carry its shape downward; make the warm dusk light interact with the dissolving contours."
+          },
+          {
+            "reviewerId": "art-critic-1",
+            "digest": "7855196d18a7a746212759f46f9573a7199cd94a0cf517e5ba69ea0438644c78",
+            "scores": {
+              "accuracy": 3,
+              "originality": 2,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 3,
+              "narrative": 3,
+              "modeValue": 3,
+              "technical": 3
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 3,
+              "form": 2,
+              "material": 2,
+              "depth": 2,
+              "rhythm": 3,
+              "originality": 2
+            },
+            "factError": false,
+            "reason": "The dusk palette, angular roofline and descending blue strokes suggest a city dissolving in rain. The oversized sun and sweeping lower line read more like a simple poster or diagram than a city coming apart; the title and caption carry much of the poem.",
+            "repair": "Break the roofline into fragments that trail into rain, vary the rain’s density, and give the lower sweep a more atmospheric role. Reduce the sun’s dominance so the dissolving city remains the focus."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "H13-A",
+      "domain": "data",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "H13-A",
+          "origin": "current",
+          "digest": "d862532081e22bb563360be516e85af33d3da60860ad9cb1450065e11c43b81b",
+          "status": "REVISE",
+          "mean": 72.5,
+          "min": 70,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "data-critic-1",
+              "digest": "d862532081e22bb563360be516e85af33d3da60860ad9cb1450065e11c43b81b",
+              "scores": {
+                "accuracy": 5,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 2,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 3,
+                "form": 3,
+                "material": 2,
+                "depth": 2,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "Exact values and units are visible, D is explicitly marked missing, and the added note says no result was reported. Dot clusters count-match the values but could read as individual samples rather than a decorative encoding.",
+              "repair": "Clarify that the dots are illustrative or use direct value marks; make the missing site a distinct empty state consistent with the chart."
+            },
+            {
+              "reviewerId": "data-critic-2",
+              "digest": "d862532081e22bb563360be516e85af33d3da60860ad9cb1450065e11c43b81b",
+              "scores": {
+                "accuracy": 5,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 2,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 3,
+                "material": null,
+                "depth": 2,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The exact values, mg/L units, and Site D missingness are shown. Dot clusters make a subject-relevant display, though their heights lack a scale and may suggest unsupported within-site variation.",
+              "repair": "Retain the site groupings and exact values, but make each mark’s meaning explicit or use a simpler value display; keep missingness visually distinct without suggesting a measurement."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "H13-A",
+        "origin": "current",
+        "digest": "d862532081e22bb563360be516e85af33d3da60860ad9cb1450065e11c43b81b",
+        "status": "REVISE",
+        "mean": 72.5,
+        "min": 70,
+        "weak": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "data-critic-1",
+            "digest": "d862532081e22bb563360be516e85af33d3da60860ad9cb1450065e11c43b81b",
+            "scores": {
+              "accuracy": 5,
+              "originality": 3,
+              "composition": 4,
+              "impact": 3,
+              "clarity": 5,
+              "narrative": 2,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 3,
+              "form": 3,
+              "material": 2,
+              "depth": 2,
+              "rhythm": 4,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "Exact values and units are visible, D is explicitly marked missing, and the added note says no result was reported. Dot clusters count-match the values but could read as individual samples rather than a decorative encoding.",
+            "repair": "Clarify that the dots are illustrative or use direct value marks; make the missing site a distinct empty state consistent with the chart."
+          },
+          {
+            "reviewerId": "data-critic-2",
+            "digest": "d862532081e22bb563360be516e85af33d3da60860ad9cb1450065e11c43b81b",
+            "scores": {
+              "accuracy": 5,
+              "originality": 3,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 4,
+              "narrative": 2,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 3,
+              "form": 3,
+              "material": null,
+              "depth": 2,
+              "rhythm": 3,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The exact values, mg/L units, and Site D missingness are shown. Dot clusters make a subject-relevant display, though their heights lack a scale and may suggest unsupported within-site variation.",
+            "repair": "Retain the site groupings and exact values, but make each mark’s meaning explicit or use a simpler value display; keep missingness visually distinct without suggesting a measurement."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "H13-B",
+      "domain": "data",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "H13-B",
+          "origin": "current",
+          "digest": "1d344bc069b5029bb5a5f090b0fca7bbf37b68d4499b0ff4af08afb70a57aee4",
+          "status": "REVISE",
+          "mean": 71.5,
+          "min": 70,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "data-critic-1",
+              "digest": "1d344bc069b5029bb5a5f090b0fca7bbf37b68d4499b0ff4af08afb70a57aee4",
+              "scores": {
+                "accuracy": 5,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 2,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 3,
+                "form": 3,
+                "material": 2,
+                "depth": 2,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The labels give the exact A 7, B 11, C 4 mg/L values and mark D missing. Dot clusters count-match the stated values, though their decorative scatter may be mistaken for individual measurements; D's missing status is legible.",
+              "repair": "Keep the site groupings but label the dots as illustrative or replace them with a more direct value display; give D a clearly empty placeholder matching the other site units."
+            },
+            {
+              "reviewerId": "data-critic-2",
+              "digest": "1d344bc069b5029bb5a5f090b0fca7bbf37b68d4499b0ff4af08afb70a57aee4",
+              "scores": {
+                "accuracy": 5,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 2,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 3,
+                "material": null,
+                "depth": 2,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The exact site values and mg/L units are present, and Site D is explicitly marked missing. The grouped dots avoid an apparent site-to-site path, though the marks lack a stated meaning and add visual noise.",
+              "repair": "Clarify what the dots represent or reduce them to a clean value display; align each site’s value, unit, and missing status consistently."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "H13-B",
+        "origin": "current",
+        "digest": "1d344bc069b5029bb5a5f090b0fca7bbf37b68d4499b0ff4af08afb70a57aee4",
+        "status": "REVISE",
+        "mean": 71.5,
+        "min": 70,
+        "weak": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "data-critic-1",
+            "digest": "1d344bc069b5029bb5a5f090b0fca7bbf37b68d4499b0ff4af08afb70a57aee4",
+            "scores": {
+              "accuracy": 5,
+              "originality": 3,
+              "composition": 4,
+              "impact": 3,
+              "clarity": 4,
+              "narrative": 2,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 3,
+              "form": 3,
+              "material": 2,
+              "depth": 2,
+              "rhythm": 4,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The labels give the exact A 7, B 11, C 4 mg/L values and mark D missing. Dot clusters count-match the stated values, though their decorative scatter may be mistaken for individual measurements; D's missing status is legible.",
+            "repair": "Keep the site groupings but label the dots as illustrative or replace them with a more direct value display; give D a clearly empty placeholder matching the other site units."
+          },
+          {
+            "reviewerId": "data-critic-2",
+            "digest": "1d344bc069b5029bb5a5f090b0fca7bbf37b68d4499b0ff4af08afb70a57aee4",
+            "scores": {
+              "accuracy": 5,
+              "originality": 3,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 4,
+              "narrative": 2,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 3,
+              "form": 3,
+              "material": null,
+              "depth": 2,
+              "rhythm": 3,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The exact site values and mg/L units are present, and Site D is explicitly marked missing. The grouped dots avoid an apparent site-to-site path, though the marks lack a stated meaning and add visual noise.",
+            "repair": "Clarify what the dots represent or reduce them to a clean value display; align each site’s value, unit, and missing status consistently."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "H13-C",
+      "domain": "data",
+      "scope": "still",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H13-D",
+      "domain": "data",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "H13-D",
+          "origin": "current",
+          "digest": "ec3f70c3a3ae9c0a135a547f424ade88068688aa4eb38f8a900119985bc44428",
+          "status": "REJECTED",
+          "mean": 59,
+          "min": 54,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": true,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "data-critic-1",
+              "digest": "ec3f70c3a3ae9c0a135a547f424ade88068688aa4eb38f8a900119985bc44428",
+              "scores": {
+                "accuracy": 3,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 3,
+                "form": 3,
+                "material": 2,
+                "depth": 2,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": true,
+              "reason": "A, B, and C are labeled with exact values and mg/L context, and D is labeled missing. However, D is drawn as a substantial filled bar, which visually assigns it a value despite its missing status.",
+              "repair": "Remove the filled D bar and show an empty, clearly labeled missing-value marker; retain the exact A, B, and C labels."
+            },
+            {
+              "reviewerId": "data-critic-2",
+              "digest": "ec3f70c3a3ae9c0a135a547f424ade88068688aa4eb38f8a900119985bc44428",
+              "scores": {
+                "accuracy": 3,
+                "originality": 2,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 3,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 2,
+                "material": null,
+                "depth": 2,
+                "rhythm": 3,
+                "originality": 2
+              },
+              "factError": true,
+              "reason": "A, B, and C values are labeled correctly, and D is labeled missing, but D is also drawn as a gray bar with a height that implies a quantitative value. The chart subtitle calls the results illustrative, yet the bar still gives missing data a visual magnitude.",
+              "repair": "Replace D’s bar with a clearly non-quantitative missing-data marker, and retain the exact labels and mg/L units for reported sites."
+            }
+          ]
+        }
+      ],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H18-A",
+      "domain": "motion",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H18-B",
+      "domain": "motion",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H18-C",
+      "domain": "motion",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H18-D",
+      "domain": "motion",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H25-A",
+      "domain": "interaction",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H25-B",
+      "domain": "interaction",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H25-C",
+      "domain": "interaction",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "H25-D",
+      "domain": "interaction",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "U01-1",
+      "domain": "science",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "U01-2",
+      "domain": "science",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U01-2",
+          "origin": "current",
+          "digest": "f90b86e222281c4d6a542ccb839eb3ec05fdd8833cb912736547ab2f7c9ddc98",
+          "status": "REVISE",
+          "mean": 48,
+          "min": 46,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "science-critic-1",
+              "digest": "f90b86e222281c4d6a542ccb839eb3ec05fdd8833cb912736547ab2f7c9ddc98",
+              "scores": {
+                "accuracy": 3,
+                "originality": 2,
+                "composition": 3,
+                "impact": 2,
+                "clarity": 3,
+                "narrative": 2,
+                "modeValue": 2,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 2,
+                "material": 2,
+                "depth": 2,
+                "rhythm": 2,
+                "originality": 2
+              },
+              "factError": false,
+              "reason": "The labels correctly show CO₂ entering and O₂ leaving under light, with no unsupported rates or proportions. The central shape reads as a faceted green polygon rather than a leaf, and the exchange is conveyed only through text: there are no directional cues connecting the gases, light, and leaf. The sparse layout is legible but visually generic.",
+              "repair": "Give the central form a recognizable leaf silhouette with a midrib and veins. Add restrained directional arrows from CO₂ toward the leaf and from the leaf toward O₂, and visually connect the light label to the leaf."
+            },
+            {
+              "reviewerId": "science-critic-2",
+              "digest": "f90b86e222281c4d6a542ccb839eb3ec05fdd8833cb912736547ab2f7c9ddc98",
+              "scores": {
+                "accuracy": 3,
+                "originality": 2,
+                "composition": 2,
+                "impact": 2,
+                "clarity": 3,
+                "narrative": 1,
+                "modeValue": 3,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 2,
+                "color": 3,
+                "form": 1,
+                "material": 2,
+                "depth": 2,
+                "rhythm": 2,
+                "originality": 2
+              },
+              "factError": false,
+              "reason": "The light and gas labels communicate the basic exchange without inventing rates or proportions, but the central green polygon reads poorly as a leaf. The exchange is named rather than shown with directional movement.",
+              "repair": "Give the leaf a recognizable blade, tip, and central vein. Add simple directional arrows at the edges to show CO₂ entering and O₂ leaving, keeping the labels and proportions qualitative."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "U01-2",
+        "origin": "current",
+        "digest": "f90b86e222281c4d6a542ccb839eb3ec05fdd8833cb912736547ab2f7c9ddc98",
+        "status": "REVISE",
+        "mean": 48,
+        "min": 46,
+        "weak": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "science-critic-1",
+            "digest": "f90b86e222281c4d6a542ccb839eb3ec05fdd8833cb912736547ab2f7c9ddc98",
+            "scores": {
+              "accuracy": 3,
+              "originality": 2,
+              "composition": 3,
+              "impact": 2,
+              "clarity": 3,
+              "narrative": 2,
+              "modeValue": 2,
+              "technical": 3
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 3,
+              "form": 2,
+              "material": 2,
+              "depth": 2,
+              "rhythm": 2,
+              "originality": 2
+            },
+            "factError": false,
+            "reason": "The labels correctly show CO₂ entering and O₂ leaving under light, with no unsupported rates or proportions. The central shape reads as a faceted green polygon rather than a leaf, and the exchange is conveyed only through text: there are no directional cues connecting the gases, light, and leaf. The sparse layout is legible but visually generic.",
+            "repair": "Give the central form a recognizable leaf silhouette with a midrib and veins. Add restrained directional arrows from CO₂ toward the leaf and from the leaf toward O₂, and visually connect the light label to the leaf."
+          },
+          {
+            "reviewerId": "science-critic-2",
+            "digest": "f90b86e222281c4d6a542ccb839eb3ec05fdd8833cb912736547ab2f7c9ddc98",
+            "scores": {
+              "accuracy": 3,
+              "originality": 2,
+              "composition": 2,
+              "impact": 2,
+              "clarity": 3,
+              "narrative": 1,
+              "modeValue": 3,
+              "technical": 3
+            },
+            "aesthetic": {
+              "composition": 2,
+              "color": 3,
+              "form": 1,
+              "material": 2,
+              "depth": 2,
+              "rhythm": 2,
+              "originality": 2
+            },
+            "factError": false,
+            "reason": "The light and gas labels communicate the basic exchange without inventing rates or proportions, but the central green polygon reads poorly as a leaf. The exchange is named rather than shown with directional movement.",
+            "repair": "Give the leaf a recognizable blade, tip, and central vein. Add simple directional arrows at the edges to show CO₂ entering and O₂ leaving, keeping the labels and proportions qualitative."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "U01-3",
+      "domain": "science",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "U02-1",
+      "domain": "business",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U02-1",
+          "origin": "current",
+          "digest": "b6d3dc78363ad514e61ec8c79ff80fb02a9f390198da71a8b140b6d57798736f",
+          "status": "REVISE",
+          "mean": 76.5,
+          "min": 74,
+          "weak": [
+            "color",
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "business-critic-1",
+              "digest": "b6d3dc78363ad514e61ec8c79ff80fb02a9f390198da71a8b140b6d57798736f",
+              "scores": {
+                "accuracy": 5,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 4,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 3,
+                "material": 2,
+                "depth": 1,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The three separate groups show 8, 5, and 3 marks, and each is labeled as a sample count of orders. Their spatial separation avoids suggesting a conversion funnel. The layout is clear and balanced, though the dot groups are a familiar chart form.",
+              "repair": "Make each group’s boundary or separation more deliberate, and refine the marks into a subject-specific order motif while preserving one mark per sample order and the current count labels."
+            },
+            {
+              "reviewerId": "business-critic-2",
+              "digest": "b6d3dc78363ad514e61ec8c79ff80fb02a9f390198da71a8b140b6d57798736f",
+              "scores": {
+                "accuracy": 5,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 3,
+                "form": 3,
+                "material": 2,
+                "depth": 2,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "Three distinct groups show 8, 5, and 3 marks, with labels identifying received, packed, and shipped. “Sample · orders” communicates the counts as samples, though the phrasing is slightly awkward. The dot clusters give the groups a clear, orderly structure but feel conventional.",
+              "repair": "Change each sublabel to “sample orders” or “orders shown” for more natural wording; keep the groups visually separate."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "U02-1",
+        "origin": "current",
+        "digest": "b6d3dc78363ad514e61ec8c79ff80fb02a9f390198da71a8b140b6d57798736f",
+        "status": "REVISE",
+        "mean": 76.5,
+        "min": 74,
+        "weak": [
+          "color",
+          "form",
+          "originality"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "business-critic-1",
+            "digest": "b6d3dc78363ad514e61ec8c79ff80fb02a9f390198da71a8b140b6d57798736f",
+            "scores": {
+              "accuracy": 5,
+              "originality": 3,
+              "composition": 4,
+              "impact": 3,
+              "clarity": 5,
+              "narrative": 4,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 3,
+              "material": 2,
+              "depth": 1,
+              "rhythm": 4,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The three separate groups show 8, 5, and 3 marks, and each is labeled as a sample count of orders. Their spatial separation avoids suggesting a conversion funnel. The layout is clear and balanced, though the dot groups are a familiar chart form.",
+            "repair": "Make each group’s boundary or separation more deliberate, and refine the marks into a subject-specific order motif while preserving one mark per sample order and the current count labels."
+          },
+          {
+            "reviewerId": "business-critic-2",
+            "digest": "b6d3dc78363ad514e61ec8c79ff80fb02a9f390198da71a8b140b6d57798736f",
+            "scores": {
+              "accuracy": 5,
+              "originality": 3,
+              "composition": 4,
+              "impact": 3,
+              "clarity": 4,
+              "narrative": 3,
+              "modeValue": 3,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 3,
+              "form": 3,
+              "material": 2,
+              "depth": 2,
+              "rhythm": 4,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "Three distinct groups show 8, 5, and 3 marks, with labels identifying received, packed, and shipped. “Sample · orders” communicates the counts as samples, though the phrasing is slightly awkward. The dot clusters give the groups a clear, orderly structure but feel conventional.",
+            "repair": "Change each sublabel to “sample orders” or “orders shown” for more natural wording; keep the groups visually separate."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "U02-2",
+      "domain": "business",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U02-2",
+          "origin": "current",
+          "digest": "63fdb7f8246d411fba1330937271fb13d44e9684056987772c9d38098e57645c",
+          "status": "REVISE",
+          "mean": 67,
+          "min": 67,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "business-critic-1",
+              "digest": "63fdb7f8246d411fba1330937271fb13d44e9684056987772c9d38098e57645c",
+              "scores": {
+                "accuracy": 5,
+                "originality": 2,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 3,
+                "material": 2,
+                "depth": 1,
+                "rhythm": 2,
+                "originality": 2
+              },
+              "factError": false,
+              "reason": "Both offers show the exact monthly and one-time charges, without implying a contract duration. The restrained two-column layout is easy to scan, but the large unused areas and plain text treatment make the comparison feel generic and low-impact.",
+              "repair": "Tighten the vertical spacing and give each offer a more distinct visual block. Use a subtle typographic or graphic cue to clarify the recurring versus one-time charges while keeping the amounts and terms explicit."
+            },
+            {
+              "reviewerId": "business-critic-2",
+              "digest": "63fdb7f8246d411fba1330937271fb13d44e9684056987772c9d38098e57645c",
+              "scores": {
+                "accuracy": 5,
+                "originality": 2,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 2,
+                "form": 2,
+                "material": 2,
+                "depth": 1,
+                "rhythm": 2,
+                "originality": 2
+              },
+              "factError": false,
+              "reason": "Both offers show their exact monthly and one-time charges, with no implied contract length. The spare two-column layout is easy to scan, but the large empty area and repeated text treatment give it little visual character.",
+              "repair": "Retain the exact terms and use the open space for a restrained, subject-specific comparison structure that clarifies recurring versus one-time charges without implying a duration."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "U02-2",
+        "origin": "current",
+        "digest": "63fdb7f8246d411fba1330937271fb13d44e9684056987772c9d38098e57645c",
+        "status": "REVISE",
+        "mean": 67,
+        "min": 67,
+        "weak": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "business-critic-1",
+            "digest": "63fdb7f8246d411fba1330937271fb13d44e9684056987772c9d38098e57645c",
+            "scores": {
+              "accuracy": 5,
+              "originality": 2,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 5,
+              "narrative": 2,
+              "modeValue": 3,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 3,
+              "form": 3,
+              "material": 2,
+              "depth": 1,
+              "rhythm": 2,
+              "originality": 2
+            },
+            "factError": false,
+            "reason": "Both offers show the exact monthly and one-time charges, without implying a contract duration. The restrained two-column layout is easy to scan, but the large unused areas and plain text treatment make the comparison feel generic and low-impact.",
+            "repair": "Tighten the vertical spacing and give each offer a more distinct visual block. Use a subtle typographic or graphic cue to clarify the recurring versus one-time charges while keeping the amounts and terms explicit."
+          },
+          {
+            "reviewerId": "business-critic-2",
+            "digest": "63fdb7f8246d411fba1330937271fb13d44e9684056987772c9d38098e57645c",
+            "scores": {
+              "accuracy": 5,
+              "originality": 2,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 5,
+              "narrative": 2,
+              "modeValue": 3,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 2,
+              "form": 2,
+              "material": 2,
+              "depth": 1,
+              "rhythm": 2,
+              "originality": 2
+            },
+            "factError": false,
+            "reason": "Both offers show their exact monthly and one-time charges, with no implied contract length. The spare two-column layout is easy to scan, but the large empty area and repeated text treatment give it little visual character.",
+            "repair": "Retain the exact terms and use the open space for a restrained, subject-specific comparison structure that clarifies recurring versus one-time charges without implying a duration."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "U02-3",
+      "domain": "business",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "U03-1",
+      "domain": "education",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U03-1",
+          "origin": "current",
+          "digest": "d2cdcbba8940107487720471a0d18f71e2529f301d4f98ed8c38fa509ce8cd42",
+          "status": "REJECTED",
+          "mean": 56.5,
+          "min": 52,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": true,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "education-critic-2",
+              "digest": "d2cdcbba8940107487720471a0d18f71e2529f301d4f98ed8c38fa509ce8cd42",
+              "scores": {
+                "accuracy": 3,
+                "originality": 2,
+                "composition": 3,
+                "impact": 2,
+                "clarity": 3,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 3,
+                "material": 2,
+                "depth": 2,
+                "rhythm": 3,
+                "originality": 2
+              },
+              "factError": true,
+              "reason": "The side-by-side layout is legible and the definitions are broadly sound, but it labels the letters A and B as vowel and consonant while defining speech sounds. That blurs the distinction between letters and sounds, and the sheet gives no spoken examples to connect the terms to sound. The restrained palette and divider are tidy but generic.",
+              "repair": "Clarify that A and B are letters commonly used to represent vowel and consonant sounds, then add a simple spoken example for each. Keep the definitions attached to sounds so the comparison is precise."
+            },
+            {
+              "reviewerId": "education-critic-1",
+              "digest": "d2cdcbba8940107487720471a0d18f71e2529f301d4f98ed8c38fa509ce8cd42",
+              "scores": {
+                "accuracy": 4,
+                "originality": 2,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 3,
+                "material": 2,
+                "depth": 2,
+                "rhythm": 2,
+                "originality": 2
+              },
+              "factError": false,
+              "reason": "The definitions are broadly accurate and clearly paired with A and B. The side-by-side layout is easy to scan, but the design is conventional and does not clarify that letters represent sounds; A and B are presented as if each letter has only one category of sound.",
+              "repair": "Add a short qualifier such as “A often represents a vowel sound” and “B represents a consonant sound,” keeping the open-vocal-tract versus narrowing-or-closure distinction."
+            }
+          ]
+        }
+      ],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "U03-2",
+      "domain": "education",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "U03-3",
+      "domain": "education",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "U04-1",
+      "domain": "architecture",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U04-1",
+          "origin": "current",
+          "digest": "6f5d36f4baa882bb5bc9483c263ce6040b245bd9bedaaba47e633b11df431b78",
+          "status": "REJECTED",
+          "mean": 49.5,
+          "min": 44,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": true,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "architecture-critic-1",
+              "digest": "6f5d36f4baa882bb5bc9483c263ce6040b245bd9bedaaba47e633b11df431b78",
+              "scores": {
+                "accuracy": 2,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 3,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 4,
+                "form": 3,
+                "material": 2,
+                "depth": 1,
+                "rhythm": 2,
+                "originality": 3
+              },
+              "factError": true,
+              "reason": "The minimal graphic suggests a pavilion with an open roof aperture and a bench, but the daylight shape sits outside the pavilion and does not visibly fall on the bench. The flat shapes also leave the pavilion and bench somewhat ambiguous.",
+              "repair": "Show soft daylight entering through the roof aperture and landing visibly on a clearly recognizable bench. Add a small amount of spatial or material detail to clarify the pavilion while keeping the image artistic rather than plan-like."
+            },
+            {
+              "reviewerId": "architecture-critic-2",
+              "digest": "6f5d36f4baa882bb5bc9483c263ce6040b245bd9bedaaba47e633b11df431b78",
+              "scores": {
+                "accuracy": 2,
+                "originality": 2,
+                "composition": 3,
+                "impact": 2,
+                "clarity": 2,
+                "narrative": 2,
+                "modeValue": 2,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 2,
+                "material": 1,
+                "depth": 1,
+                "rhythm": 2,
+                "originality": 2
+              },
+              "factError": true,
+              "reason": "The simple poster-like graphic suggests an opening and a bench, but it does not clearly depict a pavilion or convey soft daylight. The dark bar reads only vaguely as a bench; the large ellipse against a flat teal field reads more like a symbol than a roof aperture in space.",
+              "repair": "Show a recognizable pavilion structure with a visible roof edge framing the aperture, and give the bench a seat and supports. Use soft directional light from the opening to create a readable patch of daylight on the bench."
+            }
+          ]
+        }
+      ],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "U04-2",
+      "domain": "architecture",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U04-2",
+          "origin": "current",
+          "digest": "f1ab78fbf7ee04ebe3856735397bf6000606add8fb06b221d2d1d11399cb902e",
+          "status": "REVISE",
+          "mean": 70,
+          "min": 62,
+          "weak": [
+            "composition",
+            "color",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "architecture-critic-1",
+              "digest": "f1ab78fbf7ee04ebe3856735397bf6000606add8fb06b221d2d1d11399cb902e",
+              "scores": {
+                "accuracy": 5,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 5
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 2,
+                "depth": 1,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "Both rooms have the correct proportions and share a 3 m side. The schematic is clear and contains no invented doors or windows; its restrained layout is effective but conventional.",
+              "repair": "Keep the geometry and labels; consider adding restrained dimension lines to make the shared 3 m edge and each room’s proportions even easier to verify."
+            },
+            {
+              "reviewerId": "architecture-critic-2",
+              "digest": "f1ab78fbf7ee04ebe3856735397bf6000606add8fb06b221d2d1d11399cb902e",
+              "scores": {
+                "accuracy": 4,
+                "originality": 2,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 2,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 4,
+                "material": 1,
+                "depth": 1,
+                "rhythm": 2,
+                "originality": 2
+              },
+              "factError": false,
+              "reason": "The adjacent rectangles have the requested 4:2 width ratio and shared 3 m side, and both room labels give the requested dimensions. No doors or windows are added. The schematic is clear, though the shared-side annotation floats above the rooms without a line or other direct marker.",
+              "repair": "Add a subtle marker along the common boundary or align the shared-side label directly with that edge. Keep the simple, undivided rectangles and existing dimensions."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "U04-2",
+        "origin": "current",
+        "digest": "f1ab78fbf7ee04ebe3856735397bf6000606add8fb06b221d2d1d11399cb902e",
+        "status": "REVISE",
+        "mean": 70,
+        "min": 62,
+        "weak": [
+          "composition",
+          "color",
+          "originality"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "architecture-critic-1",
+            "digest": "f1ab78fbf7ee04ebe3856735397bf6000606add8fb06b221d2d1d11399cb902e",
+            "scores": {
+              "accuracy": 5,
+              "originality": 3,
+              "composition": 4,
+              "impact": 3,
+              "clarity": 5,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 5
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 4,
+              "material": 2,
+              "depth": 1,
+              "rhythm": 3,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "Both rooms have the correct proportions and share a 3 m side. The schematic is clear and contains no invented doors or windows; its restrained layout is effective but conventional.",
+            "repair": "Keep the geometry and labels; consider adding restrained dimension lines to make the shared 3 m edge and each room’s proportions even easier to verify."
+          },
+          {
+            "reviewerId": "architecture-critic-2",
+            "digest": "f1ab78fbf7ee04ebe3856735397bf6000606add8fb06b221d2d1d11399cb902e",
+            "scores": {
+              "accuracy": 4,
+              "originality": 2,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 4,
+              "narrative": 2,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 3,
+              "form": 4,
+              "material": 1,
+              "depth": 1,
+              "rhythm": 2,
+              "originality": 2
+            },
+            "factError": false,
+            "reason": "The adjacent rectangles have the requested 4:2 width ratio and shared 3 m side, and both room labels give the requested dimensions. No doors or windows are added. The schematic is clear, though the shared-side annotation floats above the rooms without a line or other direct marker.",
+            "repair": "Add a subtle marker along the common boundary or align the shared-side label directly with that edge. Keep the simple, undivided rectangles and existing dimensions."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "U04-3",
+      "domain": "architecture",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "U05-1",
+      "domain": "art",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U05-1",
+          "origin": "current",
+          "digest": "637259724fe3331ee61d86a374c0c6503f96a2470db475f551491efb5b32548b",
+          "status": "REVISE",
+          "mean": 58,
+          "min": 56,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "637259724fe3331ee61d86a374c0c6503f96a2470db475f551491efb5b32548b",
+              "scores": {
+                "accuracy": 3,
+                "originality": 2,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 2,
+                "material": 2,
+                "depth": 2,
+                "rhythm": 2,
+                "originality": 2
+              },
+              "factError": false,
+              "reason": "The floating copper-colored leaf and dark pool communicate the prompt immediately. The graphic star silhouette and single trailing stem feel more like a simple emblem than a visual poem, while the ink pool reads as a flat oval.",
+              "repair": "Give the leaf a more organic, torn silhouette and use subtle reflections or spreading ink edges to connect it to the pool; vary the light across the copper surface."
+            },
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "637259724fe3331ee61d86a374c0c6503f96a2470db475f551491efb5b32548b",
+              "scores": {
+                "accuracy": 3,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 3,
+                "narrative": 3,
+                "modeValue": 3,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 2,
+                "material": 3,
+                "depth": 3,
+                "rhythm": 2,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "Copper coloring, a dangling stem and a dark oval pool make the leaf-over-ink idea legible. The leaf reads as a sharp star rather than a leaf, and the sparse, centered arrangement gives little sense of suspension or a distinctive visual poem.",
+              "repair": "Reshape the silhouette into an unmistakable leaf with an irregular edge and visible vein structure. Use the stem and shadow to clarify the gap above the pool, and add subtle surface variation to the ink."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "U05-1",
+        "origin": "current",
+        "digest": "637259724fe3331ee61d86a374c0c6503f96a2470db475f551491efb5b32548b",
+        "status": "REVISE",
+        "mean": 58,
+        "min": 56,
+        "weak": [
+          "composition",
+          "color",
+          "form",
+          "originality",
+          "material"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality",
+          "material"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "art-critic-2",
+            "digest": "637259724fe3331ee61d86a374c0c6503f96a2470db475f551491efb5b32548b",
+            "scores": {
+              "accuracy": 3,
+              "originality": 2,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 4,
+              "narrative": 2,
+              "modeValue": 3,
+              "technical": 3
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 3,
+              "form": 2,
+              "material": 2,
+              "depth": 2,
+              "rhythm": 2,
+              "originality": 2
+            },
+            "factError": false,
+            "reason": "The floating copper-colored leaf and dark pool communicate the prompt immediately. The graphic star silhouette and single trailing stem feel more like a simple emblem than a visual poem, while the ink pool reads as a flat oval.",
+            "repair": "Give the leaf a more organic, torn silhouette and use subtle reflections or spreading ink edges to connect it to the pool; vary the light across the copper surface."
+          },
+          {
+            "reviewerId": "art-critic-1",
+            "digest": "637259724fe3331ee61d86a374c0c6503f96a2470db475f551491efb5b32548b",
+            "scores": {
+              "accuracy": 3,
+              "originality": 3,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 3,
+              "narrative": 3,
+              "modeValue": 3,
+              "technical": 3
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 3,
+              "form": 2,
+              "material": 3,
+              "depth": 3,
+              "rhythm": 2,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "Copper coloring, a dangling stem and a dark oval pool make the leaf-over-ink idea legible. The leaf reads as a sharp star rather than a leaf, and the sparse, centered arrangement gives little sense of suspension or a distinctive visual poem.",
+            "repair": "Reshape the silhouette into an unmistakable leaf with an irregular edge and visible vein structure. Use the stem and shadow to clarify the gap above the pool, and add subtle surface variation to the ink."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "U05-2",
+      "domain": "art",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U05-2",
+          "origin": "current",
+          "digest": "97eee2327737e1a7ec2a593bfd507b194286b6f8aed3fc47bd38ac5ca95fe082",
+          "status": "REVISE",
+          "mean": 71,
+          "min": 71,
+          "weak": [
+            "color",
+            "originality",
+            "material"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "97eee2327737e1a7ec2a593bfd507b194286b6f8aed3fc47bd38ac5ca95fe082",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 3,
+                "form": 4,
+                "material": 3,
+                "depth": 4,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "One dominant warm disc and nested arcs create a clear impression of a sound receding into space, without labels. The orderly concentric-like curves are legible but familiar, and the image offers little decay beyond their thinning strokes.",
+              "repair": "Make the arcs less uniform and more attenuated or fragmented as they travel outward, using spacing and fading contrast to give the echo a more distinctive spatial decay."
+            },
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "97eee2327737e1a7ec2a593bfd507b194286b6f8aed3fc47bd38ac5ca95fe082",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 3,
+                "form": 4,
+                "material": 2,
+                "depth": 3,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "A single pale circular form with nested arcs that fade outward communicates an echo and spatial decay without labels. The arrangement is clear and restrained, though the familiar ripple motif and isolated circle feel somewhat generic.",
+              "repair": "Make the dominant shape more distinctive to the idea of an echo, and let the outer arcs thin, break, or soften with greater variation to make the decay feel less mechanically repeated."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "U05-2",
+        "origin": "current",
+        "digest": "97eee2327737e1a7ec2a593bfd507b194286b6f8aed3fc47bd38ac5ca95fe082",
+        "status": "REVISE",
+        "mean": 71,
+        "min": 71,
+        "weak": [
+          "color",
+          "originality",
+          "material"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality",
+          "material"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "art-critic-2",
+            "digest": "97eee2327737e1a7ec2a593bfd507b194286b6f8aed3fc47bd38ac5ca95fe082",
+            "scores": {
+              "accuracy": 4,
+              "originality": 3,
+              "composition": 4,
+              "impact": 3,
+              "clarity": 4,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 3,
+              "form": 4,
+              "material": 3,
+              "depth": 4,
+              "rhythm": 4,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "One dominant warm disc and nested arcs create a clear impression of a sound receding into space, without labels. The orderly concentric-like curves are legible but familiar, and the image offers little decay beyond their thinning strokes.",
+            "repair": "Make the arcs less uniform and more attenuated or fragmented as they travel outward, using spacing and fading contrast to give the echo a more distinctive spatial decay."
+          },
+          {
+            "reviewerId": "art-critic-1",
+            "digest": "97eee2327737e1a7ec2a593bfd507b194286b6f8aed3fc47bd38ac5ca95fe082",
+            "scores": {
+              "accuracy": 4,
+              "originality": 3,
+              "composition": 4,
+              "impact": 3,
+              "clarity": 4,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 3,
+              "form": 4,
+              "material": 2,
+              "depth": 3,
+              "rhythm": 4,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "A single pale circular form with nested arcs that fade outward communicates an echo and spatial decay without labels. The arrangement is clear and restrained, though the familiar ripple motif and isolated circle feel somewhat generic.",
+            "repair": "Make the dominant shape more distinctive to the idea of an echo, and let the outer arcs thin, break, or soften with greater variation to make the decay feel less mechanically repeated."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "U05-3",
+      "domain": "art",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U05-3",
+          "origin": "current",
+          "digest": "6ca0d9ed7840fc1d145ee97b4fa662574d0987dc1de4ae5afb2a3344d6c47945",
+          "status": "REVISE",
+          "mean": 66,
+          "min": 58,
+          "weak": [
+            "composition",
+            "form",
+            "originality",
+            "material"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "material"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "art-critic-2",
+              "digest": "6ca0d9ed7840fc1d145ee97b4fa662574d0987dc1de4ae5afb2a3344d6c47945",
+              "scores": {
+                "accuracy": 3,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 3,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 4,
+                "form": 3,
+                "material": 3,
+                "depth": 2,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The silver angular membrane, warm central streak, and deep blue void fit the requested ingredients. The centered, nearly bilateral form reads as two adjacent paper shapes, so the sense of a torn membrane catching light is limited.",
+              "repair": "Unify the two halves with a continuous irregular tear and stronger directional highlights, adding restrained shadow or translucency to suggest a suspended membrane in space."
+            },
+            {
+              "reviewerId": "art-critic-1",
+              "digest": "6ca0d9ed7840fc1d145ee97b4fa662574d0987dc1de4ae5afb2a3344d6c47945",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 3,
+                "material": 4,
+                "depth": 3,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The silver, torn-looking sheet catches a bright warm highlight against a deep blue field, matching the brief’s main visual relationships. Its large, nearly symmetric jagged silhouette feels more like a cutout emblem than a delicate membrane, and the thin central lines are ambiguous.",
+              "repair": "Make the membrane thinner and more irregular, with a few curling or translucent edges. Let warm light skim across the surface in a focused area and clarify or remove the two central lines."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "U05-3",
+        "origin": "current",
+        "digest": "6ca0d9ed7840fc1d145ee97b4fa662574d0987dc1de4ae5afb2a3344d6c47945",
+        "status": "REVISE",
+        "mean": 66,
+        "min": 58,
+        "weak": [
+          "composition",
+          "form",
+          "originality",
+          "material"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality",
+          "material"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "art-critic-2",
+            "digest": "6ca0d9ed7840fc1d145ee97b4fa662574d0987dc1de4ae5afb2a3344d6c47945",
+            "scores": {
+              "accuracy": 3,
+              "originality": 3,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 3,
+              "narrative": 2,
+              "modeValue": 3,
+              "technical": 3
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 4,
+              "form": 3,
+              "material": 3,
+              "depth": 2,
+              "rhythm": 3,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The silver angular membrane, warm central streak, and deep blue void fit the requested ingredients. The centered, nearly bilateral form reads as two adjacent paper shapes, so the sense of a torn membrane catching light is limited.",
+            "repair": "Unify the two halves with a continuous irregular tear and stronger directional highlights, adding restrained shadow or translucency to suggest a suspended membrane in space."
+          },
+          {
+            "reviewerId": "art-critic-1",
+            "digest": "6ca0d9ed7840fc1d145ee97b4fa662574d0987dc1de4ae5afb2a3344d6c47945",
+            "scores": {
+              "accuracy": 4,
+              "originality": 3,
+              "composition": 4,
+              "impact": 4,
+              "clarity": 4,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 3,
+              "material": 4,
+              "depth": 3,
+              "rhythm": 3,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The silver, torn-looking sheet catches a bright warm highlight against a deep blue field, matching the brief’s main visual relationships. Its large, nearly symmetric jagged silhouette feels more like a cutout emblem than a delicate membrane, and the thin central lines are ambiguous.",
+            "repair": "Make the membrane thinner and more irregular, with a few curling or translucent edges. Let warm light skim across the surface in a focused area and clarify or remove the two central lines."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "U06-1",
+      "domain": "data",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U06-1",
+          "origin": "current",
+          "digest": "c4122c50a1c39708b6a68ae1eddcfb4587b5f66be57f23dcf4a25124c0694b1a",
+          "status": "REVISE",
+          "mean": 63,
+          "min": 62,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "data-critic-1",
+              "digest": "c4122c50a1c39708b6a68ae1eddcfb4587b5f66be57f23dcf4a25124c0694b1a",
+              "scores": {
+                "accuracy": 5,
+                "originality": 2,
+                "composition": 3,
+                "impact": 2,
+                "clarity": 5,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 2,
+                "material": 2,
+                "depth": 1,
+                "rhythm": 3,
+                "originality": 2
+              },
+              "factError": false,
+              "reason": "All temperatures and the missing value are shown accurately with °C. The restrained palette and generous spacing are clear, but the row of unframed labels feels generic and has little visual emphasis.",
+              "repair": "Group each labeled reading into a consistent, compact unit and use a subtle greenhouse or temperature motif to make the layout more subject-specific."
+            },
+            {
+              "reviewerId": "data-critic-2",
+              "digest": "c4122c50a1c39708b6a68ae1eddcfb4587b5f66be57f23dcf4a25124c0694b1a",
+              "scores": {
+                "accuracy": 5,
+                "originality": 2,
+                "composition": 3,
+                "impact": 2,
+                "clarity": 4,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 2,
+                "material": null,
+                "depth": 1,
+                "rhythm": 3,
+                "originality": 2
+              },
+              "factError": false,
+              "reason": "A, B, and D have the correct temperatures and °C units, and C is marked missing. The simple sequence is legible and makes no added ordering claim, but offers little visual structure or subject-specific character.",
+              "repair": "Keep the values and missing state in a consistent grid, and add a restrained greenhouse-related visual cue without implying a sequence or scale."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "U06-1",
+        "origin": "current",
+        "digest": "c4122c50a1c39708b6a68ae1eddcfb4587b5f66be57f23dcf4a25124c0694b1a",
+        "status": "REVISE",
+        "mean": 63,
+        "min": 62,
+        "weak": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "data-critic-1",
+            "digest": "c4122c50a1c39708b6a68ae1eddcfb4587b5f66be57f23dcf4a25124c0694b1a",
+            "scores": {
+              "accuracy": 5,
+              "originality": 2,
+              "composition": 3,
+              "impact": 2,
+              "clarity": 5,
+              "narrative": 2,
+              "modeValue": 3,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 3,
+              "form": 2,
+              "material": 2,
+              "depth": 1,
+              "rhythm": 3,
+              "originality": 2
+            },
+            "factError": false,
+            "reason": "All temperatures and the missing value are shown accurately with °C. The restrained palette and generous spacing are clear, but the row of unframed labels feels generic and has little visual emphasis.",
+            "repair": "Group each labeled reading into a consistent, compact unit and use a subtle greenhouse or temperature motif to make the layout more subject-specific."
+          },
+          {
+            "reviewerId": "data-critic-2",
+            "digest": "c4122c50a1c39708b6a68ae1eddcfb4587b5f66be57f23dcf4a25124c0694b1a",
+            "scores": {
+              "accuracy": 5,
+              "originality": 2,
+              "composition": 3,
+              "impact": 2,
+              "clarity": 4,
+              "narrative": 2,
+              "modeValue": 3,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 3,
+              "form": 2,
+              "material": null,
+              "depth": 1,
+              "rhythm": 3,
+              "originality": 2
+            },
+            "factError": false,
+            "reason": "A, B, and D have the correct temperatures and °C units, and C is marked missing. The simple sequence is legible and makes no added ordering claim, but offers little visual structure or subject-specific character.",
+            "repair": "Keep the values and missing state in a consistent grid, and add a restrained greenhouse-related visual cue without implying a sequence or scale."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "U06-2",
+      "domain": "data",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U06-2",
+          "origin": "current",
+          "digest": "e7a034d02521b4c9bb4bde8863e877a8788ca67c5c21d6b82e179f182c5a785c",
+          "status": "REVISE",
+          "mean": 67,
+          "min": 67,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "data-critic-1",
+              "digest": "e7a034d02521b4c9bb4bde8863e877a8788ca67c5c21d6b82e179f182c5a785c",
+              "scores": {
+                "accuracy": 5,
+                "originality": 2,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 2,
+                "material": 2,
+                "depth": 1,
+                "rhythm": 3,
+                "originality": 2
+              },
+              "factError": false,
+              "reason": "All three exact donation amounts and the CHF 80 total are shown, and the displayed sum is correct. The oversized amount labels and equation are clear, but the composition is a conventional text layout with substantial unused space.",
+              "repair": "Arrange the three donations as distinct contributions feeding into a visually emphasized CHF 80 total, while keeping each amount exact."
+            },
+            {
+              "reviewerId": "data-critic-2",
+              "digest": "e7a034d02521b4c9bb4bde8863e877a8788ca67c5c21d6b82e179f182c5a785c",
+              "scores": {
+                "accuracy": 5,
+                "originality": 2,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 2,
+                "material": null,
+                "depth": 1,
+                "rhythm": 3,
+                "originality": 2
+              },
+              "factError": false,
+              "reason": "All three donation amounts are exact and add to the correct CHF 80 total. The amount row and total are easy to read, but the arithmetic line repeats information without adding much structure.",
+              "repair": "Use a balanced three-part amount layout leading to a clearly separated total, and remove or visually subordinate the redundant equation."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "U06-2",
+        "origin": "current",
+        "digest": "e7a034d02521b4c9bb4bde8863e877a8788ca67c5c21d6b82e179f182c5a785c",
+        "status": "REVISE",
+        "mean": 67,
+        "min": 67,
+        "weak": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "data-critic-1",
+            "digest": "e7a034d02521b4c9bb4bde8863e877a8788ca67c5c21d6b82e179f182c5a785c",
+            "scores": {
+              "accuracy": 5,
+              "originality": 2,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 5,
+              "narrative": 2,
+              "modeValue": 3,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 3,
+              "form": 2,
+              "material": 2,
+              "depth": 1,
+              "rhythm": 3,
+              "originality": 2
+            },
+            "factError": false,
+            "reason": "All three exact donation amounts and the CHF 80 total are shown, and the displayed sum is correct. The oversized amount labels and equation are clear, but the composition is a conventional text layout with substantial unused space.",
+            "repair": "Arrange the three donations as distinct contributions feeding into a visually emphasized CHF 80 total, while keeping each amount exact."
+          },
+          {
+            "reviewerId": "data-critic-2",
+            "digest": "e7a034d02521b4c9bb4bde8863e877a8788ca67c5c21d6b82e179f182c5a785c",
+            "scores": {
+              "accuracy": 5,
+              "originality": 2,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 5,
+              "narrative": 2,
+              "modeValue": 3,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 3,
+              "form": 2,
+              "material": null,
+              "depth": 1,
+              "rhythm": 3,
+              "originality": 2
+            },
+            "factError": false,
+            "reason": "All three donation amounts are exact and add to the correct CHF 80 total. The amount row and total are easy to read, but the arithmetic line repeats information without adding much structure.",
+            "repair": "Use a balanced three-part amount layout leading to a clearly separated total, and remove or visually subordinate the redundant equation."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "U06-3",
+      "domain": "data",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U06-3",
+          "origin": "current",
+          "digest": "b964573af9a9e282b9dc5205ea2a59d161b7f4d2c846d006ef0466bd414b277c",
+          "status": "REVISE",
+          "mean": 62,
+          "min": 59,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "data-critic-1",
+              "digest": "b964573af9a9e282b9dc5205ea2a59d161b7f4d2c846d006ef0466bd414b277c",
+              "scores": {
+                "accuracy": 5,
+                "originality": 2,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 2,
+                "material": 2,
+                "depth": 1,
+                "rhythm": 3,
+                "originality": 2
+              },
+              "factError": false,
+              "reason": "Walking 6, cycling 9, and bus 3 are all present, and cycling is correctly identified as largest. The category labels are clear, but the sparse repeated text treatment does little to distinguish the survey subject visually.",
+              "repair": "Use a simple subject-specific comparison with exact count labels and a restrained emphasis on cycling as the largest category."
+            },
+            {
+              "reviewerId": "data-critic-2",
+              "digest": "b964573af9a9e282b9dc5205ea2a59d161b7f4d2c846d006ef0466bd414b277c",
+              "scores": {
+                "accuracy": 5,
+                "originality": 2,
+                "composition": 2,
+                "impact": 2,
+                "clarity": 4,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 2,
+                "color": 3,
+                "form": 2,
+                "material": null,
+                "depth": 1,
+                "rhythm": 2,
+                "originality": 2
+              },
+              "factError": false,
+              "reason": "All three counts are exact, and cycling is correctly marked largest. The sparse labels are readable, but the large empty field and uneven grouping make the layout feel unfinished.",
+              "repair": "Use a compact, aligned three-category layout with consistent label and count positions; give cycling a restrained, clear emphasis."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "U06-3",
+        "origin": "current",
+        "digest": "b964573af9a9e282b9dc5205ea2a59d161b7f4d2c846d006ef0466bd414b277c",
+        "status": "REVISE",
+        "mean": 62,
+        "min": 59,
+        "weak": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "data-critic-1",
+            "digest": "b964573af9a9e282b9dc5205ea2a59d161b7f4d2c846d006ef0466bd414b277c",
+            "scores": {
+              "accuracy": 5,
+              "originality": 2,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 4,
+              "narrative": 2,
+              "modeValue": 3,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 3,
+              "form": 2,
+              "material": 2,
+              "depth": 1,
+              "rhythm": 3,
+              "originality": 2
+            },
+            "factError": false,
+            "reason": "Walking 6, cycling 9, and bus 3 are all present, and cycling is correctly identified as largest. The category labels are clear, but the sparse repeated text treatment does little to distinguish the survey subject visually.",
+            "repair": "Use a simple subject-specific comparison with exact count labels and a restrained emphasis on cycling as the largest category."
+          },
+          {
+            "reviewerId": "data-critic-2",
+            "digest": "b964573af9a9e282b9dc5205ea2a59d161b7f4d2c846d006ef0466bd414b277c",
+            "scores": {
+              "accuracy": 5,
+              "originality": 2,
+              "composition": 2,
+              "impact": 2,
+              "clarity": 4,
+              "narrative": 2,
+              "modeValue": 3,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 2,
+              "color": 3,
+              "form": 2,
+              "material": null,
+              "depth": 1,
+              "rhythm": 2,
+              "originality": 2
+            },
+            "factError": false,
+            "reason": "All three counts are exact, and cycling is correctly marked largest. The sparse labels are readable, but the large empty field and uneven grouping make the layout feel unfinished.",
+            "repair": "Use a compact, aligned three-category layout with consistent label and count positions; give cycling a restrained, clear emphasis."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "U07-1",
+      "domain": "knowledge",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U07-1",
+          "origin": "current",
+          "digest": "bb39b88739cc6f14f2f7f90e18c5df0581f972c0ca1b21f275da35fd8fb3b40d",
+          "status": "REVISE",
+          "mean": 71.5,
+          "min": 66,
+          "weak": [
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "knowledge-critic-1",
+              "digest": "bb39b88739cc6f14f2f7f90e18c5df0581f972c0ca1b21f275da35fd8fb3b40d",
+              "scores": {
+                "accuracy": 4,
+                "originality": 2,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 2,
+                "material": 2,
+                "depth": 1,
+                "rhythm": 4,
+                "originality": 2
+              },
+              "factError": false,
+              "reason": "The diagram shows Draft and Review feeding into Print, then Print connecting to Archive, with no extra links or weights. Connections have no arrowheads, so the dependency direction relies on left-to-right placement.",
+              "repair": "Add arrowheads to make the dependency direction explicit while keeping the same three connections and restrained layout."
+            },
+            {
+              "reviewerId": "knowledge-critic-2",
+              "digest": "bb39b88739cc6f14f2f7f90e18c5df0581f972c0ca1b21f275da35fd8fb3b40d",
+              "scores": {
+                "accuracy": 5,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 3,
+                "material": 3,
+                "depth": 2,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "Shows exactly the required dependencies: Draft and Review lead to Print, then Print leads to Archive. The bent connectors are clear and the restrained palette supports quick reading, though the rectangular nodes and conventional flowchart structure feel familiar.",
+              "repair": "Keep the exact links; consider a more subject-specific node treatment or connector geometry while preserving the clear left-to-right dependency flow."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "U07-1",
+        "origin": "current",
+        "digest": "bb39b88739cc6f14f2f7f90e18c5df0581f972c0ca1b21f275da35fd8fb3b40d",
+        "status": "REVISE",
+        "mean": 71.5,
+        "min": 66,
+        "weak": [
+          "form",
+          "originality"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "knowledge-critic-1",
+            "digest": "bb39b88739cc6f14f2f7f90e18c5df0581f972c0ca1b21f275da35fd8fb3b40d",
+            "scores": {
+              "accuracy": 4,
+              "originality": 2,
+              "composition": 4,
+              "impact": 3,
+              "clarity": 4,
+              "narrative": 3,
+              "modeValue": 3,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 2,
+              "material": 2,
+              "depth": 1,
+              "rhythm": 4,
+              "originality": 2
+            },
+            "factError": false,
+            "reason": "The diagram shows Draft and Review feeding into Print, then Print connecting to Archive, with no extra links or weights. Connections have no arrowheads, so the dependency direction relies on left-to-right placement.",
+            "repair": "Add arrowheads to make the dependency direction explicit while keeping the same three connections and restrained layout."
+          },
+          {
+            "reviewerId": "knowledge-critic-2",
+            "digest": "bb39b88739cc6f14f2f7f90e18c5df0581f972c0ca1b21f275da35fd8fb3b40d",
+            "scores": {
+              "accuracy": 5,
+              "originality": 3,
+              "composition": 4,
+              "impact": 3,
+              "clarity": 5,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 3,
+              "material": 3,
+              "depth": 2,
+              "rhythm": 4,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "Shows exactly the required dependencies: Draft and Review lead to Print, then Print leads to Archive. The bent connectors are clear and the restrained palette supports quick reading, though the rectangular nodes and conventional flowchart structure feel familiar.",
+            "repair": "Keep the exact links; consider a more subject-specific node treatment or connector geometry while preserving the clear left-to-right dependency flow."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "U07-2",
+      "domain": "knowledge",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U07-2",
+          "origin": "current",
+          "digest": "acc455a3ecdb0a0901f00284156132e1ce9678c4b50833127fa35a8f3b3f2dd0",
+          "status": "REJECTED",
+          "mean": 57,
+          "min": 55,
+          "weak": [
+            "composition",
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": true,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "knowledge-critic-1",
+              "digest": "acc455a3ecdb0a0901f00284156132e1ce9678c4b50833127fa35a8f3b3f2dd0",
+              "scores": {
+                "accuracy": 4,
+                "originality": 2,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 3,
+                "narrative": 3,
+                "modeValue": 3,
+                "technical": 2
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 4,
+                "form": 2,
+                "material": 2,
+                "depth": 1,
+                "rhythm": 3,
+                "originality": 2
+              },
+              "factError": false,
+              "reason": "The main sequence correctly distinguishes hypothesis, experiment, and evidence, and says evidence can support or challenge. The extra small, crossed-out “support” and “challenge” labels below the sequence create visible clutter and make the relationship less clear.",
+              "repair": "Remove the crossed-out duplicate labels and give the evidence-to-hypothesis relationship a clear visual cue, such as two labeled return paths for support and challenge."
+            },
+            {
+              "reviewerId": "knowledge-critic-2",
+              "digest": "acc455a3ecdb0a0901f00284156132e1ce9678c4b50833127fa35a8f3b3f2dd0",
+              "scores": {
+                "accuracy": 3,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 2,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 2
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 4,
+                "form": 3,
+                "material": 2,
+                "depth": 2,
+                "rhythm": 2,
+                "originality": 3
+              },
+              "factError": true,
+              "reason": "The hypothesis-to-experiment-to-evidence sequence is present, but the extra underlined “support” and “challenge” labels sit disconnected beneath Evidence, making the relationships unclear. Their strikethrough-like lines also read as corrections or deletions, weakening the intended distinction.",
+              "repair": "Place “supports” and “challenges” as clear alternatives attached to Evidence and directed back to Hypothesis; remove the detached, crossed-looking labels."
+            }
+          ]
+        }
+      ],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "U07-3",
+      "domain": "knowledge",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U07-3",
+          "origin": "current",
+          "digest": "6ec0f47d8a6f1813d1dc7e3a21ea1efedb53ace09f4bd74803e910b1f16d64f2",
+          "status": "REVISE",
+          "mean": 72,
+          "min": 67,
+          "weak": [
+            "composition",
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "knowledge-critic-1",
+              "digest": "6ec0f47d8a6f1813d1dc7e3a21ea1efedb53ace09f4bd74803e910b1f16d64f2",
+              "scores": {
+                "accuracy": 5,
+                "originality": 2,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 4,
+                "form": 2,
+                "material": 2,
+                "depth": 1,
+                "rhythm": 3,
+                "originality": 2
+              },
+              "factError": false,
+              "reason": "All three items are placed in the requested categories, with no extra claims. The labeled panels and circles are clear, but the circles are generic placeholders and the layout adds little subject-specific character.",
+              "repair": "Replace the plain circles with simple, recognizable pear, peach, and carrot forms while keeping the same clear two-category grouping."
+            },
+            {
+              "reviewerId": "knowledge-critic-2",
+              "digest": "6ec0f47d8a6f1813d1dc7e3a21ea1efedb53ace09f4bd74803e910b1f16d64f2",
+              "scores": {
+                "accuracy": 5,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 3,
+                "material": 3,
+                "depth": 2,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "Pear and Peach are grouped under Fruit, while Carrot is grouped under Vegetable, with no unsupported properties or nutrition claims. The two-category layout is balanced and easy to scan, though the simple colored circles and boxes are conventional.",
+              "repair": "Preserve the accurate grouping and labels; consider using more distinctive, category-specific forms while keeping the two groups immediately legible."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "U07-3",
+        "origin": "current",
+        "digest": "6ec0f47d8a6f1813d1dc7e3a21ea1efedb53ace09f4bd74803e910b1f16d64f2",
+        "status": "REVISE",
+        "mean": 72,
+        "min": 67,
+        "weak": [
+          "composition",
+          "form",
+          "originality"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "knowledge-critic-1",
+            "digest": "6ec0f47d8a6f1813d1dc7e3a21ea1efedb53ace09f4bd74803e910b1f16d64f2",
+            "scores": {
+              "accuracy": 5,
+              "originality": 2,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 5,
+              "narrative": 2,
+              "modeValue": 3,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 4,
+              "form": 2,
+              "material": 2,
+              "depth": 1,
+              "rhythm": 3,
+              "originality": 2
+            },
+            "factError": false,
+            "reason": "All three items are placed in the requested categories, with no extra claims. The labeled panels and circles are clear, but the circles are generic placeholders and the layout adds little subject-specific character.",
+            "repair": "Replace the plain circles with simple, recognizable pear, peach, and carrot forms while keeping the same clear two-category grouping."
+          },
+          {
+            "reviewerId": "knowledge-critic-2",
+            "digest": "6ec0f47d8a6f1813d1dc7e3a21ea1efedb53ace09f4bd74803e910b1f16d64f2",
+            "scores": {
+              "accuracy": 5,
+              "originality": 3,
+              "composition": 4,
+              "impact": 3,
+              "clarity": 5,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 3,
+              "material": 3,
+              "depth": 2,
+              "rhythm": 4,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "Pear and Peach are grouped under Fruit, while Carrot is grouped under Vegetable, with no unsupported properties or nutrition claims. The two-category layout is balanced and easy to scan, though the simple colored circles and boxes are conventional.",
+            "repair": "Preserve the accurate grouping and labels; consider using more distinctive, category-specific forms while keeping the two groups immediately legible."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "U08-1",
+      "domain": "motion",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "U08-2",
+      "domain": "motion",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "U08-3",
+      "domain": "motion",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "U09-1",
+      "domain": "interaction",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "U09-2",
+      "domain": "interaction",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "U09-3",
+      "domain": "interaction",
+      "scope": "keyframes",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "U10-1",
+      "domain": "generative",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U10-1",
+          "origin": "current",
+          "digest": "f6e9f02064cc01571a59222ced1fbb0b7c01e7864eae78c734b9df0cebba94f5",
+          "status": "REVISE",
+          "mean": 69.5,
+          "min": 68,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "generative-critic-1",
+              "digest": "f6e9f02064cc01571a59222ced1fbb0b7c01e7864eae78c734b9df0cebba94f5",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 4,
+                "material": 2,
+                "depth": 2,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The asymmetric shell silhouette and branching veins read clearly as a decorative pattern, with no apparent botanical or quantitative claim. The simple central spine and repeated branches make the design legible, but the branch rhythm feels regular and several strokes extend beyond the shell outline.",
+              "repair": "Keep all branches inside the shell and vary their curvature, spacing, and length to make the branching feel more specific and less evenly repeated."
+            },
+            {
+              "reviewerId": "generative-critic-2",
+              "digest": "f6e9f02064cc01571a59222ced1fbb0b7c01e7864eae78c734b9df0cebba94f5",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 3,
+                "material": 3,
+                "depth": 2,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The outlined shell and branching interior veins satisfy the decorative brief, with a restrained palette and clear silhouette. The shell reads fairly symmetrical overall, and the nearly uniform vein strokes make the branching pattern feel schematic.",
+              "repair": "Push the outer silhouette further off balance and vary the vein lengths, angles, and line weight to create a more subject-specific branching rhythm."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "U10-1",
+        "origin": "current",
+        "digest": "f6e9f02064cc01571a59222ced1fbb0b7c01e7864eae78c734b9df0cebba94f5",
+        "status": "REVISE",
+        "mean": 69.5,
+        "min": 68,
+        "weak": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "generative-critic-1",
+            "digest": "f6e9f02064cc01571a59222ced1fbb0b7c01e7864eae78c734b9df0cebba94f5",
+            "scores": {
+              "accuracy": 4,
+              "originality": 3,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 4,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 3,
+              "form": 4,
+              "material": 2,
+              "depth": 2,
+              "rhythm": 3,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The asymmetric shell silhouette and branching veins read clearly as a decorative pattern, with no apparent botanical or quantitative claim. The simple central spine and repeated branches make the design legible, but the branch rhythm feels regular and several strokes extend beyond the shell outline.",
+            "repair": "Keep all branches inside the shell and vary their curvature, spacing, and length to make the branching feel more specific and less evenly repeated."
+          },
+          {
+            "reviewerId": "generative-critic-2",
+            "digest": "f6e9f02064cc01571a59222ced1fbb0b7c01e7864eae78c734b9df0cebba94f5",
+            "scores": {
+              "accuracy": 4,
+              "originality": 3,
+              "composition": 4,
+              "impact": 3,
+              "clarity": 4,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 3,
+              "material": 3,
+              "depth": 2,
+              "rhythm": 4,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The outlined shell and branching interior veins satisfy the decorative brief, with a restrained palette and clear silhouette. The shell reads fairly symmetrical overall, and the nearly uniform vein strokes make the branching pattern feel schematic.",
+            "repair": "Push the outer silhouette further off balance and vary the vein lengths, angles, and line weight to create a more subject-specific branching rhythm."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "U10-2",
+      "domain": "generative",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U10-2",
+          "origin": "current",
+          "digest": "fadff87adb561eeeb88c414dc2409c8896e101be76ba9521e3788b9c4579478e",
+          "status": "REVISE",
+          "mean": 69.5,
+          "min": 68,
+          "weak": [
+            "composition",
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "generative-critic-1",
+              "digest": "fadff87adb561eeeb88c414dc2409c8896e101be76ba9521e3788b9c4579478e",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 4,
+                "form": 3,
+                "material": 2,
+                "depth": 2,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The crossing curves loosen into open space at both ends, matching the brief. Their varied colors and undulating paths create a clear rhythm, though the center is a compact knot and the overall composition remains a familiar abstract-line motif.",
+              "repair": "Spread the crossings across a wider area and vary how each thread separates at the ends so the transition from interlacing to open space is more gradual."
+            },
+            {
+              "reviewerId": "generative-critic-2",
+              "digest": "fadff87adb561eeeb88c414dc2409c8896e101be76ba9521e3788b9c4579478e",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 3,
+                "material": 2,
+                "depth": 2,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The colored paths visibly intertwine near the center and loosen into separated open ends, matching the brief. The sparse layout gives the lines room to breathe, but the smooth, uniform strokes feel more like a simple line study than threads.",
+              "repair": "Give the strands subtle variation in width and curvature, and make their crossings and gradual separation more deliberate so the thread quality and loosening progression feel tangible."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "U10-2",
+        "origin": "current",
+        "digest": "fadff87adb561eeeb88c414dc2409c8896e101be76ba9521e3788b9c4579478e",
+        "status": "REVISE",
+        "mean": 69.5,
+        "min": 68,
+        "weak": [
+          "composition",
+          "form",
+          "originality"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "generative-critic-1",
+            "digest": "fadff87adb561eeeb88c414dc2409c8896e101be76ba9521e3788b9c4579478e",
+            "scores": {
+              "accuracy": 4,
+              "originality": 3,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 4,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 4,
+              "form": 3,
+              "material": 2,
+              "depth": 2,
+              "rhythm": 4,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The crossing curves loosen into open space at both ends, matching the brief. Their varied colors and undulating paths create a clear rhythm, though the center is a compact knot and the overall composition remains a familiar abstract-line motif.",
+            "repair": "Spread the crossings across a wider area and vary how each thread separates at the ends so the transition from interlacing to open space is more gradual."
+          },
+          {
+            "reviewerId": "generative-critic-2",
+            "digest": "fadff87adb561eeeb88c414dc2409c8896e101be76ba9521e3788b9c4579478e",
+            "scores": {
+              "accuracy": 4,
+              "originality": 3,
+              "composition": 4,
+              "impact": 3,
+              "clarity": 4,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 3,
+              "material": 2,
+              "depth": 2,
+              "rhythm": 4,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The colored paths visibly intertwine near the center and loosen into separated open ends, matching the brief. The sparse layout gives the lines room to breathe, but the smooth, uniform strokes feel more like a simple line study than threads.",
+            "repair": "Give the strands subtle variation in width and curvature, and make their crossings and gradual separation more deliberate so the thread quality and loosening progression feel tangible."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "U10-3",
+      "domain": "generative",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U10-3",
+          "origin": "current",
+          "digest": "848b91d651f70ada4af85280a3efad400be7a303963b4f541391415a1d83a57b",
+          "status": "REVISE",
+          "mean": 73.5,
+          "min": 73,
+          "weak": [
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "generative-critic-1",
+              "digest": "848b91d651f70ada4af85280a3efad400be7a303963b4f541391415a1d83a57b",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 4,
+                "impact": 4,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 3,
+                "depth": 3,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The layered, uneven rings frame a prominent irregular opening and read as an imagined mineral cross-section. The warm and cool bands give the layers distinction, though the flat fills and nearly concentric arrangement limit the sense of material depth and surprise.",
+              "repair": "Introduce subtle variation in band thickness and edge texture, and give the opening a more distinctive contour while keeping the layered structure clear."
+            },
+            {
+              "reviewerId": "generative-critic-2",
+              "digest": "848b91d651f70ada4af85280a3efad400be7a303963b4f541391415a1d83a57b",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 4,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 3,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 4,
+                "color": 4,
+                "form": 4,
+                "material": 3,
+                "depth": 2,
+                "rhythm": 4,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The layered mineral-like cross-section and irregular central opening read immediately. The warm palette and nested contours are coherent, though the regular rings and flat fills make the mineral surface feel more like a clean icon than a distinctive patterned specimen.",
+              "repair": "Introduce subtle variation in layer thickness and edge texture, and make the opening’s silhouette more integrated with the surrounding strata while keeping the clear layered structure."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "U10-3",
+        "origin": "current",
+        "digest": "848b91d651f70ada4af85280a3efad400be7a303963b4f541391415a1d83a57b",
+        "status": "REVISE",
+        "mean": 73.5,
+        "min": 73,
+        "weak": [
+          "originality"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "generative-critic-1",
+            "digest": "848b91d651f70ada4af85280a3efad400be7a303963b4f541391415a1d83a57b",
+            "scores": {
+              "accuracy": 4,
+              "originality": 3,
+              "composition": 4,
+              "impact": 4,
+              "clarity": 4,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 4,
+              "material": 3,
+              "depth": 3,
+              "rhythm": 4,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The layered, uneven rings frame a prominent irregular opening and read as an imagined mineral cross-section. The warm and cool bands give the layers distinction, though the flat fills and nearly concentric arrangement limit the sense of material depth and surprise.",
+            "repair": "Introduce subtle variation in band thickness and edge texture, and give the opening a more distinctive contour while keeping the layered structure clear."
+          },
+          {
+            "reviewerId": "generative-critic-2",
+            "digest": "848b91d651f70ada4af85280a3efad400be7a303963b4f541391415a1d83a57b",
+            "scores": {
+              "accuracy": 4,
+              "originality": 3,
+              "composition": 4,
+              "impact": 3,
+              "clarity": 5,
+              "narrative": 3,
+              "modeValue": 4,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 4,
+              "color": 4,
+              "form": 4,
+              "material": 3,
+              "depth": 2,
+              "rhythm": 4,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "The layered mineral-like cross-section and irregular central opening read immediately. The warm palette and nested contours are coherent, though the regular rings and flat fills make the mineral surface feel more like a clean icon than a distinctive patterned specimen.",
+            "repair": "Introduce subtle variation in layer thickness and edge texture, and make the opening’s silhouette more integrated with the surrounding strata while keeping the clear layered structure."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "U11-1",
+      "domain": "space",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U11-1",
+          "origin": "current",
+          "digest": "4a0c8a15cbdf37e2efaf050c959d244d675aa18048971ca21ebfa2c85c0997cb",
+          "status": "REJECTED",
+          "mean": 56,
+          "min": 54,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "depth"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "depth"
+          ],
+          "reviewCount": 2,
+          "factError": true,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "space-critic-1",
+              "digest": "4a0c8a15cbdf37e2efaf050c959d244d675aa18048971ca21ebfa2c85c0997cb",
+              "scores": {
+                "accuracy": 3,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 3,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 2,
+                "material": 2,
+                "depth": 3,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": true,
+              "reason": "The dark plinth and bronze tones fit the brief, with a directional highlight and some overlap suggesting depth. But the main gold form reads as a flat slab planted on the plinth, while the bronze form behind it reads as angular folded planes rather than a suspended ribbon; the suspension and sculptural identity are unclear.",
+              "repair": "Make the bronze ribbon the unmistakable focal form: give it a continuous curved or twisting profile, show clear separation above the plinth, and use cast shadow and directional highlights to reinforce its suspension and depth."
+            },
+            {
+              "reviewerId": "space-critic-2",
+              "digest": "4a0c8a15cbdf37e2efaf050c959d244d675aa18048971ca21ebfa2c85c0997cb",
+              "scores": {
+                "accuracy": 2,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 3,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 3,
+                "material": 3,
+                "depth": 3,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": true,
+              "reason": "The dark plinth and directional highlight are visible, but the bronze ribbon reads as a flat angular strip that touches or merges with the plinth, rather than a suspended ribbon above it.",
+              "repair": "Shape the bronze as a curling, twisting ribbon with visible thickness and a clear gap above the plinth; use cast shadows to make the suspension and depth legible."
+            }
+          ]
+        }
+      ],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "U11-2",
+      "domain": "space",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U11-2",
+          "origin": "current",
+          "digest": "b7f27b93544ee400dbb22792e512a015f809d0e6b9884a13bf75f0dffa8e75d4",
+          "status": "REJECTED",
+          "mean": 59.5,
+          "min": 51,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "depth"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "depth"
+          ],
+          "reviewCount": 2,
+          "factError": true,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "space-critic-1",
+              "digest": "b7f27b93544ee400dbb22792e512a015f809d0e6b9884a13bf75f0dffa8e75d4",
+              "scores": {
+                "accuracy": 2,
+                "originality": 2,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 2
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 2,
+                "material": 2,
+                "depth": 3,
+                "rhythm": 3,
+                "originality": 2
+              },
+              "factError": true,
+              "reason": "Both captions show the requested centers and side length, but the visible objects are squat rectangular slabs rather than cubes with equal edge lengths. The labels therefore conflict with the depicted geometry.",
+              "repair": "Render both objects with equal edge lengths, preserving the stated centers and 1 m side length; keep the coordinate captions and use a consistent rotated view."
+            },
+            {
+              "reviewerId": "space-critic-2",
+              "digest": "b7f27b93544ee400dbb22792e512a015f809d0e6b9884a13bf75f0dffa8e75d4",
+              "scores": {
+                "accuracy": 5,
+                "originality": 2,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 5,
+                "narrative": 2,
+                "modeValue": 4,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 4,
+                "material": 2,
+                "depth": 4,
+                "rhythm": 3,
+                "originality": 2
+              },
+              "factError": false,
+              "reason": "Both cubes are labeled with the requested 1 m side length and centers, and the drawing reads as two separate cubes. The clean labels aid verification, though the presentation is conventional and the color distinction carries little subject-specific meaning.",
+              "repair": "Keep the exact labels and clear cube geometry; consider a more purposeful spatial composition that makes the center offset easier to read without adding measured objects."
+            }
+          ]
+        }
+      ],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "U11-3",
+      "domain": "space",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U11-3",
+          "origin": "current",
+          "digest": "32ab6a392ff4616c2df3216206d675720293d532c35fb657887378b9f016239a",
+          "status": "REJECTED",
+          "mean": 56,
+          "min": 54,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "depth"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality",
+            "depth"
+          ],
+          "reviewCount": 2,
+          "factError": true,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "space-critic-1",
+              "digest": "32ab6a392ff4616c2df3216206d675720293d532c35fb657887378b9f016239a",
+              "scores": {
+                "accuracy": 3,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 3,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 3,
+                "material": 3,
+                "depth": 2,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "The bronze angular form, teal ring, and dark sphere provide three distinct silhouettes and a coherent palette. The shapes are arranged on one flat field with limited cues for different depths, so the floating quality and spatial separation are weak; the small gold dot also competes as a possible extra form.",
+              "repair": "Clarify the three-form arrangement by separating their silhouettes, varying apparent scale and overlap to establish depth, and giving the forms consistent shadow or lighting cues that make them feel suspended."
+            },
+            {
+              "reviewerId": "space-critic-2",
+              "digest": "32ab6a392ff4616c2df3216206d675720293d532c35fb657887378b9f016239a",
+              "scores": {
+                "accuracy": 2,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 3,
+                "narrative": 2,
+                "modeValue": 3,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 3,
+                "material": 2,
+                "depth": 2,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": true,
+              "reason": "Three distinct forms are present, but their different depths are not clearly conveyed: the angular shape and ring read as flat cutouts, with little overlap or shadow to establish space.",
+              "repair": "Give each form a distinct spatial orientation and depth cue—such as overlap, cast shadow, or perspective—while keeping the loose, unmeasured arrangement."
+            }
+          ]
+        }
+      ],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    },
+    {
+      "id": "U12-1",
+      "domain": "metaphor",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U12-1",
+          "origin": "current",
+          "digest": "98574a37d764a746e9cb0606f13fd3da6a285b0ccdc5c7548dc9339f641f457f",
+          "status": "REVISE",
+          "mean": 62,
+          "min": 60,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "metaphor-critic-1",
+              "digest": "98574a37d764a746e9cb0606f13fd3da6a285b0ccdc5c7548dc9339f641f457f",
+              "scores": {
+                "accuracy": 3,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 3,
+                "narrative": 3,
+                "modeValue": 3,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 3,
+                "material": 3,
+                "depth": 3,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "Separate pieces suggest a bridge, but the image shows three floating blocks above a gap rather than a clearly connected bridge. The large empty upper field weakens the metaphor’s focus.",
+              "repair": "Arrange the pieces into a readable span that connects both sides, retaining visible seams to convey trust as built from separate parts."
+            },
+            {
+              "reviewerId": "metaphor-critic-2",
+              "digest": "98574a37d764a746e9cb0606f13fd3da6a285b0ccdc5c7548dc9339f641f457f",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 3,
+                "narrative": 3,
+                "modeValue": 3,
+                "technical": 3
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 3,
+                "material": 3,
+                "depth": 2,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "Separate blocks span a visible gap and suggest a bridge made from pieces. Their floating, uneven arrangement leaves the bridge reading somewhat uncertain, while the sparse scene offers little depth or distinctive material detail.",
+              "repair": "Align the pieces into a more legible crossing while retaining visible gaps between them; strengthen their relation to the two banks and add restrained structural detail."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "U12-1",
+        "origin": "current",
+        "digest": "98574a37d764a746e9cb0606f13fd3da6a285b0ccdc5c7548dc9339f641f457f",
+        "status": "REVISE",
+        "mean": 62,
+        "min": 60,
+        "weak": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "metaphor-critic-1",
+            "digest": "98574a37d764a746e9cb0606f13fd3da6a285b0ccdc5c7548dc9339f641f457f",
+            "scores": {
+              "accuracy": 3,
+              "originality": 3,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 3,
+              "narrative": 3,
+              "modeValue": 3,
+              "technical": 3
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 3,
+              "form": 3,
+              "material": 3,
+              "depth": 3,
+              "rhythm": 3,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "Separate pieces suggest a bridge, but the image shows three floating blocks above a gap rather than a clearly connected bridge. The large empty upper field weakens the metaphor’s focus.",
+            "repair": "Arrange the pieces into a readable span that connects both sides, retaining visible seams to convey trust as built from separate parts."
+          },
+          {
+            "reviewerId": "metaphor-critic-2",
+            "digest": "98574a37d764a746e9cb0606f13fd3da6a285b0ccdc5c7548dc9339f641f457f",
+            "scores": {
+              "accuracy": 4,
+              "originality": 3,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 3,
+              "narrative": 3,
+              "modeValue": 3,
+              "technical": 3
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 3,
+              "form": 3,
+              "material": 3,
+              "depth": 2,
+              "rhythm": 3,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "Separate blocks span a visible gap and suggest a bridge made from pieces. Their floating, uneven arrangement leaves the bridge reading somewhat uncertain, while the sparse scene offers little depth or distinctive material detail.",
+            "repair": "Align the pieces into a more legible crossing while retaining visible gaps between them; strengthen their relation to the two banks and add restrained structural detail."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "U12-2",
+      "domain": "metaphor",
+      "scope": "still",
+      "candidates": [
+        {
+          "id": "U12-2",
+          "origin": "current",
+          "digest": "52e540e6a2545994088175fbbd1164b6dc29726f4fa7730c0c6d493f5ca6493a",
+          "status": "REVISE",
+          "mean": 67,
+          "min": 67,
+          "weak": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "required": [
+            "composition",
+            "color",
+            "form",
+            "originality"
+          ],
+          "reviewCount": 2,
+          "factError": false,
+          "issues": [],
+          "reviews": [
+            {
+              "reviewerId": "metaphor-critic-1",
+              "digest": "52e540e6a2545994088175fbbd1164b6dc29726f4fa7730c0c6d493f5ca6493a",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 3,
+                "material": 3,
+                "depth": 3,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "Two distinct currents meet around a still central island, conveying competing priorities without quantities or causal claims. The simple crossing diagram is clear but feels generic, with the bright hotspot distracting from the meeting point.",
+              "repair": "Make the currents’ shapes and colors more distinct and tune the central island’s light and edges so it reads as still, without implying a winner or measurable flow."
+            },
+            {
+              "reviewerId": "metaphor-critic-2",
+              "digest": "52e540e6a2545994088175fbbd1164b6dc29726f4fa7730c0c6d493f5ca6493a",
+              "scores": {
+                "accuracy": 4,
+                "originality": 3,
+                "composition": 3,
+                "impact": 3,
+                "clarity": 4,
+                "narrative": 3,
+                "modeValue": 3,
+                "technical": 4
+              },
+              "aesthetic": {
+                "composition": 3,
+                "color": 3,
+                "form": 3,
+                "material": 3,
+                "depth": 2,
+                "rhythm": 3,
+                "originality": 3
+              },
+              "factError": false,
+              "reason": "Two distinct currents cross around a clear central island, conveying competing priorities without quantities or causal claims. The metaphor reads quickly, though the simple curves and softly lit polygon feel generic.",
+              "repair": "Give each current a more distinct, subject-specific contour or texture, and make the island feel more deliberately still while preserving the uncluttered layout."
+            }
+          ]
+        }
+      ],
+      "chosen": {
+        "id": "U12-2",
+        "origin": "current",
+        "digest": "52e540e6a2545994088175fbbd1164b6dc29726f4fa7730c0c6d493f5ca6493a",
+        "status": "REVISE",
+        "mean": 67,
+        "min": 67,
+        "weak": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "required": [
+          "composition",
+          "color",
+          "form",
+          "originality"
+        ],
+        "reviewCount": 2,
+        "factError": false,
+        "issues": [],
+        "reviews": [
+          {
+            "reviewerId": "metaphor-critic-1",
+            "digest": "52e540e6a2545994088175fbbd1164b6dc29726f4fa7730c0c6d493f5ca6493a",
+            "scores": {
+              "accuracy": 4,
+              "originality": 3,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 4,
+              "narrative": 3,
+              "modeValue": 3,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 3,
+              "form": 3,
+              "material": 3,
+              "depth": 3,
+              "rhythm": 3,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "Two distinct currents meet around a still central island, conveying competing priorities without quantities or causal claims. The simple crossing diagram is clear but feels generic, with the bright hotspot distracting from the meeting point.",
+            "repair": "Make the currents’ shapes and colors more distinct and tune the central island’s light and edges so it reads as still, without implying a winner or measurable flow."
+          },
+          {
+            "reviewerId": "metaphor-critic-2",
+            "digest": "52e540e6a2545994088175fbbd1164b6dc29726f4fa7730c0c6d493f5ca6493a",
+            "scores": {
+              "accuracy": 4,
+              "originality": 3,
+              "composition": 3,
+              "impact": 3,
+              "clarity": 4,
+              "narrative": 3,
+              "modeValue": 3,
+              "technical": 4
+            },
+            "aesthetic": {
+              "composition": 3,
+              "color": 3,
+              "form": 3,
+              "material": 3,
+              "depth": 2,
+              "rhythm": 3,
+              "originality": 3
+            },
+            "factError": false,
+            "reason": "Two distinct currents cross around a clear central island, conveying competing priorities without quantities or causal claims. The metaphor reads quickly, though the simple curves and softly lit polygon feel generic.",
+            "repair": "Give each current a more distinct, subject-specific contour or texture, and make the island feel more deliberately still while preserving the uncluttered layout."
+          }
+        ]
+      },
+      "status": "REVISE"
+    },
+    {
+      "id": "U12-3",
+      "domain": "metaphor",
+      "scope": "still",
+      "candidates": [],
+      "chosen": null,
+      "status": "NO_QUALIFIED_CANDIDATE"
+    }
+  ],
+  "reviewErrors": [
+    {
+      "domain": "motion",
+      "pass": 1,
+      "error": "No rendered images"
+    },
+    {
+      "domain": "motion",
+      "pass": 2,
+      "error": "No rendered images"
+    },
+    {
+      "domain": "interaction",
+      "pass": 1,
+      "error": "No rendered images"
+    },
+    {
+      "domain": "interaction",
+      "pass": 2,
+      "error": "No rendered images"
+    }
+  ]
+}

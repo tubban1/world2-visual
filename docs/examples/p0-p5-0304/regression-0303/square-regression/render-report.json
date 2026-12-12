@@ -1,0 +1,108 @@
+{
+  "scope": "Actual MCP/browser frames and declared geometry checks; not independent aesthetic acceptance",
+  "rows": [
+    {
+      "id": "square-regression",
+      "domain": "education",
+      "mode": "explorer",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "initial",
+          "file": "square-regression-initial.png",
+          "sha256": "01c6c279abd2a45b67f40adf2501cac549b75bab574f33754c13ba1f6961e157",
+          "visible": [
+            "heading",
+            "square"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "min",
+          "file": "square-regression-min.png",
+          "sha256": "b206d12e6acf2cf405d0eab1f4c2f0ddfda2266b6e2ec7073e56dae2c8ebc0ac",
+          "visible": [
+            "heading",
+            "square"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "max",
+          "file": "square-regression-max.png",
+          "sha256": "82ecc7da17e3fabc2af84d5dfef9ba5fe9a0d3fc411ab112dcacfae727f76460",
+          "visible": [
+            "heading",
+            "square"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "scenario",
+          "tag": "initial",
+          "values": {
+            "s": 4
+          },
+          "expected": [
+            "16 cm²"
+          ],
+          "actual": [
+            "16 cm²"
+          ],
+          "pass": true
+        },
+        {
+          "type": "actual-model-geometry",
+          "tag": "initial",
+          "element": "square",
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "min",
+          "values": {
+            "s": 1
+          },
+          "expected": [
+            "1 cm²"
+          ],
+          "actual": [
+            "1 cm²"
+          ],
+          "pass": true
+        },
+        {
+          "type": "actual-model-geometry",
+          "tag": "min",
+          "element": "square",
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "max",
+          "values": {
+            "s": 9
+          },
+          "expected": [
+            "81 cm²"
+          ],
+          "actual": [
+            "81 cm²"
+          ],
+          "pass": true
+        },
+        {
+          "type": "actual-model-geometry",
+          "tag": "max",
+          "element": "square",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}
