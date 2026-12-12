@@ -1,0 +1,7 @@
+# Clean presentation and single current contract — 0.30.8
+
+- Remove focus, overview, reset-view and fullscreen-editor shell controls, including their handlers and labels. Canvas first; playback below. Preserve authored animation focus, Explorer inputs, evidence, optional editing/export, and local 3D controls.
+- Remove composition demo navigation/branding, redundant footer and public research panel. Preserve accessibility-only title/reading index and explicit file operations. Dense mobile artwork may still scroll horizontally for readability.
+- Remove temporary draft.arguments adapter; only flat drafts accepted. Retire nine historic UI resources; retain the currently advertised resource URI only. Disable server discovery/tool/resource/prompt cache hints (TTL 0); HTTP MCP already no-store.
+- Tests: 269 unit tests; both protocols including rejection of all nine retired resources; 14 presentation checks, 12 scene-program states, studio browser, six cross-browser evidence configurations, SDK bridge, six headless exports. Actual mobile screenshot inspected.
+- Release blocker: ChatGPT's currently published connector still declares required draft.arguments. Platform apps management in available Chrome session showed sign-in selection, not an authenticated Rescan control. No evidence of host refresh. Do not replace production 0.30.7 with the breaking flat-only contract until the actual host tool inventory can be rescanned and reverified. This is a deployment gate, not a compatibility implementation in the candidate.
