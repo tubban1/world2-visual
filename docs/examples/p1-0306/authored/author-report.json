@@ -1,0 +1,44 @@
+{
+  "model": "gpt-6-luna",
+  "effort": "low",
+  "budget": 45000,
+  "isolatedMcpCount": 4,
+  "packetCount": 6,
+  "attempted": 6,
+  "total": 6,
+  "quota": false,
+  "taskDigest": "9b73bd7132d5f8611170e0046408616b094261fae1021cd21c78d9eabea1df5f",
+  "scope": "Targeted retest of six previously failed motion and interaction prompts. Independent session per work, compact grammar, one correction attempt. Not directly controlled against old harness; structural and render checks only.",
+  "groups": {
+    "A": {
+      "total": 0,
+      "attempted": 0,
+      "firstValid": 0,
+      "valid": 0
+    },
+    "B": {
+      "total": 0,
+      "attempted": 0,
+      "firstValid": 0,
+      "valid": 0
+    },
+    "C": {
+      "total": 0,
+      "attempted": 0,
+      "firstValid": 0,
+      "valid": 0
+    },
+    "D": {
+      "total": 0,
+      "attempted": 0,
+      "firstValid": 0,
+      "valid": 0
+    },
+    "holdout": {
+      "total": 6,
+      "attempted": 6,
+      "firstValid": 1,
+      "valid": 2
+    }
+  }
+}

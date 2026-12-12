@@ -20,3 +20,5 @@ description: Compile reliable original World2 Visual compositions using focused 
 - Prefer artboard as the authoring IR: kind/id/box, including ellipse. Use frames for named nested coordinate spaces; marks remain individually addressable. Read syntax examples and check one uncertain mark through creative/check-mark, then preflight the full artwork.
 
 For each creation mode, consult the returned `modeSyntax` fragment and exact schema. Story requires at least two artboard.steps with existing mark IDs; Explorer uses sibling explorer with declared variable/formula IDs in binding.value, never inline expressions. Brief has neither. Compact count:null is missing; count:0 is a measured zero.
+
+- Prefer the sceneProgram returned by creative/authoring-kit: put sequence (Story) or scenario (Explorer) inside artboard. Sequence may reference frames and shift whole groups from original positions; scenario uses mark and named row IDs, not numeric row indices. Never combine compact and canonical state descriptions.

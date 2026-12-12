@@ -1,0 +1,288 @@
+{
+  "scope": "Actual MCP/browser frames and declared geometry checks; not independent aesthetic acceptance",
+  "rows": [
+    {
+      "id": "U08-1",
+      "domain": "motion",
+      "mode": "story",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "step-1",
+          "file": "U08-1-step-1.png",
+          "sha256": "50342c914c931af7d34b9a467f5958c2f371f8c8ae946e478a52a935aacb8338",
+          "visible": [
+            "housing",
+            "ring",
+            "blade1",
+            "blade2",
+            "blade3",
+            "blade4",
+            "blade5",
+            "blade6",
+            "openCaption",
+            "apertureCaption"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "step-2",
+          "file": "U08-1-step-2.png",
+          "sha256": "36e50f62cdacb7b255745b6377d38e421e804b583658c6efe18bb497afaf327a",
+          "visible": [
+            "housing",
+            "ring",
+            "blade1",
+            "blade2",
+            "blade3",
+            "blade4",
+            "blade5",
+            "blade6",
+            "apertureCaption"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "step-3",
+          "file": "U08-1-step-3.png",
+          "sha256": "1ca96e5a7fe2941c88988a62d7e4f3713c786fb72770354141d6efc61a66b6e2",
+          "visible": [
+            "housing",
+            "ring",
+            "blade1",
+            "blade2",
+            "blade3",
+            "blade4",
+            "blade5",
+            "blade6",
+            "closeCaption",
+            "apertureCaption"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "seek",
+          "pass": true,
+          "times": [
+            2.96,
+            5.96,
+            9
+          ],
+          "distinct": 3
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "apertureCaption"
+          ],
+          "message": "Small label at normal reading width: apertureCaption"
+        }
+      ],
+      "duration": 9
+    },
+    {
+      "id": "U08-2",
+      "domain": "motion",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.0.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.1.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.2.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.3.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.4.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.5.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"}]"
+      ]
+    },
+    {
+      "id": "U08-3",
+      "domain": "motion",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.0.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.1.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.2.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"}]"
+      ]
+    },
+    {
+      "id": "U09-1",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "initial",
+          "file": "U09-1-initial.png",
+          "sha256": "c3f736d46d67104161cb18058f281f68c069fbdb87222f92a680a6b9b4398995",
+          "visible": [
+            "title",
+            "subtitle",
+            "redlabel",
+            "bluelabel",
+            "redpanel",
+            "bluepanel",
+            "redtokens",
+            "bluetokens",
+            "equation",
+            "range"
+          ],
+          "actualRepeat": [
+            {
+              "id": "redtokens",
+              "expected": "9",
+              "actual": 9
+            },
+            {
+              "id": "bluetokens",
+              "expected": "15",
+              "actual": 15
+            }
+          ]
+        },
+        {
+          "tag": "min",
+          "file": "U09-1-min.png",
+          "sha256": "720d5d606077d1c30bc535ea7ca0fb4f953dcb1fcbb61ea256870162b6b4a739",
+          "visible": [
+            "title",
+            "subtitle",
+            "redlabel",
+            "bluelabel",
+            "redpanel",
+            "bluepanel",
+            "redtokens",
+            "bluetokens",
+            "equation",
+            "range"
+          ],
+          "actualRepeat": [
+            {
+              "id": "redtokens",
+              "expected": "0",
+              "actual": 0
+            },
+            {
+              "id": "bluetokens",
+              "expected": "24",
+              "actual": 24
+            }
+          ]
+        },
+        {
+          "tag": "max",
+          "file": "U09-1-max.png",
+          "sha256": "81f8b44ca9af9d8dac4299d25ee15d878227bd7390cdf5629ce3d1688000a328",
+          "visible": [
+            "title",
+            "subtitle",
+            "redlabel",
+            "bluelabel",
+            "redpanel",
+            "bluepanel",
+            "redtokens",
+            "bluetokens",
+            "equation",
+            "range"
+          ],
+          "actualRepeat": [
+            {
+              "id": "redtokens",
+              "expected": "24",
+              "actual": 24
+            },
+            {
+              "id": "bluetokens",
+              "expected": "0",
+              "actual": 0
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "scenario",
+          "tag": "initial",
+          "values": {
+            "red": 9
+          },
+          "expected": [
+            "15"
+          ],
+          "actual": [
+            "15"
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "min",
+          "values": {
+            "red": 0
+          },
+          "expected": [
+            "24"
+          ],
+          "actual": [
+            "24"
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "max",
+          "values": {
+            "red": 24
+          },
+          "expected": [
+            "0"
+          ],
+          "actual": [
+            "0"
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "U09-2",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.6.box.3\",\"code\":\"too_small\",\"message\":\"Too small: expected number to be >=8\",\"markId\":\"scale\"}]"
+      ]
+    },
+    {
+      "id": "U09-3",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.0.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.1.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.2.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.3.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.4.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.5.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.6.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.7.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"}]"
+      ]
+    }
+  ]
+}

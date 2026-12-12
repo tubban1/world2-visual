@@ -1,0 +1,38 @@
+[
+  {
+    "id": "U08-1",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "An imaginary mechanical iris opens, then closes. Preserve the same aperture and blades in all states; no measured speeds."
+  },
+  {
+    "id": "U08-2",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "An abstract ring stretches into an oval then returns to a ring. Show genuine form change, no measured dimensions."
+  },
+  {
+    "id": "U08-3",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "Show a paper fan opening from narrow to wide, then held open. No measured angles; preserve identity of the fan."
+  },
+  {
+    "id": "U09-1",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Split 24 illustrative tokens into red and blue. Red integer 0–24 initially 9; blue=24−red. Show total constant."
+  },
+  {
+    "id": "U09-2",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Let distance d vary 0–12 km, integer, initially 5; rate fixed CHF 2/km, total=2d. Exact display and visual response."
+  },
+  {
+    "id": "U09-3",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Select number of rows 1–6, initially 3, of 4 chairs each. Total=4×rows, exact changing count."
+  }
+]

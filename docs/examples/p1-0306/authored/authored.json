@@ -1,0 +1,1886 @@
+[
+  {
+    "id": "U08-1",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "An imaginary mechanical iris opens, then closes. Preserve the same aperture and blades in all states; no measured speeds.",
+    "packet": "U08-1",
+    "attempt": 1,
+    "elapsedMs": 24989,
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "Iris: Open / Closed",
+        "summary": "Six matching blades rotate inward to close the aperture, then return outward to open it. No measured speeds are shown.",
+        "canvas": {
+          "width": 800,
+          "height": 500
+        },
+        "art": {
+          "paper": "#F2EDE2",
+          "ink": "#172B35"
+        },
+        "marks": [
+          {
+            "id": "housing",
+            "kind": "ellipse",
+            "box": [
+              245,
+              75,
+              310,
+              310
+            ],
+            "fill": "#D6D0C3"
+          },
+          {
+            "id": "ring",
+            "kind": "ellipse",
+            "box": [
+              265,
+              95,
+              270,
+              270
+            ],
+            "fill": "#172B35"
+          },
+          {
+            "id": "blade1",
+            "kind": "path",
+            "box": [
+              376,
+              120,
+              48,
+              130
+            ],
+            "commands": [
+              [
+                "M",
+                [
+                  50,
+                  0
+                ]
+              ],
+              [
+                "C",
+                [
+                  96,
+                  18
+                ],
+                [
+                  100,
+                  74
+                ],
+                [
+                  54,
+                  100
+                ]
+              ],
+              [
+                "L",
+                [
+                  0,
+                  90
+                ]
+              ],
+              [
+                "C",
+                [
+                  32,
+                  67
+                ],
+                [
+                  42,
+                  30
+                ],
+                [
+                  50,
+                  0
+                ]
+              ],
+              [
+                "Z"
+              ]
+            ],
+            "fill": "#4F7880"
+          },
+          {
+            "id": "blade2",
+            "kind": "path",
+            "box": [
+              376,
+              120,
+              48,
+              130
+            ],
+            "commands": [
+              [
+                "M",
+                [
+                  50,
+                  0
+                ]
+              ],
+              [
+                "C",
+                [
+                  96,
+                  18
+                ],
+                [
+                  100,
+                  74
+                ],
+                [
+                  54,
+                  100
+                ]
+              ],
+              [
+                "L",
+                [
+                  0,
+                  90
+                ]
+              ],
+              [
+                "C",
+                [
+                  32,
+                  67
+                ],
+                [
+                  42,
+                  30
+                ],
+                [
+                  50,
+                  0
+                ]
+              ],
+              [
+                "Z"
+              ]
+            ],
+            "fill": "#557F85"
+          },
+          {
+            "id": "blade3",
+            "kind": "path",
+            "box": [
+              376,
+              120,
+              48,
+              130
+            ],
+            "commands": [
+              [
+                "M",
+                [
+                  50,
+                  0
+                ]
+              ],
+              [
+                "C",
+                [
+                  96,
+                  18
+                ],
+                [
+                  100,
+                  74
+                ],
+                [
+                  54,
+                  100
+                ]
+              ],
+              [
+                "L",
+                [
+                  0,
+                  90
+                ]
+              ],
+              [
+                "C",
+                [
+                  32,
+                  67
+                ],
+                [
+                  42,
+                  30
+                ],
+                [
+                  50,
+                  0
+                ]
+              ],
+              [
+                "Z"
+              ]
+            ],
+            "fill": "#4F7880"
+          },
+          {
+            "id": "blade4",
+            "kind": "path",
+            "box": [
+              376,
+              120,
+              48,
+              130
+            ],
+            "commands": [
+              [
+                "M",
+                [
+                  50,
+                  0
+                ]
+              ],
+              [
+                "C",
+                [
+                  96,
+                  18
+                ],
+                [
+                  100,
+                  74
+                ],
+                [
+                  54,
+                  100
+                ]
+              ],
+              [
+                "L",
+                [
+                  0,
+                  90
+                ]
+              ],
+              [
+                "C",
+                [
+                  32,
+                  67
+                ],
+                [
+                  42,
+                  30
+                ],
+                [
+                  50,
+                  0
+                ]
+              ],
+              [
+                "Z"
+              ]
+            ],
+            "fill": "#557F85"
+          },
+          {
+            "id": "blade5",
+            "kind": "path",
+            "box": [
+              376,
+              120,
+              48,
+              130
+            ],
+            "commands": [
+              [
+                "M",
+                [
+                  50,
+                  0
+                ]
+              ],
+              [
+                "C",
+                [
+                  96,
+                  18
+                ],
+                [
+                  100,
+                  74
+                ],
+                [
+                  54,
+                  100
+                ]
+              ],
+              [
+                "L",
+                [
+                  0,
+                  90
+                ]
+              ],
+              [
+                "C",
+                [
+                  32,
+                  67
+                ],
+                [
+                  42,
+                  30
+                ],
+                [
+                  50,
+                  0
+                ]
+              ],
+              [
+                "Z"
+              ]
+            ],
+            "fill": "#4F7880"
+          },
+          {
+            "id": "blade6",
+            "kind": "path",
+            "box": [
+              376,
+              120,
+              48,
+              130
+            ],
+            "commands": [
+              [
+                "M",
+                [
+                  50,
+                  0
+                ]
+              ],
+              [
+                "C",
+                [
+                  96,
+                  18
+                ],
+                [
+                  100,
+                  74
+                ],
+                [
+                  54,
+                  100
+                ]
+              ],
+              [
+                "L",
+                [
+                  0,
+                  90
+                ]
+              ],
+              [
+                "C",
+                [
+                  32,
+                  67
+                ],
+                [
+                  42,
+                  30
+                ],
+                [
+                  50,
+                  0
+                ]
+              ],
+              [
+                "Z"
+              ]
+            ],
+            "fill": "#557F85"
+          },
+          {
+            "id": "openCaption",
+            "kind": "text",
+            "box": [
+              110,
+              402,
+              230,
+              44
+            ],
+            "text": "OPEN",
+            "size": 25
+          },
+          {
+            "id": "closeCaption",
+            "kind": "text",
+            "box": [
+              480,
+              402,
+              230,
+              44
+            ],
+            "text": "CLOSED",
+            "size": 25
+          },
+          {
+            "id": "apertureCaption",
+            "kind": "text",
+            "box": [
+              335,
+              438,
+              130,
+              30
+            ],
+            "text": "same six blades",
+            "size": 16
+          }
+        ],
+        "sequence": [
+          {
+            "title": "Open",
+            "show": [
+              "housing",
+              "ring",
+              "blade1",
+              "blade2",
+              "blade3",
+              "blade4",
+              "blade5",
+              "blade6",
+              "openCaption",
+              "apertureCaption"
+            ],
+            "shift": [
+              {
+                "target": "blade1",
+                "by": [
+                  76,
+                  -30
+                ]
+              },
+              {
+                "target": "blade2",
+                "by": [
+                  74,
+                  60
+                ]
+              },
+              {
+                "target": "blade3",
+                "by": [
+                  -2,
+                  92
+                ]
+              },
+              {
+                "target": "blade4",
+                "by": [
+                  -76,
+                  30
+                ]
+              },
+              {
+                "target": "blade5",
+                "by": [
+                  -74,
+                  -60
+                ]
+              },
+              {
+                "target": "blade6",
+                "by": [
+                  2,
+                  -92
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Closing",
+            "show": [
+              "housing",
+              "ring",
+              "blade1",
+              "blade2",
+              "blade3",
+              "blade4",
+              "blade5",
+              "blade6",
+              "apertureCaption"
+            ],
+            "shift": [
+              {
+                "target": "blade1",
+                "by": [
+                  38,
+                  -15
+                ]
+              },
+              {
+                "target": "blade2",
+                "by": [
+                  37,
+                  30
+                ]
+              },
+              {
+                "target": "blade3",
+                "by": [
+                  -1,
+                  46
+                ]
+              },
+              {
+                "target": "blade4",
+                "by": [
+                  -38,
+                  15
+                ]
+              },
+              {
+                "target": "blade5",
+                "by": [
+                  -37,
+                  -30
+                ]
+              },
+              {
+                "target": "blade6",
+                "by": [
+                  1,
+                  -46
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Closed",
+            "show": [
+              "housing",
+              "ring",
+              "blade1",
+              "blade2",
+              "blade3",
+              "blade4",
+              "blade5",
+              "blade6",
+              "closeCaption",
+              "apertureCaption"
+            ]
+          }
+        ]
+      }
+    },
+    "concept": "A mechanical iris opens and closes. The same six blades keep their shape and arrangement in both states; only their positions shift to change the aperture. No speeds are specified.",
+    "preflight": {
+      "ok": true,
+      "mode": "story",
+      "route": "artboard",
+      "elementCount": 11,
+      "operators": [
+        "vector",
+        "text"
+      ],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "apertureCaption"
+          ],
+          "message": "Small label at normal reading width: apertureCaption"
+        }
+      ],
+      "structure": "[[[\"vector\",null,[{\"op\":\"M\",\"to\":[100,50]},{\"op\":\"C\",\"control\":[100,77.61423749153968],\"control2\":[77.61423749153968,100],\"to\":[50,100]},{\"op\":\"C\",\"control\":[22.385762508460317,100],\"control2\":[0,77.61423749153968],\"to\":[0,50]},{\"op\":\"C\",\"control\":[0,22.385762508460324],\"control2\":[22.385762508460317,0],\"to\":[50,0]},{\"op\":\"C\",\"control\":[77.61423749153968,0],\"control2\":[100,22.385762508460324],\"to\":[100,50]},{\"op\":\"Z\"}],null,null,null,null,null,null,null,null,null],0,2,1],[[\"vector\",null,[{\"op\":\"M\",\"to\":[100,50]},{\"op\":\"C\",\"control\":[100,77.61423749153968],\"control2\":[77.61423749153968,100],\"to",
+      "next": "Render and inspect the real work. No aesthetic or fact verification is implied."
+    },
+    "version": "0.30.6"
+  },
+  {
+    "id": "U08-2",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "An abstract ring stretches into an oval then returns to a ring. Show genuine form change, no measured dimensions.",
+    "packet": "U08-2",
+    "attempt": 2,
+    "elapsedMs": 17488,
+    "ok": false,
+    "args": {
+      "artboard": {
+        "title": "Ring / stretch / ring",
+        "summary": "One continuous outlined form in three states: a ring, a stretched oval, and the returned ring. No measured dimensions.",
+        "canvas": {
+          "width": 900,
+          "height": 480
+        },
+        "art": {
+          "paper": "#F7F4ED",
+          "ink": "#233D48"
+        },
+        "marks": [
+          {
+            "path": {
+              "id": "ring-start",
+              "kind": "path",
+              "box": [
+                105,
+                155,
+                190,
+                190
+              ],
+              "commands": [
+                [
+                  "M",
+                  [
+                    50,
+                    0
+                  ]
+                ],
+                [
+                  "C",
+                  [
+                    77.6,
+                    0
+                  ],
+                  [
+                    100,
+                    22.4
+                  ],
+                  [
+                    100,
+                    50
+                  ]
+                ],
+                [
+                  "C",
+                  [
+                    100,
+                    77.6
+                  ],
+                  [
+                    77.6,
+                    100
+                  ],
+                  [
+                    50,
+                    100
+                  ]
+                ],
+                [
+                  "C",
+                  [
+                    22.4,
+                    100
+                  ],
+                  [
+                    0,
+                    77.6
+                  ],
+                  [
+                    0,
+                    50
+                  ]
+                ],
+                [
+                  "C",
+                  [
+                    0,
+                    22.4
+                  ],
+                  [
+                    22.4,
+                    0
+                  ],
+                  [
+                    50,
+                    0
+                  ]
+                ],
+                [
+                  "Z"
+                ]
+              ],
+              "stroke": "#233D48",
+              "strokeWidth": 7
+            }
+          },
+          {
+            "text": {
+              "id": "stage-start",
+              "kind": "text",
+              "box": [
+                105,
+                365,
+                190,
+                36
+              ],
+              "text": "RING",
+              "size": 22
+            }
+          },
+          {
+            "path": {
+              "id": "oval-middle",
+              "kind": "path",
+              "box": [
+                350,
+                195,
+                200,
+                110
+              ],
+              "commands": [
+                [
+                  "M",
+                  [
+                    50,
+                    0
+                  ]
+                ],
+                [
+                  "C",
+                  [
+                    77.6,
+                    0
+                  ],
+                  [
+                    100,
+                    22.4
+                  ],
+                  [
+                    100,
+                    50
+                  ]
+                ],
+                [
+                  "C",
+                  [
+                    100,
+                    77.6
+                  ],
+                  [
+                    77.6,
+                    100
+                  ],
+                  [
+                    50,
+                    100
+                  ]
+                ],
+                [
+                  "C",
+                  [
+                    22.4,
+                    100
+                  ],
+                  [
+                    0,
+                    77.6
+                  ],
+                  [
+                    0,
+                    50
+                  ]
+                ],
+                [
+                  "C",
+                  [
+                    0,
+                    22.4
+                  ],
+                  [
+                    22.4,
+                    0
+                  ],
+                  [
+                    50,
+                    0
+                  ]
+                ],
+                [
+                  "Z"
+                ]
+              ],
+              "stroke": "#477F80",
+              "strokeWidth": 7
+            }
+          },
+          {
+            "text": {
+              "id": "stage-middle",
+              "kind": "text",
+              "box": [
+                350,
+                365,
+                200,
+                36
+              ],
+              "text": "STRETCH",
+              "size": 22
+            }
+          },
+          {
+            "path": {
+              "id": "ring-return",
+              "kind": "path",
+              "box": [
+                605,
+                155,
+                190,
+                190
+              ],
+              "commands": [
+                [
+                  "M",
+                  [
+                    50,
+                    0
+                  ]
+                ],
+                [
+                  "C",
+                  [
+                    77.6,
+                    0
+                  ],
+                  [
+                    100,
+                    22.4
+                  ],
+                  [
+                    100,
+                    50
+                  ]
+                ],
+                [
+                  "C",
+                  [
+                    100,
+                    77.6
+                  ],
+                  [
+                    77.6,
+                    100
+                  ],
+                  [
+                    50,
+                    100
+                  ]
+                ],
+                [
+                  "C",
+                  [
+                    22.4,
+                    100
+                  ],
+                  [
+                    0,
+                    77.6
+                  ],
+                  [
+                    0,
+                    50
+                  ]
+                ],
+                [
+                  "C",
+                  [
+                    0,
+                    22.4
+                  ],
+                  [
+                    22.4,
+                    0
+                  ],
+                  [
+                    50,
+                    0
+                  ]
+                ],
+                [
+                  "Z"
+                ]
+              ],
+              "stroke": "#233D48",
+              "strokeWidth": 7
+            }
+          },
+          {
+            "text": {
+              "id": "stage-return",
+              "kind": "text",
+              "box": [
+                605,
+                365,
+                190,
+                36
+              ],
+              "text": "RETURN",
+              "size": 22
+            }
+          }
+        ],
+        "sequence": [
+          {
+            "title": "Ring",
+            "show": [
+              "ring-start",
+              "stage-start"
+            ]
+          },
+          {
+            "title": "Stretched oval",
+            "show": [
+              "oval-middle",
+              "stage-middle"
+            ]
+          },
+          {
+            "title": "Returned ring",
+            "show": [
+              "ring-return",
+              "stage-return"
+            ]
+          }
+        ]
+      }
+    },
+    "concept": "Repaired the invalid grouped marks into supported individual path and text marks. The sequence shows one continuous outline changing from a ring to a genuinely elongated oval and back to a ring, with no measured dimensions.",
+    "preflight": {
+      "ok": false,
+      "mode": "story",
+      "issues": [
+        {
+          "path": "marks.0.kind",
+          "code": "operator",
+          "message": "Unknown operator: undefined"
+        },
+        {
+          "path": "marks.1.kind",
+          "code": "operator",
+          "message": "Unknown operator: undefined"
+        },
+        {
+          "path": "marks.2.kind",
+          "code": "operator",
+          "message": "Unknown operator: undefined"
+        },
+        {
+          "path": "marks.3.kind",
+          "code": "operator",
+          "message": "Unknown operator: undefined"
+        },
+        {
+          "path": "marks.4.kind",
+          "code": "operator",
+          "message": "Unknown operator: undefined"
+        },
+        {
+          "path": "marks.5.kind",
+          "code": "operator",
+          "message": "Unknown operator: undefined"
+        }
+      ],
+      "next": "Repair ALL listed root/mark fields in the same draft. For absolute path coordinates omit box; for a box-based path divide coordinates by the box width/height and multiply by 100. Keep exact facts and intended geometry."
+    },
+    "error": "[{\"path\":\"marks.0.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.1.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.2.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.3.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.4.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.5.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"}]"
+  },
+  {
+    "id": "U08-3",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "Show a paper fan opening from narrow to wide, then held open. No measured angles; preserve identity of the fan.",
+    "packet": "U08-3",
+    "attempt": 2,
+    "elapsedMs": 12197,
+    "ok": false,
+    "args": {
+      "artboard": {
+        "title": "The fan opens",
+        "summary": "One paper fan unfolds from a narrow silhouette to a wide spread, then is held open. The available sequence cannot deform its shape, so the opening motion is not represented.",
+        "canvas": {
+          "width": 900,
+          "height": 560
+        },
+        "art": {
+          "paper": "#F5F0E6",
+          "ink": "#253C42"
+        },
+        "marks": [
+          {
+            "path": {
+              "id": "fan",
+              "kind": "path",
+              "box": [
+                300,
+                135,
+                300,
+                300
+              ],
+              "commands": [
+                [
+                  "M",
+                  [
+                    50,
+                    100
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    50,
+                    87
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    27,
+                    50
+                  ]
+                ],
+                [
+                  "Q",
+                  [
+                    50,
+                    39
+                  ],
+                  [
+                    73,
+                    50
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    50,
+                    87
+                  ]
+                ],
+                [
+                  "Z"
+                ]
+              ],
+              "stroke": "#B85C46",
+              "strokeWidth": 5
+            }
+          },
+          {
+            "path": {
+              "id": "spine",
+              "kind": "path",
+              "box": [
+                300,
+                135,
+                300,
+                300
+              ],
+              "commands": [
+                [
+                  "M",
+                  [
+                    50,
+                    100
+                  ]
+                ],
+                [
+                  "L",
+                  [
+                    50,
+                    87
+                  ]
+                ]
+              ],
+              "stroke": "#253C42",
+              "strokeWidth": 5
+            }
+          },
+          {
+            "text": {
+              "id": "caption",
+              "kind": "text",
+              "box": [
+                180,
+                475,
+                540,
+                40
+              ],
+              "text": "A paper fan, held open",
+              "size": 24
+            }
+          }
+        ],
+        "sequence": [
+          {
+            "title": "Held open",
+            "show": [
+              "fan",
+              "spine",
+              "caption"
+            ]
+          }
+        ]
+      }
+    },
+    "concept": "The available Story sequence can reveal and shift marks, but it cannot deform one fan from narrow to wide. The original submission therefore cannot show the requested opening motion without pretending that the fan changes shape. The paper fan identity and held-open endpoint are preserved; the opening deformation remains unsupported.",
+    "preflight": {
+      "ok": false,
+      "mode": "story",
+      "issues": [
+        {
+          "path": "marks.0.kind",
+          "code": "operator",
+          "message": "Unknown operator: undefined"
+        },
+        {
+          "path": "marks.1.kind",
+          "code": "operator",
+          "message": "Unknown operator: undefined"
+        },
+        {
+          "path": "marks.2.kind",
+          "code": "operator",
+          "message": "Unknown operator: undefined"
+        }
+      ],
+      "next": "Repair ALL listed root/mark fields in the same draft. For absolute path coordinates omit box; for a box-based path divide coordinates by the box width/height and multiply by 100. Keep exact facts and intended geometry."
+    },
+    "error": "[{\"path\":\"marks.0.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.1.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.2.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"}]"
+  },
+  {
+    "id": "U09-1",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Split 24 illustrative tokens into red and blue. Red integer 0–24 initially 9; blue=24−red. Show total constant.",
+    "packet": "U09-1",
+    "attempt": 2,
+    "elapsedMs": 18145,
+    "ok": true,
+    "args": {
+      "artboard": {
+        "title": "One set, two colors",
+        "summary": "24 illustrative tokens split into red and blue. Initially 9 red and 15 blue; total remains 24 as red ranges from 0 to 24.",
+        "canvas": {
+          "width": 800,
+          "height": 500
+        },
+        "art": {
+          "paper": "#FAF7F0",
+          "ink": "#25313B"
+        },
+        "scenario": {
+          "inputs": [
+            {
+              "id": "red",
+              "label": "Red tokens",
+              "range": [
+                0,
+                24,
+                1,
+                9
+              ]
+            }
+          ],
+          "derive": [
+            {
+              "id": "blue",
+              "label": "Blue tokens",
+              "op": "subtract",
+              "operands": [
+                24,
+                "red"
+              ],
+              "decimals": 0
+            }
+          ],
+          "bind": [
+            {
+              "mark": "redtokens",
+              "value": "red"
+            },
+            {
+              "mark": "bluetokens",
+              "value": "blue"
+            },
+            {
+              "mark": "redlabel",
+              "value": "red",
+              "prefix": "RED · "
+            },
+            {
+              "mark": "bluelabel",
+              "value": "blue",
+              "prefix": "BLUE · "
+            }
+          ]
+        },
+        "marks": [
+          {
+            "id": "title",
+            "kind": "text",
+            "box": [
+              40,
+              24,
+              720,
+              48
+            ],
+            "text": "One set, two colors",
+            "size": 34
+          },
+          {
+            "id": "subtitle",
+            "kind": "text",
+            "box": [
+              40,
+              76,
+              720,
+              32
+            ],
+            "text": "24 tokens · initial split: 9 red + 15 blue",
+            "size": 20
+          },
+          {
+            "id": "redlabel",
+            "kind": "text",
+            "box": [
+              70,
+              144,
+              300,
+              32
+            ],
+            "text": "RED · 9",
+            "size": 26
+          },
+          {
+            "id": "bluelabel",
+            "kind": "text",
+            "box": [
+              430,
+              144,
+              300,
+              32
+            ],
+            "text": "BLUE · 15",
+            "size": 26
+          },
+          {
+            "id": "redpanel",
+            "kind": "rect",
+            "box": [
+              48,
+              190,
+              330,
+              176
+            ],
+            "fill": "#FCE8E5"
+          },
+          {
+            "id": "bluepanel",
+            "kind": "rect",
+            "box": [
+              422,
+              190,
+              330,
+              176
+            ],
+            "fill": "#E6F0FA"
+          },
+          {
+            "id": "redtokens",
+            "kind": "repeat",
+            "label": "Red tokens",
+            "role": "count",
+            "unit": "tokens",
+            "count": 9,
+            "glyph": {
+              "shape": "ellipse"
+            },
+            "arrangement": {
+              "type": "grid",
+              "columns": 3,
+              "stagger": 0.08
+            },
+            "appearance": {
+              "colors": [
+                "#D94B45"
+              ],
+              "colorMode": "cycle",
+              "size": 0.16,
+              "opacity": 1,
+              "rotation": "fixed",
+              "angle": 0,
+              "strokeWidth": 0,
+              "fill": "solid"
+            },
+            "box": [
+              78,
+              212,
+              270,
+              132
+            ]
+          },
+          {
+            "id": "bluetokens",
+            "kind": "repeat",
+            "label": "Blue tokens",
+            "role": "count",
+            "unit": "tokens",
+            "count": 15,
+            "glyph": {
+              "shape": "ellipse"
+            },
+            "arrangement": {
+              "type": "grid",
+              "columns": 5,
+              "stagger": 0
+            },
+            "appearance": {
+              "colors": [
+                "#3976B8"
+              ],
+              "colorMode": "cycle",
+              "size": 0.12,
+              "opacity": 1,
+              "rotation": "fixed",
+              "angle": 0,
+              "strokeWidth": 0,
+              "fill": "solid"
+            },
+            "box": [
+              448,
+              208,
+              278,
+              140
+            ]
+          },
+          {
+            "id": "equation",
+            "kind": "text",
+            "box": [
+              120,
+              390,
+              560,
+              42
+            ],
+            "text": "red + blue = 24",
+            "size": 30
+          },
+          {
+            "id": "range",
+            "kind": "text",
+            "box": [
+              120,
+              438,
+              560,
+              28
+            ],
+            "text": "Red can be 0–24; blue is always 24 − red.",
+            "size": 19
+          }
+        ]
+      }
+    },
+    "concept": "An interactive two-color token split with 24 total. Start at 9 red and 15 blue; as red varies from 0 to 24, blue is always 24 minus red. The original marks used nested mark objects, which triggered the unknown-operator error; this version uses direct marks with kind at the top level.",
+    "preflight": {
+      "ok": true,
+      "mode": "explorer",
+      "route": "artboard",
+      "elementCount": 10,
+      "operators": [
+        "text",
+        "vector",
+        "repeat"
+      ],
+      "warnings": [
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "structure": "[[[\"vector\",null,[{\"op\":\"M\",\"to\":[0,0]},{\"op\":\"L\",\"to\":[100,0]},{\"op\":\"L\",\"to\":[100,100]},{\"op\":\"L\",\"to\":[0,100]},{\"op\":\"Z\"}],null,null,null,null,null,null,null,null,null],2,1,2],[[\"vector\",null,[{\"op\":\"M\",\"to\":[0,0]},{\"op\":\"L\",\"to\":[100,0]},{\"op\":\"L\",\"to\":[100,100]},{\"op\":\"L\",\"to\":[0,100]},{\"op\":\"Z\"}],null,null,null,null,null,null,null,null,null],2,2,2],[[\"repeat\",null,null,null,[\"ellipse\",\"grid\",\"count\"],null,null,null,null,null,null,null],2,1,2],[[\"repeat\",null,null,null,[\"ellipse\",\"grid\",\"count\"],null,null,null,null,null,null,null],2,2,2]]",
+      "next": "Render and inspect the real work. No aesthetic or fact verification is implied."
+    },
+    "version": "0.30.6"
+  },
+  {
+    "id": "U09-2",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Let distance d vary 0–12 km, integer, initially 5; rate fixed CHF 2/km, total=2d. Exact display and visual response.",
+    "packet": "U09-2",
+    "attempt": 2,
+    "elapsedMs": 17856,
+    "ok": false,
+    "args": {
+      "artboard": {
+        "title": "Distance sets the fare",
+        "summary": "Choose a whole-kilometre distance from 0 to 12. At CHF 2 per kilometre, total = 2d; initially 5 km costs CHF 10.",
+        "canvas": {
+          "width": 800,
+          "height": 480
+        },
+        "art": {
+          "paper": "#F6F3EC",
+          "ink": "#173B3A"
+        },
+        "marks": [
+          {
+            "id": "eyebrow",
+            "kind": "text",
+            "box": [
+              52,
+              34,
+              360,
+              28
+            ],
+            "text": "DISTANCE · FIXED RATE",
+            "size": 15
+          },
+          {
+            "id": "title",
+            "kind": "text",
+            "box": [
+              52,
+              72,
+              650,
+              52
+            ],
+            "text": "A clear route to the total",
+            "size": 34
+          },
+          {
+            "id": "panel",
+            "kind": "rect",
+            "box": [
+              52,
+              150,
+              696,
+              260
+            ],
+            "fill": "#FFFFFF"
+          },
+          {
+            "id": "distanceLabel",
+            "kind": "text",
+            "box": [
+              84,
+              178,
+              300,
+              30
+            ],
+            "text": "Distance",
+            "size": 20
+          },
+          {
+            "id": "distanceValue",
+            "kind": "text",
+            "box": [
+              84,
+              218,
+              180,
+              62
+            ],
+            "text": "5 km",
+            "size": 46
+          },
+          {
+            "id": "rate",
+            "kind": "text",
+            "box": [
+              84,
+              300,
+              310,
+              32
+            ],
+            "text": "CHF 2 per kilometre",
+            "size": 20
+          },
+          {
+            "id": "scale",
+            "kind": "path",
+            "box": [
+              84,
+              354,
+              520,
+              6
+            ],
+            "commands": [
+              [
+                "M",
+                [
+                  0,
+                  50
+                ]
+              ],
+              [
+                "L",
+                [
+                  100,
+                  50
+                ]
+              ]
+            ],
+            "stroke": "#B9CAC3",
+            "strokeWidth": 5
+          },
+          {
+            "id": "rangeStart",
+            "kind": "text",
+            "box": [
+              84,
+              372,
+              80,
+              26
+            ],
+            "text": "0 km",
+            "size": 16
+          },
+          {
+            "id": "rangeEnd",
+            "kind": "text",
+            "box": [
+              548,
+              372,
+              80,
+              26
+            ],
+            "text": "12 km",
+            "size": 16
+          },
+          {
+            "id": "totalCard",
+            "kind": "rect",
+            "box": [
+              432,
+              184,
+              280,
+              190
+            ],
+            "fill": "#E7F1EC"
+          },
+          {
+            "id": "totalLabel",
+            "kind": "text",
+            "box": [
+              462,
+              210,
+              220,
+              28
+            ],
+            "text": "Exact total",
+            "size": 18
+          },
+          {
+            "id": "totalValue",
+            "kind": "text",
+            "box": [
+              462,
+              250,
+              220,
+              72
+            ],
+            "text": "CHF 10",
+            "size": 42
+          },
+          {
+            "id": "rule",
+            "kind": "text",
+            "box": [
+              52,
+              430,
+              696,
+              30
+            ],
+            "text": "Every additional kilometre adds CHF 2.",
+            "size": 17
+          }
+        ],
+        "scenario": {
+          "inputs": [
+            {
+              "id": "distance",
+              "label": "Distance (km)",
+              "range": [
+                0,
+                12,
+                1,
+                5
+              ]
+            }
+          ],
+          "derive": [
+            {
+              "id": "total",
+              "label": "Total (CHF)",
+              "op": "multiply",
+              "operands": [
+                "distance",
+                2
+              ],
+              "decimals": 0
+            }
+          ],
+          "bind": [
+            {
+              "mark": "distanceValue",
+              "value": "distance",
+              "suffix": " km"
+            },
+            {
+              "mark": "totalValue",
+              "value": "total",
+              "prefix": "CHF "
+            }
+          ]
+        }
+      }
+    },
+    "concept": "A compact fare calculator: an integer distance control spans 0–12 km and starts at 5 km; the exact total updates as distance × CHF 2, starting at CHF 10. The original failed because each mark wrapped its syntax in a type-named object; use flat mark objects with kind and properties instead.",
+    "preflight": {
+      "ok": false,
+      "mode": "explorer",
+      "issues": [
+        {
+          "path": "marks.6.box.3",
+          "code": "too_small",
+          "message": "Too small: expected number to be >=8",
+          "markId": "scale"
+        }
+      ],
+      "next": "Repair ALL listed root/mark fields in the same draft. For absolute path coordinates omit box; for a box-based path divide coordinates by the box width/height and multiply by 100. Keep exact facts and intended geometry."
+    },
+    "error": "[{\"path\":\"marks.6.box.3\",\"code\":\"too_small\",\"message\":\"Too small: expected number to be >=8\",\"markId\":\"scale\"}]"
+  },
+  {
+    "id": "U09-3",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Select number of rows 1–6, initially 3, of 4 chairs each. Total=4×rows, exact changing count.",
+    "packet": "U09-3",
+    "attempt": 2,
+    "elapsedMs": 14891,
+    "ok": false,
+    "args": {
+      "artboard": {
+        "title": "Chair plan",
+        "summary": "Select 1–6 rows of four chairs each. Starts at 3 rows; total chairs equals exactly 4 × rows and updates with the selection.",
+        "canvas": {
+          "width": 720,
+          "height": 480
+        },
+        "art": {
+          "paper": "#F4F0E6",
+          "ink": "#24383A"
+        },
+        "marks": [
+          {
+            "rect": {
+              "id": "panel",
+              "kind": "rect",
+              "box": [
+                36,
+                32,
+                648,
+                416
+              ],
+              "fill": "#E8E2D4"
+            }
+          },
+          {
+            "text": {
+              "id": "eyebrow",
+              "kind": "text",
+              "box": [
+                72,
+                60,
+                440,
+                34
+              ],
+              "text": "SEATING PLAN  /  FOUR PER ROW",
+              "size": 18
+            }
+          },
+          {
+            "text": {
+              "id": "headline",
+              "kind": "text",
+              "box": [
+                72,
+                104,
+                400,
+                52
+              ],
+              "text": "Choose your rows",
+              "size": 34
+            }
+          },
+          {
+            "text": {
+              "id": "rowlabel",
+              "kind": "text",
+              "box": [
+                72,
+                180,
+                180,
+                34
+              ],
+              "text": "Rows selected",
+              "size": 20
+            }
+          },
+          {
+            "count": {
+              "id": "rows",
+              "kind": "count",
+              "box": [
+                72,
+                220,
+                170,
+                150
+              ],
+              "label": "Rows",
+              "unit": "rows",
+              "count": 3,
+              "color": "#386C77"
+            }
+          },
+          {
+            "text": {
+              "id": "multiplier",
+              "kind": "text",
+              "box": [
+                270,
+                265,
+                90,
+                42
+              ],
+              "text": "× 4 =",
+              "size": 28
+            }
+          },
+          {
+            "count": {
+              "id": "total",
+              "kind": "count",
+              "box": [
+                390,
+                220,
+                190,
+                150
+              ],
+              "label": "Total chairs",
+              "unit": "chairs",
+              "count": 12,
+              "color": "#C66B45"
+            }
+          },
+          {
+            "text": {
+              "id": "rangehint",
+              "kind": "text",
+              "box": [
+                72,
+                390,
+                480,
+                28
+              ],
+              "text": "Select from 1 to 6 rows · four chairs in every row",
+              "size": 18
+            }
+          }
+        ],
+        "scenario": {
+          "inputs": [
+            {
+              "id": "rowsInput",
+              "label": "Number of rows (1–6)",
+              "range": [
+                1,
+                6,
+                1,
+                3
+              ]
+            }
+          ],
+          "derive": [
+            {
+              "id": "chairTotal",
+              "label": "Total chairs (4 × rows)",
+              "op": "multiply",
+              "operands": [
+                "rowsInput",
+                4
+              ],
+              "decimals": 0
+            }
+          ],
+          "bind": [
+            {
+              "mark": "rows",
+              "value": "rowsInput"
+            },
+            {
+              "mark": "total",
+              "value": "chairTotal"
+            }
+          ]
+        }
+      }
+    },
+    "concept": "A seating-plan selector with 1–6 rows of four chairs, initially 3; the displayed total updates exactly as 4 × rows. Preserves the supplied facts and fixes the invalid mark wrappers by making each mark’s type the top-level key.",
+    "preflight": {
+      "ok": false,
+      "mode": "explorer",
+      "issues": [
+        {
+          "path": "marks.0.kind",
+          "code": "operator",
+          "message": "Unknown operator: undefined"
+        },
+        {
+          "path": "marks.1.kind",
+          "code": "operator",
+          "message": "Unknown operator: undefined"
+        },
+        {
+          "path": "marks.2.kind",
+          "code": "operator",
+          "message": "Unknown operator: undefined"
+        },
+        {
+          "path": "marks.3.kind",
+          "code": "operator",
+          "message": "Unknown operator: undefined"
+        },
+        {
+          "path": "marks.4.kind",
+          "code": "operator",
+          "message": "Unknown operator: undefined"
+        },
+        {
+          "path": "marks.5.kind",
+          "code": "operator",
+          "message": "Unknown operator: undefined"
+        },
+        {
+          "path": "marks.6.kind",
+          "code": "operator",
+          "message": "Unknown operator: undefined"
+        },
+        {
+          "path": "marks.7.kind",
+          "code": "operator",
+          "message": "Unknown operator: undefined"
+        }
+      ],
+      "next": "Repair ALL listed root/mark fields in the same draft. For absolute path coordinates omit box; for a box-based path divide coordinates by the box width/height and multiply by 100. Keep exact facts and intended geometry."
+    },
+    "error": "[{\"path\":\"marks.0.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.1.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.2.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.3.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.4.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.5.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.6.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"},{\"path\":\"marks.7.kind\",\"code\":\"operator\",\"message\":\"Unknown operator: undefined\"}]"
+  }
+]
