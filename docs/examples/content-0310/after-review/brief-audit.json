@@ -1,0 +1,258 @@
+{
+  "artboard": {
+    "title": "Read the audit correctly",
+    "summary": "Illustrative checks, not a production-readiness score.",
+    "canvas": {
+      "width": 960,
+      "height": 720
+    },
+    "art": {
+      "paper": "#F4F1E9",
+      "ink": "#18343D"
+    },
+    "sources": [
+      {
+        "id": "given",
+        "label": "Illustrative supplied passage",
+        "excerpt": "Example audit: 18 of 30 checks passed, 8 were blocked by authorization, and 4 failed. Blocked checks are not passes or failures. No production readiness conclusion can be drawn."
+      }
+    ],
+    "datasets": [
+      {
+        "id": "checks",
+        "type": "series",
+        "label": "Illustrative checks",
+        "unit": "checks",
+        "status": "illustrative",
+        "rows": [
+          {
+            "id": "passed",
+            "label": "Passed",
+            "value": 18,
+            "refs": [
+              "given"
+            ]
+          },
+          {
+            "id": "blocked",
+            "label": "Blocked",
+            "value": 8,
+            "refs": [
+              "given"
+            ]
+          },
+          {
+            "id": "failed",
+            "label": "Failed",
+            "value": 4,
+            "refs": [
+              "given"
+            ]
+          }
+        ]
+      }
+    ],
+    "marks": [
+      {
+        "id": "title",
+        "kind": "text",
+        "box": [
+          38,
+          25,
+          884,
+          60
+        ],
+        "text": "18 of 30 checks passed",
+        "size": 43,
+        "refs": [
+          "given"
+        ],
+        "weight": "bold"
+      },
+      {
+        "id": "sub",
+        "kind": "text",
+        "box": [
+          40,
+          90,
+          880,
+          45
+        ],
+        "text": "Illustrative audit · 8 blocked by authorization",
+        "size": 26,
+        "refs": [
+          "given"
+        ],
+        "color": "#286E71"
+      },
+      {
+        "id": "marks",
+        "kind": "dataArt",
+        "box": [
+          48,
+          150,
+          864,
+          390
+        ],
+        "label": "Every mark is one check",
+        "dataset": "checks",
+        "mapping": "particle_count",
+        "colors": [
+          "#286E71",
+          "#B78450",
+          "#99522F"
+        ],
+        "layout": "grid",
+        "refs": [
+          "given"
+        ]
+      },
+      {
+        "id": "caveat",
+        "kind": "text",
+        "box": [
+          45,
+          570,
+          870,
+          80
+        ],
+        "text": "No production readiness conclusion can be drawn.",
+        "size": 30,
+        "refs": [
+          "given"
+        ],
+        "weight": "bold"
+      },
+      {
+        "id": "foot",
+        "kind": "text",
+        "box": [
+          45,
+          665,
+          860,
+          32
+        ],
+        "text": "Blocked checks are not passes or failures.",
+        "size": 22,
+        "refs": [
+          "given"
+        ]
+      }
+    ],
+    "content": {
+      "question": "What does this audit establish, and what does it not?",
+      "audience": "Nontechnical reader",
+      "takeaway": "main",
+      "claims": [
+        {
+          "id": "main",
+          "evidence": {
+            "kind": "text",
+            "mark": "title"
+          }
+        },
+        {
+          "id": "caveat",
+          "evidence": {
+            "kind": "text",
+            "mark": "caveat"
+          }
+        },
+        {
+          "id": "blockedmeaning",
+          "evidence": {
+            "kind": "text",
+            "mark": "foot"
+          }
+        },
+        {
+          "id": "reason",
+          "evidence": {
+            "kind": "text",
+            "mark": "sub"
+          }
+        },
+        {
+          "id": "passed",
+          "evidence": {
+            "kind": "quantity",
+            "mark": "marks",
+            "dataset": "checks",
+            "row": "passed",
+            "value": 18,
+            "unit": "checks",
+            "status": "illustrative"
+          }
+        },
+        {
+          "id": "blocked",
+          "evidence": {
+            "kind": "quantity",
+            "mark": "marks",
+            "dataset": "checks",
+            "row": "blocked",
+            "value": 8,
+            "unit": "checks",
+            "status": "illustrative"
+          }
+        },
+        {
+          "id": "failed",
+          "evidence": {
+            "kind": "quantity",
+            "mark": "marks",
+            "dataset": "checks",
+            "row": "failed",
+            "value": 4,
+            "unit": "checks",
+            "status": "illustrative"
+          }
+        }
+      ],
+      "sourceFacts": [
+        {
+          "source": "given",
+          "quote": "18 of 30 checks passed",
+          "importance": "essential",
+          "claims": [
+            "main",
+            "passed"
+          ]
+        },
+        {
+          "source": "given",
+          "quote": "8 were blocked by authorization",
+          "importance": "essential",
+          "claims": [
+            "blocked",
+            "reason"
+          ]
+        },
+        {
+          "source": "given",
+          "quote": "4 failed",
+          "importance": "essential",
+          "claims": [
+            "failed"
+          ]
+        },
+        {
+          "source": "given",
+          "quote": "Blocked checks are not passes or failures.",
+          "importance": "essential",
+          "claims": [
+            "blockedmeaning"
+          ]
+        },
+        {
+          "source": "given",
+          "quote": "No production readiness conclusion can be drawn.",
+          "importance": "essential",
+          "claims": [
+            "caveat"
+          ]
+        }
+      ]
+    }
+  }
+}

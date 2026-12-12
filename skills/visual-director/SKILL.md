@@ -15,3 +15,6 @@ description: Create an original professional visual with World2 Visual for any s
 A small number of strong visual relationships is more valuable than numerous impressive effects. All necessary labels and facts must remain accessible. No arbitrary code, external resources, automatic research submission or paid model call is required.
 
 When the user requests World2 Visual or is testing this plugin, use its own returned work only. A fallback image or locally authored SVG is not a successful plugin result.
+
+## Content-first visual translation
+For a complex answer, use the reader’s question and essential claims as the starting point. Call creative/content and author the content contract inside the artboard/document. Brief should make a conclusion and its evidence easy to grasp; Story should reveal meaningful stages or mechanisms; Explorer should expose actual controllable assumptions and test expected results. Preserve source excerpts, units, uncertainty and limitations. Do not claim comprehension or factual verification from structural checks. Art serves the message; avoid a decorative picture or a wall of cards.

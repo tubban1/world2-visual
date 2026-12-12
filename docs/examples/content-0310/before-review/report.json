@@ -1,0 +1,320 @@
+[
+  {
+    "id": "brief-audit",
+    "mode": "brief",
+    "source": "Example audit: 18 of 30 checks passed, 8 were blocked by authorization, and 4 failed. Blocked checks are not passes or failures. No production readiness conclusion can be drawn.",
+    "report": {
+      "scope": "authored claim-to-mark traceability and declared scenario checks; not independent fact, pixel, or comprehension verification",
+      "claimCount": 6,
+      "takeaway": "main",
+      "claims": [
+        {
+          "id": "main",
+          "mark": "title",
+          "kind": "text"
+        },
+        {
+          "id": "caveat",
+          "mark": "caveat",
+          "kind": "text"
+        },
+        {
+          "id": "blockedmeaning",
+          "mark": "foot",
+          "kind": "text"
+        },
+        {
+          "id": "passed",
+          "mark": "marks",
+          "kind": "quantity"
+        },
+        {
+          "id": "blocked",
+          "mark": "marks",
+          "kind": "quantity"
+        },
+        {
+          "id": "failed",
+          "mark": "marks",
+          "kind": "quantity"
+        }
+      ],
+      "beats": [],
+      "cases": []
+    },
+    "warnings": [],
+    "states": [
+      {
+        "count": 30
+      }
+    ],
+    "errors": []
+  },
+  {
+    "id": "story-solar",
+    "mode": "story",
+    "source": "Simplified illustrative solar system: sunlight supplies solar panels during the day. Electricity serves a household load first. Surplus can charge a battery; later the battery can supply the load. Losses and power limits are omitted; no efficiency is specified.",
+    "report": {
+      "scope": "authored claim-to-mark traceability and declared scenario checks; not independent fact, pixel, or comprehension verification",
+      "claimCount": 6,
+      "takeaway": "main",
+      "claims": [
+        {
+          "id": "main",
+          "mark": "title",
+          "kind": "text"
+        },
+        {
+          "id": "generation",
+          "mark": "day",
+          "kind": "text"
+        },
+        {
+          "id": "load",
+          "mark": "load",
+          "kind": "text"
+        },
+        {
+          "id": "charge",
+          "mark": "charge",
+          "kind": "text"
+        },
+        {
+          "id": "night",
+          "mark": "night",
+          "kind": "text"
+        },
+        {
+          "id": "limit",
+          "mark": "caveat",
+          "kind": "text"
+        }
+      ],
+      "beats": [
+        {
+          "step": 0,
+          "claims": [
+            "main",
+            "generation",
+            "limit"
+          ]
+        },
+        {
+          "step": 1,
+          "claims": [
+            "main",
+            "load",
+            "limit"
+          ]
+        },
+        {
+          "step": 2,
+          "claims": [
+            "main",
+            "charge",
+            "limit"
+          ]
+        },
+        {
+          "step": 3,
+          "claims": [
+            "main",
+            "night",
+            "limit"
+          ]
+        }
+      ],
+      "cases": []
+    },
+    "warnings": [],
+    "states": [
+      {
+        "step": 0,
+        "show": [
+          "title",
+          "panel",
+          "pname",
+          "homebody",
+          "roof",
+          "hname",
+          "battery",
+          "bname",
+          "caveat",
+          "day",
+          "sun",
+          "ray"
+        ]
+      },
+      {
+        "step": 1,
+        "show": [
+          "title",
+          "panel",
+          "pname",
+          "homebody",
+          "roof",
+          "hname",
+          "battery",
+          "bname",
+          "caveat",
+          "load",
+          "sun",
+          "ray",
+          "tohome",
+          "headhome"
+        ]
+      },
+      {
+        "step": 2,
+        "show": [
+          "title",
+          "panel",
+          "pname",
+          "homebody",
+          "roof",
+          "hname",
+          "battery",
+          "bname",
+          "caveat",
+          "charge",
+          "sun",
+          "ray",
+          "tohome",
+          "headhome",
+          "tostore",
+          "headstore",
+          "chargefill"
+        ]
+      },
+      {
+        "step": 3,
+        "show": [
+          "title",
+          "panel",
+          "pname",
+          "homebody",
+          "roof",
+          "hname",
+          "battery",
+          "bname",
+          "caveat",
+          "night",
+          "chargefill",
+          "fromstore",
+          "headnight"
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "id": "explorer-cash",
+    "mode": "explorer",
+    "source": "Illustrative cash-flow model, not actual financial results. Starting cash is 40 CHF. Inflows start at 100 CHF, outflows at 70 CHF. Ending cash = starting cash + inflows − outflows. Test alternative inflows and outflows; no tax or timing assumptions are modeled.",
+    "report": {
+      "scope": "authored claim-to-mark traceability and declared scenario checks; not independent fact, pixel, or comprehension verification",
+      "claimCount": 3,
+      "takeaway": "main",
+      "claims": [
+        {
+          "id": "main",
+          "mark": "title",
+          "kind": "text"
+        },
+        {
+          "id": "equation",
+          "mark": "equation",
+          "kind": "text"
+        },
+        {
+          "id": "limit",
+          "mark": "limit",
+          "kind": "text"
+        }
+      ],
+      "beats": [],
+      "cases": [
+        {
+          "inputs": {
+            "i": 100,
+            "o": 70
+          },
+          "expected": {
+            "ending": 70
+          },
+          "projectedMarks": 5
+        },
+        {
+          "inputs": {
+            "i": 0,
+            "o": 70
+          },
+          "expected": {
+            "ending": -30
+          },
+          "projectedMarks": 5
+        },
+        {
+          "inputs": {
+            "i": 100,
+            "o": 150
+          },
+          "expected": {
+            "ending": -10
+          },
+          "projectedMarks": 5
+        },
+        {
+          "inputs": {
+            "i": 150,
+            "o": 70
+          },
+          "expected": {
+            "ending": 120
+          },
+          "projectedMarks": 5
+        }
+      ]
+    },
+    "warnings": [],
+    "states": [
+      {
+        "inputs": {
+          "i": 100,
+          "o": 70
+        },
+        "expected": {
+          "ending": 70
+        }
+      },
+      {
+        "inputs": {
+          "i": 0,
+          "o": 70
+        },
+        "expected": {
+          "ending": -30
+        }
+      },
+      {
+        "inputs": {
+          "i": 100,
+          "o": 150
+        },
+        "expected": {
+          "ending": -10
+        }
+      },
+      {
+        "inputs": {
+          "i": 150,
+          "o": 70
+        },
+        "expected": {
+          "ending": 120
+        }
+      }
+    ],
+    "errors": []
+  }
+]

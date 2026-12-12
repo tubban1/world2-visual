@@ -1,0 +1,240 @@
+{
+  "version": "0.31.0",
+  "scope": "Fresh independent Codex CLI sessions; three unseen content tasks with explicit content-contract instruction; not public ChatGPT host or comprehension study.",
+  "results": [
+    {
+      "id": "new-brief",
+      "mode": "brief",
+      "request": "Turn the following fictional operational report into a visual brief for a nontechnical manager. There were 20 service requests. 12 were resolved, 5 await customer information, and 3 remain open for technical investigation. Waiting for information is not a technical failure. The report contains no resolution-time data. Show the important distinction and exact counts; do not infer response speed.",
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        }
+      ],
+      "ok": false
+    },
+    {
+      "id": "new-explorer",
+      "mode": "explorer",
+      "request": "Create an interactive visual explanation using this illustrative model: a tank starts with 30 litres of water; a user can adjust addition from 0 to 40 litres and withdrawal from 0 to 20 litres in whole litres. Start with addition 10 and withdrawal 5. Remaining water = 30 + addition - withdrawal. Assume no leaks, and do not invent capacity. Show current inputs and remaining amount, with useful actual visual feedback.",
+      "exit": {
+        "code": null,
+        "signal": "SIGTERM"
+      },
+      "timeout": true,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "content",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "review",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "artboard-mark:dataArt",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        }
+      ],
+      "ok": false
+    },
+    {
+      "id": "new-story",
+      "mode": "story",
+      "request": "Make a short visual explanation for a learner using only this illustrative process: rain falling onto a permeable garden can infiltrate soil; water not absorbed may run toward a drain. The amount depends on soil and rainfall. Do not invent percentages. Reveal the two distinct paths and make clear that neither quantity is given.",
+      "exit": {
+        "code": null,
+        "signal": "SIGTERM"
+      },
+      "timeout": true,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "content",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        }
+      ],
+      "ok": false
+    }
+  ]
+}

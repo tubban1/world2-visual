@@ -1,0 +1,22 @@
+## Findings
+
+1. **High — Explorer render shows a result without its inputs.**
+   **Location:** `lib/content-contract.mjs:66–77`; Explorer fixture cases in `test/fixtures/content-first.mjs`.
+   **Repro:** The attached `explorer-cash-case-2.png` shows ending cash **−30 CHF**, which is correct for inflows 0 and outflows 70. But the image does not show those inputs; the supplied passage instead gives the starting scenario as 100 and 70, which yields **70 CHF**. The report records both inputs and expected outputs, but does not require the displayed work to expose which case produced a result.
+   **Fix:** For each declared case, require the projected work or its visible companion text to identify the active input values alongside derived results. Ensure the initial render shows the initial case, or label an alternative scenario clearly.
+
+2. **Medium — Brief omits the stated reason checks were blocked.**
+   **Location:** `test/fixtures/content-first.mjs`, `example1` and the audit marks/claims.
+   **Repro:** The supplied passage says 8 checks “were blocked by authorization.” The attached `brief-audit-main.png` displays the count and says blocked checks are neither passes nor failures, but gives no reason. Its report still passes because all declared claims are traceable; the contract does not check whether material facts from the source were omitted.
+   **Fix:** Add the reason as a visible claim, or explicitly identify source facts that may be omitted. Keep the report’s scope clear: it verifies declared claims, not completeness.
+
+3. **Medium — Story relationship is communicated partly by unlabeled arrows.**
+   **Location:** `test/fixtures/content-first.mjs`, `energy.marks` and `energy.sequence`; `lib/content-contract.mjs:42–47`.
+   **Repro:** In the attached solar image, arrows show panels pointing to both household and battery. The step says surplus charges the battery, but the arrows themselves are unlabeled; the source says household load is served first and only surplus charges storage. The actual image supports that reading through its step text, but could also be read as two simultaneous, unqualified flows. Relation evidence cannot guard this: it only accepts labeled edges in board/space engine graphs.
+   **Fix:** Label the arrows with “load first” and “surplus,” or add the directed relationships to a supported graph representation and trace them as relation claims.
+
+## Observed versus inferred
+
+The pixel observations above come from the three attached renders. The Explorer inputs and expected results come from the fixture and evidence report; the claim that the render omits its active inputs is a comparison of those materials. I did not infer unseen Story frames from the supplied step-2 image.
+
+The schema bounds individual content fields and collections (`content-contract.mjs:5–15`; `composition.mjs:51–52`), and `portableFromPresentation` carries the document forward, including its content (`lib/delivery.mjs:5`). These are useful safeguards, but bounded input and portable source excerpts do not establish that the visual preserved every material fact.

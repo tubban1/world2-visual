@@ -1,0 +1,693 @@
+{
+  "artboard": {
+    "title": "How stored solar energy reaches a home",
+    "summary": "Simplified causal process; no efficiency or flow quantity specified.",
+    "canvas": {
+      "width": 960,
+      "height": 720
+    },
+    "art": {
+      "paper": "#F4F1E9",
+      "ink": "#18343D"
+    },
+    "sources": [
+      {
+        "id": "given",
+        "label": "Illustrative supplied passage",
+        "excerpt": "Simplified illustrative solar system: sunlight supplies solar panels during the day. Electricity serves a household load first. Surplus can charge a battery; later the battery can supply the load. Losses and power limits are omitted; no efficiency is specified."
+      }
+    ],
+    "marks": [
+      {
+        "id": "title",
+        "kind": "text",
+        "box": [
+          40,
+          25,
+          880,
+          55
+        ],
+        "text": "Solar energy can be stored for later",
+        "size": 38,
+        "refs": [
+          "given"
+        ],
+        "weight": "bold"
+      },
+      {
+        "id": "day",
+        "kind": "text",
+        "box": [
+          42,
+          105,
+          870,
+          42
+        ],
+        "text": "1 · Sunlight supplies the panels",
+        "size": 30,
+        "refs": [
+          "given"
+        ]
+      },
+      {
+        "id": "load",
+        "kind": "text",
+        "box": [
+          42,
+          105,
+          870,
+          42
+        ],
+        "text": "2 · Serve the household load first",
+        "size": 30,
+        "refs": [
+          "given"
+        ]
+      },
+      {
+        "id": "charge",
+        "kind": "text",
+        "box": [
+          42,
+          105,
+          870,
+          42
+        ],
+        "text": "3 · Surplus can charge the battery",
+        "size": 30,
+        "refs": [
+          "given"
+        ]
+      },
+      {
+        "id": "night",
+        "kind": "text",
+        "box": [
+          42,
+          105,
+          870,
+          42
+        ],
+        "text": "4 · Battery can supply the load later",
+        "size": 30,
+        "refs": [
+          "given"
+        ]
+      },
+      {
+        "id": "sun",
+        "kind": "ellipse",
+        "box": [
+          90,
+          225,
+          120,
+          120
+        ],
+        "fill": "#DDB16B"
+      },
+      {
+        "id": "panel",
+        "kind": "sceneGroup",
+        "box": [
+          276,
+          240,
+          180,
+          155
+        ],
+        "label": "Solar panels",
+        "parts": [
+          {
+            "id": "panel",
+            "kind": "rect",
+            "role": "object",
+            "box": [
+              5,
+              10,
+              90,
+              75
+            ],
+            "gradient": {
+              "colors": [
+                "#285C66",
+                "#193E51"
+              ],
+              "angle": 35
+            },
+            "radius": 4
+          },
+          {
+            "id": "grid0",
+            "kind": "rect",
+            "role": "object",
+            "box": [
+              10,
+              17,
+              2,
+              61
+            ],
+            "color": "#D3E1D8"
+          },
+          {
+            "id": "grid1",
+            "kind": "rect",
+            "role": "object",
+            "box": [
+              38,
+              17,
+              2,
+              61
+            ],
+            "color": "#D3E1D8"
+          },
+          {
+            "id": "grid2",
+            "kind": "rect",
+            "role": "object",
+            "box": [
+              66,
+              17,
+              2,
+              61
+            ],
+            "color": "#D3E1D8"
+          }
+        ]
+      },
+      {
+        "id": "homebody",
+        "kind": "rect",
+        "box": [
+          690,
+          275,
+          170,
+          130
+        ],
+        "fill": "#A4C3B7"
+      },
+      {
+        "id": "roof",
+        "kind": "path",
+        "points": [
+          [
+            670,
+            278
+          ],
+          [
+            775,
+            200
+          ],
+          [
+            880,
+            278
+          ]
+        ],
+        "closed": true,
+        "fill": "#286E71"
+      },
+      {
+        "id": "battery",
+        "kind": "rect",
+        "box": [
+          275,
+          490,
+          175,
+          120
+        ],
+        "fill": "#C1C8B9"
+      },
+      {
+        "id": "chargefill",
+        "kind": "rect",
+        "box": [
+          294,
+          513,
+          110,
+          72
+        ],
+        "fill": "#286E71"
+      },
+      {
+        "id": "ray",
+        "kind": "path",
+        "points": [
+          [
+            212,
+            285
+          ],
+          [
+            271,
+            285
+          ]
+        ],
+        "stroke": "#C28742",
+        "strokeWidth": 6
+      },
+      {
+        "kind": "native",
+        "element": {
+          "id": "tohome",
+          "kind": "path",
+          "x": 457,
+          "y": 306,
+          "w": 233,
+          "h": 8,
+          "points": [
+            [
+              0,
+              50
+            ],
+            [
+              100,
+              50
+            ]
+          ],
+          "arrow": true,
+          "tone": "green",
+          "refs": [
+            "given"
+          ]
+        }
+      },
+      {
+        "kind": "native",
+        "element": {
+          "id": "tostore",
+          "kind": "path",
+          "x": 450,
+          "y": 370,
+          "w": 50,
+          "h": 180,
+          "points": [
+            [
+              12,
+              0
+            ],
+            [
+              100,
+              0
+            ],
+            [
+              100,
+              100
+            ],
+            [
+              0,
+              100
+            ]
+          ],
+          "arrow": true,
+          "tone": "green",
+          "refs": [
+            "given"
+          ]
+        }
+      },
+      {
+        "kind": "native",
+        "element": {
+          "id": "fromstore",
+          "kind": "path",
+          "x": 450,
+          "y": 405,
+          "w": 325,
+          "h": 145,
+          "points": [
+            [
+              0,
+              100
+            ],
+            [
+              100,
+              100
+            ],
+            [
+              100,
+              0
+            ]
+          ],
+          "arrow": true,
+          "tone": "amber",
+          "refs": [
+            "given"
+          ]
+        }
+      },
+      {
+        "id": "loadlabel",
+        "kind": "text",
+        "box": [
+          490,
+          267,
+          195,
+          32
+        ],
+        "text": "Load first",
+        "size": 24,
+        "refs": [
+          "given"
+        ],
+        "color": "#286E71"
+      },
+      {
+        "id": "surpluslabel",
+        "kind": "text",
+        "box": [
+          508,
+          430,
+          175,
+          35
+        ],
+        "text": "Surplus",
+        "size": 24,
+        "refs": [
+          "given"
+        ],
+        "color": "#286E71"
+      },
+      {
+        "id": "laterlabel",
+        "kind": "text",
+        "box": [
+          560,
+          565,
+          200,
+          35
+        ],
+        "text": "Stored energy",
+        "size": 24,
+        "refs": [
+          "given"
+        ],
+        "color": "#99522F"
+      },
+      {
+        "id": "pname",
+        "kind": "text",
+        "box": [
+          268,
+          404,
+          190,
+          45
+        ],
+        "text": "Panels",
+        "size": 24,
+        "refs": [
+          "given"
+        ],
+        "align": "center"
+      },
+      {
+        "id": "hname",
+        "kind": "text",
+        "box": [
+          680,
+          165,
+          190,
+          35
+        ],
+        "text": "Household",
+        "size": 24,
+        "refs": [
+          "given"
+        ],
+        "align": "center"
+      },
+      {
+        "id": "bname",
+        "kind": "text",
+        "box": [
+          254,
+          625,
+          225,
+          42
+        ],
+        "text": "Battery",
+        "size": 24,
+        "refs": [
+          "given"
+        ],
+        "align": "center"
+      },
+      {
+        "id": "caveat",
+        "kind": "text",
+        "box": [
+          498,
+          638,
+          430,
+          65
+        ],
+        "text": "Illustrative · losses and power limits omitted",
+        "size": 21,
+        "refs": [
+          "given"
+        ],
+        "color": "#99522F"
+      }
+    ],
+    "sequence": [
+      {
+        "title": "Generation",
+        "show": [
+          "title",
+          "panel",
+          "pname",
+          "homebody",
+          "roof",
+          "hname",
+          "battery",
+          "bname",
+          "caveat",
+          "day",
+          "sun",
+          "ray"
+        ]
+      },
+      {
+        "title": "Use",
+        "show": [
+          "title",
+          "panel",
+          "pname",
+          "homebody",
+          "roof",
+          "hname",
+          "battery",
+          "bname",
+          "caveat",
+          "load",
+          "sun",
+          "ray",
+          "tohome",
+          "loadlabel"
+        ]
+      },
+      {
+        "title": "Store surplus",
+        "show": [
+          "title",
+          "panel",
+          "pname",
+          "homebody",
+          "roof",
+          "hname",
+          "battery",
+          "bname",
+          "caveat",
+          "charge",
+          "sun",
+          "ray",
+          "tohome",
+          "loadlabel",
+          "tostore",
+          "surpluslabel",
+          "chargefill"
+        ]
+      },
+      {
+        "title": "Use later",
+        "show": [
+          "title",
+          "panel",
+          "pname",
+          "homebody",
+          "roof",
+          "hname",
+          "battery",
+          "bname",
+          "caveat",
+          "night",
+          "chargefill",
+          "fromstore",
+          "laterlabel"
+        ]
+      }
+    ],
+    "content": {
+      "question": "How does surplus daytime energy reach a household later?",
+      "audience": "General reader",
+      "takeaway": "main",
+      "claims": [
+        {
+          "id": "main",
+          "evidence": {
+            "kind": "text",
+            "mark": "title"
+          }
+        },
+        {
+          "id": "generation",
+          "evidence": {
+            "kind": "text",
+            "mark": "day"
+          }
+        },
+        {
+          "id": "load",
+          "evidence": {
+            "kind": "text",
+            "mark": "load"
+          }
+        },
+        {
+          "id": "charge",
+          "evidence": {
+            "kind": "text",
+            "mark": "charge"
+          }
+        },
+        {
+          "id": "night",
+          "evidence": {
+            "kind": "text",
+            "mark": "night"
+          }
+        },
+        {
+          "id": "limit",
+          "evidence": {
+            "kind": "text",
+            "mark": "caveat"
+          }
+        },
+        {
+          "id": "loadflow",
+          "evidence": {
+            "kind": "flow",
+            "mark": "tohome",
+            "fromMark": "panel",
+            "toMark": "homebody",
+            "labelMark": "loadlabel",
+            "label": "Load first"
+          }
+        },
+        {
+          "id": "surplusflow",
+          "evidence": {
+            "kind": "flow",
+            "mark": "tostore",
+            "fromMark": "panel",
+            "toMark": "battery",
+            "labelMark": "surpluslabel",
+            "label": "Surplus"
+          }
+        },
+        {
+          "id": "laterflow",
+          "evidence": {
+            "kind": "flow",
+            "mark": "fromstore",
+            "fromMark": "battery",
+            "toMark": "homebody",
+            "labelMark": "laterlabel",
+            "label": "Stored energy"
+          }
+        }
+      ],
+      "beats": [
+        {
+          "step": 0,
+          "claims": [
+            "main",
+            "generation",
+            "limit"
+          ]
+        },
+        {
+          "step": 1,
+          "claims": [
+            "main",
+            "load",
+            "limit",
+            "loadflow"
+          ]
+        },
+        {
+          "step": 2,
+          "claims": [
+            "main",
+            "charge",
+            "limit",
+            "loadflow",
+            "surplusflow"
+          ]
+        },
+        {
+          "step": 3,
+          "claims": [
+            "main",
+            "night",
+            "limit",
+            "laterflow"
+          ]
+        }
+      ],
+      "sourceFacts": [
+        {
+          "source": "given",
+          "quote": "sunlight supplies solar panels during the day",
+          "importance": "essential",
+          "claims": [
+            "generation"
+          ]
+        },
+        {
+          "source": "given",
+          "quote": "Electricity serves a household load first.",
+          "importance": "essential",
+          "claims": [
+            "load",
+            "loadflow"
+          ]
+        },
+        {
+          "source": "given",
+          "quote": "Surplus can charge a battery; later the battery can supply the load.",
+          "importance": "essential",
+          "claims": [
+            "main",
+            "charge",
+            "night",
+            "surplusflow",
+            "laterflow"
+          ]
+        },
+        {
+          "source": "given",
+          "quote": "Losses and power limits are omitted",
+          "importance": "essential",
+          "claims": [
+            "limit"
+          ]
+        },
+        {
+          "source": "given",
+          "quote": "no efficiency is specified",
+          "importance": "supporting",
+          "claims": [],
+          "omission": "No efficiency number or rate is shown."
+        }
+      ]
+    }
+  }
+}

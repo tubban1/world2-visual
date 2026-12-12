@@ -1,0 +1,438 @@
+[
+  {
+    "id": "brief-audit",
+    "mode": "brief",
+    "source": "Example audit: 18 of 30 checks passed, 8 were blocked by authorization, and 4 failed. Blocked checks are not passes or failures. No production readiness conclusion can be drawn.",
+    "report": {
+      "scope": "authored claim-to-mark traceability and declared scenario checks; not independent fact, pixel, or comprehension verification",
+      "claimCount": 7,
+      "declaredSourceFacts": 5,
+      "declaredSupportingOmissions": 0,
+      "takeaway": "main",
+      "claims": [
+        {
+          "id": "main",
+          "mark": "title",
+          "kind": "text",
+          "sources": [
+            "given"
+          ]
+        },
+        {
+          "id": "caveat",
+          "mark": "caveat",
+          "kind": "text",
+          "sources": [
+            "given"
+          ]
+        },
+        {
+          "id": "blockedmeaning",
+          "mark": "foot",
+          "kind": "text",
+          "sources": [
+            "given"
+          ]
+        },
+        {
+          "id": "reason",
+          "mark": "sub",
+          "kind": "text",
+          "sources": [
+            "given"
+          ]
+        },
+        {
+          "id": "passed",
+          "mark": "marks",
+          "kind": "quantity",
+          "sources": [
+            "given"
+          ]
+        },
+        {
+          "id": "blocked",
+          "mark": "marks",
+          "kind": "quantity",
+          "sources": [
+            "given"
+          ]
+        },
+        {
+          "id": "failed",
+          "mark": "marks",
+          "kind": "quantity",
+          "sources": [
+            "given"
+          ]
+        }
+      ],
+      "beats": [],
+      "cases": []
+    },
+    "warnings": [],
+    "states": [
+      {
+        "count": 30
+      }
+    ],
+    "errors": []
+  },
+  {
+    "id": "story-solar",
+    "mode": "story",
+    "source": "Simplified illustrative solar system: sunlight supplies solar panels during the day. Electricity serves a household load first. Surplus can charge a battery; later the battery can supply the load. Losses and power limits are omitted; no efficiency is specified.",
+    "report": {
+      "scope": "authored claim-to-mark traceability and declared scenario checks; not independent fact, pixel, or comprehension verification",
+      "claimCount": 9,
+      "declaredSourceFacts": 5,
+      "declaredSupportingOmissions": 1,
+      "takeaway": "main",
+      "claims": [
+        {
+          "id": "main",
+          "mark": "title",
+          "kind": "text",
+          "sources": [
+            "given"
+          ]
+        },
+        {
+          "id": "generation",
+          "mark": "day",
+          "kind": "text",
+          "sources": [
+            "given"
+          ]
+        },
+        {
+          "id": "load",
+          "mark": "load",
+          "kind": "text",
+          "sources": [
+            "given"
+          ]
+        },
+        {
+          "id": "charge",
+          "mark": "charge",
+          "kind": "text",
+          "sources": [
+            "given"
+          ]
+        },
+        {
+          "id": "night",
+          "mark": "night",
+          "kind": "text",
+          "sources": [
+            "given"
+          ]
+        },
+        {
+          "id": "limit",
+          "mark": "caveat",
+          "kind": "text",
+          "sources": [
+            "given"
+          ]
+        },
+        {
+          "id": "loadflow",
+          "mark": "tohome",
+          "kind": "flow",
+          "sources": [
+            "given"
+          ],
+          "relatedMarks": [
+            "panel",
+            "homebody",
+            "loadlabel"
+          ]
+        },
+        {
+          "id": "surplusflow",
+          "mark": "tostore",
+          "kind": "flow",
+          "sources": [
+            "given"
+          ],
+          "relatedMarks": [
+            "panel",
+            "battery",
+            "surpluslabel"
+          ]
+        },
+        {
+          "id": "laterflow",
+          "mark": "fromstore",
+          "kind": "flow",
+          "sources": [
+            "given"
+          ],
+          "relatedMarks": [
+            "battery",
+            "homebody",
+            "laterlabel"
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "step": 0,
+          "claims": [
+            "main",
+            "generation",
+            "limit"
+          ]
+        },
+        {
+          "step": 1,
+          "claims": [
+            "main",
+            "load",
+            "limit",
+            "loadflow"
+          ]
+        },
+        {
+          "step": 2,
+          "claims": [
+            "main",
+            "charge",
+            "limit",
+            "loadflow",
+            "surplusflow"
+          ]
+        },
+        {
+          "step": 3,
+          "claims": [
+            "main",
+            "night",
+            "limit",
+            "laterflow"
+          ]
+        }
+      ],
+      "cases": []
+    },
+    "warnings": [],
+    "states": [
+      {
+        "step": 0,
+        "show": [
+          "title",
+          "panel",
+          "pname",
+          "homebody",
+          "roof",
+          "hname",
+          "battery",
+          "bname",
+          "caveat",
+          "day",
+          "sun",
+          "ray"
+        ]
+      },
+      {
+        "step": 1,
+        "show": [
+          "title",
+          "panel",
+          "pname",
+          "homebody",
+          "roof",
+          "hname",
+          "battery",
+          "bname",
+          "caveat",
+          "load",
+          "sun",
+          "ray",
+          "tohome",
+          "loadlabel"
+        ]
+      },
+      {
+        "step": 2,
+        "show": [
+          "title",
+          "panel",
+          "pname",
+          "homebody",
+          "roof",
+          "hname",
+          "battery",
+          "bname",
+          "caveat",
+          "charge",
+          "sun",
+          "ray",
+          "tohome",
+          "loadlabel",
+          "tostore",
+          "surpluslabel",
+          "chargefill"
+        ]
+      },
+      {
+        "step": 3,
+        "show": [
+          "title",
+          "panel",
+          "pname",
+          "homebody",
+          "roof",
+          "hname",
+          "battery",
+          "bname",
+          "caveat",
+          "night",
+          "chargefill",
+          "fromstore",
+          "laterlabel"
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "id": "explorer-cash",
+    "mode": "explorer",
+    "source": "Illustrative cash-flow model, not actual financial results. Starting cash is 40 CHF. Inflows start at 100 CHF, outflows at 70 CHF. Ending cash = starting cash + inflows − outflows. Test alternative inflows and outflows; no tax or timing assumptions are modeled.",
+    "report": {
+      "scope": "authored claim-to-mark traceability and declared scenario checks; not independent fact, pixel, or comprehension verification",
+      "claimCount": 5,
+      "declaredSourceFacts": 4,
+      "declaredSupportingOmissions": 0,
+      "takeaway": "main",
+      "claims": [
+        {
+          "id": "main",
+          "mark": "title",
+          "kind": "text",
+          "sources": [
+            "given"
+          ]
+        },
+        {
+          "id": "equation",
+          "mark": "equation",
+          "kind": "text",
+          "sources": [
+            "given"
+          ]
+        },
+        {
+          "id": "limit",
+          "mark": "limit",
+          "kind": "text",
+          "sources": [
+            "given"
+          ]
+        },
+        {
+          "id": "initial-in",
+          "mark": "inflows",
+          "kind": "initial",
+          "sources": [
+            "given"
+          ]
+        },
+        {
+          "id": "initial-out",
+          "mark": "outflows",
+          "kind": "initial",
+          "sources": [
+            "given"
+          ]
+        }
+      ],
+      "beats": [],
+      "cases": [
+        {
+          "inputs": {
+            "i": 100,
+            "o": 70
+          },
+          "expected": {
+            "ending": 70
+          },
+          "projectedMarks": 7
+        },
+        {
+          "inputs": {
+            "i": 0,
+            "o": 70
+          },
+          "expected": {
+            "ending": -30
+          },
+          "projectedMarks": 7
+        },
+        {
+          "inputs": {
+            "i": 100,
+            "o": 150
+          },
+          "expected": {
+            "ending": -10
+          },
+          "projectedMarks": 7
+        },
+        {
+          "inputs": {
+            "i": 150,
+            "o": 70
+          },
+          "expected": {
+            "ending": 120
+          },
+          "projectedMarks": 7
+        }
+      ]
+    },
+    "warnings": [],
+    "states": [
+      {
+        "inputs": {
+          "i": 100,
+          "o": 70
+        },
+        "expected": {
+          "ending": 70
+        }
+      },
+      {
+        "inputs": {
+          "i": 0,
+          "o": 70
+        },
+        "expected": {
+          "ending": -30
+        }
+      },
+      {
+        "inputs": {
+          "i": 100,
+          "o": 150
+        },
+        "expected": {
+          "ending": -10
+        }
+      },
+      {
+        "inputs": {
+          "i": 150,
+          "o": 70
+        },
+        "expected": {
+          "ending": 120
+        }
+      }
+    ],
+    "errors": []
+  }
+]

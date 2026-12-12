@@ -1,0 +1,382 @@
+{
+  "artboard": {
+    "title": "When does cash run short?",
+    "summary": "Illustrative cash model in CHF; not financial advice or actual results.",
+    "canvas": {
+      "width": 960,
+      "height": 720
+    },
+    "art": {
+      "paper": "#F4F1E9",
+      "ink": "#18343D"
+    },
+    "sources": [
+      {
+        "id": "given",
+        "label": "Illustrative supplied passage",
+        "excerpt": "Illustrative cash-flow model, not actual financial results. Starting cash is 40 CHF. Inflows start at 100 CHF, outflows at 70 CHF. Ending cash = starting cash + inflows − outflows. Test alternative inflows and outflows; no tax or timing assumptions are modeled."
+      }
+    ],
+    "marks": [
+      {
+        "id": "title",
+        "kind": "text",
+        "box": [
+          40,
+          25,
+          880,
+          60
+        ],
+        "text": "Cash depends on inflows and outflows",
+        "size": 38,
+        "refs": [
+          "given"
+        ],
+        "weight": "bold"
+      },
+      {
+        "id": "equation",
+        "kind": "text",
+        "box": [
+          40,
+          95,
+          880,
+          48
+        ],
+        "text": "Ending cash = 40 + inflows − outflows",
+        "size": 30,
+        "refs": [
+          "given"
+        ],
+        "color": "#286E71"
+      },
+      {
+        "id": "bars",
+        "kind": "engine",
+        "box": [
+          42,
+          200,
+          876,
+          335
+        ],
+        "scene": {
+          "type": "series",
+          "title": "Cash components (CHF)",
+          "chart": "bar",
+          "unit": "CHF",
+          "categories": [
+            "Starting cash",
+            "Inflows",
+            "Outflows",
+            "Ending cash"
+          ],
+          "series": [
+            {
+              "label": "Scenario",
+              "values": [
+                40,
+                100,
+                70,
+                70
+              ]
+            }
+          ]
+        },
+        "refs": [
+          "given"
+        ]
+      },
+      {
+        "id": "inflows",
+        "kind": "text",
+        "box": [
+          40,
+          148,
+          420,
+          42
+        ],
+        "text": "Inflows: 100 CHF",
+        "size": 26,
+        "refs": [
+          "given"
+        ]
+      },
+      {
+        "id": "outflows",
+        "kind": "text",
+        "box": [
+          500,
+          148,
+          420,
+          42
+        ],
+        "text": "Outflows: 70 CHF",
+        "size": 26,
+        "refs": [
+          "given"
+        ],
+        "align": "right"
+      },
+      {
+        "id": "ending",
+        "kind": "text",
+        "box": [
+          40,
+          555,
+          880,
+          65
+        ],
+        "text": "Ending cash: 70 CHF",
+        "size": 43,
+        "refs": [
+          "given"
+        ],
+        "weight": "bold"
+      },
+      {
+        "id": "limit",
+        "kind": "text",
+        "box": [
+          42,
+          655,
+          880,
+          45
+        ],
+        "text": "Illustrative · no tax or timing assumptions",
+        "size": 23,
+        "refs": [
+          "given"
+        ],
+        "color": "#99522F"
+      }
+    ],
+    "content": {
+      "question": "How do changes in inflows and outflows affect ending cash?",
+      "audience": "Small business learner",
+      "takeaway": "main",
+      "claims": [
+        {
+          "id": "main",
+          "evidence": {
+            "kind": "text",
+            "mark": "title"
+          }
+        },
+        {
+          "id": "equation",
+          "evidence": {
+            "kind": "text",
+            "mark": "equation"
+          }
+        },
+        {
+          "id": "limit",
+          "evidence": {
+            "kind": "text",
+            "mark": "limit"
+          }
+        },
+        {
+          "id": "initial-in",
+          "evidence": {
+            "kind": "initial",
+            "mark": "inflows",
+            "valueId": "i",
+            "value": 100,
+            "unit": "CHF"
+          }
+        },
+        {
+          "id": "initial-out",
+          "evidence": {
+            "kind": "initial",
+            "mark": "outflows",
+            "valueId": "o",
+            "value": 70,
+            "unit": "CHF"
+          }
+        }
+      ],
+      "sourceFacts": [
+        {
+          "source": "given",
+          "quote": "Ending cash = starting cash + inflows − outflows.",
+          "importance": "essential",
+          "claims": [
+            "main",
+            "equation"
+          ]
+        },
+        {
+          "source": "given",
+          "quote": "Starting cash is 40 CHF.",
+          "importance": "essential",
+          "claims": [
+            "equation"
+          ]
+        },
+        {
+          "source": "given",
+          "quote": "Inflows start at 100 CHF, outflows at 70 CHF.",
+          "importance": "essential",
+          "claims": [
+            "initial-in",
+            "initial-out"
+          ]
+        },
+        {
+          "source": "given",
+          "quote": "no tax or timing assumptions are modeled.",
+          "importance": "essential",
+          "claims": [
+            "limit"
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "inputs": {
+            "i": 100,
+            "o": 70
+          },
+          "expected": {
+            "ending": 70
+          }
+        },
+        {
+          "inputs": {
+            "i": 0,
+            "o": 70
+          },
+          "expected": {
+            "ending": -30
+          }
+        },
+        {
+          "inputs": {
+            "i": 100,
+            "o": 150
+          },
+          "expected": {
+            "ending": -10
+          }
+        },
+        {
+          "inputs": {
+            "i": 150,
+            "o": 70
+          },
+          "expected": {
+            "ending": 120
+          }
+        }
+      ]
+    }
+  },
+  "chartDecision": {
+    "reason": "domain-standard",
+    "explanation": "A common quantitative axis is essential for cash components."
+  },
+  "explorer": {
+    "variables": [
+      {
+        "id": "i",
+        "label": "Inflows",
+        "min": 0,
+        "max": 200,
+        "step": 10,
+        "initial": 100,
+        "unit": "CHF"
+      },
+      {
+        "id": "o",
+        "label": "Outflows",
+        "min": 0,
+        "max": 200,
+        "step": 10,
+        "initial": 70,
+        "unit": "CHF"
+      }
+    ],
+    "formulas": [
+      {
+        "id": "available",
+        "label": "Available cash",
+        "op": "add",
+        "a": {
+          "kind": "value",
+          "value": 40
+        },
+        "b": {
+          "kind": "variable",
+          "id": "i"
+        },
+        "unit": "CHF",
+        "decimals": 0
+      },
+      {
+        "id": "ending",
+        "label": "Ending cash",
+        "op": "subtract",
+        "a": {
+          "kind": "variable",
+          "id": "available"
+        },
+        "b": {
+          "kind": "variable",
+          "id": "o"
+        },
+        "unit": "CHF",
+        "decimals": 0
+      }
+    ],
+    "bindings": [
+      {
+        "element": "inflows",
+        "field": "text",
+        "value": "i",
+        "prefix": "Inflows: ",
+        "suffix": " CHF"
+      },
+      {
+        "element": "outflows",
+        "field": "text",
+        "value": "o",
+        "prefix": "Outflows: ",
+        "suffix": " CHF"
+      },
+      {
+        "element": "bars",
+        "field": "engineValue",
+        "series": 0,
+        "index": 1,
+        "value": "i"
+      },
+      {
+        "element": "bars",
+        "field": "engineValue",
+        "series": 0,
+        "index": 2,
+        "value": "o"
+      },
+      {
+        "element": "bars",
+        "field": "engineValue",
+        "series": 0,
+        "index": 3,
+        "value": "ending"
+      },
+      {
+        "element": "ending",
+        "field": "text",
+        "value": "ending",
+        "prefix": "Ending cash: ",
+        "suffix": " CHF"
+      }
+    ],
+    "assumptions": [
+      "Illustrative scenario; starting cash 40 CHF.",
+      "Tax and timing not modeled."
+    ]
+  }
+}
