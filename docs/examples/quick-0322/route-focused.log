@@ -1,0 +1,136 @@
+TAP version 13
+# Subtest: Quick explain auto-routes source-backed comparison, relation story and scenario; model survives portable round-trip
+ok 1 - Quick explain auto-routes source-backed comparison, relation story and scenario; model survives portable round-trip
+  ---
+  duration_ms: 111.567666
+  type: 'test'
+  ...
+# Subtest: Release-blocker: independent title, narration, arithmetic label and chart binding mutations cannot be re-imported
+ok 2 - Release-blocker: independent title, narration, arithmetic label and chart binding mutations cannot be re-imported
+  ---
+  duration_ms: 52.389333
+  type: 'test'
+  ...
+# Subtest: Source quotes, ambiguous metric extraction, relation direction and qualifiers fail closed
+ok 3 - Source quotes, ambiguous metric extraction, relation direction and qualifiers fail closed
+  ---
+  duration_ms: 7.673417
+  type: 'test'
+  ...
+# Subtest: One formula ID drives every projected result and chart at all 861 valid states
+ok 4 - One formula ID drives every projected result and chart at all 861 valid states
+  ---
+  duration_ms: 770.4395
+  type: 'test'
+  ...
+# Subtest: Quick model has no direct mark-edit loophole; time/step selectors are explicit
+ok 5 - Quick model has no direct mark-edit loophole; time/step selectors are explicit
+  ---
+  duration_ms: 11.0275
+  type: 'test'
+  ...
+# Subtest: Actual SDK tool call and modular profile inventories; no new backend or required guide
+ok 6 - Actual SDK tool call and modular profile inventories; no new backend or required guide
+  ---
+  duration_ms: 125.387042
+  type: 'test'
+  ...
+# Subtest: Chinese answer excerpt and exact numerical tokens retain visible context
+ok 7 - Chinese answer excerpt and exact numerical tokens retain visible context
+  ---
+  duration_ms: 1.15275
+  type: 'test'
+  ...
+# Subtest: Every quick Story step has exactly its narrated headline, never a stale conclusion
+ok 8 - Every quick Story step has exactly its narrated headline, never a stale conclusion
+  ---
+  duration_ms: 2.1155
+  type: 'test'
+  ...
+# Subtest: Independent equation check rejects a wrong operator even with self-consistent authored checks
+ok 9 - Independent equation check rejects a wrong operator even with self-consistent authored checks
+  ---
+  duration_ms: 7.793667
+  type: 'test'
+  ...
+# Subtest: Explicit partitions conserve total and never infer mutually exclusive parts from a sum alone
+ok 10 - Explicit partitions conserve total and never infer mutually exclusive parts from a sum alone
+  ---
+  duration_ms: 5.324833
+  type: 'test'
+  ...
+# Subtest: Qualified relations retain the full sentence and avoid a definite causal arrow
+ok 11 - Qualified relations retain the full sentence and avoid a definite causal arrow
+  ---
+  duration_ms: 2.707917
+  type: 'test'
+  ...
+# Subtest: Balance bridge displays actual signed contributions and always conserves its calculated result
+ok 12 - Balance bridge displays actual signed contributions and always conserves its calculated result
+  ---
+  duration_ms: 4.748417
+  type: 'test'
+  ...
+# Subtest: No inferred partition from overlapping counts, preserve explicit missing versus zero
+ok 13 - No inferred partition from overlapping counts, preserve explicit missing versus zero
+  ---
+  duration_ms: 3.878
+  type: 'test'
+  ...
+# Subtest: Source context expands a partial relation to its actual qualification, rejects cross-sentence edges
+ok 14 - Source context expands a partial relation to its actual qualification, rejects cross-sentence edges
+  ---
+  duration_ms: 2.563
+  type: 'test'
+  ...
+# Subtest: A genuine chain retains every reached node and arrow; omitted supplied caveats return
+ok 15 - A genuine chain retains every reached node and arrow; omitted supplied caveats return
+  ---
+  duration_ms: 1.930041
+  type: 'test'
+  ...
+# Subtest: Explicit named input ranges reject a transposed source range even when every check matches
+ok 16 - Explicit named input ranges reject a transposed source range even when every check matches
+  ---
+  duration_ms: 0.478875
+  type: 'test'
+  ...
+# Subtest: Formula label aliases with exact result ID permit a qualified display label
+ok 17 - Formula label aliases with exact result ID permit a qualified display label
+  ---
+  duration_ms: 3.414833
+  type: 'test'
+  ...
+# Subtest: Authored vector scenes are anchored, narrated, not evidence; conditional beats contain no inferred arrow
+ok 18 - Authored vector scenes are anchored, narrated, not evidence; conditional beats contain no inferred arrow
+  ---
+  duration_ms: 100.617166
+  type: 'test'
+  ...
+# Subtest: Illustration subject must be sourced and used; low contrast rejected
+ok 19 - Illustration subject must be sourced and used; low contrast rejected
+  ---
+  duration_ms: 4.092625
+  type: 'test'
+  ...
+# Subtest: Response samples and current marker derive from the same formula in every state
+ok 20 - Response samples and current marker derive from the same formula in every state
+  ---
+  duration_ms: 136.737708
+  type: 'test'
+  ...
+# Subtest: No response plot for an unverified equation; unsupported source is not claimed verified
+ok 21 - No response plot for an unverified equation; unsupported source is not claimed verified
+  ---
+  duration_ms: 8.369958
+  type: 'test'
+  ...
+1..21
+# tests 21
+# suites 0
+# pass 21
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1699.856583

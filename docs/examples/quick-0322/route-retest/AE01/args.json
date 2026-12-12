@@ -1,0 +1,146 @@
+{
+  "document": {
+    "title": "A print’s area",
+    "summary": "Change the print’s width and height. Area is width × height; margins are excluded.",
+    "canvas": {
+      "width": 820,
+      "height": 560
+    },
+    "elements": [
+      {
+        "id": "title",
+        "kind": "text",
+        "x": 36,
+        "y": 24,
+        "w": 748,
+        "h": 46,
+        "text": "How much printable area?"
+      },
+      {
+        "id": "sub",
+        "kind": "text",
+        "x": 36,
+        "y": 74,
+        "w": 748,
+        "h": 34,
+        "text": "Adjust either side. The rectangle shows the print; margins are not counted."
+      },
+      {
+        "id": "print",
+        "kind": "shape",
+        "x": 120,
+        "y": 150,
+        "w": 360,
+        "h": 210,
+        "shape": "rect",
+        "fill": "solid",
+        "stroke": 3
+      },
+      {
+        "id": "wlabel",
+        "kind": "text",
+        "x": 220,
+        "y": 375,
+        "w": 260,
+        "h": 32,
+        "text": "Width"
+      },
+      {
+        "id": "hlabel",
+        "kind": "text",
+        "x": 35,
+        "y": 230,
+        "w": 80,
+        "h": 32,
+        "text": "Height"
+      },
+      {
+        "id": "equation",
+        "kind": "text",
+        "x": 520,
+        "y": 170,
+        "w": 260,
+        "h": 52,
+        "text": "Area = width × height"
+      },
+      {
+        "id": "result",
+        "kind": "text",
+        "x": 520,
+        "y": 240,
+        "w": 260,
+        "h": 70,
+        "text": "18 cm²"
+      },
+      {
+        "id": "limits",
+        "kind": "text",
+        "x": 36,
+        "y": 445,
+        "w": 748,
+        "h": 68,
+        "text": "Width: 2–10 cm, steps of 2 (starts at 6 cm)  •  Height: 1–5 cm, steps of 1 (starts at 3 cm)"
+      },
+      {
+        "id": "margin",
+        "kind": "text",
+        "x": 36,
+        "y": 520,
+        "w": 748,
+        "h": 28,
+        "text": "Area = Width × Height. Margins excluded."
+      }
+    ]
+  },
+  "explorer": {
+    "variables": [
+      {
+        "id": "width",
+        "label": "Width",
+        "min": 2,
+        "max": 10,
+        "step": 2,
+        "initial": 6,
+        "unit": "cm"
+      },
+      {
+        "id": "height",
+        "label": "Height",
+        "min": 1,
+        "max": 5,
+        "step": 1,
+        "initial": 3,
+        "unit": "cm"
+      }
+    ],
+    "formulas": [
+      {
+        "id": "area",
+        "label": "Area",
+        "op": "multiply",
+        "a": {
+          "kind": "variable",
+          "id": "width"
+        },
+        "b": {
+          "kind": "variable",
+          "id": "height"
+        },
+        "unit": "cm²",
+        "decimals": 0
+      }
+    ],
+    "bindings": [
+      {
+        "element": "result",
+        "field": "text",
+        "value": "area",
+        "prefix": "",
+        "suffix": " cm²"
+      }
+    ],
+    "assumptions": [
+      "The rectangle represents the illustrative print dimensions; margins are excluded from the area."
+    ]
+  }
+}

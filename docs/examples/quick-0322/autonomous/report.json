@@ -1,0 +1,471 @@
+{
+  "version": "0.32.2",
+  "scope": "Six art-and-content tasks (five new source passages, one targeted branching retest), fresh isolated Codex sessions, original art requested by natural language; separate structural art indicators and content oracle, not aesthetic or human-comprehension proof.",
+  "results": [
+    {
+      "id": "AB01",
+      "mode": "brief",
+      "request": "Previous assistant answer: A controlled experiment compares treatments under defined conditions. A field observation records patterns in an existing environment. A pattern alone does not establish causation.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. I want to see the difference between the two approaches at a glance.",
+      "firstSuccessMs": 35171,
+      "elapsedMs": 38993,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "failed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "create_brief",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": false,
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "exp-caption"
+          ],
+          "message": "Small label at normal reading width: exp-caption"
+        },
+        {
+          "code": "small_text",
+          "ids": [
+            "field-caption"
+          ],
+          "message": "Small label at normal reading width: field-caption"
+        },
+        {
+          "code": "small_text",
+          "ids": [
+            "lab1-label"
+          ],
+          "message": "Small label at normal reading width: lab1-label"
+        },
+        {
+          "code": "small_text",
+          "ids": [
+            "lab2-label"
+          ],
+          "message": "Small label at normal reading width: lab2-label"
+        },
+        {
+          "code": "small_text",
+          "ids": [
+            "lab-outcome"
+          ],
+          "message": "Small label at normal reading width: lab-outcome"
+        },
+        {
+          "code": "small_text",
+          "ids": [
+            "field-label"
+          ],
+          "message": "Small label at normal reading width: field-label"
+        },
+        {
+          "code": "small_text",
+          "ids": [
+            "foot"
+          ],
+          "message": "Small label at normal reading width: foot"
+        }
+      ],
+      "elements": 21,
+      "contentReport": {
+        "scope": "authored claim-to-mark traceability and declared scenario checks; not independent fact, pixel, or comprehension verification",
+        "claimCount": 3,
+        "declaredSourceFacts": 3,
+        "declaredSupportingOmissions": 0,
+        "takeaway": "limit",
+        "claims": [
+          {
+            "id": "experiment",
+            "mark": "exp-head",
+            "kind": "text",
+            "sources": [
+              "answer"
+            ]
+          },
+          {
+            "id": "field",
+            "mark": "field-head",
+            "kind": "text",
+            "sources": [
+              "answer"
+            ]
+          },
+          {
+            "id": "limit",
+            "mark": "limit",
+            "kind": "text",
+            "sources": [
+              "answer"
+            ]
+          }
+        ],
+        "beats": [],
+        "cases": []
+      },
+      "explanationModel": false,
+      "oracle": {
+        "sourceExcerpts": false,
+        "required": [
+          {
+            "phrase": "does not establish causation",
+            "found": false
+          }
+        ],
+        "pass": false
+      },
+      "visualReport": null,
+      "artEvidence": {
+        "sceneGroups": 0,
+        "vectorParts": 0,
+        "authoredPalette": false,
+        "response": false,
+        "storyBeats": 0
+      },
+      "visualStructure": [
+        {
+          "id": "exp-panel",
+          "kind": "vector"
+        },
+        {
+          "id": "field-panel",
+          "kind": "vector"
+        },
+        {
+          "id": "lab1",
+          "kind": "vector"
+        },
+        {
+          "id": "lab2",
+          "kind": "vector"
+        },
+        {
+          "id": "lab-arrow",
+          "kind": "vector"
+        },
+        {
+          "id": "field-ground",
+          "kind": "vector"
+        },
+        {
+          "id": "field-dot1",
+          "kind": "vector"
+        },
+        {
+          "id": "field-dot2",
+          "kind": "vector"
+        },
+        {
+          "id": "field-dot3",
+          "kind": "vector"
+        },
+        {
+          "id": "field-trend",
+          "kind": "vector"
+        }
+      ],
+      "frames": [
+        {
+          "tag": "main",
+          "sha256": "73caa91ef51cae7cbeae2d23fd05ab5c8e3c0a9a3650c401df8de673deed051b"
+        }
+      ]
+    },
+    {
+      "id": "AB02",
+      "mode": "brief",
+      "request": "Previous assistant answer: Illustrative wetland survey. 24 waterbirds and 16 landbirds were observed. This is a single observation period, not a population estimate. No migration rates are supplied.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. Give the visual an expressive ecological character.",
+      "firstSuccessMs": null,
+      "elapsedMs": 95024,
+      "exit": {
+        "code": null,
+        "signal": "SIGTERM"
+      },
+      "timeout": true,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "failed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "content",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        }
+      ],
+      "ok": false
+    },
+    {
+      "id": "AS01",
+      "mode": "story",
+      "request": "Previous assistant answer: Simplified camera process. Light enters through a lens. The aperture regulates how much light enters. The sensor records incoming light. No exposure settings are specified.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. Make a short animated explanation of the mechanism, using original illustrations and optional narration.",
+      "firstSuccessMs": null,
+      "elapsedMs": 95024,
+      "exit": {
+        "code": null,
+        "signal": "SIGTERM"
+      },
+      "timeout": true,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "failed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "content",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        }
+      ],
+      "ok": false
+    },
+    {
+      "id": "AS02",
+      "mode": "story",
+      "request": "Previous assistant answer: Simplified cache mechanism. A client sends a request. The cache returns a stored response on a hit. A miss sends the request to the origin. No hit rate is specified.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. Explain the two possible paths with an animated visual, without implying they both happen on every request.",
+      "firstSuccessMs": null,
+      "elapsedMs": 95030,
+      "exit": {
+        "code": null,
+        "signal": "SIGTERM"
+      },
+      "timeout": true,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "failed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "content",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "create_story",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "create_story",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": false
+    },
+    {
+      "id": "AE02",
+      "mode": "explorer",
+      "request": "Previous assistant answer: Illustrative electricity usage. Power ranges from 1 to 5 kW, initially 2 kW, in steps of 1 kW. Hours range from 1 to 5 h, initially 4 h, in steps of 1 h. Energy = Power × Hours. Assume constant power.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. Make an interactive visual in which I can adjust both inputs and see the resulting energy use.",
+      "firstSuccessMs": null,
+      "elapsedMs": 95015,
+      "exit": {
+        "code": null,
+        "signal": "SIGTERM"
+      },
+      "timeout": true,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "content",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "create_explorer",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "create_explorer",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "create_explorer",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": false
+    },
+    {
+      "id": "AE01",
+      "mode": "explorer",
+      "request": "Previous assistant answer: Illustrative rectangular print. Width ranges from 2 to 10 cm, initially 6 cm, in steps of 2 cm. Height ranges from 1 to 5 cm, initially 3 cm, in steps of 1 cm. Area = Width × Height. Margins are excluded.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. Make it interactive so I can change width and height and immediately understand how the result changes.",
+      "firstSuccessMs": null,
+      "elapsedMs": 95021,
+      "exit": {
+        "code": null,
+        "signal": "SIGTERM"
+      },
+      "timeout": true,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "failed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "create_explorer",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "create_explorer",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "create_explorer",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": false
+    }
+  ]
+}

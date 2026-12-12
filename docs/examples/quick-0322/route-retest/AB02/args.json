@@ -1,0 +1,231 @@
+{
+  "document": {
+    "title": "Wetland, one moment",
+    "summary": "An illustrative wetland survey: 24 waterbirds and 16 landbirds observed in one period. Counts describe that observation only; they are not population estimates, and no migration rates are supplied.",
+    "canvas": {
+      "width": 900,
+      "height": 600
+    },
+    "elements": [
+      {
+        "id": "title",
+        "kind": "text",
+        "x": 52,
+        "y": 34,
+        "w": 790,
+        "h": 58,
+        "text": "A wetland, in one moment",
+        "size": 36,
+        "role": "display",
+        "weight": "bold",
+        "tone": "ink",
+        "refs": [
+          "survey"
+        ]
+      },
+      {
+        "id": "subtitle",
+        "kind": "text",
+        "x": 54,
+        "y": 95,
+        "w": 760,
+        "h": 34,
+        "text": "Illustrative survey · one observation period",
+        "size": 18,
+        "role": "subtitle",
+        "tone": "muted",
+        "refs": [
+          "survey"
+        ]
+      },
+      {
+        "id": "water",
+        "kind": "shape",
+        "shape": "ellipse",
+        "x": 68,
+        "y": 190,
+        "w": 355,
+        "h": 220,
+        "fill": "wash",
+        "stroke": 3,
+        "tone": "blue",
+        "label": "WATER",
+        "refs": [
+          "survey"
+        ]
+      },
+      {
+        "id": "waternum",
+        "kind": "text",
+        "x": 120,
+        "y": 232,
+        "w": 250,
+        "h": 86,
+        "text": "24",
+        "size": 72,
+        "role": "display",
+        "weight": "bold",
+        "align": "center",
+        "tone": "blue",
+        "refs": [
+          "survey"
+        ]
+      },
+      {
+        "id": "waterlabel",
+        "kind": "text",
+        "x": 103,
+        "y": 320,
+        "w": 285,
+        "h": 44,
+        "text": "waterbirds observed",
+        "size": 24,
+        "role": "heading",
+        "weight": "bold",
+        "align": "center",
+        "tone": "ink",
+        "refs": [
+          "survey"
+        ]
+      },
+      {
+        "id": "land",
+        "kind": "shape",
+        "shape": "cloud",
+        "x": 476,
+        "y": 190,
+        "w": 355,
+        "h": 220,
+        "fill": "wash",
+        "stroke": 3,
+        "tone": "green",
+        "label": "LAND",
+        "refs": [
+          "survey"
+        ]
+      },
+      {
+        "id": "landnum",
+        "kind": "text",
+        "x": 530,
+        "y": 232,
+        "w": 250,
+        "h": 86,
+        "text": "16",
+        "size": 72,
+        "role": "display",
+        "weight": "bold",
+        "align": "center",
+        "tone": "green",
+        "refs": [
+          "survey"
+        ]
+      },
+      {
+        "id": "landlabel",
+        "kind": "text",
+        "x": 510,
+        "y": 320,
+        "w": 285,
+        "h": 44,
+        "text": "landbirds observed",
+        "size": 24,
+        "role": "heading",
+        "weight": "bold",
+        "align": "center",
+        "tone": "ink",
+        "refs": [
+          "survey"
+        ]
+      },
+      {
+        "id": "period",
+        "kind": "text",
+        "x": 250,
+        "y": 431,
+        "w": 400,
+        "h": 38,
+        "text": "A snapshot of sightings",
+        "size": 22,
+        "role": "heading",
+        "weight": "bold",
+        "align": "center",
+        "tone": "ink",
+        "refs": [
+          "survey"
+        ]
+      },
+      {
+        "id": "limit",
+        "kind": "text",
+        "x": 72,
+        "y": 480,
+        "w": 756,
+        "h": 76,
+        "text": "Not a population estimate.  No migration rates supplied.",
+        "size": 22,
+        "role": "body",
+        "weight": "bold",
+        "align": "center",
+        "tone": "amber",
+        "refs": [
+          "survey"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "survey",
+        "label": "Supplied answer",
+        "excerpt": "Illustrative wetland survey. 24 waterbirds and 16 landbirds were observed. This is a single observation period, not a population estimate. No migration rates are supplied."
+      }
+    ],
+    "content": {
+      "question": "What does this wetland survey tell us?",
+      "audience": "Ordinary reader",
+      "takeaway": "snapshot",
+      "claims": [
+        {
+          "id": "snapshot",
+          "evidence": {
+            "kind": "text",
+            "mark": "period"
+          }
+        },
+        {
+          "id": "waterbirds",
+          "evidence": {
+            "kind": "text",
+            "mark": "waternum"
+          }
+        },
+        {
+          "id": "landbirds",
+          "evidence": {
+            "kind": "text",
+            "mark": "landnum"
+          }
+        },
+        {
+          "id": "limitation",
+          "evidence": {
+            "kind": "text",
+            "mark": "limit"
+          }
+        }
+      ],
+      "sourceFacts": [
+        {
+          "source": "survey",
+          "importance": "essential",
+          "claims": [
+            "snapshot",
+            "waterbirds",
+            "landbirds",
+            "limitation"
+          ]
+        }
+      ]
+    }
+  }
+}

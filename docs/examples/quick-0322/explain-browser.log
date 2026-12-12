@@ -1,0 +1,4 @@
+PASS brief one HTTP call 74 ms; mobile fit
+PASS story one HTTP call 26 ms; mobile fit
+PASS explorer one HTTP call 91 ms; mobile fit
+PASS step-only frame export 11761 ms

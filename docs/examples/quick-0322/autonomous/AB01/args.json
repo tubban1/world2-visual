@@ -1,0 +1,393 @@
+{
+  "artboard": {
+    "title": "Two ways to learn",
+    "summary": "A controlled experiment deliberately assigns a treatment under defined conditions. A field observation watches patterns in an existing environment. A pattern alone does not establish causation.",
+    "canvas": {
+      "width": 1000,
+      "height": 620
+    },
+    "art": {
+      "paper": "#F7F4EC",
+      "ink": "#172D35",
+      "font": "system",
+      "texture": "none",
+      "stroke": 2,
+      "seed": 7
+    },
+    "content": {
+      "question": "How do experiments and field observations differ?",
+      "audience": "Ordinary reader",
+      "takeaway": "limit",
+      "claims": [
+        {
+          "id": "experiment",
+          "evidence": {
+            "kind": "text",
+            "mark": "exp-head"
+          }
+        },
+        {
+          "id": "field",
+          "evidence": {
+            "kind": "text",
+            "mark": "field-head"
+          }
+        },
+        {
+          "id": "limit",
+          "evidence": {
+            "kind": "text",
+            "mark": "limit"
+          }
+        }
+      ],
+      "sourceFacts": [
+        {
+          "source": "answer",
+          "quote": "A controlled experiment compares treatments under defined conditions.",
+          "importance": "essential",
+          "claims": [
+            "experiment"
+          ]
+        },
+        {
+          "source": "answer",
+          "quote": "A field observation records patterns in an existing environment.",
+          "importance": "essential",
+          "claims": [
+            "field"
+          ]
+        },
+        {
+          "source": "answer",
+          "quote": "A pattern alone does not establish causation.",
+          "importance": "essential",
+          "claims": [
+            "limit"
+          ]
+        }
+      ]
+    },
+    "sources": [
+      {
+        "id": "answer",
+        "label": "Supplied answer",
+        "excerpt": "A controlled experiment compares treatments under defined conditions. A field observation records patterns in an existing environment. A pattern alone does not establish causation."
+      }
+    ],
+    "marks": [
+      {
+        "id": "title",
+        "kind": "text",
+        "box": [
+          52,
+          28,
+          896,
+          64
+        ],
+        "text": "Two ways to learn",
+        "size": 42,
+        "weight": "bold",
+        "color": "#172D35"
+      },
+      {
+        "id": "exp-panel",
+        "kind": "rect",
+        "box": [
+          48,
+          120,
+          432,
+          350
+        ],
+        "fill": "#E5F0EC",
+        "stroke": "#B8D2C9",
+        "strokeWidth": 2
+      },
+      {
+        "id": "field-panel",
+        "kind": "rect",
+        "box": [
+          520,
+          120,
+          432,
+          350
+        ],
+        "fill": "#E9EDF4",
+        "stroke": "#C3CCDB",
+        "strokeWidth": 2
+      },
+      {
+        "id": "exp-head",
+        "kind": "text",
+        "box": [
+          78,
+          143,
+          370,
+          42
+        ],
+        "text": "CONTROLLED EXPERIMENT",
+        "size": 23,
+        "weight": "bold",
+        "color": "#176354",
+        "align": "center"
+      },
+      {
+        "id": "field-head",
+        "kind": "text",
+        "box": [
+          550,
+          143,
+          370,
+          42
+        ],
+        "text": "FIELD OBSERVATION",
+        "size": 23,
+        "weight": "bold",
+        "color": "#455D84",
+        "align": "center"
+      },
+      {
+        "id": "exp-caption",
+        "kind": "text",
+        "box": [
+          80,
+          194,
+          365,
+          50
+        ],
+        "text": "Set conditions • compare treatments",
+        "size": 20,
+        "weight": "medium",
+        "color": "#172D35",
+        "align": "center"
+      },
+      {
+        "id": "field-caption",
+        "kind": "text",
+        "box": [
+          552,
+          194,
+          365,
+          50
+        ],
+        "text": "Watch a pattern in its setting",
+        "size": 20,
+        "weight": "medium",
+        "color": "#172D35",
+        "align": "center"
+      },
+      {
+        "id": "lab1",
+        "kind": "rect",
+        "box": [
+          92,
+          278,
+          112,
+          112
+        ],
+        "fill": "#FFFFFF",
+        "stroke": "#176354",
+        "strokeWidth": 3
+      },
+      {
+        "id": "lab2",
+        "kind": "rect",
+        "box": [
+          324,
+          278,
+          112,
+          112
+        ],
+        "fill": "#FFFFFF",
+        "stroke": "#176354",
+        "strokeWidth": 3
+      },
+      {
+        "id": "lab1-label",
+        "kind": "text",
+        "box": [
+          92,
+          310,
+          112,
+          46
+        ],
+        "text": "Treatment A",
+        "size": 19,
+        "align": "center",
+        "color": "#172D35"
+      },
+      {
+        "id": "lab2-label",
+        "kind": "text",
+        "box": [
+          324,
+          310,
+          112,
+          46
+        ],
+        "text": "Treatment B",
+        "size": 19,
+        "align": "center",
+        "color": "#172D35"
+      },
+      {
+        "id": "lab-arrow",
+        "kind": "path",
+        "points": [
+          [
+            218,
+            334
+          ],
+          [
+            308,
+            334
+          ]
+        ],
+        "stroke": "#176354",
+        "strokeWidth": 4
+      },
+      {
+        "id": "lab-outcome",
+        "kind": "text",
+        "box": [
+          154,
+          405,
+          220,
+          36
+        ],
+        "text": "Compare outcomes",
+        "size": 18,
+        "align": "center",
+        "color": "#176354"
+      },
+      {
+        "id": "field-ground",
+        "kind": "path",
+        "points": [
+          [
+            568,
+            395
+          ],
+          [
+            638,
+            375
+          ],
+          [
+            706,
+            388
+          ],
+          [
+            776,
+            366
+          ],
+          [
+            900,
+            382
+          ]
+        ],
+        "stroke": "#455D84",
+        "strokeWidth": 4
+      },
+      {
+        "id": "field-dot1",
+        "kind": "ellipse",
+        "box": [
+          620,
+          292,
+          28,
+          28
+        ],
+        "fill": "#D4A34D"
+      },
+      {
+        "id": "field-dot2",
+        "kind": "ellipse",
+        "box": [
+          704,
+          326,
+          28,
+          28
+        ],
+        "fill": "#D4A34D"
+      },
+      {
+        "id": "field-dot3",
+        "kind": "ellipse",
+        "box": [
+          795,
+          276,
+          28,
+          28
+        ],
+        "fill": "#D4A34D"
+      },
+      {
+        "id": "field-trend",
+        "kind": "path",
+        "points": [
+          [
+            626,
+            318
+          ],
+          [
+            716,
+            313
+          ],
+          [
+            808,
+            294
+          ]
+        ],
+        "stroke": "#455D84",
+        "strokeWidth": 3,
+        "dash": [
+          7,
+          5
+        ]
+      },
+      {
+        "id": "field-label",
+        "kind": "text",
+        "box": [
+          600,
+          408,
+          270,
+          32
+        ],
+        "text": "Record what occurs",
+        "size": 18,
+        "align": "center",
+        "color": "#455D84"
+      },
+      {
+        "id": "limit",
+        "kind": "text",
+        "box": [
+          70,
+          515,
+          860,
+          64
+        ],
+        "text": "A pattern alone does not prove cause and effect.",
+        "size": 29,
+        "weight": "bold",
+        "align": "center",
+        "color": "#8B4B28"
+      },
+      {
+        "id": "foot",
+        "kind": "text",
+        "box": [
+          125,
+          585,
+          750,
+          22
+        ],
+        "text": "Intervention and comparison  ≠  observation in context",
+        "size": 15,
+        "align": "center",
+        "color": "#53636A"
+      }
+    ]
+  }
+}

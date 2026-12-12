@@ -1,0 +1,48 @@
+{
+  "id": "AS01",
+  "mode": "story",
+  "request": "Previous assistant answer: Simplified camera process. Light enters through a lens. The aperture regulates how much light enters. The sensor records incoming light. No exposure settings are specified.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. Make a short animated explanation of the mechanism, using original illustrations and optional narration.",
+  "firstSuccessMs": null,
+  "elapsedMs": 95024,
+  "exit": {
+    "code": null,
+    "signal": "SIGTERM"
+  },
+  "timeout": true,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "get_visual_guide",
+      "status": "failed",
+      "isError": false,
+      "section": "authoring-kit",
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "get_visual_guide",
+      "status": "completed",
+      "isError": false,
+      "section": "authoring-kit",
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "get_visual_guide",
+      "status": "completed",
+      "isError": false,
+      "section": "content",
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "get_visual_guide",
+      "status": "completed",
+      "isError": false,
+      "section": "preflight",
+      "error": null
+    }
+  ],
+  "ok": false
+}
