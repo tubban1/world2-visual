@@ -1,0 +1,38 @@
+{
+  "pixels": {
+    "outside": [
+      255,
+      255,
+      255
+    ],
+    "inside": [
+      204,
+      51,
+      0
+    ],
+    "blueLeft": [
+      0,
+      85,
+      170
+    ],
+    "blueRight": [
+      0,
+      153,
+      204
+    ]
+  },
+  "preview": {
+    "available": true,
+    "status": "frame-rendered",
+    "scope": "single-frame",
+    "mode": "brief",
+    "sha256": "0cb444ef5b155f2e198c2fc7bad799fad5030cbdc0793d256fc4047f8c5c1aff",
+    "width": 960,
+    "height": 720,
+    "bytes": 70451,
+    "frame": {},
+    "warnings": [],
+    "limits": "Pixels captured; not a visual review or proof of facts/behavior."
+  },
+  "errors": []
+}

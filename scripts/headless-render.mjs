@@ -9,7 +9,7 @@ import {normalizeRender} from "../lib/delivery.mjs";
 const root=fileURLToPath(new URL("../public/",import.meta.url));
 const origin="http://127.0.0.1:4182";
 const MIME={png:"image/png",svg:"image/svg+xml",json:"application/json"};
-export async function renderWork(raw,{executablePath=process.env.CHROME_PATH,timeout=25000}={}){
+export async function renderWork(raw,{executablePath=process.env.CHROME_PATH,timeout=25000,preview=false}={}){
  const request=normalizeRender(raw);let data;
  if(request.format==="json")data=Buffer.from(JSON.stringify(request.work,null,2));
  else{
@@ -20,7 +20,7 @@ export async function renderWork(raw,{executablePath=process.env.CHROME_PATH,tim
  await ctx.route("**/*",async route=>{const u=new URL(route.request().url());if(u.origin!==origin||u.search)return route.abort();
  const path=u.pathname;let mime;
  if(path==="/")mime="text/html";
- else if(/^\/assets\/v0310\/(echarts|p5|konva|three|math|video|shader-field)\.js$/.test(path))mime="application/javascript";
+ else if(/^\/assets\/v0311\/(echarts|p5|konva|three|math|video|shader-field)\.js$/.test(path))mime="application/javascript";
  else if(/^\/(favicon\.ico|apple-touch-icon\.png|brand\/favicon-32\.png)$/.test(path))mime=path.endsWith(".ico")?"image/x-icon":"image/png";
  else return route.abort();
  try{return await route.fulfill({contentType:mime,body:await readFile(join(root,path==="/"?"index.html":path.slice(1)))})}catch{return route.abort()}
@@ -37,6 +37,8 @@ export async function renderWork(raw,{executablePath=process.env.CHROME_PATH,tim
  await page.locator(".composition-editor > summary").click();await page.locator(".export-menu > summary").click();
  const [download]=await Promise.all([page.waitForEvent("download",{timeout}),page.getByRole("button",{name:labels[request.format],exact:true}).click()]);
  const path=join(dir,"frame."+request.format);await download.saveAs(path);data=await readFile(path);
+ if(preview&&request.format==="png"){const encoded=await page.evaluate(async b64=>{const img=new Image();img.src="data:image/png;base64,"+b64;await img.decode();let limit=960;while(limit>=360){const scale=Math.min(1,limit/Math.max(img.width,img.height)),c=document.createElement("canvas");c.width=Math.max(1,Math.round(img.width*scale));c.height=Math.max(1,Math.round(img.height*scale));c.getContext("2d").drawImage(img,0,0,c.width,c.height);const d=c.toDataURL("image/png").split(",")[1];if(d.length<=440000)return d;limit=Math.floor(limit*.75);}throw Error("Unable to fit preview transport budget");},data.toString("base64"));data=Buffer.from(encoded,"base64");}
+
  if(errors.length)throw Error("Renderer page errors: "+errors.join("; ").slice(0,400));
  }finally{await browser?.close();await rm(dir,{recursive:true,force:true})}
  }

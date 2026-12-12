@@ -13,7 +13,7 @@ try{
  await new Promise((ok,bad)=>{const t=setTimeout(()=>bad(Error("Startup timeout")),10000);child.stdout.on("data",b=>{if(String(b).includes("4182")){clearTimeout(t);ok();}});child.once("exit",bad);});
  browser=await chromium.launch({executablePath:process.env.CHROME_PATH||"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",headless:true});
  const page=await browser.newPage({viewport:{width:1120,height:1000},reducedMotion:"reduce"});const errors=[];page.on("pageerror",e=>errors.push(e.message));await page.goto(base);
- const show=async(mode)=>{const args=JSON.parse(await readFile("docs/examples/audit-0310/native-"+mode+".json","utf8"));const result=await rpc("create_"+mode,args);assert.equal(result._meta["world2/rendererVersion"],"0.30.10");await page.evaluate(r=>window.dispatchEvent(new CustomEvent("openai:set_globals",{detail:{globals:{toolOutput:r}}})),result);await page.locator(".canvas-viewport > svg [data-element]").first().waitFor();return result.structuredContent.presentation;};
+ const show=async(mode)=>{const args=JSON.parse(await readFile("docs/examples/audit-0310/native-"+mode+".json","utf8"));const result=await rpc("create_"+mode,args);assert.equal(result._meta["world2/rendererVersion"],"0.30.11");await page.evaluate(r=>window.dispatchEvent(new CustomEvent("openai:set_globals",{detail:{globals:{toolOutput:r}}})),result);await page.locator(".canvas-viewport > svg [data-element]").first().waitFor();return result.structuredContent.presentation;};
  const shot=async(name)=>page.locator(".canvas-viewport").screenshot({path:join(out,name+".png")});
  const p=await show("story"),c=compileSemantic(p.story.semantic,p.document,p.story.rate),poses=[];
  for(const [name,time,expected] of [["initial",0,-45],["turn",c.cues[1]+1,45],["return",c.duration,-45]]){
@@ -21,5 +21,5 @@ try{
  }
  await show("explorer");const range=page.getByRole("slider",{name:"Tokens in blue group",exact:true}),counts=[];
  for(const n of [9,...Array.from({length:25},(_,i)=>i)]){await range.fill(String(n));await page.waitForFunction(v=>document.querySelectorAll('[data-element="first"] [data-repeat-mark]').length===v&&document.querySelectorAll('[data-element="second"] [data-repeat-mark]').length===24-v,n);counts.push({input:n,first:n,second:24-n,total:24});if([0,9,24].includes(n))await shot("explorer-"+n);}
- assert.deepEqual(errors,[]);await writeFile(join(out,"replay-report.json"),JSON.stringify({version:"0.30.10",scope:"Exact replay of independent native Codex-authored arguments; browser DOM checks, not aesthetic acceptance",poses,counts,errors},null,2));console.log("PASS 3 native story poses; 25 distinct explorer slider values; 24 actual glyphs at each value");
+ assert.deepEqual(errors,[]);await writeFile(join(out,"replay-report.json"),JSON.stringify({version:"0.30.11",scope:"Exact replay of independent native Codex-authored arguments; browser DOM checks, not aesthetic acceptance",poses,counts,errors},null,2));console.log("PASS 3 native story poses; 25 distinct explorer slider values; 24 actual glyphs at each value");
 }finally{await browser?.close();child.kill();}

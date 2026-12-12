@@ -1,0 +1,10 @@
+{
+  "scope": "Assistant-authored corrective revision, not autonomous benchmark",
+  "sha256": "e12a875bcd612e644e530bb39b094556b692a385fb199bda072c7d4c24ecb53b",
+  "previewSHA256": "e3c8719b95d51ea42a55e7fe7b7893162f0d67de35b08c41ebcd5cf48fa34524",
+  "quality": {
+    "peakVisibleLabels": 2,
+    "peakWeightedCharacters": 48,
+    "warnings": []
+  }
+}

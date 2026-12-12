@@ -3,9 +3,9 @@ import {build} from "esbuild";import {publicTasks,version,arms} from "../researc
 const offlineP5={name:"offline-p5-diagnostics",setup(b){b.onLoad({filter:/[\\/]p5[\\/]dist[\\/]fes-[^/]+\.js$/},async({path})=>{const src=await readFile(path,"utf8"),start=src.indexOf("const defaultLanguage = navigator.language;"),end=src.indexOf("var FES = class FES",start);if(start<0||end<0||!src.slice(start,end).includes("cdn.jsdelivr.net/npm/p5@"))throw Error("Pinned p5 diagnostics initializer changed");return {contents:src.slice(0,start)+"const translationPromise = Promise.resolve();\n"+src.slice(end),loader:"js"};})}};
 // public/assets is generated and ignored; rebuild only current release assets.
 await rm("public/assets",{recursive:true,force:true});
-await mkdir("public/assets/v0310",{recursive:true});
+await mkdir("public/assets/v0311",{recursive:true});
 for(const name of ["echarts","p5","konva","three","math","video","shader-field"]){
- await build({entryPoints:["ui/engines/"+name+".js"],bundle:true,minify:true,format:"iife",target:"es2022",outfile:"public/assets/v0310/"+name+".js",legalComments:"none",...(name==="p5"?{define:{IS_MINIFIED:"true"},plugins:[offlineP5]}:{})});
+ await build({entryPoints:["ui/engines/"+name+".js"],bundle:true,minify:true,format:"iife",target:"es2022",outfile:"public/assets/v0311/"+name+".js",legalComments:"none",...(name==="p5"?{define:{IS_MINIFIED:"true"},plugins:[offlineP5]}:{})});
 }
 const result=await build({entryPoints:["ui/widget.js"],loader:{".webp":"dataurl"},bundle:true,format:"iife",minify:true,write:false,target:"es2022"});
 const js=result.outputFiles[0].text.replace(/<\/script/gi,"<\\/script");

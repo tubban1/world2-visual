@@ -1,0 +1,212 @@
+{
+  "version": "0.30.11",
+  "scope": "Two independent fresh Codex author sessions, explicit native candidate MCP and preview instructions. Not a controlled aesthetic study; independent blind review required.",
+  "results": [
+    {
+      "id": "art-shell",
+      "mode": "brief",
+      "request": "Create an original gallery-style artwork titled The Sea Remembers. Depict an imagined shell whose layered interior holds an ocean-like current. A tactile, luminous composition; not an infographic. This is poetic fiction.",
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "review",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preview",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preview",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "create_brief",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "caption"
+          ],
+          "message": "Small label at normal reading width: caption"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "elements": 3,
+      "visibleTitle": true,
+      "layeredParts": 8,
+      "clippedParts": 7,
+      "previewCount": 2,
+      "frames": [
+        {
+          "tag": "main",
+          "sha256": "fd87c5a3cd5f540adbf659ad707d1d191ba34bf6fb4f5a1326ae61a4882faf88"
+        }
+      ]
+    },
+    {
+      "id": "art-hourglass",
+      "mode": "brief",
+      "request": "Create an original visual artwork titled The Weight of Time. Show a dark hourglass with sand becoming layered sediment; aim for a distinctive, refined visual composition, not a chart.",
+      "exit": {
+        "code": null,
+        "signal": "SIGTERM"
+      },
+      "timeout": true,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "failed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "artboard-mark:sceneGroup",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "artboard-mark:material_surface",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "review",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preview",
+          "error": null
+        }
+      ],
+      "ok": false
+    }
+  ]
+}

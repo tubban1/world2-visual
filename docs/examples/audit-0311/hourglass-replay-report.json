@@ -1,0 +1,47 @@
+{
+  "scope": "Exact replay of valid draft authored by timed-out Codex session; operator completed create, not autonomous success.",
+  "version": "0.30.11",
+  "preflight": {
+    "ok": true,
+    "mode": "brief",
+    "route": "artboard",
+    "elementCount": 9,
+    "operators": [
+      "text",
+      "sceneGroup",
+      "vector"
+    ],
+    "warnings": [
+      {
+        "code": "small_text",
+        "ids": [
+          "subtitle"
+        ],
+        "message": "Small label at normal reading width: subtitle"
+      },
+      {
+        "code": "small_text",
+        "ids": [
+          "ornament"
+        ],
+        "message": "Small label at normal reading width: ornament"
+      },
+      {
+        "code": "small_text",
+        "ids": [
+          "caption"
+        ],
+        "message": "Small label at normal reading width: caption"
+      }
+    ],
+    "structure": "[[[\"sceneGroup\",null,null,null,null,null,null,null,null,[[\"vector\",7,0,86,100,[{\"op\":\"M\",\"to\":[8,0]},{\"op\":\"L\",\"to\":[92,0]},{\"op\":\"C\",\"control\":[58,36],\"control2\":[58,48],\"to\":[58,18]},{\"op\":\"C\",\"control\":[92,75],\"control2\":[92,100],\"to\":[58,52]},{\"op\":\"L\",\"to\":[8,100]},{\"op\":\"C\",\"control\":[42,52],\"control2\":[42,48],\"to\":[42,75]},{\"op\":\"C\",\"control\":[8,18],\"control2\":[8,0],\"to\":[42,36]},{\"op\":\"Z\"}]],[\"vector\",17,3,66,38,[{\"op\":\"M\",\"to\":[0,0]},{\"op\":\"L\",\"to\":[100,0]},{\"op\":\"L\",\"to\":[100,72]},{\"op\":\"C\",\"control\":[64,100],\"control2\":[50,100],\"to\":[76,82]},{\"op\":\"C\",\"control\":[23,82],\"control2\":[0",
+    "next": "Render and inspect the real work. No aesthetic or fact verification is implied."
+  },
+  "sha256": "827b2ce04a1c07d3fd63910ca05e262f2513b82bfab6821768990dcead8768a3",
+  "bytes": 922048,
+  "previewBytes": 186864,
+  "previewSHA256": "b526fc6953615186d674ea78223a045180b749bfc6233dcd2476a078330eef03",
+  "visibleTitle": true,
+  "layeredParts": 9,
+  "clippedParts": 5
+}
