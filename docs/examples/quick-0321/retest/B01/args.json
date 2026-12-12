@@ -1,0 +1,65 @@
+{
+  "question": "How do the 50 books break down by current status?",
+  "goal": "overview",
+  "mode": "brief",
+  "status": "illustrative",
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Previous answer",
+      "excerpt": "Illustrative inventory. Total: 50 books. 25 are available, 15 are on loan, and 10 are reserved. These categories are mutually exclusive. Reserved does not mean lost."
+    }
+  ],
+  "facts": [
+    {
+      "id": "total",
+      "source": "s1",
+      "quote": "Total: 50 books."
+    },
+    {
+      "id": "exclusive",
+      "source": "s1",
+      "quote": "These categories are mutually exclusive."
+    },
+    {
+      "id": "reserved",
+      "source": "s1",
+      "quote": "Reserved does not mean lost."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "available",
+      "source": "s1",
+      "label": "Available",
+      "value": 25,
+      "unit": "books",
+      "quote": "25 are available"
+    },
+    {
+      "id": "loan",
+      "source": "s1",
+      "label": "On loan",
+      "value": 15,
+      "unit": "books",
+      "quote": "15 are on loan"
+    },
+    {
+      "id": "reserved_count",
+      "source": "s1",
+      "label": "Reserved",
+      "value": 10,
+      "unit": "books",
+      "quote": "10 are reserved"
+    },
+    {
+      "id": "total_count",
+      "source": "s1",
+      "label": "Total",
+      "value": 50,
+      "unit": "books",
+      "quote": "Total: 50 books"
+    }
+  ],
+  "takeaway": "total"
+}

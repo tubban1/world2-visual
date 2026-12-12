@@ -1,0 +1,75 @@
+{
+  "id": "S05",
+  "mode": "story",
+  "request": "Previous assistant answer: Simplified learning loop. A learner makes a prediction. Feedback reveals a discrepancy. The learner revises the prediction. Improvement is not guaranteed.\nUser follow-up: Show me how this works in a short animated explanation with optional narration.",
+  "firstSuccessMs": 23773,
+  "elapsedMs": 27570,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 18,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "Improvement is not guaranteed",
+        "found": true
+      }
+    ],
+    "relations": [
+      {
+        "phrase": "learner makes a prediction",
+        "found": true
+      },
+      {
+        "phrase": "Feedback reveals a discrepancy",
+        "found": true
+      },
+      {
+        "phrase": "learner revises the prediction",
+        "found": true
+      }
+    ],
+    "pass": true
+  },
+  "frames": [
+    {
+      "tag": "start",
+      "sha256": "af119eae60bfb60ee7526260c02bba4d9839f006f692e722236866a0d68ac473"
+    },
+    {
+      "tag": "middle",
+      "sha256": "086c711d3cca65c79a4d787606fb28df0a4807988496f9b58be051e3780a52ec"
+    }
+  ]
+}

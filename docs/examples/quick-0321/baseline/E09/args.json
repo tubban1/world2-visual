@@ -1,0 +1,102 @@
+{
+  "question": "Let me change the conditions myself and see the consequences visually.",
+  "goal": "explore",
+  "mode": "explorer",
+  "status": "illustrative",
+  "sources": [
+    {
+      "id": "source",
+      "label": "Previous assistant answer",
+      "excerpt": "Illustrative shopping total. Price ranges from 1 to 5 CHF/item, initially 3 CHF/item, in steps of 1 CHF/item. Quantity ranges from 1 to 5 items, initially 2 items, in steps of 1 item. Total = Price × Quantity. Shipping is excluded."
+    }
+  ],
+  "facts": [
+    {
+      "id": "scope",
+      "source": "source",
+      "quote": "Illustrative shopping total."
+    },
+    {
+      "id": "shipping",
+      "source": "source",
+      "quote": "Shipping is excluded."
+    }
+  ],
+  "takeaway": "scope",
+  "scenario": {
+    "inputs": [
+      {
+        "id": "price",
+        "label": "Price",
+        "min": 1,
+        "max": 5,
+        "initial": 3,
+        "step": 1,
+        "unit": "CHF/item",
+        "source": "source"
+      },
+      {
+        "id": "quantity",
+        "label": "Quantity",
+        "min": 1,
+        "max": 5,
+        "initial": 2,
+        "step": 1,
+        "unit": "items",
+        "source": "source"
+      }
+    ],
+    "formulas": [
+      {
+        "id": "total",
+        "label": "Total",
+        "a": "price",
+        "b": "quantity",
+        "op": "multiply",
+        "unit": "CHF",
+        "source": "source"
+      }
+    ],
+    "results": [
+      "total"
+    ],
+    "checks": [
+      {
+        "inputs": {
+          "price": 3,
+          "quantity": 2
+        },
+        "expected": {
+          "total": 6
+        }
+      },
+      {
+        "inputs": {
+          "price": 1,
+          "quantity": 1
+        },
+        "expected": {
+          "total": 1
+        }
+      },
+      {
+        "inputs": {
+          "price": 5,
+          "quantity": 5
+        },
+        "expected": {
+          "total": 25
+        }
+      },
+      {
+        "inputs": {
+          "price": 2,
+          "quantity": 4
+        },
+        "expected": {
+          "total": 8
+        }
+      }
+    ]
+  }
+}

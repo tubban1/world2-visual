@@ -1,0 +1,97 @@
+{
+  "question": "Let me change X and Y myself and see the consequences visually.",
+  "goal": "explore",
+  "mode": "explorer",
+  "status": "illustrative",
+  "sources": [
+    {
+      "id": "src",
+      "label": "Illustrative number experiment",
+      "excerpt": "X ranges from 0 to 10 units, initially 4 units, in steps of 1 unit. Y ranges from 0 to 10 units, initially 3 units, in steps of 1 unit. Difference = X − Y. Negative results are allowed."
+    }
+  ],
+  "facts": [
+    {
+      "id": "setup",
+      "source": "src",
+      "quote": "X ranges from 0 to 10 units, initially 4 units, in steps of 1 unit. Y ranges from 0 to 10 units, initially 3 units, in steps of 1 unit. Difference = X − Y. Negative results are allowed."
+    }
+  ],
+  "takeaway": "setup",
+  "scenario": {
+    "inputs": [
+      {
+        "id": "x",
+        "label": "X",
+        "initial": 4,
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "unit": "units",
+        "source": "src"
+      },
+      {
+        "id": "y",
+        "label": "Y",
+        "initial": 3,
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "unit": "units",
+        "source": "src"
+      }
+    ],
+    "formulas": [
+      {
+        "id": "difference",
+        "label": "Difference (X − Y)",
+        "a": "x",
+        "b": "y",
+        "op": "subtract",
+        "unit": "units",
+        "source": "src"
+      }
+    ],
+    "results": [
+      "difference"
+    ],
+    "checks": [
+      {
+        "inputs": {
+          "x": 4,
+          "y": 3
+        },
+        "expected": {
+          "difference": 1
+        }
+      },
+      {
+        "inputs": {
+          "x": 2,
+          "y": 7
+        },
+        "expected": {
+          "difference": -5
+        }
+      },
+      {
+        "inputs": {
+          "x": 10,
+          "y": 0
+        },
+        "expected": {
+          "difference": 10
+        }
+      },
+      {
+        "inputs": {
+          "x": 0,
+          "y": 10
+        },
+        "expected": {
+          "difference": -10
+        }
+      }
+    ]
+  }
+}

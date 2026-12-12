@@ -1,0 +1,68 @@
+{
+  "id": "S10",
+  "mode": "story",
+  "request": "Previous assistant answer: Illustrative dissolution. Water contacts salt crystals. Dissolved ions enter the solution. Stirring can accelerate dissolution. The final solubility is not specified.\nUser follow-up: Show me how this works in a short animated explanation with optional narration.",
+  "firstSuccessMs": 22504,
+  "elapsedMs": 28713,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 14,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "final solubility is not specified",
+        "found": true
+      }
+    ],
+    "relations": [
+      {
+        "phrase": "Water contacts salt crystals",
+        "found": true
+      },
+      {
+        "phrase": "Dissolved ions enter the solution",
+        "found": true
+      },
+      {
+        "phrase": "Stirring can accelerate dissolution",
+        "found": false
+      }
+    ],
+    "pass": false
+  },
+  "frames": [
+    {
+      "tag": "start",
+      "sha256": "573ce8c796306f37c0e86e378d62221e5d2403b02a28403093cd0e3f6b3d58c8"
+    },
+    {
+      "tag": "middle",
+      "sha256": "e12975e85ca7934e832693a2e398b829938cc1e4ddeb946b869a4fc3873801cc"
+    }
+  ]
+}

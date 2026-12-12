@@ -1,0 +1,52 @@
+{
+  "question": "Show how salt dissolves in water in a short animated explanation with optional narration.",
+  "goal": "process",
+  "mode": "story",
+  "language": "en",
+  "status": "illustrative",
+  "voice": "device",
+  "sources": [
+    {
+      "id": "source",
+      "label": "Supplied explanation",
+      "excerpt": "Illustrative dissolution. Water contacts salt crystals. Dissolved ions enter the solution. Stirring can accelerate dissolution. The final solubility is not specified."
+    }
+  ],
+  "facts": [
+    {
+      "id": "contact",
+      "quote": "Water contacts salt crystals.",
+      "source": "source"
+    },
+    {
+      "id": "ions",
+      "quote": "Dissolved ions enter the solution.",
+      "source": "source"
+    },
+    {
+      "id": "stirring",
+      "quote": "Stirring can accelerate dissolution.",
+      "source": "source"
+    },
+    {
+      "id": "limit",
+      "quote": "The final solubility is not specified.",
+      "source": "source"
+    }
+  ],
+  "relations": [
+    {
+      "from": "Water",
+      "to": "salt crystals",
+      "quote": "Water contacts salt crystals.",
+      "source": "source"
+    },
+    {
+      "from": "Dissolved ions",
+      "to": "the solution",
+      "quote": "Dissolved ions enter the solution.",
+      "source": "source"
+    }
+  ],
+  "takeaway": "ions"
+}

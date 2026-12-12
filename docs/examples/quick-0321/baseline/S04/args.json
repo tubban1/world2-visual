@@ -1,0 +1,57 @@
+{
+  "question": "Show how sound becomes an electrical signal, is amplified, then becomes sound again.",
+  "goal": "process",
+  "mode": "story",
+  "voice": "device",
+  "status": "illustrative",
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Supplied explanation",
+      "excerpt": "A microphone converts sound into an electrical signal. An amplifier increases the signal amplitude. A speaker converts the signal into sound. Noise is omitted."
+    }
+  ],
+  "facts": [
+    {
+      "id": "mic",
+      "source": "s1",
+      "quote": "A microphone converts sound into an electrical signal."
+    },
+    {
+      "id": "amp",
+      "source": "s1",
+      "quote": "An amplifier increases the signal amplitude."
+    },
+    {
+      "id": "speaker",
+      "source": "s1",
+      "quote": "A speaker converts the signal into sound."
+    },
+    {
+      "id": "caveat",
+      "source": "s1",
+      "quote": "Noise is omitted."
+    }
+  ],
+  "relations": [
+    {
+      "from": "microphone",
+      "to": "electrical signal",
+      "quote": "A microphone converts sound into an electrical signal.",
+      "source": "s1"
+    },
+    {
+      "from": "amplifier",
+      "to": "signal amplitude",
+      "quote": "An amplifier increases the signal amplitude.",
+      "source": "s1"
+    },
+    {
+      "from": "speaker",
+      "to": "sound",
+      "quote": "A speaker converts the signal into sound.",
+      "source": "s1"
+    }
+  ],
+  "takeaway": "amp"
+}

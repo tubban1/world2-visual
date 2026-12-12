@@ -1,0 +1,68 @@
+{
+  "id": "E04",
+  "mode": "explorer",
+  "request": "Previous assistant answer: Illustrative attendance. Present ranges from 0 to 20 pupils, initially 15 pupils, in steps of 1 pupil. Enrolled ranges from 20 to 40 pupils, initially 25 pupils, in steps of 1 pupil. Attendance = Present ÷ Enrolled × 100. Attendance is expressed as percent; it does not measure learning.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+  "firstSuccessMs": 16862,
+  "elapsedMs": 20098,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 10,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "does not measure learning",
+        "found": true
+      }
+    ],
+    "model": true,
+    "states": 441,
+    "wrong": 0,
+    "pass": true
+  },
+  "equationReport": {
+    "status": "matched",
+    "results": [
+      {
+        "id": "attendance",
+        "status": "matched"
+      }
+    ],
+    "equations": [
+      {
+        "id": "attendance",
+        "source": "src",
+        "status": "matched",
+        "expression": "present ÷ enrolled × 100"
+      }
+    ],
+    "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+  },
+  "frames": [
+    {
+      "tag": "case-0",
+      "sha256": "b481834151ca9a3677f19fe7f91703d7c9d69c6a7a1f634dd920c83d12844eb4"
+    },
+    {
+      "tag": "case-1",
+      "sha256": "bd6f63963ae7ae6d3e9c75afad93dc3d966dbe0135ff9ddb9ad9e6040f19a7c7"
+    }
+  ]
+}

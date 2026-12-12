@@ -69,6 +69,26 @@ export function createCompositionView(input,{isDemo=false,bridge=null,onChange=(
  (paths[e.symbol]??paths.spark).forEach((d,j)=>{if(theme.roughness>0){let mark=rc.path(d,{stroke:c,strokeWidth:2.5,seed:index*13+j+1,roughness:theme.roughness});mark.dataset.renderer="rough";z.append(mark)}else z.append(svg("path",{d}))});g.append(z);
  }
  function graph(g,e,index){let c=color(e),w=e.w,h=e.h,vals=e.data.map(x=>x.value).filter(Number.isFinite),unit=e.unit??"";
+ if(e.chart==="bridge"){
+ const fmt=n=>Number(n.toFixed(4)).toLocaleString(doc.language)+(unit?" "+unit:"");
+ if(e.data.some(d=>d.value===null)){g.append(svg("text",{x:0,y:40,fill:c,"font-size":26},"—"));return;}
+ const rows=[];let running=0;for(const d of e.data){if(d.direction==="total")rows.push({d,a:0,b:d.value,delta:d.value});else{const delta=(d.direction==="subtract"?-1:1)*d.value;rows.push({d,a:running,b:running+delta,delta});running+=delta;}}
+ const left=Math.min(w*.36,235),right=w-145,range=rows.flatMap(r=>[r.a,r.b]),x=scaleLinear().domain([Math.min(0,...range),Math.max(0,...range)||1]).nice().range([left,right]),dy=(h-42)/rows.length;
+ g.append(svg("line",{x1:x(0),x2:x(0),y1:0,y2:h-24,stroke:c,"stroke-opacity":.32}));
+ rows.forEach((r,i)=>{const yy=i*dy+10,col=theme.tones[r.d.direction==="total"?"green":r.delta<0?"amber":"blue"],lab=svg("g",{transform:"translate(0 "+yy+")"});wrapText(lab,r.d.label,left-8,dy-5,23,"500","left",c);g.append(lab);
+ if(i&&r.d.direction!=="total")g.append(svg("line",{x1:x(r.a),x2:x(r.a),y1:yy-dy+25,y2:yy,stroke:c,"stroke-opacity":.4,"stroke-dasharray":"3 4"}));
+ g.append(svg("rect",{x:Math.min(x(r.a),x(r.b)),y:yy,width:Math.abs(x(r.b)-x(r.a)),height:26,fill:col,"data-bridge-start":r.a,"data-bridge-end":r.b,"data-bridge-index":i}));
+ g.append(svg("text",{x:w,y:yy+22,fill:c,"font-size":23,"font-weight":r.d.direction==="total"?700:500,"text-anchor":"end"},(r.d.direction!=="total"&&r.delta>0?"+":"")+fmt(r.delta)));});
+ return;
+ }
+ if(e.chart==="partition"){
+ const total=vals.reduce((a,b)=>a+b,0),palette=theme.series,fmt=n=>Number(n.toFixed(4)).toLocaleString(doc.language),colorFor=(v,i)=>v.tone?theme.tones[v.tone]:palette[i%palette.length];let at=0;
+ // Explicit part-whole strip. Every segment is exactly proportional; no
+ // fabricated minimum width or gap. Zero stays zero.
+ g.append(svg("text",{x:0,y:30,fill:c,"font-size":32,"font-weight":700},fmt(total)+(unit?" "+unit:"")));
+ e.data.forEach((v,i)=>{const width=w*v.value/total;g.append(svg("rect",{x:at,y:49,width,height:54,fill:colorFor(v,i),"data-part-value":v.value,"data-part-index":i}));at+=width;});
+ e.data.forEach((v,i)=>{const yy=123+i*52,percent=100*v.value/total;g.append(svg("rect",{x:0,y:yy+7,width:19,height:19,fill:colorFor(v,i),rx:3}));const lab=svg("g",{transform:"translate(31 "+yy+")"});wrapText(lab,v.label,w*.55,48,24,"500","left",c);g.append(lab,svg("text",{x:w,y:yy+25,fill:c,"font-size":24,"font-weight":600,"text-anchor":"end"},fmt(v.value)+(unit?" "+unit:"")+" · "+Number(percent.toFixed(1)).toLocaleString(doc.language)+"%"));});return;
+ }
  if(e.chart==="donut"){let r=Math.min(w*.32,h*.41),cx=w/2,cy=h*.44;let p=pie().sort(null).value(x=>x.value)(e.data),a=arc().innerRadius(r*.58).outerRadius(r),palette=theme.series;p.forEach((q,i)=>g.append(svg("path",{d:a(q),transform:"translate("+cx+" "+cy+")",fill:q.data.tone?theme.tones[q.data.tone]:palette[i%palette.length],stroke:"none"})));let total=vals.reduce((a,b)=>a+b,0);g.append(svg("text",{x:cx,y:cy+5,"text-anchor":"middle","font-size":17,"font-weight":700,fill:c},String(total)));let legend=svg("g",{transform:"translate(4 "+(h*.86)+")"});wrapText(legend,e.data.map(x=>x.label+" "+x.value+(unit?" "+unit:"")).join("  ·  "),w-8,h*.14,12,"400","center",c);g.append(legend);return}
  if(e.chart==="horizontal"){const quick=!!doc.explanation,lab=quick?23:15,valueSize=quick?22:13,right=quick?Math.min(w*.28,175):50;let margin=Math.min(w*.38,quick?245:140),x=scaleLinear().domain([Math.min(0,...vals),Math.max(0,...vals)||1]).nice().range([margin,w-right]),dy=(h-16)/e.data.length;g.append(svg("line",{x1:x(0),y1:0,x2:x(0),y2:h,stroke:c,"stroke-opacity":.3}));e.data.forEach((v,i)=>{let y=i*dy+dy*.2;let text=svg("g",{transform:"translate(0 "+y+")"});wrapText(text,v.label,margin-7,dy,Math.min(lab,dy*.46),"500","left",c);g.append(text);if(v.value===null){g.append(svg("text",{x:w-4,y:y+14,"text-anchor":"end",fill:c,"font-size":valueSize},"—"));return}if(v.value!==0||!quick)drawRect(g,Math.min(x(0),x(v.value)),y+2,Math.max(1,Math.abs(x(v.value)-x(0))),Math.max(4,dy*.42),v.tone?{...e,tone:quick&&v.value<0?"red":v.tone}:e,index+i,quick?"solid":"hachure");g.append(svg("text",{x:w-4,y:y+Math.min(valueSize,dy*.48),"text-anchor":"end",fill:quick&&v.value<0?theme.tones.red:c,"font-size":valueSize},quick?Number(v.value.toFixed(4)).toLocaleString(doc.language)+(unit?" "+unit:""):String(v.value)))});return}
  let l=42,top=16,bottom=45,r=12,y=scaleLinear().domain([Math.min(0,...vals),Math.max(0,...vals)||1]).nice().range([h-bottom,top]),x=scaleBand().domain(e.data.map((_,i)=>i)).range([l,w-r]).padding(.3);

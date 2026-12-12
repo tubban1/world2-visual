@@ -1,0 +1,93 @@
+{
+  "question": "Let me change the conditions myself and see the consequences visually.",
+  "goal": "explore",
+  "mode": "explorer",
+  "status": "illustrative",
+  "sources": [
+    {
+      "id": "src",
+      "label": "Previous answer",
+      "excerpt": "Illustrative attendance. Present ranges from 0 to 20 pupils, initially 15 pupils, in steps of 1 pupil. Enrolled ranges from 20 to 40 pupils, initially 25 pupils, in steps of 1 pupil. Attendance = Present ÷ Enrolled × 100. Attendance is expressed as percent; it does not measure learning."
+    }
+  ],
+  "facts": [
+    {
+      "id": "context",
+      "source": "src",
+      "quote": "Illustrative attendance."
+    },
+    {
+      "id": "limit",
+      "source": "src",
+      "quote": "Attendance is expressed as percent; it does not measure learning."
+    }
+  ],
+  "takeaway": "context",
+  "scenario": {
+    "inputs": [
+      {
+        "id": "present",
+        "label": "Present",
+        "initial": 15,
+        "min": 0,
+        "max": 20,
+        "step": 1,
+        "unit": "pupils",
+        "source": "src"
+      },
+      {
+        "id": "enrolled",
+        "label": "Enrolled",
+        "initial": 25,
+        "min": 20,
+        "max": 40,
+        "step": 1,
+        "unit": "pupils",
+        "source": "src"
+      }
+    ],
+    "formulas": [
+      {
+        "id": "attendance",
+        "label": "Attendance",
+        "op": "percent",
+        "a": "present",
+        "b": "enrolled",
+        "unit": "%",
+        "source": "src"
+      }
+    ],
+    "results": [
+      "attendance"
+    ],
+    "checks": [
+      {
+        "inputs": {
+          "present": 15,
+          "enrolled": 25
+        },
+        "expected": {
+          "attendance": 60
+        }
+      },
+      {
+        "inputs": {
+          "present": 20,
+          "enrolled": 40
+        },
+        "expected": {
+          "attendance": 50
+        }
+      },
+      {
+        "inputs": {
+          "present": 0,
+          "enrolled": 20
+        },
+        "expected": {
+          "attendance": 0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "B05",
+  "mode": "brief",
+  "request": "Previous assistant answer: Illustrative delivery register. 20 parcels arrived, 6 are in transit, and 4 await address correction. Waiting for address correction is not delivery loss.\nUser follow-up: Help me understand the answer above at a glance. Make the important distinctions visible.",
+  "firstSuccessMs": 14246,
+  "elapsedMs": 17462,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 7,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "not delivery loss",
+        "found": true
+      }
+    ],
+    "metrics": [
+      {
+        "value": 20,
+        "found": true
+      },
+      {
+        "value": 6,
+        "found": true
+      },
+      {
+        "value": 4,
+        "found": true
+      }
+    ],
+    "pass": true
+  },
+  "visualReport": {
+    "restoredSourceLimits": [],
+    "partition": null
+  },
+  "visualStructure": [
+    {
+      "id": "metrics_270",
+      "kind": "chart",
+      "chart": "horizontal"
+    }
+  ],
+  "frames": [
+    {
+      "tag": "main",
+      "sha256": "5c63bc168e8c3b71025ccf17ef8f23be555f939c875d28c263ee8e7bde4590c4"
+    }
+  ]
+}

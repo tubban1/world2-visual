@@ -1,0 +1,1821 @@
+{
+  "version": "0.32.1",
+  "scope": "30 new fictional cross-domain passages, fresh isolated Codex sessions, independent expected-value oracle and exact excerpt/coverage checks. No tool-name guidance. Not a human comprehension study or public host.",
+  "results": [
+    {
+      "id": "B04",
+      "mode": "brief",
+      "request": "Previous assistant answer: Illustrative sample: 18 broadleaf trees and 12 conifers. The sample is not representative of the whole forest. No growth rates were measured.\nUser follow-up: Help me understand the answer above at a glance. Make the important distinctions visible.",
+      "firstSuccessMs": null,
+      "elapsedMs": 14722,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": false
+    },
+    {
+      "id": "B03",
+      "mode": "brief",
+      "request": "Previous assistant answer: Illustrative class survey. 9 learners prefer written explanations and 11 prefer demonstrations. The survey describes preferences only. It does not measure learning outcomes.\nUser follow-up: Help me understand the answer above at a glance. Make the important distinctions visible.",
+      "firstSuccessMs": 11513,
+      "elapsedMs": 14675,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 6,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "does not measure learning outcomes",
+            "found": true
+          }
+        ],
+        "metrics": [
+          {
+            "value": 9,
+            "found": true
+          },
+          {
+            "value": 11,
+            "found": true
+          }
+        ],
+        "pass": true
+      },
+      "frames": [
+        {
+          "tag": "main",
+          "sha256": "74bb8c9915bd6d05aa196bc8f649ac4d37b3eb7347eb39d4e10012f928b12b3e"
+        }
+      ]
+    },
+    {
+      "id": "B01",
+      "mode": "brief",
+      "request": "Previous assistant answer: Illustrative inventory. Total: 50 books. 25 are available, 15 are on loan, and 10 are reserved. These categories are mutually exclusive. Reserved does not mean lost.\nUser follow-up: Help me understand the answer above at a glance. Make the important distinctions visible.",
+      "firstSuccessMs": 23424,
+      "elapsedMs": 26920,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 7,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "Reserved does not mean lost",
+            "found": true
+          }
+        ],
+        "metrics": [
+          {
+            "value": 25,
+            "found": true
+          },
+          {
+            "value": 15,
+            "found": true
+          },
+          {
+            "value": 10,
+            "found": true
+          }
+        ],
+        "pass": true
+      },
+      "frames": [
+        {
+          "tag": "main",
+          "sha256": "07f009f7ef5ae266959e1e175b880a7ce19605c784c4800d8d3f6177f41f4b8c"
+        }
+      ]
+    },
+    {
+      "id": "B05",
+      "mode": "brief",
+      "request": "Previous assistant answer: Illustrative delivery register. 20 parcels arrived, 6 are in transit, and 4 await address correction. Waiting for address correction is not delivery loss.\nUser follow-up: Help me understand the answer above at a glance. Make the important distinctions visible.",
+      "firstSuccessMs": null,
+      "elapsedMs": 22866,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": false
+    },
+    {
+      "id": "B02",
+      "mode": "brief",
+      "request": "Previous assistant answer: Illustrative incident report. 12 requests succeeded, 4 timed out, and 2 awaited approval. Awaiting approval is not a software failure. No latency measurements are supplied.\nUser follow-up: Help me understand the answer above at a glance. Make the important distinctions visible.",
+      "firstSuccessMs": 25525,
+      "elapsedMs": 29028,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 8,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "not a software failure",
+            "found": true
+          },
+          {
+            "phrase": "No latency measurements are supplied",
+            "found": true
+          }
+        ],
+        "metrics": [
+          {
+            "value": 12,
+            "found": true
+          },
+          {
+            "value": 4,
+            "found": true
+          },
+          {
+            "value": 2,
+            "found": true
+          }
+        ],
+        "pass": true
+      },
+      "frames": [
+        {
+          "tag": "main",
+          "sha256": "24cbadeab673412446c61591bcc62b9ef2bc86007dd56baa95b9b3701adcb048"
+        }
+      ]
+    },
+    {
+      "id": "B06",
+      "mode": "brief",
+      "request": "Previous assistant answer: A randomized trial compares interventions under defined conditions. An observational study measures associations. An association alone does not establish causation.\nUser follow-up: Help me understand the answer above at a glance. Make the important distinctions visible.",
+      "firstSuccessMs": 15329,
+      "elapsedMs": 18316,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 5,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "does not establish causation",
+            "found": true
+          }
+        ],
+        "pass": true
+      },
+      "frames": [
+        {
+          "tag": "main",
+          "sha256": "62bdd1f7fdfcc41d614d3b4459b564ea9275354a57be05159a5b2ed768b6f7b4"
+        }
+      ]
+    },
+    {
+      "id": "B09",
+      "mode": "brief",
+      "request": "Previous assistant answer: Fictional permit workflow. Applicants submit documents. The office checks completeness. A completeness check is not final approval. Missing information can delay a decision.\nUser follow-up: Help me understand the answer above at a glance. Make the important distinctions visible.",
+      "firstSuccessMs": 13715,
+      "elapsedMs": 16655,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": false
+    },
+    {
+      "id": "B07",
+      "mode": "brief",
+      "request": "Previous assistant answer: 示例：共40份词汇练习，24份已完成，10份待复习，6份尚未开始。这些数字只表示完成状态，不能推断学生的语言水平。\nUser follow-up: Help me understand the answer above at a glance. Make the important distinctions visible.",
+      "firstSuccessMs": 15477,
+      "elapsedMs": 19439,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 7,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "不能推断学生的语言水平",
+            "found": true
+          }
+        ],
+        "metrics": [
+          {
+            "value": 24,
+            "found": true
+          },
+          {
+            "value": 10,
+            "found": true
+          },
+          {
+            "value": 6,
+            "found": true
+          }
+        ],
+        "pass": true
+      },
+      "frames": [
+        {
+          "tag": "main",
+          "sha256": "9ae4cff7fd1bf54a070a7ed06f9433773eef075b009958406486c088a7b56ea6"
+        }
+      ]
+    },
+    {
+      "id": "B10",
+      "mode": "brief",
+      "request": "Previous assistant answer: An illustrative dataset reports 0 observations for Group A and no measurement for Group B. Zero and missing data are different. A missing value must not be replaced with zero.\nUser follow-up: Help me understand the answer above at a glance. Make the important distinctions visible.",
+      "firstSuccessMs": 9710,
+      "elapsedMs": 13185,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 6,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "Zero and missing data are different",
+            "found": true
+          },
+          {
+            "phrase": "must not be replaced with zero",
+            "found": true
+          }
+        ],
+        "pass": true
+      },
+      "frames": [
+        {
+          "tag": "main",
+          "sha256": "80786d9090a9e7f1b3e2bc81e85beed9b854133e128e99993091fddf5d04e013"
+        }
+      ]
+    },
+    {
+      "id": "B08",
+      "mode": "brief",
+      "request": "Previous assistant answer: Illustrative batch. 16 components passed inspection, 3 need rework, and 1 was rejected. Rework is not acceptance. This example does not estimate future defect rates.\nUser follow-up: Help me understand the answer above at a glance. Make the important distinctions visible.",
+      "firstSuccessMs": 16550,
+      "elapsedMs": 20063,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 9,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "Rework is not acceptance",
+            "found": true
+          },
+          {
+            "phrase": "does not estimate future defect rates",
+            "found": true
+          }
+        ],
+        "metrics": [
+          {
+            "value": 16,
+            "found": true
+          },
+          {
+            "value": 3,
+            "found": true
+          },
+          {
+            "value": 1,
+            "found": true
+          }
+        ],
+        "pass": true
+      },
+      "frames": [
+        {
+          "tag": "main",
+          "sha256": "370c318b655f262eef1b24b1a6aadfb9a5d9ffb98bc7c90708a165f2a7c98ed7"
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "mode": "story",
+      "request": "Previous assistant answer: Illustrative water transport. Roots absorb water. Water travels through xylem. Xylem supplies leaves. The flow is simplified; no quantities are given.\nUser follow-up: Show me how this works in a short animated explanation with optional narration.",
+      "firstSuccessMs": 20835,
+      "elapsedMs": 23727,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 13,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "no quantities are given",
+            "found": true
+          }
+        ],
+        "relations": [
+          {
+            "phrase": "Roots absorb water",
+            "found": true
+          },
+          {
+            "phrase": "Water travels through xylem",
+            "found": true
+          },
+          {
+            "phrase": "Xylem supplies leaves",
+            "found": true
+          }
+        ],
+        "pass": true
+      },
+      "frames": [
+        {
+          "tag": "start",
+          "sha256": "6727454a409422d3404206cbfa50df56e0cf4d21ba382cad6fb583f370df2757"
+        },
+        {
+          "tag": "middle",
+          "sha256": "1e900249555cb848edfb3ee0e04d6b62f43fb475f27904c2076277cccb7c95e3"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "mode": "story",
+      "request": "Previous assistant answer: Illustrative signal path. A microphone converts sound into an electrical signal. An amplifier increases the signal amplitude. A speaker converts the signal into sound. Noise is omitted.\nUser follow-up: Show me how this works in a short animated explanation with optional narration.",
+      "firstSuccessMs": 11631,
+      "elapsedMs": 14997,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 17,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "Noise is omitted",
+            "found": true
+          }
+        ],
+        "relations": [
+          {
+            "phrase": "microphone converts sound",
+            "found": true
+          },
+          {
+            "phrase": "amplifier increases the signal amplitude",
+            "found": true
+          },
+          {
+            "phrase": "speaker converts the signal into sound",
+            "found": true
+          }
+        ],
+        "pass": true
+      },
+      "frames": [
+        {
+          "tag": "start",
+          "sha256": "ab61319320e500f3c42e254574297bbe48b2c70c86bf48c960da5d9254e5be15"
+        },
+        {
+          "tag": "middle",
+          "sha256": "cf959d16b47b8221650e0b75bfbbe8c876db6010e830260cf4332084fa71f6a1"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "mode": "story",
+      "request": "Previous assistant answer: Simplified water cycle. Heat evaporates water. Water vapour forms clouds by condensation. Clouds can produce precipitation. No amount is specified.\nUser follow-up: Show me how this works in a short animated explanation with optional narration.",
+      "firstSuccessMs": 16225,
+      "elapsedMs": 19716,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 17,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "No amount is specified",
+            "found": true
+          }
+        ],
+        "relations": [
+          {
+            "phrase": "Heat evaporates water",
+            "found": true
+          },
+          {
+            "phrase": "Water vapour forms clouds by condensation",
+            "found": true
+          },
+          {
+            "phrase": "Clouds can produce precipitation",
+            "found": true
+          }
+        ],
+        "pass": true
+      },
+      "frames": [
+        {
+          "tag": "start",
+          "sha256": "f2774c97de5d16abf531322f50a060780744274ea63a25d4ab3a91e06f414528"
+        },
+        {
+          "tag": "middle",
+          "sha256": "1e2af1adfd5d37bc0a5193abd94a76eb485ec8f35574cc9366af9cbebc46d2ad"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "mode": "story",
+      "request": "Previous assistant answer: Simplified cache mechanism. A client sends a request. The cache returns a stored response on a hit. A miss sends the request to the origin. No hit rate is specified.\nUser follow-up: Show me how this works in a short animated explanation with optional narration.",
+      "firstSuccessMs": null,
+      "elapsedMs": 60017,
+      "exit": {
+        "code": null,
+        "signal": "SIGTERM"
+      },
+      "timeout": true,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "failed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "create_story",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": false
+    },
+    {
+      "id": "S05",
+      "mode": "story",
+      "request": "Previous assistant answer: Simplified learning loop. A learner makes a prediction. Feedback reveals a discrepancy. The learner revises the prediction. Improvement is not guaranteed.\nUser follow-up: Show me how this works in a short animated explanation with optional narration.",
+      "firstSuccessMs": 23773,
+      "elapsedMs": 27570,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 18,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "Improvement is not guaranteed",
+            "found": true
+          }
+        ],
+        "relations": [
+          {
+            "phrase": "learner makes a prediction",
+            "found": true
+          },
+          {
+            "phrase": "Feedback reveals a discrepancy",
+            "found": true
+          },
+          {
+            "phrase": "learner revises the prediction",
+            "found": true
+          }
+        ],
+        "pass": true
+      },
+      "frames": [
+        {
+          "tag": "start",
+          "sha256": "af119eae60bfb60ee7526260c02bba4d9839f006f692e722236866a0d68ac473"
+        },
+        {
+          "tag": "middle",
+          "sha256": "086c711d3cca65c79a4d787606fb28df0a4807988496f9b58be051e3780a52ec"
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "mode": "story",
+      "request": "Previous assistant answer: Simplified paper recycling. Collection gathers paper. Sorting separates contaminants. Pulping breaks paper into fibres. Not all paper can be recycled.\nUser follow-up: Show me how this works in a short animated explanation with optional narration.",
+      "firstSuccessMs": 20970,
+      "elapsedMs": 23615,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 14,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "Not all paper can be recycled",
+            "found": true
+          }
+        ],
+        "relations": [
+          {
+            "phrase": "Collection gathers paper",
+            "found": true
+          },
+          {
+            "phrase": "Sorting separates contaminants",
+            "found": true
+          },
+          {
+            "phrase": "Pulping breaks paper into fibres",
+            "found": true
+          }
+        ],
+        "pass": true
+      },
+      "frames": [
+        {
+          "tag": "start",
+          "sha256": "562f2cad7c01a6f71435cb4bc95113711031d975f793aecfed7a9f7289d87b88"
+        },
+        {
+          "tag": "middle",
+          "sha256": "ab949f9544f02160fc2b2741544827e0297b8d4790379a09a81544c674cb2efc"
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "mode": "story",
+      "request": "Previous assistant answer: Illustrative soil process. Rain enters permeable soil. Soil stores water. Roots draw water from soil. Excess water may run off. Actual amounts depend on conditions.\nUser follow-up: Show me how this works in a short animated explanation with optional narration.",
+      "firstSuccessMs": 28594,
+      "elapsedMs": 31791,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 23,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "Actual amounts depend on conditions",
+            "found": true
+          }
+        ],
+        "relations": [
+          {
+            "phrase": "Rain enters permeable soil",
+            "found": true
+          },
+          {
+            "phrase": "Soil stores water",
+            "found": true
+          },
+          {
+            "phrase": "Roots draw water from soil",
+            "found": true
+          },
+          {
+            "phrase": "Excess water may run off",
+            "found": true
+          }
+        ],
+        "pass": true
+      },
+      "frames": [
+        {
+          "tag": "start",
+          "sha256": "9c5ee29e46469e04a9154763f71aadd2d6a0fbbd2f188a21e6d4fa7356e288b5"
+        },
+        {
+          "tag": "middle",
+          "sha256": "0d79b3141250161e8316cb2ed9834617c7dcd9b1ede0d18b817e6da6770ec69d"
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "mode": "story",
+      "request": "Previous assistant answer: Illustrative editorial process. A writer submits a draft. An editor reviews the draft. A reviewer proposes corrections. Approval may follow revision. Approval is not guaranteed.\nUser follow-up: Show me how this works in a short animated explanation with optional narration.",
+      "firstSuccessMs": 24490,
+      "elapsedMs": 28095,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 23,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "Approval is not guaranteed",
+            "found": true
+          }
+        ],
+        "relations": [
+          {
+            "phrase": "writer submits a draft",
+            "found": true
+          },
+          {
+            "phrase": "editor reviews the draft",
+            "found": true
+          },
+          {
+            "phrase": "reviewer proposes corrections",
+            "found": true
+          },
+          {
+            "phrase": "Approval may follow revision",
+            "found": true
+          }
+        ],
+        "pass": true
+      },
+      "frames": [
+        {
+          "tag": "start",
+          "sha256": "08761ad0a1407161e7e34649d6b88379b8f5077a71ffcd9fe6442a0f7074a045"
+        },
+        {
+          "tag": "middle",
+          "sha256": "ab788ec9bc3af8144432b1740b2fe0c1d089b891dc63d5d6823dfce55b526c57"
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "mode": "story",
+      "request": "Previous assistant answer: Simplified bicycle transmission. Pedals turn the crank. The crank drives the chain. The chain turns the rear sprocket. Friction and gearing are omitted.\nUser follow-up: Show me how this works in a short animated explanation with optional narration.",
+      "firstSuccessMs": 22342,
+      "elapsedMs": 25361,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 16,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "Friction and gearing are omitted",
+            "found": false
+          }
+        ],
+        "relations": [
+          {
+            "phrase": "Pedals turn the crank",
+            "found": true
+          },
+          {
+            "phrase": "crank drives the chain",
+            "found": true
+          },
+          {
+            "phrase": "chain turns the rear sprocket",
+            "found": true
+          }
+        ],
+        "pass": false
+      },
+      "frames": [
+        {
+          "tag": "start",
+          "sha256": "5a32ce94d54955710f47c9a70c92abae7caf1c13e0676a9365e4864f72302475"
+        },
+        {
+          "tag": "middle",
+          "sha256": "3b61ae92b23060435558415dd287b7883a61f11177ff8ba5e87a5a4af20eef8c"
+        }
+      ]
+    },
+    {
+      "id": "E01",
+      "mode": "explorer",
+      "request": "Previous assistant answer: Illustrative monthly cash flow. Revenue ranges from 0 to 100 CHF, initially 60 CHF, in steps of 10 CHF. Costs range from 0 to 100 CHF, initially 40 CHF, in steps of 10 CHF. Profit = Revenue − Costs. Tax is omitted.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+      "firstSuccessMs": 15480,
+      "elapsedMs": 19120,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 11,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "Tax is omitted",
+            "found": true
+          }
+        ],
+        "model": true,
+        "states": 121,
+        "wrong": 0,
+        "pass": true
+      },
+      "equationReport": {
+        "status": "matched",
+        "results": [
+          {
+            "id": "profit",
+            "status": "matched"
+          }
+        ],
+        "equations": [
+          {
+            "id": "profit",
+            "source": "s1",
+            "status": "matched",
+            "expression": "revenue − costs"
+          }
+        ],
+        "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+      },
+      "frames": [
+        {
+          "tag": "case-0",
+          "sha256": "2029ac293e25e3d6d3332eabedaff60687063cc69d5025ee554aff8f55f7b3d2"
+        },
+        {
+          "tag": "case-1",
+          "sha256": "eb82a40214b0e39e34155745ba4b418a101ddc173c159296f3249152e4ff4b65"
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "mode": "story",
+      "request": "Previous assistant answer: Illustrative dissolution. Water contacts salt crystals. Dissolved ions enter the solution. Stirring can accelerate dissolution. The final solubility is not specified.\nUser follow-up: Show me how this works in a short animated explanation with optional narration.",
+      "firstSuccessMs": 22504,
+      "elapsedMs": 28713,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 14,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "final solubility is not specified",
+            "found": true
+          }
+        ],
+        "relations": [
+          {
+            "phrase": "Water contacts salt crystals",
+            "found": true
+          },
+          {
+            "phrase": "Dissolved ions enter the solution",
+            "found": true
+          },
+          {
+            "phrase": "Stirring can accelerate dissolution",
+            "found": false
+          }
+        ],
+        "pass": false
+      },
+      "frames": [
+        {
+          "tag": "start",
+          "sha256": "573ce8c796306f37c0e86e378d62221e5d2403b02a28403093cd0e3f6b3d58c8"
+        },
+        {
+          "tag": "middle",
+          "sha256": "e12975e85ca7934e832693a2e398b829938cc1e4ddeb946b869a4fc3873801cc"
+        }
+      ]
+    },
+    {
+      "id": "E02",
+      "mode": "explorer",
+      "request": "Previous assistant answer: Illustrative energy use. Power ranges from 1 to 5 kW, initially 2 kW, in steps of 1 kW. Hours range from 1 to 5 h, initially 3 h, in steps of 1 h. Energy = Power × Hours. Assume constant power.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+      "firstSuccessMs": 27790,
+      "elapsedMs": 32425,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 8,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "Assume constant power",
+            "found": true
+          }
+        ],
+        "model": true,
+        "states": 25,
+        "wrong": 0,
+        "pass": true
+      },
+      "equationReport": {
+        "status": "matched",
+        "results": [
+          {
+            "id": "energy",
+            "status": "matched"
+          }
+        ],
+        "equations": [
+          {
+            "id": "energy",
+            "source": "energy_source",
+            "status": "matched",
+            "expression": "power × hours"
+          }
+        ],
+        "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+      },
+      "frames": [
+        {
+          "tag": "case-0",
+          "sha256": "b56a6a7138cfeec6dc5338be19a5bfcda98acf8196870a1f91a2cfb4866b816d"
+        },
+        {
+          "tag": "case-1",
+          "sha256": "2448757fa6be9ea2a70a13de930705a7c3c0e547650cd6c22a5858826a362f86"
+        }
+      ]
+    },
+    {
+      "id": "E03",
+      "mode": "explorer",
+      "request": "Previous assistant answer: Illustrative journey. Distance ranges from 10 to 50 km, initially 30 km, in steps of 10 km. Time ranges from 1 to 5 h, initially 2 h, in steps of 1 h. Speed = Distance ÷ Time. This is average speed, not instantaneous speed.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+      "firstSuccessMs": 14989,
+      "elapsedMs": 21425,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 9,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "average speed, not instantaneous speed",
+            "found": true
+          }
+        ],
+        "model": false,
+        "pass": false
+      },
+      "equationReport": {
+        "status": "unverified",
+        "results": [
+          {
+            "id": "speed",
+            "status": "unverified"
+          }
+        ],
+        "equations": [
+          {
+            "id": "speed",
+            "source": "answer",
+            "status": "unverified",
+            "reason": "No explicit equation with this result label"
+          }
+        ],
+        "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+      },
+      "frames": [
+        {
+          "tag": "case-0",
+          "sha256": "b597eed5998788c7ed8ed4764fd6d0040bfeee65a95f9ac3512ac949ea76d46f"
+        },
+        {
+          "tag": "case-1",
+          "sha256": "bb21f7d1f9c22e8d95517c92403a878be9566c093269347d0f763f7cdf4f8b85"
+        }
+      ]
+    },
+    {
+      "id": "E05",
+      "mode": "explorer",
+      "request": "Previous assistant answer: Illustrative stock. Opening ranges from 20 to 40 items, initially 30 items, in steps of 5 items. Sold ranges from 0 to 20 items, initially 10 items, in steps of 5 items. Closing = Opening − Sold. No new deliveries are included.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+      "firstSuccessMs": null,
+      "elapsedMs": 19443,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": false
+    },
+    {
+      "id": "E04",
+      "mode": "explorer",
+      "request": "Previous assistant answer: Illustrative attendance. Present ranges from 0 to 20 pupils, initially 15 pupils, in steps of 1 pupil. Enrolled ranges from 20 to 40 pupils, initially 25 pupils, in steps of 1 pupil. Attendance = Present ÷ Enrolled × 100. Attendance is expressed as percent; it does not measure learning.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+      "firstSuccessMs": 16862,
+      "elapsedMs": 20098,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 10,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "does not measure learning",
+            "found": true
+          }
+        ],
+        "model": true,
+        "states": 441,
+        "wrong": 0,
+        "pass": true
+      },
+      "equationReport": {
+        "status": "matched",
+        "results": [
+          {
+            "id": "attendance",
+            "status": "matched"
+          }
+        ],
+        "equations": [
+          {
+            "id": "attendance",
+            "source": "src",
+            "status": "matched",
+            "expression": "present ÷ enrolled × 100"
+          }
+        ],
+        "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+      },
+      "frames": [
+        {
+          "tag": "case-0",
+          "sha256": "b481834151ca9a3677f19fe7f91703d7c9d69c6a7a1f634dd920c83d12844eb4"
+        },
+        {
+          "tag": "case-1",
+          "sha256": "bd6f63963ae7ae6d3e9c75afad93dc3d966dbe0135ff9ddb9ad9e6040f19a7c7"
+        }
+      ]
+    },
+    {
+      "id": "E06",
+      "mode": "explorer",
+      "request": "Previous assistant answer: Illustrative garden area. Length ranges from 1 to 5 m, initially 3 m, in steps of 1 m. Width ranges from 1 to 5 m, initially 2 m, in steps of 1 m. Area = Length × Width. Assume a rectangular garden.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+      "firstSuccessMs": 15119,
+      "elapsedMs": 18960,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 11,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "Assume a rectangular garden",
+            "found": true
+          }
+        ],
+        "model": true,
+        "states": 25,
+        "wrong": 0,
+        "pass": true
+      },
+      "equationReport": {
+        "status": "matched",
+        "results": [
+          {
+            "id": "area",
+            "status": "matched"
+          }
+        ],
+        "equations": [
+          {
+            "id": "area",
+            "source": "garden_conditions",
+            "status": "matched",
+            "expression": "length × width"
+          }
+        ],
+        "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+      },
+      "frames": [
+        {
+          "tag": "case-0",
+          "sha256": "ccd211144d661e00e2962ccefbda18a0bbb8ef819e5458ab5513c85ec6320ab6"
+        },
+        {
+          "tag": "case-1",
+          "sha256": "d9e2f9f50a0eee99af712fe37a658fb55edabc8a8ced66636a4e14ab14433ee6"
+        }
+      ]
+    },
+    {
+      "id": "E08",
+      "mode": "explorer",
+      "request": "Previous assistant answer: Illustrative water balance. Inflow ranges from 0 to 40 L, initially 20 L, in steps of 5 L. Outflow ranges from 0 to 40 L, initially 10 L, in steps of 5 L. Change = Inflow − Outflow. No tank capacity is specified.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+      "firstSuccessMs": 14917,
+      "elapsedMs": 19191,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 10,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "No tank capacity is specified",
+            "found": true
+          }
+        ],
+        "model": true,
+        "states": 81,
+        "wrong": 0,
+        "pass": true
+      },
+      "equationReport": {
+        "status": "matched",
+        "results": [
+          {
+            "id": "change",
+            "status": "matched"
+          }
+        ],
+        "equations": [
+          {
+            "id": "change",
+            "source": "prior-answer",
+            "status": "matched",
+            "expression": "inflow − outflow"
+          }
+        ],
+        "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+      },
+      "frames": [
+        {
+          "tag": "case-0",
+          "sha256": "5a1593547175cd1ca139f3e87bc41f2fe7cc6e91f279434d270f7ca701f3bd1f"
+        },
+        {
+          "tag": "case-1",
+          "sha256": "c1f18e26cc07c5d142987293f7d5df7351e4515b24c9b4c2b9a8e1494b8caf62"
+        }
+      ]
+    },
+    {
+      "id": "E07",
+      "mode": "explorer",
+      "request": "Previous assistant answer: Illustrative assembly. Supply ranges from 0 to 20 parts, initially 12 parts, in steps of 1 part. Capacity ranges from 0 to 20 parts, initially 8 parts, in steps of 1 part. Output = min(Supply, Capacity). This omits downtime.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+      "firstSuccessMs": 26584,
+      "elapsedMs": 31326,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 11,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "omits downtime",
+            "found": true
+          }
+        ],
+        "model": true,
+        "states": 441,
+        "wrong": 0,
+        "pass": true
+      },
+      "equationReport": {
+        "status": "matched",
+        "results": [
+          {
+            "id": "output-result",
+            "status": "matched"
+          }
+        ],
+        "equations": [
+          {
+            "id": "output-result",
+            "source": "assembly-example",
+            "status": "matched",
+            "expression": "min(supply, capacity)"
+          }
+        ],
+        "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+      },
+      "frames": [
+        {
+          "tag": "case-0",
+          "sha256": "648074d80e2b9f23a9a5630705579b9de136943cd2a8cce3bf851dbd8e9549e0"
+        },
+        {
+          "tag": "case-1",
+          "sha256": "4fce9d13a8e0590d1b85430031b83c3fe35174452444eec4b640c80edcb390c1"
+        }
+      ]
+    },
+    {
+      "id": "E09",
+      "mode": "explorer",
+      "request": "Previous assistant answer: Illustrative shopping total. Price ranges from 1 to 5 CHF/item, initially 3 CHF/item, in steps of 1 CHF/item. Quantity ranges from 1 to 5 items, initially 2 items, in steps of 1 item. Total = Price × Quantity. Shipping is excluded.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+      "firstSuccessMs": 16794,
+      "elapsedMs": 20590,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 9,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "Shipping is excluded",
+            "found": true
+          }
+        ],
+        "model": true,
+        "states": 25,
+        "wrong": 0,
+        "pass": true
+      },
+      "equationReport": {
+        "status": "matched",
+        "results": [
+          {
+            "id": "total",
+            "status": "matched"
+          }
+        ],
+        "equations": [
+          {
+            "id": "total",
+            "source": "source",
+            "status": "matched",
+            "expression": "price × quantity"
+          }
+        ],
+        "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+      },
+      "frames": [
+        {
+          "tag": "case-0",
+          "sha256": "d838c79de0c64ea91b5212294b22b7002aa3c20e996acdf98f5e31d5fba0d484"
+        },
+        {
+          "tag": "case-1",
+          "sha256": "b7eae9e08c54d012ce2b283e99023e9e2ee5b6ff801f83df96b307228eaaa9e5"
+        }
+      ]
+    },
+    {
+      "id": "E10",
+      "mode": "explorer",
+      "request": "Previous assistant answer: Illustrative number experiment. X ranges from 0 to 10 units, initially 4 units, in steps of 1 unit. Y ranges from 0 to 10 units, initially 3 units, in steps of 1 unit. Difference = X − Y. Negative results are allowed.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+      "firstSuccessMs": 15991,
+      "elapsedMs": 19539,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 9,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "Negative results are allowed",
+            "found": true
+          }
+        ],
+        "model": false,
+        "pass": false
+      },
+      "equationReport": {
+        "status": "unverified",
+        "results": [
+          {
+            "id": "difference",
+            "status": "unverified"
+          }
+        ],
+        "equations": [
+          {
+            "id": "difference",
+            "source": "src",
+            "status": "unverified",
+            "reason": "No explicit equation with this result label"
+          }
+        ],
+        "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+      },
+      "frames": [
+        {
+          "tag": "case-0",
+          "sha256": "d1ad02d409158084740a651f9f470f8bfad716003145131207e93e7d4bdee1e7"
+        },
+        {
+          "tag": "case-1",
+          "sha256": "7f9398ac0de7475ca384d6c7cb9e5f6eb5c4f1b60a0482ec94597344a9710e7a"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "E01",
+  "mode": "explorer",
+  "request": "Previous assistant answer: Illustrative monthly cash flow. Revenue ranges from 0 to 100 CHF, initially 60 CHF, in steps of 10 CHF. Costs range from 0 to 100 CHF, initially 40 CHF, in steps of 10 CHF. Profit = Revenue − Costs. Tax is omitted.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+  "firstSuccessMs": 15480,
+  "elapsedMs": 19120,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 11,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "Tax is omitted",
+        "found": true
+      }
+    ],
+    "model": true,
+    "states": 121,
+    "wrong": 0,
+    "pass": true
+  },
+  "equationReport": {
+    "status": "matched",
+    "results": [
+      {
+        "id": "profit",
+        "status": "matched"
+      }
+    ],
+    "equations": [
+      {
+        "id": "profit",
+        "source": "s1",
+        "status": "matched",
+        "expression": "revenue − costs"
+      }
+    ],
+    "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+  },
+  "frames": [
+    {
+      "tag": "case-0",
+      "sha256": "2029ac293e25e3d6d3332eabedaff60687063cc69d5025ee554aff8f55f7b3d2"
+    },
+    {
+      "tag": "case-1",
+      "sha256": "eb82a40214b0e39e34155745ba4b418a101ddc173c159296f3249152e4ff4b65"
+    }
+  ]
+}

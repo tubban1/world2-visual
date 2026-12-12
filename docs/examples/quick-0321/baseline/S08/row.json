@@ -1,0 +1,79 @@
+{
+  "id": "S08",
+  "mode": "story",
+  "request": "Previous assistant answer: Illustrative editorial process. A writer submits a draft. An editor reviews the draft. A reviewer proposes corrections. Approval may follow revision. Approval is not guaranteed.\nUser follow-up: Show me how this works in a short animated explanation with optional narration.",
+  "firstSuccessMs": 24490,
+  "elapsedMs": 28095,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 23,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "Approval is not guaranteed",
+        "found": true
+      }
+    ],
+    "relations": [
+      {
+        "phrase": "writer submits a draft",
+        "found": true
+      },
+      {
+        "phrase": "editor reviews the draft",
+        "found": true
+      },
+      {
+        "phrase": "reviewer proposes corrections",
+        "found": true
+      },
+      {
+        "phrase": "Approval may follow revision",
+        "found": true
+      }
+    ],
+    "pass": true
+  },
+  "frames": [
+    {
+      "tag": "start",
+      "sha256": "08761ad0a1407161e7e34649d6b88379b8f5077a71ffcd9fe6442a0f7074a045"
+    },
+    {
+      "tag": "middle",
+      "sha256": "ab788ec9bc3af8144432b1740b2fe0c1d089b891dc63d5d6823dfce55b526c57"
+    }
+  ]
+}

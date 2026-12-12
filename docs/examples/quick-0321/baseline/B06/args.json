@@ -1,0 +1,31 @@
+{
+  "question": "How do trials, observational studies, association and causation differ?",
+  "goal": "overview",
+  "mode": "auto",
+  "sources": [
+    {
+      "id": "answer",
+      "label": "Supplied answer",
+      "excerpt": "A randomized trial compares interventions under defined conditions. An observational study measures associations. An association alone does not establish causation."
+    }
+  ],
+  "facts": [
+    {
+      "id": "trial",
+      "source": "answer",
+      "quote": "A randomized trial compares interventions under defined conditions."
+    },
+    {
+      "id": "observational",
+      "source": "answer",
+      "quote": "An observational study measures associations."
+    },
+    {
+      "id": "limit",
+      "source": "answer",
+      "quote": "An association alone does not establish causation."
+    }
+  ],
+  "takeaway": "limit",
+  "status": "supplied"
+}

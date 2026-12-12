@@ -1,0 +1,62 @@
+{
+  "question": "How does water move from roots to leaves?",
+  "goal": "process",
+  "mode": "story",
+  "status": "illustrative",
+  "voice": "device",
+  "sources": [
+    {
+      "id": "source1",
+      "label": "Previous explanation",
+      "excerpt": "Illustrative water transport. Roots absorb water. Water travels through xylem. Xylem supplies leaves. The flow is simplified; no quantities are given."
+    }
+  ],
+  "facts": [
+    {
+      "id": "illustrative",
+      "source": "source1",
+      "quote": "Illustrative water transport."
+    },
+    {
+      "id": "roots",
+      "source": "source1",
+      "quote": "Roots absorb water."
+    },
+    {
+      "id": "xylem",
+      "source": "source1",
+      "quote": "Water travels through xylem."
+    },
+    {
+      "id": "leaves",
+      "source": "source1",
+      "quote": "Xylem supplies leaves."
+    },
+    {
+      "id": "limit",
+      "source": "source1",
+      "quote": "The flow is simplified; no quantities are given."
+    }
+  ],
+  "relations": [
+    {
+      "source": "source1",
+      "from": "Roots",
+      "to": "water",
+      "quote": "Roots absorb water."
+    },
+    {
+      "source": "source1",
+      "from": "Water",
+      "to": "xylem",
+      "quote": "Water travels through xylem."
+    },
+    {
+      "source": "source1",
+      "from": "Xylem",
+      "to": "leaves",
+      "quote": "Xylem supplies leaves."
+    }
+  ],
+  "takeaway": "xylem"
+}

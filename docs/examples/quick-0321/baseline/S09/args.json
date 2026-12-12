@@ -1,0 +1,41 @@
+{
+  "question": "How does a bicycle transmission work?",
+  "goal": "process",
+  "mode": "story",
+  "facts": [
+    {
+      "id": "sequence",
+      "quote": "Pedals turn the crank. The crank drives the chain. The chain turns the rear sprocket.",
+      "source": "source"
+    }
+  ],
+  "relations": [
+    {
+      "from": "Pedals",
+      "to": "crank",
+      "quote": "Pedals turn the crank.",
+      "source": "source"
+    },
+    {
+      "from": "crank",
+      "to": "chain",
+      "quote": "The crank drives the chain.",
+      "source": "source"
+    },
+    {
+      "from": "chain",
+      "to": "rear sprocket",
+      "quote": "The chain turns the rear sprocket.",
+      "source": "source"
+    }
+  ],
+  "takeaway": "sequence",
+  "sources": [
+    {
+      "id": "source",
+      "label": "Simplified bicycle transmission",
+      "excerpt": "Pedals turn the crank. The crank drives the chain. The chain turns the rear sprocket. Friction and gearing are omitted."
+    }
+  ],
+  "voice": "device"
+}

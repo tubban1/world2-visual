@@ -1,0 +1,104 @@
+{
+  "id": "S02",
+  "mode": "story",
+  "request": "Previous assistant answer: Simplified cache mechanism. A client sends a request. The cache returns a stored response on a hit. A miss sends the request to the origin. No hit rate is specified.\nUser follow-up: Show me how this works in a short animated explanation with optional narration.",
+  "firstSuccessMs": 34529,
+  "elapsedMs": 37560,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 9,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "No hit rate is specified",
+        "found": true
+      }
+    ],
+    "relations": [
+      {
+        "phrase": "client sends a request",
+        "found": false
+      },
+      {
+        "phrase": "cache returns a stored response on a hit",
+        "found": false
+      },
+      {
+        "phrase": "miss sends the request to the origin",
+        "found": true
+      }
+    ],
+    "pass": false
+  },
+  "visualReport": {
+    "restoredSourceLimits": [],
+    "partition": null
+  },
+  "visualStructure": [
+    {
+      "id": "rel_0",
+      "kind": "path",
+      "arrow": true
+    }
+  ],
+  "frames": [
+    {
+      "tag": "start",
+      "sha256": "7a4b145fd09d7e70cf4343b815b86f447c005078334db32ca0e5d3fba56bc1f7"
+    },
+    {
+      "tag": "middle",
+      "sha256": "7a4b145fd09d7e70cf4343b815b86f447c005078334db32ca0e5d3fba56bc1f7"
+    },
+    {
+      "tag": "end",
+      "sha256": "2b7d349c14892dc229a4eac1cb073e8cc9f7fbabbb4338c5092f86b121cab3f7"
+    }
+  ]
+}

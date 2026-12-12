@@ -1,0 +1,94 @@
+{
+  "question": "Change the illustrative opening stock and sold quantity to see the closing stock change",
+  "goal": "explore",
+  "mode": "explorer",
+  "status": "illustrative",
+  "sources": [
+    {
+      "id": "prior_answer",
+      "label": "Prior answer",
+      "excerpt": "Illustrative stock. Opening ranges from 20 to 40 items, initially 30 items, in steps of 5 items. Sold ranges from 0 to 20 items, initially 10 items, in steps of 5 items. Closing = Opening − Sold. No new deliveries are included."
+    }
+  ],
+  "facts": [
+    {
+      "id": "illustrative",
+      "source": "prior_answer",
+      "quote": "Illustrative stock."
+    },
+    {
+      "id": "no_deliveries",
+      "source": "prior_answer",
+      "quote": "No new deliveries are included."
+    }
+  ],
+  "metrics": [],
+  "takeaway": "illustrative",
+  "scenario": {
+    "inputs": [
+      {
+        "id": "opening",
+        "label": "Opening",
+        "min": 20,
+        "max": 40,
+        "initial": 30,
+        "step": 5,
+        "unit": "items",
+        "source": "prior_answer"
+      },
+      {
+        "id": "sold",
+        "label": "Sold",
+        "min": 0,
+        "max": 20,
+        "initial": 10,
+        "step": 5,
+        "unit": "items",
+        "source": "prior_answer"
+      }
+    ],
+    "formulas": [
+      {
+        "id": "closing",
+        "label": "Closing",
+        "op": "subtract",
+        "a": "opening",
+        "b": "sold",
+        "unit": "items",
+        "source": "prior_answer"
+      }
+    ],
+    "results": [
+      "closing"
+    ],
+    "checks": [
+      {
+        "inputs": {
+          "opening": 30,
+          "sold": 10
+        },
+        "expected": {
+          "closing": 20
+        }
+      },
+      {
+        "inputs": {
+          "opening": 20,
+          "sold": 0
+        },
+        "expected": {
+          "closing": 20
+        }
+      },
+      {
+        "inputs": {
+          "opening": 40,
+          "sold": 20
+        },
+        "expected": {
+          "closing": 20
+        }
+      }
+    ]
+  }
+}

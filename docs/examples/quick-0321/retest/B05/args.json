@@ -1,0 +1,62 @@
+{
+  "question": "Help me understand the delivery register at a glance. Make the important distinctions visible.",
+  "goal": "overview",
+  "mode": "auto",
+  "status": "illustrative",
+  "sources": [
+    {
+      "id": "register",
+      "label": "Illustrative delivery register",
+      "excerpt": "Illustrative delivery register. 20 parcels arrived, 6 are in transit, and 4 await address correction. Waiting for address correction is not delivery loss."
+    }
+  ],
+  "facts": [
+    {
+      "id": "arrived",
+      "source": "register",
+      "quote": "20 parcels arrived"
+    },
+    {
+      "id": "transit",
+      "source": "register",
+      "quote": "6 are in transit"
+    },
+    {
+      "id": "address",
+      "source": "register",
+      "quote": "4 await address correction"
+    },
+    {
+      "id": "not_loss",
+      "source": "register",
+      "quote": "Waiting for address correction is not delivery loss."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "arrived_n",
+      "source": "register",
+      "label": "Arrived",
+      "quote": "20 parcels arrived",
+      "value": 20,
+      "unit": "parcels"
+    },
+    {
+      "id": "transit_n",
+      "source": "register",
+      "label": "In transit",
+      "quote": "6 are in transit",
+      "value": 6,
+      "unit": "parcels"
+    },
+    {
+      "id": "address_n",
+      "source": "register",
+      "label": "Await address correction",
+      "quote": "4 await address correction",
+      "value": 4,
+      "unit": "parcels"
+    }
+  ],
+  "takeaway": "not_loss"
+}

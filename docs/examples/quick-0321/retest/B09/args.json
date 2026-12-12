@@ -1,0 +1,37 @@
+{
+  "question": "What is the key distinction in this permit workflow?",
+  "goal": "overview",
+  "mode": "brief",
+  "language": "en",
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Supplied answer",
+      "excerpt": "Fictional permit workflow. Applicants submit documents. The office checks completeness. A completeness check is not final approval. Missing information can delay a decision."
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "source": "s1",
+      "quote": "Applicants submit documents."
+    },
+    {
+      "id": "f2",
+      "source": "s1",
+      "quote": "The office checks completeness."
+    },
+    {
+      "id": "f3",
+      "source": "s1",
+      "quote": "A completeness check is not final approval."
+    },
+    {
+      "id": "f4",
+      "source": "s1",
+      "quote": "Missing information can delay a decision."
+    }
+  ],
+  "takeaway": "f3",
+  "status": "supplied"
+}

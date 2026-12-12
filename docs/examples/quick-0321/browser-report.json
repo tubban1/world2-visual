@@ -1,0 +1,82 @@
+{
+  "scope": "Developer-authored one-call fixtures; local HTTP/browser, mocked voice events, no actual audio or human learning test",
+  "results": [
+    {
+      "mode": "brief",
+      "ms": 168,
+      "inputBytes": 1082,
+      "warnings": [],
+      "states": [],
+      "fit": {
+        "fits": true,
+        "scroll": false,
+        "pageFits": true
+      },
+      "errors": []
+    },
+    {
+      "mode": "story",
+      "ms": 41,
+      "inputBytes": 752,
+      "warnings": [],
+      "states": [
+        {
+          "mockVoiceCalls": [
+            "The battery supplies the home later."
+          ]
+        }
+      ],
+      "fit": {
+        "fits": true,
+        "scroll": false,
+        "pageFits": true
+      },
+      "errors": []
+    },
+    {
+      "mode": "explorer",
+      "ms": 49,
+      "inputBytes": 1337,
+      "warnings": [],
+      "states": [
+        {
+          "inputs": {
+            "a": 10,
+            "w": 5
+          },
+          "expected": {
+            "remain": 35
+          }
+        },
+        {
+          "inputs": {
+            "a": 0,
+            "w": 20
+          },
+          "expected": {
+            "remain": 10
+          }
+        },
+        {
+          "inputs": {
+            "a": 40,
+            "w": 0
+          },
+          "expected": {
+            "remain": 70
+          }
+        }
+      ],
+      "fit": {
+        "fits": true,
+        "scroll": false,
+        "pageFits": true
+      },
+      "errors": []
+    }
+  ],
+  "stepOnly": {
+    "bytes": 169589,
+    "sha256": "3dfc61345a2f1ebe745496117a4a80f7ccbec74c63d2b1cb5d9b8d5452ab666c"
+  }
+}

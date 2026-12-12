@@ -1,0 +1,55 @@
+{
+  "question": "Make the distinction between a reported zero and missing measurement immediately visible.",
+  "goal": "overview",
+  "mode": "brief",
+  "status": "illustrative",
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Previous answer",
+      "excerpt": "An illustrative dataset reports 0 observations for Group A and no measurement for Group B. Zero and missing data are different. A missing value must not be replaced with zero."
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "source": "s1",
+      "quote": "An illustrative dataset reports 0 observations for Group A"
+    },
+    {
+      "id": "f2",
+      "source": "s1",
+      "quote": "no measurement for Group B"
+    },
+    {
+      "id": "f3",
+      "source": "s1",
+      "quote": "Zero and missing data are different."
+    },
+    {
+      "id": "f4",
+      "source": "s1",
+      "quote": "A missing value must not be replaced with zero."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "a",
+      "source": "s1",
+      "label": "Group A observations",
+      "value": 0,
+      "unit": "observations",
+      "quote": "0 observations for Group A"
+    },
+    {
+      "id": "b",
+      "source": "s1",
+      "label": "Group B measurement",
+      "value": null,
+      "unit": "observations",
+      "quote": "no measurement for Group B"
+    }
+  ],
+  "takeaway": "f3",
+  "language": "en"
+}

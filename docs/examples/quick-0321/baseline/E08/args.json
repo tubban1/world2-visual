@@ -1,0 +1,93 @@
+{
+  "question": "Let me change the conditions myself and see the consequences visually.",
+  "goal": "explore",
+  "mode": "explorer",
+  "status": "illustrative",
+  "sources": [
+    {
+      "id": "prior-answer",
+      "label": "Illustrative water balance",
+      "excerpt": "Illustrative water balance. Inflow ranges from 0 to 40 L, initially 20 L, in steps of 5 L. Outflow ranges from 0 to 40 L, initially 10 L, in steps of 5 L. Change = Inflow − Outflow. No tank capacity is specified."
+    }
+  ],
+  "facts": [
+    {
+      "id": "change-rule",
+      "source": "prior-answer",
+      "quote": "Change = Inflow − Outflow."
+    },
+    {
+      "id": "capacity-caveat",
+      "source": "prior-answer",
+      "quote": "No tank capacity is specified."
+    }
+  ],
+  "takeaway": "change-rule",
+  "scenario": {
+    "inputs": [
+      {
+        "id": "inflow",
+        "label": "Inflow",
+        "initial": 20,
+        "min": 0,
+        "max": 40,
+        "step": 5,
+        "unit": "L",
+        "source": "prior-answer"
+      },
+      {
+        "id": "outflow",
+        "label": "Outflow",
+        "initial": 10,
+        "min": 0,
+        "max": 40,
+        "step": 5,
+        "unit": "L",
+        "source": "prior-answer"
+      }
+    ],
+    "formulas": [
+      {
+        "id": "change",
+        "label": "Change",
+        "a": "inflow",
+        "b": "outflow",
+        "op": "subtract",
+        "unit": "L",
+        "source": "prior-answer"
+      }
+    ],
+    "results": [
+      "change"
+    ],
+    "checks": [
+      {
+        "inputs": {
+          "inflow": 20,
+          "outflow": 10
+        },
+        "expected": {
+          "change": 10
+        }
+      },
+      {
+        "inputs": {
+          "inflow": 0,
+          "outflow": 40
+        },
+        "expected": {
+          "change": -40
+        }
+      },
+      {
+        "inputs": {
+          "inflow": 40,
+          "outflow": 0
+        },
+        "expected": {
+          "change": 40
+        }
+      }
+    ]
+  }
+}

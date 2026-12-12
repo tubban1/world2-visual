@@ -1,0 +1,53 @@
+{
+  "id": "S02",
+  "mode": "story",
+  "request": "Previous assistant answer: Simplified cache mechanism. A client sends a request. The cache returns a stored response on a hit. A miss sends the request to the origin. No hit rate is specified.\nUser follow-up: Show me how this works in a short animated explanation with optional narration.",
+  "firstSuccessMs": null,
+  "elapsedMs": 60017,
+  "exit": {
+    "code": null,
+    "signal": "SIGTERM"
+  },
+  "timeout": true,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "get_visual_guide",
+      "status": "failed",
+      "isError": false,
+      "section": "authoring-kit",
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "get_visual_guide",
+      "status": "completed",
+      "isError": false,
+      "section": "authoring-kit",
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "create_story",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": false
+}

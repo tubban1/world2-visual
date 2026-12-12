@@ -1,0 +1,95 @@
+{
+  "question": "Let me change the distance and time conditions myself and see how the average speed changes.",
+  "goal": "explore",
+  "mode": "explorer",
+  "status": "illustrative",
+  "language": "en",
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Illustrative journey",
+      "excerpt": "Distance ranges from 10 to 50 km, initially 30 km, in steps of 10 km. Time ranges from 1 to 5 h, initially 2 h, in steps of 1 h. Speed = Distance ÷ Time. This is average speed, not instantaneous speed."
+    }
+  ],
+  "facts": [
+    {
+      "id": "ranges",
+      "source": "s1",
+      "quote": "Distance ranges from 10 to 50 km, initially 30 km, in steps of 10 km. Time ranges from 1 to 5 h, initially 2 h, in steps of 1 h."
+    },
+    {
+      "id": "limit",
+      "source": "s1",
+      "quote": "This is average speed, not instantaneous speed."
+    }
+  ],
+  "takeaway": "ranges",
+  "scenario": {
+    "inputs": [
+      {
+        "id": "distance",
+        "label": "Distance",
+        "min": 10,
+        "max": 50,
+        "initial": 30,
+        "step": 10,
+        "unit": "km",
+        "source": "s1"
+      },
+      {
+        "id": "time",
+        "label": "Time",
+        "min": 1,
+        "max": 5,
+        "initial": 2,
+        "step": 1,
+        "unit": "h",
+        "source": "s1"
+      }
+    ],
+    "formulas": [
+      {
+        "id": "speed",
+        "label": "Average speed",
+        "op": "divide",
+        "a": "distance",
+        "b": "time",
+        "unit": "km/h",
+        "source": "s1"
+      }
+    ],
+    "results": [
+      "speed"
+    ],
+    "checks": [
+      {
+        "inputs": {
+          "distance": 30,
+          "time": 2
+        },
+        "expected": {
+          "speed": 15
+        }
+      },
+      {
+        "inputs": {
+          "distance": 50,
+          "time": 1
+        },
+        "expected": {
+          "speed": 50
+        }
+      },
+      {
+        "inputs": {
+          "distance": 10,
+          "time": 5
+        },
+        "expected": {
+          "speed": 2
+        }
+      }
+    ]
+  },
+  "voice": "silent"
+}

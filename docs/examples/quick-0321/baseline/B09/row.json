@@ -1,0 +1,23 @@
+{
+  "id": "B09",
+  "mode": "brief",
+  "request": "Previous assistant answer: Fictional permit workflow. Applicants submit documents. The office checks completeness. A completeness check is not final approval. Missing information can delay a decision.\nUser follow-up: Help me understand the answer above at a glance. Make the important distinctions visible.",
+  "firstSuccessMs": 13715,
+  "elapsedMs": 16655,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": false
+}

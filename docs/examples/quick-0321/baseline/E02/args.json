@@ -1,0 +1,98 @@
+{
+  "question": "Let me change the conditions myself and see the consequences visually.",
+  "goal": "explore",
+  "mode": "explorer",
+  "status": "illustrative",
+  "language": "en",
+  "sources": [
+    {
+      "id": "energy_source",
+      "label": "Illustrative energy-use conditions",
+      "excerpt": "Illustrative energy use. Power ranges from 1 to 5 kW, initially 2 kW, in steps of 1 kW. Hours range from 1 to 5 h, initially 3 h, in steps of 1 h. Energy = Power × Hours. Assume constant power."
+    }
+  ],
+  "facts": [
+    {
+      "id": "energy_relationship",
+      "source": "energy_source",
+      "quote": "Energy = Power × Hours. Assume constant power."
+    }
+  ],
+  "takeaway": "energy_relationship",
+  "scenario": {
+    "inputs": [
+      {
+        "id": "power",
+        "label": "Power",
+        "min": 1,
+        "max": 5,
+        "step": 1,
+        "initial": 2,
+        "unit": "kW",
+        "source": "energy_source"
+      },
+      {
+        "id": "hours",
+        "label": "Hours",
+        "min": 1,
+        "max": 5,
+        "step": 1,
+        "initial": 3,
+        "unit": "h",
+        "source": "energy_source"
+      }
+    ],
+    "formulas": [
+      {
+        "id": "energy",
+        "label": "Energy",
+        "op": "multiply",
+        "a": "power",
+        "b": "hours",
+        "unit": "kWh",
+        "source": "energy_source"
+      }
+    ],
+    "results": [
+      "energy"
+    ],
+    "checks": [
+      {
+        "inputs": {
+          "power": 2,
+          "hours": 3
+        },
+        "expected": {
+          "energy": 6
+        }
+      },
+      {
+        "inputs": {
+          "power": 1,
+          "hours": 1
+        },
+        "expected": {
+          "energy": 1
+        }
+      },
+      {
+        "inputs": {
+          "power": 5,
+          "hours": 5
+        },
+        "expected": {
+          "energy": 25
+        }
+      },
+      {
+        "inputs": {
+          "power": 5,
+          "hours": 1
+        },
+        "expected": {
+          "energy": 5
+        }
+      }
+    ]
+  }
+}

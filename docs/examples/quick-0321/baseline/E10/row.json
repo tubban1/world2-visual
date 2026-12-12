@@ -1,0 +1,66 @@
+{
+  "id": "E10",
+  "mode": "explorer",
+  "request": "Previous assistant answer: Illustrative number experiment. X ranges from 0 to 10 units, initially 4 units, in steps of 1 unit. Y ranges from 0 to 10 units, initially 3 units, in steps of 1 unit. Difference = X − Y. Negative results are allowed.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+  "firstSuccessMs": 15991,
+  "elapsedMs": 19539,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 9,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "Negative results are allowed",
+        "found": true
+      }
+    ],
+    "model": false,
+    "pass": false
+  },
+  "equationReport": {
+    "status": "unverified",
+    "results": [
+      {
+        "id": "difference",
+        "status": "unverified"
+      }
+    ],
+    "equations": [
+      {
+        "id": "difference",
+        "source": "src",
+        "status": "unverified",
+        "reason": "No explicit equation with this result label"
+      }
+    ],
+    "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+  },
+  "frames": [
+    {
+      "tag": "case-0",
+      "sha256": "d1ad02d409158084740a651f9f470f8bfad716003145131207e93e7d4bdee1e7"
+    },
+    {
+      "tag": "case-1",
+      "sha256": "7f9398ac0de7475ca384d6c7cb9e5f6eb5c4f1b60a0482ec94597344a9710e7a"
+    }
+  ]
+}

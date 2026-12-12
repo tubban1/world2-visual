@@ -1,0 +1,68 @@
+{
+  "id": "E06",
+  "mode": "explorer",
+  "request": "Previous assistant answer: Illustrative garden area. Length ranges from 1 to 5 m, initially 3 m, in steps of 1 m. Width ranges from 1 to 5 m, initially 2 m, in steps of 1 m. Area = Length × Width. Assume a rectangular garden.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+  "firstSuccessMs": 15119,
+  "elapsedMs": 18960,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 11,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "Assume a rectangular garden",
+        "found": true
+      }
+    ],
+    "model": true,
+    "states": 25,
+    "wrong": 0,
+    "pass": true
+  },
+  "equationReport": {
+    "status": "matched",
+    "results": [
+      {
+        "id": "area",
+        "status": "matched"
+      }
+    ],
+    "equations": [
+      {
+        "id": "area",
+        "source": "garden_conditions",
+        "status": "matched",
+        "expression": "length × width"
+      }
+    ],
+    "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+  },
+  "frames": [
+    {
+      "tag": "case-0",
+      "sha256": "ccd211144d661e00e2962ccefbda18a0bbb8ef819e5458ab5513c85ec6320ab6"
+    },
+    {
+      "tag": "case-1",
+      "sha256": "d9e2f9f50a0eee99af712fe37a658fb55edabc8a8ced66636a4e14ab14433ee6"
+    }
+  ]
+}

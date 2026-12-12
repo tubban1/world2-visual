@@ -1,0 +1,109 @@
+{
+  "question": "Let me change the garden dimensions myself and see the area consequences visually.",
+  "goal": "explore",
+  "mode": "explorer",
+  "status": "illustrative",
+  "language": "en",
+  "sources": [
+    {
+      "id": "garden_conditions",
+      "label": "Illustrative garden conditions",
+      "excerpt": "Illustrative garden area. Length ranges from 1 to 5 m, initially 3 m, in steps of 1 m. Width ranges from 1 to 5 m, initially 2 m, in steps of 1 m. Area = Length × Width. Assume a rectangular garden."
+    }
+  ],
+  "facts": [
+    {
+      "id": "illustrative",
+      "source": "garden_conditions",
+      "quote": "Illustrative garden area."
+    },
+    {
+      "id": "rectangular",
+      "source": "garden_conditions",
+      "quote": "Assume a rectangular garden."
+    },
+    {
+      "id": "formula",
+      "source": "garden_conditions",
+      "quote": "Area = Length × Width."
+    }
+  ],
+  "metrics": [],
+  "takeaway": "formula",
+  "scenario": {
+    "inputs": [
+      {
+        "id": "length",
+        "label": "Length",
+        "initial": 3,
+        "min": 1,
+        "max": 5,
+        "step": 1,
+        "unit": "m",
+        "source": "garden_conditions"
+      },
+      {
+        "id": "width",
+        "label": "Width",
+        "initial": 2,
+        "min": 1,
+        "max": 5,
+        "step": 1,
+        "unit": "m",
+        "source": "garden_conditions"
+      }
+    ],
+    "formulas": [
+      {
+        "id": "area",
+        "label": "Area",
+        "a": "length",
+        "b": "width",
+        "op": "multiply",
+        "unit": "m²",
+        "source": "garden_conditions"
+      }
+    ],
+    "results": [
+      "area"
+    ],
+    "checks": [
+      {
+        "inputs": {
+          "length": 3,
+          "width": 2
+        },
+        "expected": {
+          "area": 6
+        }
+      },
+      {
+        "inputs": {
+          "length": 1,
+          "width": 1
+        },
+        "expected": {
+          "area": 1
+        }
+      },
+      {
+        "inputs": {
+          "length": 5,
+          "width": 5
+        },
+        "expected": {
+          "area": 25
+        }
+      },
+      {
+        "inputs": {
+          "length": 5,
+          "width": 2
+        },
+        "expected": {
+          "area": 10
+        }
+      }
+    ]
+  }
+}

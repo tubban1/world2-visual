@@ -1,0 +1,68 @@
+{
+  "question": "Animate rain, soil storage, root uptake, and possible runoff.",
+  "goal": "process",
+  "mode": "story",
+  "voice": "device",
+  "status": "illustrative",
+  "sources": [
+    {
+      "id": "prior-answer",
+      "label": "Previous explanation",
+      "excerpt": "Illustrative soil process. Rain enters permeable soil. Soil stores water. Roots draw water from soil. Excess water may run off. Actual amounts depend on conditions."
+    }
+  ],
+  "facts": [
+    {
+      "id": "rain",
+      "source": "prior-answer",
+      "quote": "Rain enters permeable soil."
+    },
+    {
+      "id": "storage",
+      "source": "prior-answer",
+      "quote": "Soil stores water."
+    },
+    {
+      "id": "roots",
+      "source": "prior-answer",
+      "quote": "Roots draw water from soil."
+    },
+    {
+      "id": "runoff",
+      "source": "prior-answer",
+      "quote": "Excess water may run off."
+    },
+    {
+      "id": "caveat",
+      "source": "prior-answer",
+      "quote": "Actual amounts depend on conditions."
+    }
+  ],
+  "relations": [
+    {
+      "from": "Rain",
+      "to": "permeable soil",
+      "quote": "Rain enters permeable soil.",
+      "source": "prior-answer"
+    },
+    {
+      "from": "Soil",
+      "to": "water",
+      "quote": "Soil stores water.",
+      "source": "prior-answer"
+    },
+    {
+      "from": "Roots",
+      "to": "water from soil",
+      "quote": "Roots draw water from soil.",
+      "source": "prior-answer"
+    },
+    {
+      "from": "Excess water",
+      "to": "run off",
+      "quote": "Excess water may run off.",
+      "source": "prior-answer"
+    }
+  ],
+  "takeaway": "storage"
+}

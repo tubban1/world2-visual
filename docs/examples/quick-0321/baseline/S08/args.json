@@ -1,0 +1,68 @@
+{
+  "question": "Animate the illustrative editorial review process.",
+  "goal": "process",
+  "mode": "story",
+  "status": "illustrative",
+  "sources": [
+    {
+      "id": "source",
+      "label": "Supplied process description",
+      "excerpt": "Illustrative editorial process. A writer submits a draft. An editor reviews the draft. A reviewer proposes corrections. Approval may follow revision. Approval is not guaranteed."
+    }
+  ],
+  "facts": [
+    {
+      "id": "scope",
+      "source": "source",
+      "quote": "Illustrative editorial process."
+    },
+    {
+      "id": "writer",
+      "source": "source",
+      "quote": "A writer submits a draft."
+    },
+    {
+      "id": "editor",
+      "source": "source",
+      "quote": "An editor reviews the draft."
+    },
+    {
+      "id": "reviewer",
+      "source": "source",
+      "quote": "A reviewer proposes corrections."
+    },
+    {
+      "id": "approval",
+      "source": "source",
+      "quote": "Approval may follow revision. Approval is not guaranteed."
+    }
+  ],
+  "relations": [
+    {
+      "from": "A writer",
+      "to": "a draft",
+      "source": "source",
+      "quote": "A writer submits a draft."
+    },
+    {
+      "from": "An editor",
+      "to": "the draft",
+      "source": "source",
+      "quote": "An editor reviews the draft."
+    },
+    {
+      "from": "A reviewer",
+      "to": "corrections",
+      "source": "source",
+      "quote": "A reviewer proposes corrections."
+    },
+    {
+      "from": "revision",
+      "to": "Approval",
+      "source": "source",
+      "quote": "Approval may follow revision. Approval is not guaranteed."
+    }
+  ],
+  "takeaway": "approval",
+  "voice": "device"
+}

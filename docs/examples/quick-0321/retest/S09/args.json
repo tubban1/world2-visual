@@ -1,0 +1,41 @@
+{
+  "question": "Show how a simplified bicycle transmission works in a short animated explanation with optional narration.",
+  "goal": "process",
+  "mode": "auto",
+  "voice": "device",
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Previous explanation",
+      "excerpt": "Pedals turn the crank. The crank drives the chain. The chain turns the rear sprocket. Friction and gearing are omitted."
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "source": "s1",
+      "quote": "Friction and gearing are omitted."
+    }
+  ],
+  "relations": [
+    {
+      "from": "Pedals",
+      "to": "the crank",
+      "quote": "Pedals turn the crank.",
+      "source": "s1"
+    },
+    {
+      "from": "the crank",
+      "to": "the chain",
+      "quote": "The crank drives the chain.",
+      "source": "s1"
+    },
+    {
+      "from": "the chain",
+      "to": "the rear sprocket",
+      "quote": "The chain turns the rear sprocket.",
+      "source": "s1"
+    }
+  ],
+  "takeaway": "f1"
+}

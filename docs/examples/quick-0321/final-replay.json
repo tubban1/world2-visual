@@ -1,0 +1,60 @@
+{
+  "scope": "Replay of accepted retest arguments, not fresh sessions",
+  "results": [
+    {
+      "id": "B04",
+      "ok": true,
+      "warnings": []
+    },
+    {
+      "id": "B05",
+      "ok": true,
+      "warnings": []
+    },
+    {
+      "id": "B09",
+      "ok": true,
+      "warnings": []
+    },
+    {
+      "id": "B01",
+      "ok": true,
+      "warnings": []
+    },
+    {
+      "id": "B10",
+      "ok": true,
+      "warnings": []
+    },
+    {
+      "id": "S09",
+      "ok": true,
+      "warnings": []
+    },
+    {
+      "id": "S01",
+      "ok": true,
+      "warnings": []
+    },
+    {
+      "id": "S02",
+      "ok": true,
+      "warnings": []
+    },
+    {
+      "id": "E03",
+      "ok": true,
+      "warnings": []
+    },
+    {
+      "id": "E10",
+      "ok": true,
+      "warnings": []
+    },
+    {
+      "id": "E05",
+      "ok": true,
+      "warnings": []
+    }
+  ]
+}

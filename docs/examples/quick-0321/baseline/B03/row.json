@@ -1,0 +1,53 @@
+{
+  "id": "B03",
+  "mode": "brief",
+  "request": "Previous assistant answer: Illustrative class survey. 9 learners prefer written explanations and 11 prefer demonstrations. The survey describes preferences only. It does not measure learning outcomes.\nUser follow-up: Help me understand the answer above at a glance. Make the important distinctions visible.",
+  "firstSuccessMs": 11513,
+  "elapsedMs": 14675,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 6,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "does not measure learning outcomes",
+        "found": true
+      }
+    ],
+    "metrics": [
+      {
+        "value": 9,
+        "found": true
+      },
+      {
+        "value": 11,
+        "found": true
+      }
+    ],
+    "pass": true
+  },
+  "frames": [
+    {
+      "tag": "main",
+      "sha256": "74bb8c9915bd6d05aa196bc8f649ac4d37b3eb7347eb39d4e10012f928b12b3e"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "S07",
+  "mode": "story",
+  "request": "Previous assistant answer: Simplified paper recycling. Collection gathers paper. Sorting separates contaminants. Pulping breaks paper into fibres. Not all paper can be recycled.\nUser follow-up: Show me how this works in a short animated explanation with optional narration.",
+  "firstSuccessMs": 20970,
+  "elapsedMs": 23615,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 14,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "Not all paper can be recycled",
+        "found": true
+      }
+    ],
+    "relations": [
+      {
+        "phrase": "Collection gathers paper",
+        "found": true
+      },
+      {
+        "phrase": "Sorting separates contaminants",
+        "found": true
+      },
+      {
+        "phrase": "Pulping breaks paper into fibres",
+        "found": true
+      }
+    ],
+    "pass": true
+  },
+  "frames": [
+    {
+      "tag": "start",
+      "sha256": "562f2cad7c01a6f71435cb4bc95113711031d975f793aecfed7a9f7289d87b88"
+    },
+    {
+      "tag": "middle",
+      "sha256": "ab949f9544f02160fc2b2741544827e0297b8d4790379a09a81544c674cb2efc"
+    }
+  ]
+}

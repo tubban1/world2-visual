@@ -1,0 +1,39 @@
+{
+  "question": "Show how a cache request works as a short animated explanation, with optional narration.",
+  "goal": "process",
+  "mode": "story",
+  "voice": "device",
+  "facts": [
+    {
+      "id": "hit",
+      "source": "answer",
+      "quote": "The cache returns a stored response on a hit."
+    },
+    {
+      "id": "miss",
+      "source": "answer",
+      "quote": "A miss sends the request to the origin."
+    },
+    {
+      "id": "rate",
+      "source": "answer",
+      "quote": "No hit rate is specified."
+    }
+  ],
+  "relations": [
+    {
+      "from": "A miss",
+      "to": "the origin",
+      "quote": "A miss sends the request to the origin.",
+      "source": "answer"
+    }
+  ],
+  "takeaway": "miss",
+  "sources": [
+    {
+      "id": "answer",
+      "label": "Previous answer",
+      "excerpt": "A client sends a request. The cache returns a stored response on a hit. A miss sends the request to the origin. No hit rate is specified."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "question": "Make the key distinction between zero observed and missing data easy to understand at a glance.",
+  "goal": "overview",
+  "mode": "auto",
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Previous answer",
+      "excerpt": "An illustrative dataset reports 0 observations for Group A and no measurement for Group B. Zero and missing data are different. A missing value must not be replaced with zero."
+    }
+  ],
+  "facts": [
+    {
+      "id": "a",
+      "source": "s1",
+      "quote": "An illustrative dataset reports 0 observations for Group A"
+    },
+    {
+      "id": "b",
+      "source": "s1",
+      "quote": "no measurement for Group B"
+    },
+    {
+      "id": "c",
+      "source": "s1",
+      "quote": "Zero and missing data are different."
+    },
+    {
+      "id": "d",
+      "source": "s1",
+      "quote": "A missing value must not be replaced with zero."
+    }
+  ],
+  "takeaway": "d",
+  "status": "illustrative",
+  "language": "en",
+  "voice": "silent"
+}

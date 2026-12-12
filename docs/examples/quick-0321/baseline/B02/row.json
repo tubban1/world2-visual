@@ -1,0 +1,68 @@
+{
+  "id": "B02",
+  "mode": "brief",
+  "request": "Previous assistant answer: Illustrative incident report. 12 requests succeeded, 4 timed out, and 2 awaited approval. Awaiting approval is not a software failure. No latency measurements are supplied.\nUser follow-up: Help me understand the answer above at a glance. Make the important distinctions visible.",
+  "firstSuccessMs": 25525,
+  "elapsedMs": 29028,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 8,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "not a software failure",
+        "found": true
+      },
+      {
+        "phrase": "No latency measurements are supplied",
+        "found": true
+      }
+    ],
+    "metrics": [
+      {
+        "value": 12,
+        "found": true
+      },
+      {
+        "value": 4,
+        "found": true
+      },
+      {
+        "value": 2,
+        "found": true
+      }
+    ],
+    "pass": true
+  },
+  "frames": [
+    {
+      "tag": "main",
+      "sha256": "24cbadeab673412446c61591bcc62b9ef2bc86007dd56baa95b9b3701adcb048"
+    }
+  ]
+}

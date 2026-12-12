@@ -1,0 +1,75 @@
+{
+  "id": "E07",
+  "mode": "explorer",
+  "request": "Previous assistant answer: Illustrative assembly. Supply ranges from 0 to 20 parts, initially 12 parts, in steps of 1 part. Capacity ranges from 0 to 20 parts, initially 8 parts, in steps of 1 part. Output = min(Supply, Capacity). This omits downtime.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+  "firstSuccessMs": 26584,
+  "elapsedMs": 31326,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 11,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "omits downtime",
+        "found": true
+      }
+    ],
+    "model": true,
+    "states": 441,
+    "wrong": 0,
+    "pass": true
+  },
+  "equationReport": {
+    "status": "matched",
+    "results": [
+      {
+        "id": "output-result",
+        "status": "matched"
+      }
+    ],
+    "equations": [
+      {
+        "id": "output-result",
+        "source": "assembly-example",
+        "status": "matched",
+        "expression": "min(supply, capacity)"
+      }
+    ],
+    "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+  },
+  "frames": [
+    {
+      "tag": "case-0",
+      "sha256": "648074d80e2b9f23a9a5630705579b9de136943cd2a8cce3bf851dbd8e9549e0"
+    },
+    {
+      "tag": "case-1",
+      "sha256": "4fce9d13a8e0590d1b85430031b83c3fe35174452444eec4b640c80edcb390c1"
+    }
+  ]
+}

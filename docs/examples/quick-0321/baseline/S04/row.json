@@ -1,0 +1,61 @@
+{
+  "id": "S04",
+  "mode": "story",
+  "request": "Previous assistant answer: Illustrative signal path. A microphone converts sound into an electrical signal. An amplifier increases the signal amplitude. A speaker converts the signal into sound. Noise is omitted.\nUser follow-up: Show me how this works in a short animated explanation with optional narration.",
+  "firstSuccessMs": 11631,
+  "elapsedMs": 14997,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 17,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "Noise is omitted",
+        "found": true
+      }
+    ],
+    "relations": [
+      {
+        "phrase": "microphone converts sound",
+        "found": true
+      },
+      {
+        "phrase": "amplifier increases the signal amplitude",
+        "found": true
+      },
+      {
+        "phrase": "speaker converts the signal into sound",
+        "found": true
+      }
+    ],
+    "pass": true
+  },
+  "frames": [
+    {
+      "tag": "start",
+      "sha256": "ab61319320e500f3c42e254574297bbe48b2c70c86bf48c960da5d9254e5be15"
+    },
+    {
+      "tag": "middle",
+      "sha256": "cf959d16b47b8221650e0b75bfbbe8c876db6010e830260cf4332084fa71f6a1"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+## Acceptance review
+
+**The visual hierarchy is clear, but I would not accept 0.32.1’s generalization gate as evidence that the tool consistently makes answers faster to understand.** The examples show legible summaries and useful distinctions, but the benchmark tests whether content appears in the output—not whether the visual helps a person understand it quickly.
+
+### Concrete defects
+
+1. **A “matched” equation verifies arithmetic syntax, not the meaning of the quantities.** In `source-equations.mjs`, matching compares a parsed expression with the formula tree. It does not check that labels or units make that operation meaningful. A reproducible counterexample: source says “Remaining = starting water + addition − withdrawal”; model defines `withdrawal` as an input measured in liters, but wires the formula as `starting + addition + withdrawal`. The checker reports a mismatch if it sees the full equation; however, relabel the input “adjustment” and provide only an unrelated matching equation excerpt, and source selection can leave the intended semantics unverified while the scenario still computes. The “Supplied equation matched” label in the Explorer render should be read narrowly, as its scope comment says.
+
+2. **Relation arrows can assert a stronger claim than their source.** In `explain.mjs`, `qualified` is decided by searching for a short list of words anywhere in the quote. A quote such as “Water may be stored in the tank. The outlet feeds the garden.” contains “may”, so the certain outlet relation is also rendered without an arrow. Conversely, a qualifier outside that word list can leave a qualified claim as a solid arrow. Parse qualification per relation clause or require the author to specify relation certainty explicitly.
+
+3. **Multi-relation stories reuse the same two boxes and arrow coordinates.** The Story compiler creates each relation at identical positions; later steps show only the current pair. This works for a single relation, but a chain such as “pedals turn crank; crank drives chain; chain turns sprocket” never presents the full chain at once. The benchmark’s S09 relation checks all passed because they only look for text in story notes. The supplied plant render likewise shows roots → xylem, while “to leaves” is absent from the visible diagram.
+
+4. **Partitions can be arithmetically correct yet semantically false.** The gate checks that nonnegative parts sum to a quoted total and share a unit. It cannot establish that they are mutually exclusive or exhaustive. For example, “50 books; 30 available, 20 reserved” passes arithmetic even if reserved books are included among available books. The prompt describes the needed condition, but the validator does not verify it.
+
+5. **Bridge charts use initial values as contributions.** The chart collects signed inputs and checks the computed result, but it draws each term’s initial value as the bridge contribution. For a formula `remaining = starting + addition − withdrawal`, the chart can look like a valid bridge when `withdrawal` is the amount subtracted—but that is only correct if the formula’s semantics and each term’s role match those labels. A unit match alone cannot establish that. Keep the bridge only for explicitly declared contribution semantics.
+
+### Gate and evidence
+
+The report records **25/30 accepted tool calls**, but only **21/30 passed its own content oracle**; four accepted outputs failed oracle checks (S09, S10, E03, E10), and five cases had no accepted result (B04, B05, B09, S02, E05). Some failures are coverage or model failures, not rendering defects, but they count against generalization.
+
+The oracle checks source excerpts, required phrases, numeric values, relation-note text, and scenario outputs. It does not check arrow meaning, partition correctness, or human comprehension. The scope statement correctly says this is not a comprehension study. Also, `firstSuccessMs` ranges roughly from 9.7 to 28.6 seconds in accepted cases; that is tool latency, not time-to-understanding.
+
+### Priorities
+
+1. Fix relation qualification at clause level and show complete relation chains when the story claims to explain a process.
+2. Require explicit partition semantics and explicit bridge contribution roles before drawing those charts.
+3. Rename or qualify the equation status so “matched” cannot be mistaken for factual or semantic verification.
+4. Revise the acceptance gate to fail on the four oracle misses and add adversarial cases for negation scope, overlapping categories, and mismatched units/roles. Then run a human glance-comprehension review.
+
+The attached renders are clean and readable; the gap is whether the diagrams encode the source accurately, not their visual polish.

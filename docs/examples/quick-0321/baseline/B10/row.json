@@ -1,0 +1,47 @@
+{
+  "id": "B10",
+  "mode": "brief",
+  "request": "Previous assistant answer: An illustrative dataset reports 0 observations for Group A and no measurement for Group B. Zero and missing data are different. A missing value must not be replaced with zero.\nUser follow-up: Help me understand the answer above at a glance. Make the important distinctions visible.",
+  "firstSuccessMs": 9710,
+  "elapsedMs": 13185,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 6,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "Zero and missing data are different",
+        "found": true
+      },
+      {
+        "phrase": "must not be replaced with zero",
+        "found": true
+      }
+    ],
+    "pass": true
+  },
+  "frames": [
+    {
+      "tag": "main",
+      "sha256": "80786d9090a9e7f1b3e2bc81e85beed9b854133e128e99993091fddf5d04e013"
+    }
+  ]
+}

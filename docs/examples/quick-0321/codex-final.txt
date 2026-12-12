@@ -1,0 +1,20 @@
+## Decision
+
+**Accept 0.32.1 as a candidate for continued evaluation; do not accept it for public release.**
+
+The implementation addresses several earlier concerns: process stories can show a linked chain, equation checks reject tested operator mismatches, and explicit missing values and source limitations are handled. The brief and Explorer screenshots are legible and preserve key distinctions; the Story screenshot shows the full energy path. Those screenshots support visual review, not proof of comprehension.
+
+## Evidence
+
+- The **fresh 30-case report** records 25 accepted outputs, with 21 passing its content oracle. That oracle checks excerpts, required phrases, and some scenario values; it is not a human comprehension test.
+- The **targeted 12-case retest** records 11 accepted outputs. Among those, S02 still misses two required relation phrases, and E03 and E10 fail their model oracle. S10 has no accepted output. Treat this as a targeted retest, not a replacement fresh 30-case run.
+- The **final replay** covers the 11 accepted retest arguments; it is not a fresh-session generalization run. The final unit log reports 302 passing tests, and browser evidence reports no render warnings. There was no human comprehension study or public ChatGPT host test.
+
+## Remaining concerns
+
+- Relation certainty is still classified by keyword over a sentence, so a qualifier can affect a different clause in the same sentence.
+- “Equation matched” checks supported arithmetic syntax, not whether labels, units, or source selection establish the quantities’ meaning. Its status should be understood narrowly.
+- The bridge chart still lacks explicit validation that each displayed term has the intended contribution role. Partition rendering has stronger explicit-basis checks, but remains a lexical safeguard rather than semantic verification.
+- The benchmark’s successful text checks do not establish that diagrams accurately communicate every relation or improve understanding.
+
+I made no file changes and ran no additional tests.

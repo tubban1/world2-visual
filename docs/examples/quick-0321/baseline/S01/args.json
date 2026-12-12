@@ -1,0 +1,51 @@
+{
+  "question": "Animate water from roots through xylem to leaves, with optional narration.",
+  "goal": "process",
+  "mode": "story",
+  "voice": "device",
+  "status": "illustrative",
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Previous explanation",
+      "excerpt": "Illustrative water transport. Roots absorb water. Water travels through xylem. Xylem supplies leaves. The flow is simplified; no quantities are given."
+    }
+  ],
+  "facts": [
+    {
+      "id": "roots",
+      "source": "s1",
+      "quote": "Roots absorb water."
+    },
+    {
+      "id": "xylem",
+      "source": "s1",
+      "quote": "Water travels through xylem."
+    },
+    {
+      "id": "leaves",
+      "source": "s1",
+      "quote": "Xylem supplies leaves."
+    },
+    {
+      "id": "caveat",
+      "source": "s1",
+      "quote": "The flow is simplified; no quantities are given."
+    }
+  ],
+  "takeaway": "xylem",
+  "relations": [
+    {
+      "from": "Roots",
+      "to": "xylem",
+      "quote": "Roots absorb water. Water travels through xylem.",
+      "source": "s1"
+    },
+    {
+      "from": "xylem",
+      "to": "leaves",
+      "quote": "Xylem supplies leaves.",
+      "source": "s1"
+    }
+  ]
+}

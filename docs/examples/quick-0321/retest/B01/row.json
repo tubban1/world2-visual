@@ -1,0 +1,75 @@
+{
+  "id": "B01",
+  "mode": "brief",
+  "request": "Previous assistant answer: Illustrative inventory. Total: 50 books. 25 are available, 15 are on loan, and 10 are reserved. These categories are mutually exclusive. Reserved does not mean lost.\nUser follow-up: Help me understand the answer above at a glance. Make the important distinctions visible.",
+  "firstSuccessMs": 20297,
+  "elapsedMs": 23704,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 6,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "Reserved does not mean lost",
+        "found": true
+      }
+    ],
+    "metrics": [
+      {
+        "value": 25,
+        "found": true
+      },
+      {
+        "value": 15,
+        "found": true
+      },
+      {
+        "value": 10,
+        "found": true
+      }
+    ],
+    "pass": true
+  },
+  "visualReport": {
+    "restoredSourceLimits": [],
+    "partition": null
+  },
+  "visualStructure": [
+    {
+      "id": "metrics_221",
+      "kind": "chart",
+      "chart": "horizontal"
+    }
+  ],
+  "frames": [
+    {
+      "tag": "main",
+      "sha256": "55405c757b13c0d52007ad39d8747f4d589cec2f98e839ddce11dee5c5dea5ca"
+    }
+  ]
+}

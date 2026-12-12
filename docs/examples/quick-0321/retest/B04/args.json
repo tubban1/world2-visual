@@ -1,0 +1,51 @@
+{
+  "question": "At a glance, what was counted and what should not be concluded?",
+  "goal": "overview",
+  "mode": "brief",
+  "status": "illustrative",
+  "sources": [
+    {
+      "id": "answer",
+      "label": "Previous answer",
+      "excerpt": "Illustrative sample: 18 broadleaf trees and 12 conifers. The sample is not representative of the whole forest. No growth rates were measured."
+    }
+  ],
+  "facts": [
+    {
+      "id": "sample",
+      "source": "answer",
+      "quote": "Illustrative sample: 18 broadleaf trees and 12 conifers."
+    },
+    {
+      "id": "representative",
+      "source": "answer",
+      "quote": "The sample is not representative of the whole forest."
+    },
+    {
+      "id": "growth",
+      "source": "answer",
+      "quote": "No growth rates were measured."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "broadleaf",
+      "source": "answer",
+      "label": "Broadleaf trees",
+      "quote": "18 broadleaf trees",
+      "value": 18,
+      "unit": "trees"
+    },
+    {
+      "id": "conifers",
+      "source": "answer",
+      "label": "Conifers",
+      "quote": "12 conifers",
+      "value": 12,
+      "unit": "trees"
+    }
+  ],
+  "takeaway": "sample",
+  "language": "en",
+  "voice": "silent"
+}

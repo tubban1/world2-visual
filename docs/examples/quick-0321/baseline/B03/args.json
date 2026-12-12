@@ -1,0 +1,50 @@
+{
+  "question": "Help me understand this survey answer at a glance. Make the important distinctions visible.",
+  "goal": "overview",
+  "mode": "brief",
+  "status": "illustrative",
+  "sources": [
+    {
+      "id": "survey",
+      "label": "Illustrative class survey",
+      "excerpt": "Illustrative class survey. 9 learners prefer written explanations and 11 prefer demonstrations. The survey describes preferences only. It does not measure learning outcomes."
+    }
+  ],
+  "facts": [
+    {
+      "id": "written",
+      "source": "survey",
+      "quote": "9 learners prefer written explanations"
+    },
+    {
+      "id": "demo",
+      "source": "survey",
+      "quote": "11 prefer demonstrations"
+    },
+    {
+      "id": "limit",
+      "source": "survey",
+      "quote": "The survey describes preferences only. It does not measure learning outcomes."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "written_count",
+      "source": "survey",
+      "label": "Prefer written explanations",
+      "value": 9,
+      "unit": "learners",
+      "quote": "9 learners prefer written explanations"
+    },
+    {
+      "id": "demo_count",
+      "source": "survey",
+      "label": "Prefer demonstrations",
+      "value": 11,
+      "unit": "learners",
+      "quote": "11 prefer demonstrations"
+    }
+  ],
+  "takeaway": "limit",
+  "language": "en"
+}

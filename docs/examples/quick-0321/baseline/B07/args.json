@@ -1,0 +1,77 @@
+{
+  "question": "这组数字说明什么，不能说明什么？",
+  "goal": "overview",
+  "language": "zh",
+  "mode": "brief",
+  "status": "supplied",
+  "sources": [
+    {
+      "id": "s1",
+      "label": "原回答",
+      "excerpt": "共40份词汇练习，24份已完成，10份待复习，6份尚未开始。这些数字只表示完成状态，不能推断学生的语言水平。"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "quote": "共40份词汇练习",
+      "source": "s1"
+    },
+    {
+      "id": "f2",
+      "quote": "24份已完成，10份待复习，6份尚未开始",
+      "source": "s1"
+    },
+    {
+      "id": "f3",
+      "quote": "这些数字只表示完成状态，不能推断学生的语言水平。",
+      "source": "s1"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "total",
+      "label": "练习总数",
+      "value": 40,
+      "unit": "份",
+      "source": "s1",
+      "quote": "共40份词汇练习"
+    },
+    {
+      "id": "done",
+      "label": "已完成",
+      "value": 24,
+      "unit": "份",
+      "source": "s1",
+      "quote": "24份已完成"
+    },
+    {
+      "id": "review",
+      "label": "待复习",
+      "value": 10,
+      "unit": "份",
+      "source": "s1",
+      "quote": "10份待复习"
+    },
+    {
+      "id": "notstarted",
+      "label": "尚未开始",
+      "value": 6,
+      "unit": "份",
+      "source": "s1",
+      "quote": "6份尚未开始"
+    }
+  ],
+  "partition": {
+    "parts": [
+      "done",
+      "review",
+      "notstarted"
+    ],
+    "total": 40,
+    "unit": "份",
+    "source": "s1",
+    "quote": "共40份词汇练习，24份已完成，10份待复习，6份尚未开始。"
+  },
+  "takeaway": "f3"
+}

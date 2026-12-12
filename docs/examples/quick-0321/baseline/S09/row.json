@@ -1,0 +1,75 @@
+{
+  "id": "S09",
+  "mode": "story",
+  "request": "Previous assistant answer: Simplified bicycle transmission. Pedals turn the crank. The crank drives the chain. The chain turns the rear sprocket. Friction and gearing are omitted.\nUser follow-up: Show me how this works in a short animated explanation with optional narration.",
+  "firstSuccessMs": 22342,
+  "elapsedMs": 25361,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 16,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "Friction and gearing are omitted",
+        "found": false
+      }
+    ],
+    "relations": [
+      {
+        "phrase": "Pedals turn the crank",
+        "found": true
+      },
+      {
+        "phrase": "crank drives the chain",
+        "found": true
+      },
+      {
+        "phrase": "chain turns the rear sprocket",
+        "found": true
+      }
+    ],
+    "pass": false
+  },
+  "frames": [
+    {
+      "tag": "start",
+      "sha256": "5a32ce94d54955710f47c9a70c92abae7caf1c13e0676a9365e4864f72302475"
+    },
+    {
+      "tag": "middle",
+      "sha256": "3b61ae92b23060435558415dd287b7883a61f11177ff8ba5e87a5a4af20eef8c"
+    }
+  ]
+}

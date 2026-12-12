@@ -1,0 +1,79 @@
+{
+  "id": "S06",
+  "mode": "story",
+  "request": "Previous assistant answer: Illustrative soil process. Rain enters permeable soil. Soil stores water. Roots draw water from soil. Excess water may run off. Actual amounts depend on conditions.\nUser follow-up: Show me how this works in a short animated explanation with optional narration.",
+  "firstSuccessMs": 28594,
+  "elapsedMs": 31791,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 23,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "Actual amounts depend on conditions",
+        "found": true
+      }
+    ],
+    "relations": [
+      {
+        "phrase": "Rain enters permeable soil",
+        "found": true
+      },
+      {
+        "phrase": "Soil stores water",
+        "found": true
+      },
+      {
+        "phrase": "Roots draw water from soil",
+        "found": true
+      },
+      {
+        "phrase": "Excess water may run off",
+        "found": true
+      }
+    ],
+    "pass": true
+  },
+  "frames": [
+    {
+      "tag": "start",
+      "sha256": "9c5ee29e46469e04a9154763f71aadd2d6a0fbbd2f188a21e6d4fa7356e288b5"
+    },
+    {
+      "tag": "middle",
+      "sha256": "0d79b3141250161e8316cb2ed9834617c7dcd9b1ede0d18b817e6da6770ec69d"
+    }
+  ]
+}

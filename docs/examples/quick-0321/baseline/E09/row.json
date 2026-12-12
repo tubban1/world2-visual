@@ -1,0 +1,68 @@
+{
+  "id": "E09",
+  "mode": "explorer",
+  "request": "Previous assistant answer: Illustrative shopping total. Price ranges from 1 to 5 CHF/item, initially 3 CHF/item, in steps of 1 CHF/item. Quantity ranges from 1 to 5 items, initially 2 items, in steps of 1 item. Total = Price × Quantity. Shipping is excluded.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+  "firstSuccessMs": 16794,
+  "elapsedMs": 20590,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 9,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "Shipping is excluded",
+        "found": true
+      }
+    ],
+    "model": true,
+    "states": 25,
+    "wrong": 0,
+    "pass": true
+  },
+  "equationReport": {
+    "status": "matched",
+    "results": [
+      {
+        "id": "total",
+        "status": "matched"
+      }
+    ],
+    "equations": [
+      {
+        "id": "total",
+        "source": "source",
+        "status": "matched",
+        "expression": "price × quantity"
+      }
+    ],
+    "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+  },
+  "frames": [
+    {
+      "tag": "case-0",
+      "sha256": "d838c79de0c64ea91b5212294b22b7002aa3c20e996acdf98f5e31d5fba0d484"
+    },
+    {
+      "tag": "case-1",
+      "sha256": "b7eae9e08c54d012ce2b283e99023e9e2ee5b6ff801f83df96b307228eaaa9e5"
+    }
+  ]
+}

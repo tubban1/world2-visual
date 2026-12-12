@@ -1,0 +1,5 @@
+
+> world2-visual@0.32.1 build
+> node scripts/build.mjs
+
+Widget built: 1210900 bytes

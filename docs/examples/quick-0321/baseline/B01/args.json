@@ -1,0 +1,76 @@
+{
+  "question": "Show the book inventory and clarify the status categories.",
+  "goal": "overview",
+  "mode": "brief",
+  "status": "illustrative",
+  "sources": [
+    {
+      "id": "inventory-source",
+      "label": "Previous answer",
+      "excerpt": "Illustrative inventory. Total: 50 books. 25 are available, 15 are on loan, and 10 are reserved. These categories are mutually exclusive. Reserved does not mean lost."
+    }
+  ],
+  "facts": [
+    {
+      "id": "illustrative",
+      "source": "inventory-source",
+      "quote": "Illustrative inventory."
+    },
+    {
+      "id": "exclusive",
+      "source": "inventory-source",
+      "quote": "These categories are mutually exclusive."
+    },
+    {
+      "id": "reserved-meaning",
+      "source": "inventory-source",
+      "quote": "Reserved does not mean lost."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "total",
+      "label": "Total books",
+      "value": 50,
+      "unit": "books",
+      "source": "inventory-source",
+      "quote": "Total: 50 books."
+    },
+    {
+      "id": "available",
+      "label": "Available",
+      "value": 25,
+      "unit": "books",
+      "source": "inventory-source",
+      "quote": "25 are available"
+    },
+    {
+      "id": "loan",
+      "label": "On loan",
+      "value": 15,
+      "unit": "books",
+      "source": "inventory-source",
+      "quote": "15 are on loan"
+    },
+    {
+      "id": "reserved",
+      "label": "Reserved",
+      "value": 10,
+      "unit": "books",
+      "source": "inventory-source",
+      "quote": "10 are reserved"
+    }
+  ],
+  "partition": {
+    "parts": [
+      "available",
+      "loan",
+      "reserved"
+    ],
+    "total": 50,
+    "unit": "books",
+    "source": "inventory-source",
+    "quote": "Total: 50 books. 25 are available, 15 are on loan, and 10 are reserved. These categories are mutually exclusive."
+  },
+  "takeaway": "exclusive"
+}

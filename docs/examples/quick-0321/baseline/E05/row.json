@@ -1,0 +1,23 @@
+{
+  "id": "E05",
+  "mode": "explorer",
+  "request": "Previous assistant answer: Illustrative stock. Opening ranges from 20 to 40 items, initially 30 items, in steps of 5 items. Sold ranges from 0 to 20 items, initially 10 items, in steps of 5 items. Closing = Opening − Sold. No new deliveries are included.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+  "firstSuccessMs": null,
+  "elapsedMs": 19443,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": false
+}

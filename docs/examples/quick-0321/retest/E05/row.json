@@ -1,0 +1,89 @@
+{
+  "id": "E05",
+  "mode": "explorer",
+  "request": "Previous assistant answer: Illustrative stock. Opening ranges from 20 to 40 items, initially 30 items, in steps of 5 items. Sold ranges from 0 to 20 items, initially 10 items, in steps of 5 items. Closing = Opening − Sold. No new deliveries are included.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+  "firstSuccessMs": 14822,
+  "elapsedMs": 18643,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 11,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "No new deliveries are included",
+        "found": true
+      }
+    ],
+    "model": true,
+    "states": 25,
+    "wrong": 0,
+    "pass": true
+  },
+  "equationReport": {
+    "status": "matched",
+    "results": [
+      {
+        "id": "closing",
+        "status": "matched"
+      }
+    ],
+    "inputRanges": [
+      {
+        "id": "opening",
+        "status": "matched"
+      },
+      {
+        "id": "sold",
+        "status": "matched"
+      }
+    ],
+    "equations": [
+      {
+        "id": "closing",
+        "source": "prior_answer",
+        "status": "matched",
+        "expression": "opening − sold"
+      }
+    ],
+    "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+  },
+  "visualReport": {
+    "restoredSourceLimits": [],
+    "partition": null
+  },
+  "visualStructure": [
+    {
+      "id": "comparison",
+      "kind": "chart",
+      "chart": "bridge"
+    }
+  ],
+  "frames": [
+    {
+      "tag": "case-0",
+      "sha256": "a57de4f8e5e10dc443b2f8f189eef50bb4e4926cff4347a69215909bcd1e11e1"
+    },
+    {
+      "tag": "case-1",
+      "sha256": "2710cd51fdc303c5effdd3c1c894ce26a1e8bde049908e9e99698c3346412189"
+    }
+  ]
+}

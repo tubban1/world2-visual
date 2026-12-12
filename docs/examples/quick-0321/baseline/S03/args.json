@@ -1,0 +1,58 @@
+{
+  "question": "Show how the water cycle works in a short animated explanation with optional narration.",
+  "goal": "process",
+  "mode": "story",
+  "language": "en",
+  "voice": "device",
+  "status": "supplied",
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Previous assistant answer",
+      "excerpt": "Simplified water cycle. Heat evaporates water. Water vapour forms clouds by condensation. Clouds can produce precipitation. No amount is specified."
+    }
+  ],
+  "facts": [
+    {
+      "id": "heat_evap",
+      "source": "s1",
+      "quote": "Heat evaporates water."
+    },
+    {
+      "id": "condensation",
+      "source": "s1",
+      "quote": "Water vapour forms clouds by condensation."
+    },
+    {
+      "id": "precipitation",
+      "source": "s1",
+      "quote": "Clouds can produce precipitation."
+    },
+    {
+      "id": "limitation",
+      "source": "s1",
+      "quote": "No amount is specified."
+    }
+  ],
+  "relations": [
+    {
+      "from": "Heat",
+      "to": "water",
+      "source": "s1",
+      "quote": "Heat evaporates water."
+    },
+    {
+      "from": "Water vapour",
+      "to": "clouds",
+      "source": "s1",
+      "quote": "Water vapour forms clouds by condensation."
+    },
+    {
+      "from": "Clouds",
+      "to": "precipitation",
+      "source": "s1",
+      "quote": "Clouds can produce precipitation."
+    }
+  ],
+  "takeaway": "condensation"
+}

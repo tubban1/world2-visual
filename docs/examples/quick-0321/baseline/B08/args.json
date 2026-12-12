@@ -1,0 +1,72 @@
+{
+  "question": "What happened in this illustrative inspection batch, and what can it tell us?",
+  "goal": "overview",
+  "mode": "brief",
+  "status": "illustrative",
+  "sources": [
+    {
+      "id": "answer",
+      "label": "Previous answer",
+      "excerpt": "Illustrative batch. 16 components passed inspection, 3 need rework, and 1 was rejected. Rework is not acceptance. This example does not estimate future defect rates."
+    }
+  ],
+  "facts": [
+    {
+      "id": "batch",
+      "source": "answer",
+      "quote": "Illustrative batch."
+    },
+    {
+      "id": "pass",
+      "source": "answer",
+      "quote": "16 components passed inspection"
+    },
+    {
+      "id": "rework",
+      "source": "answer",
+      "quote": "3 need rework"
+    },
+    {
+      "id": "reject",
+      "source": "answer",
+      "quote": "1 was rejected"
+    },
+    {
+      "id": "not_acceptance",
+      "source": "answer",
+      "quote": "Rework is not acceptance."
+    },
+    {
+      "id": "limitation",
+      "source": "answer",
+      "quote": "This example does not estimate future defect rates."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "passed",
+      "source": "answer",
+      "label": "Passed inspection",
+      "value": 16,
+      "unit": "components",
+      "quote": "16 components passed inspection"
+    },
+    {
+      "id": "rework_count",
+      "source": "answer",
+      "label": "Needs rework",
+      "value": 3,
+      "unit": "components",
+      "quote": "3 need rework"
+    },
+    {
+      "id": "rejected",
+      "source": "answer",
+      "label": "Rejected",
+      "value": 1,
+      "unit": "components",
+      "quote": "1 was rejected"
+    }
+  ],
+  "takeaway": "batch"
+}

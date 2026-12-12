@@ -1,0 +1,51 @@
+{
+  "question": "Show how paper recycling works in a short animated explanation with optional narration.",
+  "goal": "process",
+  "mode": "story",
+  "voice": "device",
+  "sources": [
+    {
+      "id": "prior-answer",
+      "label": "Previous answer",
+      "excerpt": "Simplified paper recycling. Collection gathers paper. Sorting separates contaminants. Pulping breaks paper into fibres. Not all paper can be recycled."
+    }
+  ],
+  "facts": [
+    {
+      "id": "collection",
+      "source": "prior-answer",
+      "quote": "Collection gathers paper."
+    },
+    {
+      "id": "sorting",
+      "source": "prior-answer",
+      "quote": "Sorting separates contaminants."
+    },
+    {
+      "id": "pulping",
+      "source": "prior-answer",
+      "quote": "Pulping breaks paper into fibres."
+    },
+    {
+      "id": "limitation",
+      "source": "prior-answer",
+      "quote": "Not all paper can be recycled."
+    }
+  ],
+  "relations": [
+    {
+      "from": "Collection",
+      "to": "Sorting",
+      "source": "prior-answer",
+      "quote": "Collection gathers paper. Sorting separates contaminants."
+    },
+    {
+      "from": "Sorting",
+      "to": "Pulping",
+      "source": "prior-answer",
+      "quote": "Sorting separates contaminants. Pulping breaks paper into fibres."
+    }
+  ],
+  "takeaway": "pulping",
+  "status": "supplied"
+}

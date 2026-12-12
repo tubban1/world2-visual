@@ -1,0 +1,68 @@
+{
+  "id": "E08",
+  "mode": "explorer",
+  "request": "Previous assistant answer: Illustrative water balance. Inflow ranges from 0 to 40 L, initially 20 L, in steps of 5 L. Outflow ranges from 0 to 40 L, initially 10 L, in steps of 5 L. Change = Inflow − Outflow. No tank capacity is specified.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+  "firstSuccessMs": 14917,
+  "elapsedMs": 19191,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 10,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "No tank capacity is specified",
+        "found": true
+      }
+    ],
+    "model": true,
+    "states": 81,
+    "wrong": 0,
+    "pass": true
+  },
+  "equationReport": {
+    "status": "matched",
+    "results": [
+      {
+        "id": "change",
+        "status": "matched"
+      }
+    ],
+    "equations": [
+      {
+        "id": "change",
+        "source": "prior-answer",
+        "status": "matched",
+        "expression": "inflow − outflow"
+      }
+    ],
+    "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+  },
+  "frames": [
+    {
+      "tag": "case-0",
+      "sha256": "5a1593547175cd1ca139f3e87bc41f2fe7cc6e91f279434d270f7ca701f3bd1f"
+    },
+    {
+      "tag": "case-1",
+      "sha256": "c1f18e26cc07c5d142987293f7d5df7351e4515b24c9b4c2b9a8e1494b8caf62"
+    }
+  ]
+}

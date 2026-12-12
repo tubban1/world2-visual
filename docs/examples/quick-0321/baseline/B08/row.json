@@ -1,0 +1,61 @@
+{
+  "id": "B08",
+  "mode": "brief",
+  "request": "Previous assistant answer: Illustrative batch. 16 components passed inspection, 3 need rework, and 1 was rejected. Rework is not acceptance. This example does not estimate future defect rates.\nUser follow-up: Help me understand the answer above at a glance. Make the important distinctions visible.",
+  "firstSuccessMs": 16550,
+  "elapsedMs": 20063,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 9,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "Rework is not acceptance",
+        "found": true
+      },
+      {
+        "phrase": "does not estimate future defect rates",
+        "found": true
+      }
+    ],
+    "metrics": [
+      {
+        "value": 16,
+        "found": true
+      },
+      {
+        "value": 3,
+        "found": true
+      },
+      {
+        "value": 1,
+        "found": true
+      }
+    ],
+    "pass": true
+  },
+  "frames": [
+    {
+      "tag": "main",
+      "sha256": "370c318b655f262eef1b24b1a6aadfb9a5d9ffb98bc7c90708a165f2a7c98ed7"
+    }
+  ]
+}

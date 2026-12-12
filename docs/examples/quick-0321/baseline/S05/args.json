@@ -1,0 +1,57 @@
+{
+  "question": "Show the prediction-feedback-revision loop",
+  "goal": "process",
+  "mode": "story",
+  "voice": "device",
+  "status": "supplied",
+  "sources": [
+    {
+      "id": "source",
+      "label": "Supplied explanation",
+      "excerpt": "A learner makes a prediction. Feedback reveals a discrepancy. The learner revises the prediction. Improvement is not guaranteed."
+    }
+  ],
+  "facts": [
+    {
+      "id": "prediction",
+      "source": "source",
+      "quote": "A learner makes a prediction."
+    },
+    {
+      "id": "discrepancy",
+      "source": "source",
+      "quote": "Feedback reveals a discrepancy."
+    },
+    {
+      "id": "revision",
+      "source": "source",
+      "quote": "The learner revises the prediction."
+    },
+    {
+      "id": "caveat",
+      "source": "source",
+      "quote": "Improvement is not guaranteed."
+    }
+  ],
+  "relations": [
+    {
+      "from": "A learner",
+      "to": "a prediction",
+      "source": "source",
+      "quote": "A learner makes a prediction."
+    },
+    {
+      "from": "Feedback",
+      "to": "a discrepancy",
+      "source": "source",
+      "quote": "Feedback reveals a discrepancy."
+    },
+    {
+      "from": "The learner",
+      "to": "the prediction",
+      "source": "source",
+      "quote": "The learner revises the prediction."
+    }
+  ],
+  "takeaway": "caveat"
+}

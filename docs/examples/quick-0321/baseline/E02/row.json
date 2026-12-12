@@ -1,0 +1,75 @@
+{
+  "id": "E02",
+  "mode": "explorer",
+  "request": "Previous assistant answer: Illustrative energy use. Power ranges from 1 to 5 kW, initially 2 kW, in steps of 1 kW. Hours range from 1 to 5 h, initially 3 h, in steps of 1 h. Energy = Power × Hours. Assume constant power.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+  "firstSuccessMs": 27790,
+  "elapsedMs": 32425,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 8,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "Assume constant power",
+        "found": true
+      }
+    ],
+    "model": true,
+    "states": 25,
+    "wrong": 0,
+    "pass": true
+  },
+  "equationReport": {
+    "status": "matched",
+    "results": [
+      {
+        "id": "energy",
+        "status": "matched"
+      }
+    ],
+    "equations": [
+      {
+        "id": "energy",
+        "source": "energy_source",
+        "status": "matched",
+        "expression": "power × hours"
+      }
+    ],
+    "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+  },
+  "frames": [
+    {
+      "tag": "case-0",
+      "sha256": "b56a6a7138cfeec6dc5338be19a5bfcda98acf8196870a1f91a2cfb4866b816d"
+    },
+    {
+      "tag": "case-1",
+      "sha256": "2448757fa6be9ea2a70a13de930705a7c3c0e547650cd6c22a5858826a362f86"
+    }
+  ]
+}

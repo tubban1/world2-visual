@@ -1,0 +1,87 @@
+{
+  "id": "E10",
+  "mode": "explorer",
+  "request": "Previous assistant answer: Illustrative number experiment. X ranges from 0 to 10 units, initially 4 units, in steps of 1 unit. Y ranges from 0 to 10 units, initially 3 units, in steps of 1 unit. Difference = X − Y. Negative results are allowed.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+  "firstSuccessMs": 15124,
+  "elapsedMs": 18621,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 11,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "Negative results are allowed",
+        "found": true
+      }
+    ],
+    "model": false,
+    "pass": false
+  },
+  "equationReport": {
+    "status": "matched",
+    "results": [
+      {
+        "id": "difference",
+        "status": "matched"
+      }
+    ],
+    "inputRanges": [
+      {
+        "id": "x",
+        "status": "matched"
+      },
+      {
+        "id": "y",
+        "status": "matched"
+      }
+    ],
+    "equations": [
+      {
+        "id": "difference",
+        "source": "experiment",
+        "status": "matched",
+        "expression": "x − y"
+      }
+    ],
+    "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+  },
+  "visualReport": {
+    "restoredSourceLimits": [],
+    "partition": null
+  },
+  "visualStructure": [
+    {
+      "id": "comparison",
+      "kind": "chart",
+      "chart": "bridge"
+    }
+  ],
+  "frames": [
+    {
+      "tag": "case-0",
+      "sha256": "d452dc310c3355f8e50a5c45f2548f91dcda4171ea7efd86e61be365b63cfef8"
+    },
+    {
+      "tag": "case-1",
+      "sha256": "e46f66f60c7d835dd992c7ca3fbfd82d6c97821f2059675707f1594360bdac27"
+    }
+  ]
+}

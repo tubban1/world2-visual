@@ -1,0 +1,93 @@
+{
+  "goal": "explore",
+  "mode": "explorer",
+  "question": "How does changing X or Y change the difference X − Y?",
+  "status": "illustrative",
+  "sources": [
+    {
+      "id": "experiment",
+      "label": "Illustrative number experiment",
+      "excerpt": "Illustrative number experiment. X ranges from 0 to 10 units, initially 4 units, in steps of 1 unit. Y ranges from 0 to 10 units, initially 3 units, in steps of 1 unit. Difference = X − Y. Negative results are allowed."
+    }
+  ],
+  "facts": [
+    {
+      "id": "illustrative",
+      "source": "experiment",
+      "quote": "Illustrative number experiment."
+    },
+    {
+      "id": "negative",
+      "source": "experiment",
+      "quote": "Negative results are allowed."
+    }
+  ],
+  "takeaway": "negative",
+  "scenario": {
+    "inputs": [
+      {
+        "id": "x",
+        "label": "X",
+        "min": 0,
+        "max": 10,
+        "initial": 4,
+        "step": 1,
+        "unit": "units",
+        "source": "experiment"
+      },
+      {
+        "id": "y",
+        "label": "Y",
+        "min": 0,
+        "max": 10,
+        "initial": 3,
+        "step": 1,
+        "unit": "units",
+        "source": "experiment"
+      }
+    ],
+    "formulas": [
+      {
+        "id": "difference",
+        "label": "Difference = X − Y",
+        "a": "x",
+        "b": "y",
+        "op": "subtract",
+        "unit": "units",
+        "source": "experiment"
+      }
+    ],
+    "results": [
+      "difference"
+    ],
+    "checks": [
+      {
+        "inputs": {
+          "x": 4,
+          "y": 3
+        },
+        "expected": {
+          "difference": 1
+        }
+      },
+      {
+        "inputs": {
+          "x": 0,
+          "y": 10
+        },
+        "expected": {
+          "difference": -10
+        }
+      },
+      {
+        "inputs": {
+          "x": 10,
+          "y": 0
+        },
+        "expected": {
+          "difference": 10
+        }
+      }
+    ]
+  }
+}

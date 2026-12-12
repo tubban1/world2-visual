@@ -1,0 +1,68 @@
+{
+  "id": "S01",
+  "mode": "story",
+  "request": "Previous assistant answer: Illustrative water transport. Roots absorb water. Water travels through xylem. Xylem supplies leaves. The flow is simplified; no quantities are given.\nUser follow-up: Show me how this works in a short animated explanation with optional narration.",
+  "firstSuccessMs": 20835,
+  "elapsedMs": 23727,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 13,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "no quantities are given",
+        "found": true
+      }
+    ],
+    "relations": [
+      {
+        "phrase": "Roots absorb water",
+        "found": true
+      },
+      {
+        "phrase": "Water travels through xylem",
+        "found": true
+      },
+      {
+        "phrase": "Xylem supplies leaves",
+        "found": true
+      }
+    ],
+    "pass": true
+  },
+  "frames": [
+    {
+      "tag": "start",
+      "sha256": "6727454a409422d3404206cbfa50df56e0cf4d21ba382cad6fb583f370df2757"
+    },
+    {
+      "tag": "middle",
+      "sha256": "1e900249555cb848edfb3ee0e04d6b62f43fb475f27904c2076277cccb7c95e3"
+    }
+  ]
+}

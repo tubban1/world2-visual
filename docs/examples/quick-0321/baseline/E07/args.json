@@ -1,0 +1,98 @@
+{
+  "question": "Let me change the conditions myself and see the consequences visually.",
+  "goal": "explore",
+  "mode": "explorer",
+  "status": "illustrative",
+  "sources": [
+    {
+      "id": "assembly-example",
+      "label": "Previous assistant answer",
+      "excerpt": "Illustrative assembly. Supply ranges from 0 to 20 parts, initially 12 parts, in steps of 1 part. Capacity ranges from 0 to 20 parts, initially 8 parts, in steps of 1 part. Output = min(Supply, Capacity). This omits downtime."
+    }
+  ],
+  "facts": [
+    {
+      "id": "illustrative",
+      "source": "assembly-example",
+      "quote": "Illustrative assembly."
+    },
+    {
+      "id": "equation",
+      "source": "assembly-example",
+      "quote": "Output = min(Supply, Capacity)."
+    },
+    {
+      "id": "limitation",
+      "source": "assembly-example",
+      "quote": "This omits downtime."
+    }
+  ],
+  "takeaway": "equation",
+  "scenario": {
+    "inputs": [
+      {
+        "id": "supply",
+        "label": "Supply",
+        "initial": 12,
+        "min": 0,
+        "max": 20,
+        "step": 1,
+        "unit": "parts",
+        "source": "assembly-example"
+      },
+      {
+        "id": "capacity",
+        "label": "Capacity",
+        "initial": 8,
+        "min": 0,
+        "max": 20,
+        "step": 1,
+        "unit": "parts",
+        "source": "assembly-example"
+      }
+    ],
+    "formulas": [
+      {
+        "id": "output-result",
+        "label": "Output",
+        "a": "supply",
+        "b": "capacity",
+        "op": "min",
+        "unit": "parts",
+        "source": "assembly-example"
+      }
+    ],
+    "results": [
+      "output-result"
+    ],
+    "checks": [
+      {
+        "inputs": {
+          "supply": 12,
+          "capacity": 8
+        },
+        "expected": {
+          "output-result": 8
+        }
+      },
+      {
+        "inputs": {
+          "supply": 4,
+          "capacity": 15
+        },
+        "expected": {
+          "output-result": 4
+        }
+      },
+      {
+        "inputs": {
+          "supply": 20,
+          "capacity": 0
+        },
+        "expected": {
+          "output-result": 0
+        }
+      }
+    ]
+  }
+}

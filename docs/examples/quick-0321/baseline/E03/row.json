@@ -1,0 +1,66 @@
+{
+  "id": "E03",
+  "mode": "explorer",
+  "request": "Previous assistant answer: Illustrative journey. Distance ranges from 10 to 50 km, initially 30 km, in steps of 10 km. Time ranges from 1 to 5 h, initially 2 h, in steps of 1 h. Speed = Distance ÷ Time. This is average speed, not instantaneous speed.\nUser follow-up: Let me change the conditions myself and see the consequences visually.",
+  "firstSuccessMs": 14989,
+  "elapsedMs": 21425,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 9,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "average speed, not instantaneous speed",
+        "found": true
+      }
+    ],
+    "model": false,
+    "pass": false
+  },
+  "equationReport": {
+    "status": "unverified",
+    "results": [
+      {
+        "id": "speed",
+        "status": "unverified"
+      }
+    ],
+    "equations": [
+      {
+        "id": "speed",
+        "source": "answer",
+        "status": "unverified",
+        "reason": "No explicit equation with this result label"
+      }
+    ],
+    "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+  },
+  "frames": [
+    {
+      "tag": "case-0",
+      "sha256": "b597eed5998788c7ed8ed4764fd6d0040bfeee65a95f9ac3512ac949ea76d46f"
+    },
+    {
+      "tag": "case-1",
+      "sha256": "bb21f7d1f9c22e8d95517c92403a878be9566c093269347d0f763f7cdf4f8b85"
+    }
+  ]
+}

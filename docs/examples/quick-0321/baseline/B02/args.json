@@ -1,0 +1,69 @@
+{
+  "question": "Separate successes, timeouts, approvals, and missing latency data.",
+  "goal": "overview",
+  "mode": "auto",
+  "status": "illustrative",
+  "sources": [
+    {
+      "id": "incident",
+      "label": "Illustrative incident report",
+      "excerpt": "Illustrative incident report. 12 requests succeeded, 4 timed out, and 2 awaited approval. Awaiting approval is not a software failure. No latency measurements are supplied."
+    }
+  ],
+  "facts": [
+    {
+      "id": "success",
+      "source": "incident",
+      "quote": "12 requests succeeded"
+    },
+    {
+      "id": "timeout",
+      "source": "incident",
+      "quote": "4 timed out"
+    },
+    {
+      "id": "approval",
+      "source": "incident",
+      "quote": "2 awaited approval"
+    },
+    {
+      "id": "approval_not_failure",
+      "source": "incident",
+      "quote": "Awaiting approval is not a software failure."
+    },
+    {
+      "id": "no_latency",
+      "source": "incident",
+      "quote": "No latency measurements are supplied."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "success_count",
+      "label": "Succeeded",
+      "value": 12,
+      "unit": "requests",
+      "source": "incident",
+      "quote": "12 requests succeeded"
+    },
+    {
+      "id": "timeout_count",
+      "label": "Timed out",
+      "value": 4,
+      "unit": "requests",
+      "source": "incident",
+      "quote": "4 timed out"
+    },
+    {
+      "id": "approval_count",
+      "label": "Awaiting approval",
+      "value": 2,
+      "unit": "requests",
+      "source": "incident",
+      "quote": "2 awaited approval"
+    }
+  ],
+  "takeaway": "approval_not_failure",
+  "language": "en",
+  "voice": "silent"
+}

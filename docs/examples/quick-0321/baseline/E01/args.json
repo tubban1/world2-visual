@@ -1,0 +1,108 @@
+{
+  "question": "Let me change the conditions myself and see the consequences visually.",
+  "goal": "explore",
+  "mode": "explorer",
+  "language": "en",
+  "status": "illustrative",
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Previous answer",
+      "excerpt": "Illustrative monthly cash flow. Revenue ranges from 0 to 100 CHF, initially 60 CHF, in steps of 10 CHF. Costs range from 0 to 100 CHF, initially 40 CHF, in steps of 10 CHF. Profit = Revenue − Costs. Tax is omitted."
+    }
+  ],
+  "facts": [
+    {
+      "id": "cash",
+      "source": "s1",
+      "quote": "Illustrative monthly cash flow."
+    },
+    {
+      "id": "formula",
+      "source": "s1",
+      "quote": "Profit = Revenue − Costs."
+    },
+    {
+      "id": "tax",
+      "source": "s1",
+      "quote": "Tax is omitted."
+    }
+  ],
+  "takeaway": "formula",
+  "scenario": {
+    "inputs": [
+      {
+        "id": "revenue",
+        "label": "Revenue",
+        "initial": 60,
+        "min": 0,
+        "max": 100,
+        "step": 10,
+        "unit": "CHF",
+        "source": "s1"
+      },
+      {
+        "id": "costs",
+        "label": "Costs",
+        "initial": 40,
+        "min": 0,
+        "max": 100,
+        "step": 10,
+        "unit": "CHF",
+        "source": "s1"
+      }
+    ],
+    "formulas": [
+      {
+        "id": "profit",
+        "label": "Profit",
+        "a": "revenue",
+        "b": "costs",
+        "op": "subtract",
+        "unit": "CHF",
+        "source": "s1"
+      }
+    ],
+    "results": [
+      "profit"
+    ],
+    "checks": [
+      {
+        "inputs": {
+          "revenue": 60,
+          "costs": 40
+        },
+        "expected": {
+          "profit": 20
+        }
+      },
+      {
+        "inputs": {
+          "revenue": 0,
+          "costs": 0
+        },
+        "expected": {
+          "profit": 0
+        }
+      },
+      {
+        "inputs": {
+          "revenue": 100,
+          "costs": 0
+        },
+        "expected": {
+          "profit": 100
+        }
+      },
+      {
+        "inputs": {
+          "revenue": 0,
+          "costs": 100
+        },
+        "expected": {
+          "profit": -100
+        }
+      }
+    ]
+  }
+}

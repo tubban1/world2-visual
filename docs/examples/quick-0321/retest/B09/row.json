@@ -1,0 +1,55 @@
+{
+  "id": "B09",
+  "mode": "brief",
+  "request": "Previous assistant answer: Fictional permit workflow. Applicants submit documents. The office checks completeness. A completeness check is not final approval. Missing information can delay a decision.\nUser follow-up: Help me understand the answer above at a glance. Make the important distinctions visible.",
+  "firstSuccessMs": 15690,
+  "elapsedMs": 19144,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 6,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "not final approval",
+        "found": true
+      }
+    ],
+    "pass": true
+  },
+  "visualReport": {
+    "restoredSourceLimits": [],
+    "partition": null
+  },
+  "visualStructure": [],
+  "frames": [
+    {
+      "tag": "main",
+      "sha256": "a6bb880f09df68cb89a44da8d4e05a9a1b7f898c5aa216eb2dc61452f3449c8e"
+    }
+  ]
+}
