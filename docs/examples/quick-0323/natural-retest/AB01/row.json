@@ -1,0 +1,37 @@
+{
+  "id": "AB01",
+  "mode": "brief",
+  "request": "Previous assistant answer: A controlled experiment compares treatments under defined conditions. A field observation records patterns in an existing environment. A pattern alone does not establish causation.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. I want to see the difference between the two approaches at a glance.",
+  "firstSuccessMs": null,
+  "elapsedMs": 43402,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": false
+}

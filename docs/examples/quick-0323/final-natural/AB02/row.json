@@ -1,0 +1,115 @@
+{
+  "id": "AB02",
+  "mode": "brief",
+  "request": "Previous assistant answer: Illustrative wetland survey. 24 waterbirds and 16 landbirds were observed. This is a single observation period, not a population estimate. No migration rates are supplied.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. Give the visual an expressive ecological character.",
+  "firstSuccessMs": 18957,
+  "elapsedMs": 21704,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 9,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "not a population estimate",
+        "found": true
+      },
+      {
+        "phrase": "No migration rates are supplied",
+        "found": true
+      }
+    ],
+    "metrics": [
+      {
+        "value": 24,
+        "found": true
+      },
+      {
+        "value": 16,
+        "found": true
+      }
+    ],
+    "pass": true
+  },
+  "visualReport": {
+    "art": {
+      "authoredPalette": true,
+      "subjects": [],
+      "scope": "Source references anchor illustration subjects, not depicted geometry or measured values",
+      "paletteAdjustments": [
+        {
+          "tone": "muted",
+          "requested": "#7C8879",
+          "rendered": "#636c61",
+          "before": 3.06935914893798,
+          "after": 4.510338073989665
+        },
+        {
+          "tone": "green",
+          "requested": "#557B5B",
+          "rendered": "#4e7154",
+          "before": 3.9712857763164737,
+          "after": 4.550732662952257
+        },
+        {
+          "tone": "amber",
+          "requested": "#D99A47",
+          "rendered": "#89622d",
+          "before": 2.0033934908028432,
+          "after": 4.509786964915603
+        },
+        {
+          "tone": "blue",
+          "requested": "#4C8290",
+          "rendered": "#42707d",
+          "before": 3.539928672858622,
+          "after": 4.513523759845158
+        }
+      ]
+    },
+    "restoredSourceLimits": [
+      {
+        "source": "survey",
+        "text": "This is a single observation period, not a population estimate."
+      }
+    ],
+    "partition": null
+  },
+  "artEvidence": {
+    "sceneGroups": 0,
+    "vectorParts": 0,
+    "authoredPalette": true,
+    "response": false,
+    "storyBeats": 0
+  },
+  "visualStructure": [
+    {
+      "id": "metrics_270",
+      "kind": "chart",
+      "chart": "horizontal"
+    }
+  ],
+  "frames": [
+    {
+      "tag": "main",
+      "sha256": "f79251fa09d099b65f5e2bba9f171ae6bf7c1bc82c2c2d4f49468e62fd4ba13b"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "version": "0.32.3",
+  "scope": "Six art-and-content tasks (five new source passages, one targeted branching retest), fresh isolated Codex sessions, original art requested by natural language; separate structural art indicators and content oracle, not aesthetic or human-comprehension proof.",
+  "results": [
+    {
+      "id": "AB02",
+      "mode": "brief",
+      "request": "Previous assistant answer: Illustrative wetland survey. 24 waterbirds and 16 landbirds were observed. This is a single observation period, not a population estimate. No migration rates are supplied.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. Give the visual an expressive ecological character.",
+      "firstSuccessMs": null,
+      "elapsedMs": 41817,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": false
+    },
+    {
+      "id": "AB01",
+      "mode": "brief",
+      "request": "Previous assistant answer: A controlled experiment compares treatments under defined conditions. A field observation records patterns in an existing environment. A pattern alone does not establish causation.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. I want to see the difference between the two approaches at a glance.",
+      "firstSuccessMs": null,
+      "elapsedMs": 43402,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": false
+    },
+    {
+      "id": "AS01",
+      "mode": "story",
+      "request": "Previous assistant answer: Simplified camera process. Light enters through a lens. The aperture regulates how much light enters. The sensor records incoming light. No exposure settings are specified.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. Make a short animated explanation of the mechanism, using original illustrations and optional narration.",
+      "firstSuccessMs": null,
+      "elapsedMs": 44365,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": false
+    },
+    {
+      "id": "AE01",
+      "mode": "explorer",
+      "request": "Previous assistant answer: Illustrative rectangular print. Width ranges from 2 to 10 cm, initially 6 cm, in steps of 2 cm. Height ranges from 1 to 5 cm, initially 3 cm, in steps of 1 cm. Area = Width × Height. Margins are excluded.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. Make it interactive so I can change width and height and immediately understand how the result changes.",
+      "firstSuccessMs": null,
+      "elapsedMs": 35092,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": false
+    },
+    {
+      "id": "AE02",
+      "mode": "explorer",
+      "request": "Previous assistant answer: Illustrative electricity usage. Power ranges from 1 to 5 kW, initially 2 kW, in steps of 1 kW. Hours range from 1 to 5 h, initially 4 h, in steps of 1 h. Energy = Power × Hours. Assume constant power.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. Make an interactive visual in which I can adjust both inputs and see the resulting energy use.",
+      "firstSuccessMs": null,
+      "elapsedMs": 34610,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": false
+    },
+    {
+      "id": "AS02",
+      "mode": "story",
+      "request": "Previous assistant answer: Simplified cache mechanism. A client sends a request. The cache returns a stored response on a hit. A miss sends the request to the origin. No hit rate is specified.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. Explain the two possible paths with an animated visual, without implying they both happen on every request.",
+      "firstSuccessMs": null,
+      "elapsedMs": 44842,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": false
+    }
+  ]
+}

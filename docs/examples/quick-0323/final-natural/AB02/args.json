@@ -1,0 +1,76 @@
+{
+  "question": "What was observed in this illustrative wetland survey, and what can it tell us?",
+  "goal": "overview",
+  "mode": "brief",
+  "status": "illustrative",
+  "sources": [
+    {
+      "id": "survey",
+      "label": "Illustrative wetland survey",
+      "excerpt": "Illustrative wetland survey. 24 waterbirds and 16 landbirds were observed. This is a single observation period, not a population estimate. No migration rates are supplied."
+    }
+  ],
+  "facts": [
+    {
+      "id": "waterbirds",
+      "source": "survey",
+      "quote": "24 waterbirds"
+    },
+    {
+      "id": "landbirds",
+      "source": "survey",
+      "quote": "16 landbirds"
+    },
+    {
+      "id": "one_period",
+      "source": "survey",
+      "quote": "This is a single observation period"
+    },
+    {
+      "id": "not_population",
+      "source": "survey",
+      "quote": "not a population estimate"
+    },
+    {
+      "id": "migration_missing",
+      "source": "survey",
+      "quote": "No migration rates are supplied"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "waterbird_count",
+      "source": "survey",
+      "label": "Waterbirds observed",
+      "quote": "24 waterbirds",
+      "value": 24,
+      "unit": "birds"
+    },
+    {
+      "id": "landbird_count",
+      "source": "survey",
+      "label": "Landbirds observed",
+      "quote": "16 landbirds",
+      "value": 16,
+      "unit": "birds"
+    }
+  ],
+  "takeaway": "one_period",
+  "art": {
+    "paper": "#F1E9D5",
+    "ink": "#203B36",
+    "palette": {
+      "green": "#557B5B",
+      "blue": "#4C8290",
+      "amber": "#D99A47",
+      "muted": "#7C8879"
+    },
+    "font": "serif",
+    "texture": "grain",
+    "textureStrength": 0.06,
+    "roughness": 0.25,
+    "wash": 0.28,
+    "stroke": 1.4,
+    "seed": 323
+  }
+}

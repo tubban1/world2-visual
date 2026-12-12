@@ -1,0 +1,1870 @@
+
+> world2-visual@0.32.3 test
+> node --test test/*.test.mjs
+
+TAP version 13
+# Subtest: Diffusion conserves pigment mass and stays nonnegative, deterministic on reverse seek
+ok 1 - Diffusion conserves pigment mass and stays nonnegative, deterministic on reverse seek
+  ---
+  duration_ms: 330.743167
+  type: 'test'
+  ...
+# Subtest: Lighting changes rendered pixels with angle, repeatable
+ok 2 - Lighting changes rendered pixels with angle, repeatable
+  ---
+  duration_ms: 166.017209
+  type: 'test'
+  ...
+# Subtest: Rig propagates hierarchical motion without bone length changes
+ok 3 - Rig propagates hierarchical motion without bone length changes
+  ---
+  duration_ms: 19.407791
+  type: 'test'
+  ...
+# Subtest: Outline morph interpolates geometry and rejects mismatch
+ok 4 - Outline morph interpolates geometry and rejects mismatch
+  ---
+  duration_ms: 19.48275
+  type: 'test'
+  ...
+# Subtest: Visual channels map declared data and Explorer projections; illegal paths and range rejected
+ok 5 - Visual channels map declared data and Explorer projections; illegal paths and range rejected
+  ---
+  duration_ms: 46.8085
+  type: 'test'
+  ...
+# Subtest: Prose director compares actual concepts, rejects missing labels or identical geometry
+ok 6 - Prose director compares actual concepts, rejects missing labels or identical geometry
+  ---
+  duration_ms: 14.402459
+  type: 'test'
+  ...
+# Subtest: Data-mapped decorative marks expose original values; invalid count scaling and brush bounds rejected
+ok 7 - Data-mapped decorative marks expose original values; invalid count scaling and brush bounds rejected
+  ---
+  duration_ms: 6.67075
+  type: 'test'
+  ...
+# Subtest: Static phases preserve exact endpoints in the same physical and skeletal models
+ok 8 - Static phases preserve exact endpoints in the same physical and skeletal models
+  ---
+  duration_ms: 473.607666
+  type: 'test'
+  ...
+# Subtest: dimension-specific appearance gate requires two matching reviewers and no weak required dimension
+ok 9 - dimension-specific appearance gate requires two matching reviewers and no weak required dimension
+  ---
+  duration_ms: 21.300084
+  type: 'test'
+  ...
+# Subtest: blind revised artifact must improve without weak review regression or factual veto
+ok 10 - blind revised artifact must improve without weak review regression or factual veto
+  ---
+  duration_ms: 0.542458
+  type: 'test'
+  ...
+# Subtest: do not trade one failed required dimension for a different one
+ok 11 - do not trade one failed required dimension for a different one
+  ---
+  duration_ms: 0.090208
+  type: 'test'
+  ...
+# Subtest: selection retains honest diagnostic failure, no invented pass
+ok 12 - selection retains honest diagnostic failure, no invented pass
+  ---
+  duration_ms: 24.511834
+  type: 'test'
+  ...
+# Subtest: task inventory never drops a failure
+ok 13 - task inventory never drops a failure
+  ---
+  duration_ms: 0.173584
+  type: 'test'
+  ...
+# Subtest: Porous diffusion conserves total mobile plus deposited pigment with anisotropy, remains positive
+ok 14 - Porous diffusion conserves total mobile plus deposited pigment with anisotropy, remains positive
+  ---
+  duration_ms: 286.2785
+  type: 'test'
+  ...
+# Subtest: Weighted mesh is exact at bind pose and deforming under mixed influences
+ok 15 - Weighted mesh is exact at bind pose and deforming under mixed influences
+  ---
+  duration_ms: 9.024375
+  type: 'test'
+  ...
+# Subtest: Different topology outlines resample and align; exact closed polyline sequence and deterministic seek
+ok 16 - Different topology outlines resample and align; exact closed polyline sequence and deterministic seek
+  ---
+  duration_ms: 6.901958
+  type: 'test'
+  ...
+# Subtest: Data color channel maps exact input and supports scenario values, no gradients claiming exact emitted appearance
+ok 17 - Data color channel maps exact input and supports scenario values, no gradients claiming exact emitted appearance
+  ---
+  duration_ms: 145.156958
+  type: 'test'
+  ...
+# Subtest: Director returns validated distinct candidate documents for actual interactive comparison
+ok 18 - Director returns validated distinct candidate documents for actual interactive comparison
+  ---
+  duration_ms: 22.982917
+  type: 'test'
+  ...
+# Subtest: Ribbon field remains inside declared geometry; explicit start and end groups diverge
+ok 19 - Ribbon field remains inside declared geometry; explicit start and end groups diverge
+  ---
+  duration_ms: 38.854125
+  type: 'test'
+  ...
+# Subtest: Exact flat palette swatch follows shared data projection without changing its opacity
+ok 20 - Exact flat palette swatch follows shared data projection without changing its opacity
+  ---
+  duration_ms: 14.067292
+  type: 'test'
+  ...
+# Subtest: Art-direction controls are bounded and zero-stroke filled vectors are valid
+ok 21 - Art-direction controls are bounded and zero-stroke filled vectors are valid
+  ---
+  duration_ms: 15.235167
+  type: 'test'
+  ...
+# Subtest: Creative art-direction advice is available on demand without another tool
+ok 22 - Creative art-direction advice is available on demand without another tool
+  ---
+  duration_ms: 1.527792
+  type: 'test'
+  ...
+# Subtest: Authoring guide provides a complete valid example and exact wire grammar
+ok 23 - Authoring guide provides a complete valid example and exact wire grammar
+  ---
+  duration_ms: 9.559667
+  type: 'test'
+  ...
+# Subtest: Explicit local canvas coordinates and flat color canonicalize exactly; invalid geometry is rejected
+ok 24 - Explicit local canvas coordinates and flat color canonicalize exactly; invalid geometry is rejected
+  ---
+  duration_ms: 4.652958
+  type: 'test'
+  ...
+# Subtest: Art fields produce bounded deterministic paths for three families
+ok 25 - Art fields produce bounded deterministic paths for three families
+  ---
+  duration_ms: 201.739416
+  type: 'test'
+  ...
+# Subtest: Fields and paints share document validation and refuse external or semantic misuse
+ok 26 - Fields and paints share document validation and refuse external or semantic misuse
+  ---
+  duration_ms: 11.685416
+  type: 'test'
+  ...
+# Subtest: Focused field and paint disclosure; three modes share creative fields
+ok 27 - Focused field and paint disclosure; three modes share creative fields
+  ---
+  duration_ms: 17.035208
+  type: 'test'
+  ...
+# Subtest: Artboard compiles shared endpoints exactly, preserves refs and auto bounds
+ok 28 - Artboard compiles shared endpoints exactly, preserves refs and auto bounds
+  ---
+  duration_ms: 71.559
+  type: 'test'
+  ...
+# Subtest: Thin horizontal line and simple fills compile, bounds reject overflow and unknown anchors
+ok 29 - Thin horizontal line and simple fills compile, bounds reject overflow and unknown anchors
+  ---
+  duration_ms: 6.167083
+  type: 'test'
+  ...
+# Subtest: Artboard supports Story and Explorer references without new tools
+ok 30 - Artboard supports Story and Explorer references without new tools
+  ---
+  duration_ms: 48.725666
+  type: 'test'
+  ...
+# Subtest: Artboard guide example is executable and count glyphs remain exact
+ok 31 - Artboard guide example is executable and count glyphs remain exact
+  ---
+  duration_ms: 16.818167
+  type: 'test'
+  ...
+# Subtest: Wide brush strokes and pixel count sizes are explicit; only decoration may bleed
+ok 32 - Wide brush strokes and pixel count sizes are explicit; only decoration may bleed
+  ---
+  duration_ms: 30.820708
+  type: 'test'
+  ...
+# Subtest: Independent author envelope isolates invalid JSON, retains missing tasks and exact failure reason
+ok 33 - Independent author envelope isolates invalid JSON, retains missing tasks and exact failure reason
+  ---
+  duration_ms: 1.14975
+  type: 'test'
+  ...
+# Subtest: Local geometry, polygon shorthand and gradient compile identically to explicit vectors
+ok 34 - Local geometry, polygon shorthand and gradient compile identically to explicit vectors
+  ---
+  duration_ms: 4.104834
+  type: 'test'
+  ...
+# Subtest: Compact authoring rejects ambiguous inputs, out-of-bounds local geometry and unknown code
+ok 35 - Compact authoring rejects ambiguous inputs, out-of-bounds local geometry and unknown code
+  ---
+  duration_ms: 10.142667
+  type: 'test'
+  ...
+# Subtest: Compact spatial parts and physical material compile to strict canonical geometry
+ok 36 - Compact spatial parts and physical material compile to strict canonical geometry
+  ---
+  duration_ms: 28.898125
+  type: 'test'
+  ...
+# Subtest: Bounded visual revision changes only target geometry and protects facts and labels
+ok 37 - Bounded visual revision changes only target geometry and protects facts and labels
+  ---
+  duration_ms: 11.768875
+  type: 'test'
+  ...
+# Subtest: Named nested frames compose box-based elements into canonical geometry without copying or changing facts
+ok 38 - Named nested frames compose box-based elements into canonical geometry without copying or changing facts
+  ---
+  duration_ms: 2.984083
+  type: 'test'
+  ...
+# Subtest: Compact count preserves missing separately from observed zero
+ok 39 - Compact count preserves missing separately from observed zero
+  ---
+  duration_ms: 1.182708
+  type: 'test'
+  ...
+# Subtest: Local pixel paths and small ellipse boxes preserve geometry without guessing
+ok 40 - Local pixel paths and small ellipse boxes preserve geometry without guessing
+  ---
+  duration_ms: 8.692292
+  type: 'test'
+  ...
+# Subtest: all operators are discoverable without choosing a style or subject
+ok 41 - all operators are discoverable without choosing a style or subject
+  ---
+  duration_ms: 1579.413916
+  type: 'test'
+  ...
+# Subtest: draft validation is actionable and never infers an appearance from data or threshold
+ok 42 - draft validation is actionable and never infers an appearance from data or threshold
+  ---
+  duration_ms: 51.064375
+  type: 'test'
+  ...
+# Subtest: public MCP authoring kit and preflight preserve four-tool contract; no telemetry or storage
+ok 43 - public MCP authoring kit and preflight preserve four-tool contract; no telemetry or storage
+  ---
+  duration_ms: 245.154542
+  type: 'test'
+  ...
+# Subtest: Operator syntax examples and atomic validation use actual schemas, without storage
+ok 44 - Operator syntax examples and atomic validation use actual schemas, without storage
+  ---
+  duration_ms: 247.346542
+  type: 'test'
+  ...
+# Subtest: Preflight aggregates independent root and local path errors without rewriting facts
+ok 45 - Preflight aggregates independent root and local path errors without rewriting facts
+  ---
+  duration_ms: 0.569333
+  type: 'test'
+  ...
+# Subtest: Mode-specific syntax fragments preflight as actual Story and Explorer envelopes
+ok 46 - Mode-specific syntax fragments preflight as actual Story and Explorer envelopes
+  ---
+  duration_ms: 86.02425
+  type: 'test'
+  ...
+# Subtest: auto and swimlane preserve all directed edges, avoid unavailable routes, and separate reciprocal paths
+ok 47 - auto and swimlane preserve all directed edges, avoid unavailable routes, and separate reciprocal paths
+  ---
+  duration_ms: 137.253542
+  type: 'test'
+  ...
+# Subtest: reject missing lanes, duplicate edges, auto coordinates
+ok 48 - reject missing lanes, duplicate edges, auto coordinates
+  ---
+  duration_ms: 5.437125
+  type: 'test'
+  ...
+# Subtest: demo covers metrics chart and story
+ok 49 - demo covers metrics chart and story
+  ---
+  duration_ms: 0.803916
+  type: 'test'
+  ...
+# Subtest: rejects unknown evidence
+ok 50 - rejects unknown evidence
+  ---
+  duration_ms: 0.749958
+  type: 'test'
+  ...
+# Subtest: rejects duplicate sources
+ok 51 - rejects duplicate sources
+  ---
+  duration_ms: 0.280083
+  type: 'test'
+  ...
+# Subtest: rejects nonfinite and unsupported blocks
+ok 52 - rejects nonfinite and unsupported blocks
+  ---
+  duration_ms: 0.960041
+  type: 'test'
+  ...
+# Subtest: negative and zero values are allowed
+ok 53 - negative and zero values are allowed
+  ---
+  duration_ms: 14.574458
+  type: 'test'
+  ...
+# Subtest: extract retains verbatim excerpts
+ok 54 - extract retains verbatim excerpts
+  ---
+  duration_ms: 2.50575
+  type: 'test'
+  ...
+# Subtest: bounds
+ok 55 - bounds
+  ---
+  duration_ms: 0.162625
+  type: 'test'
+  ...
+# Subtest: rejects arbitrary markup structure
+ok 56 - rejects arbitrary markup structure
+  ---
+  duration_ms: 0.510041
+  type: 'test'
+  ...
+# Subtest: signed relief uses exact common magnitude scale, zero, missing gaps and original labels
+ok 57 - signed relief uses exact common magnitude scale, zero, missing gaps and original labels
+  ---
+  duration_ms: 25.384667
+  type: 'test'
+  ...
+# Subtest: compact advanced field compiles to exact canonical geometry
+ok 58 - compact advanced field compiles to exact canonical geometry
+  ---
+  duration_ms: 11.865792
+  type: 'test'
+  ...
+# Subtest: compact 3D sculpture and data art share box syntax
+ok 59 - compact 3D sculpture and data art share box syntax
+  ---
+  duration_ms: 9.553833
+  type: 'test'
+  ...
+# Subtest: all declared mark guides are exact and reject unknown kind
+ok 60 - all declared mark guides are exact and reject unknown kind
+  ---
+  duration_ms: 97.341042
+  type: 'test'
+  ...
+# Subtest: freeform demo and narrative valid
+ok 61 - freeform demo and narrative valid
+  ---
+  duration_ms: 2.849167
+  type: 'test'
+  ...
+# Subtest: duplicate ids rejected
+ok 62 - duplicate ids rejected
+  ---
+  duration_ms: 8.089542
+  type: 'test'
+  ...
+# Subtest: unknown references rejected
+ok 63 - unknown references rejected
+  ---
+  duration_ms: 0.829083
+  type: 'test'
+  ...
+# Subtest: canvas bounds enforced
+ok 64 - canvas bounds enforced
+  ---
+  duration_ms: 0.749875
+  type: 'test'
+  ...
+# Subtest: story cannot reference hidden focus
+ok 65 - story cannot reference hidden focus
+  ---
+  duration_ms: 0.755542
+  type: 'test'
+  ...
+# Subtest: story cannot move unknown object
+ok 66 - story cannot move unknown object
+  ---
+  duration_ms: 9.631875
+  type: 'test'
+  ...
+# Subtest: all elements must appear
+ok 67 - all elements must appear
+  ---
+  duration_ms: 0.782125
+  type: 'test'
+  ...
+# Subtest: arbitrary code rejected
+ok 68 - arbitrary code rejected
+  ---
+  duration_ms: 3.134625
+  type: 'test'
+  ...
+# Subtest: move updates stable ID and keyframe positions
+ok 69 - move updates stable ID and keyframe positions
+  ---
+  duration_ms: 3.82775
+  type: 'test'
+  ...
+# Subtest: edit text and color preserves unrelated data
+ok 70 - edit text and color preserves unrelated data
+  ---
+  duration_ms: 7.78825
+  type: 'test'
+  ...
+# Subtest: bad edits rejected atomically
+ok 71 - bad edits rejected atomically
+  ---
+  duration_ms: 1.423416
+  type: 'test'
+  ...
+# Subtest: donut rejects negative and zero total
+ok 72 - donut rejects negative and zero total
+  ---
+  duration_ms: 1.880708
+  type: 'test'
+  ...
+# Subtest: exact chart values preserved including negative and zero
+ok 73 - exact chart values preserved including negative and zero
+  ---
+  duration_ms: 0.287708
+  type: 'test'
+  ...
+# Subtest: rejects undersized count diagram
+ok 74 - rejects undersized count diagram
+  ---
+  duration_ms: 1.288375
+  type: 'test'
+  ...
+# Subtest: Three content modes preserve source, compiled evidence and portable semantic contract
+ok 75 - Three content modes preserve source, compiled evidence and portable semantic contract
+  ---
+  duration_ms: 158.250625
+  type: 'test'
+  ...
+# Subtest: Brief detects missing text, changed data, unit and status, unlinked source, unknown takeaway
+ok 76 - Brief detects missing text, changed data, unit and status, unlinked source, unknown takeaway
+  ---
+  duration_ms: 13.438708
+  type: 'test'
+  ...
+# Subtest: Story detects missing beat, invisible claim and identical content beats
+ok 77 - Story detects missing beat, invisible claim and identical content beats
+  ---
+  duration_ms: 45.766709
+  type: 'test'
+  ...
+# Subtest: Explorer tests real projection; reject wrong arithmetic, missing input case and unbound result
+ok 78 - Explorer tests real projection; reject wrong arithmetic, missing input case and unbound result
+  ---
+  duration_ms: 35.703666
+  type: 'test'
+  ...
+# Subtest: Directed relation must match a labeled existing graph edge
+ok 79 - Directed relation must match a labeled existing graph edge
+  ---
+  duration_ms: 11.382292
+  type: 'test'
+  ...
+# Subtest: Source inventory rejects missing verbatim evidence, unmapped essential claims and unexplained omissions
+ok 80 - Source inventory rejects missing verbatim evidence, unmapped essential claims and unexplained omissions
+  ---
+  duration_ms: 16.1775
+  type: 'test'
+  ...
+# Subtest: Story flow verifies named directed endpoints and every related mark in its beat
+ok 81 - Story flow verifies named directed endpoints and every related mark in its beat
+  ---
+  duration_ms: 70.378
+  type: 'test'
+  ...
+# Subtest: Explorer rejects false initial labels, missing active input text, off-grid and incomplete case expectations
+ok 82 - Explorer rejects false initial labels, missing active input text, off-grid and incomplete case expectations
+  ---
+  duration_ms: 37.952208
+  type: 'test'
+  ...
+# Subtest: Compact contract automatically attaches explicit source references; exact counts need no fabricated dataset
+ok 83 - Compact contract automatically attaches explicit source references; exact counts need no fabricated dataset
+  ---
+  duration_ms: 10.291833
+  type: 'test'
+  ...
+# Subtest: crossing is advisory and names the affected part and commands
+ok 84 - crossing is advisory and names the affected part and commands
+  ---
+  duration_ms: 160.662542
+  type: 'test'
+  ...
+# Subtest: proper crossings only, ignore open lines and shared endpoints
+ok 85 - proper crossings only, ignore open lines and shared endpoints
+  ---
+  duration_ms: 0.878209
+  type: 'test'
+  ...
+# Subtest: development benchmark seed covers three modes and varied intents without claiming reviewed results
+ok 86 - development benchmark seed covers three modes and varied intents without claiming reviewed results
+  ---
+  duration_ms: 18.306333
+  type: 'test'
+  ...
+# Subtest: 500 indexed candidates remain distinct and unreviewed, excluded from runtime retrieval
+ok 87 - 500 indexed candidates remain distinct and unreviewed, excluded from runtime retrieval
+  ---
+  duration_ms: 20.339083
+  type: 'test'
+  ...
+# Subtest: 100 frozen development prompts preserve facts through actual director planning
+ok 88 - 100 frozen development prompts preserve facts through actual director planning
+  ---
+  duration_ms: 13.394834
+  type: 'test'
+  ...
+# Subtest: director retains evidence and returns three structure proposals, not beauty claims
+ok 89 - director retains evidence and returns three structure proposals, not beauty claims
+  ---
+  duration_ms: 12.753667
+  type: 'test'
+  ...
+# Subtest: gate never passes missing review, technical veto or AI-only review
+ok 90 - gate never passes missing review, technical veto or AI-only review
+  ---
+  duration_ms: 5.678333
+  type: 'test'
+  ...
+# Subtest: gate rejects duplicate or mismatched or author-supplied reviews
+ok 91 - gate rejects duplicate or mismatched or author-supplied reviews
+  ---
+  duration_ms: 0.696292
+  type: 'test'
+  ...
+# Subtest: strong average cannot compensate for weak individual review
+ok 92 - strong average cannot compensate for weak individual review
+  ---
+  duration_ms: 1.835666
+  type: 'test'
+  ...
+# Subtest: two independent reviews required; high aggregate cannot hide weak form
+ok 93 - two independent reviews required; high aggregate cannot hide weak form
+  ---
+  duration_ms: 8.969334
+  type: 'test'
+  ...
+# Subtest: missing, duplicate, mismatched digest, wrong scope and veto fail closed
+ok 94 - missing, duplicate, mismatched digest, wrong scope and veto fail closed
+  ---
+  duration_ms: 2.247292
+  type: 'test'
+  ...
+# Subtest: explicit no fill and contrasting real text backdrop preserve semantic text
+ok 95 - explicit no fill and contrasting real text backdrop preserve semantic text
+  ---
+  duration_ms: 26.285375
+  type: 'test'
+  ...
+# Subtest: five skills and five optional prompts; five tools; no hidden model calls or storage
+ok 96 - five skills and five optional prompts; five tools; no hidden model calls or storage
+  ---
+  duration_ms: 247.173625
+  type: 'test'
+  ...
+# Subtest: input discovery never makes defaulted properties required
+ok 97 - input discovery never makes defaulted properties required
+  ---
+  duration_ms: 37.21475
+  type: 'test'
+  ...
+# Subtest: unconfigured preview returns unavailable; invalid renderer fails closed
+ok 98 - unconfigured preview returns unavailable; invalid renderer fails closed
+  ---
+  duration_ms: 7.252208
+  type: 'test'
+  ...
+# Subtest: image feedback checks capabilities, errors, pending state, and never claims model review
+ok 99 - image feedback checks capabilities, errors, pending state, and never claims model review
+  ---
+  duration_ms: 0.316333
+  type: 'test'
+  ...
+# Subtest: preflight identifies nested draft and bare artwork root, without accepting either
+ok 100 - preflight identifies nested draft and bare artwork root, without accepting either
+  ---
+  duration_ms: 10.072917
+  type: 'test'
+  ...
+# Subtest: contrast repair advice is deterministic and accessible without mutating the input
+ok 101 - contrast repair advice is deterministic and accessible without mutating the input
+  ---
+  duration_ms: 5.84025
+  type: 'test'
+  ...
+# Subtest: Flat preflight contract reuses create fields for all modes and rejects cached host envelopes
+ok 102 - Flat preflight contract reuses create fields for all modes and rejects cached host envelopes
+  ---
+  duration_ms: 15.451583
+  type: 'test'
+  ...
+# Subtest: Three structurally distinct creative compositions preserve exact count and sources
+ok 103 - Three structurally distinct creative compositions preserve exact count and sources
+  ---
+  duration_ms: 76.977542
+  type: 'test'
+  ...
+# Subtest: Deterministic bounded marks for all arrangements, conservative disjoint count geometry
+ok 104 - Deterministic bounded marks for all arrangements, conservative disjoint count geometry
+  ---
+  duration_ms: 21.041208
+  type: 'test'
+  ...
+# Subtest: Invalid creative input fails closed, including unsafe URLs, invisible/ambiguous roles and budgets
+ok 105 - Invalid creative input fails closed, including unsafe URLs, invisible/ambiguous roles and budgets
+  ---
+  duration_ms: 12.485125
+  type: 'test'
+  ...
+# Subtest: Story and explorer reuse creative grammar; exact repeat counts do not round
+ok 106 - Story and explorer reuse creative grammar; exact repeat counts do not round
+  ---
+  duration_ms: 92.6255
+  type: 'test'
+  ...
+# Subtest: Creative guide has narrow schema sections
+ok 107 - Creative guide has narrow schema sections
+  ---
+  duration_ms: 3.19825
+  type: 'test'
+  ...
+# Subtest: Default repeat appearance compiles to finite geometry; prose illustration is not quantitative
+ok 108 - Default repeat appearance compiles to finite geometry; prose illustration is not quantitative
+  ---
+  duration_ms: 8.505417
+  type: 'test'
+  ...
+# Subtest: all ten domains provide three distinct art directions and actual scope checks
+ok 109 - all ten domains provide three distinct art directions and actual scope checks
+  ---
+  duration_ms: 35.376083
+  type: 'test'
+  ...
+# Subtest: all 100 development tasks can receive domain art direction without altering evidence
+ok 110 - all 100 development tasks can receive domain art direction without altering evidence
+  ---
+  duration_ms: 4.45925
+  type: 'test'
+  ...
+# Subtest: All five mappings preserve supplied data, missingness, intervals and explicit edges
+ok 111 - All five mappings preserve supplied data, missingness, intervals and explicit edges
+  ---
+  duration_ms: 55.980625
+  type: 'test'
+  ...
+# Subtest: Data art rejects unknown sources, unsupported mappings and non-explicit ranges
+ok 112 - Data art rejects unknown sources, unsupported mappings and non-explicit ranges
+  ---
+  duration_ms: 1.121708
+  type: 'test'
+  ...
+# Subtest: One Explorer binding updates every data view and preserves exact scenario value
+ok 113 - One Explorer binding updates every data view and preserves exact scenario value
+  ---
+  duration_ms: 32.973667
+  type: 'test'
+  ...
+# Subtest: Scene parts and material surface are deterministic bounded primitives
+ok 114 - Scene parts and material surface are deterministic bounded primitives
+  ---
+  duration_ms: 18.31625
+  type: 'test'
+  ...
+# Subtest: Director generates eligible candidates, ranks reproducibly, respects explicit mapping and exposes limits
+ok 115 - Director generates eligible candidates, ranks reproducibly, respects explicit mapping and exposes limits
+  ---
+  duration_ms: 9.076583
+  type: 'test'
+  ...
+# Subtest: Narrow creative disclosure for data, mapping, scene, director and new kinds
+ok 116 - Narrow creative disclosure for data, mapping, scene, director and new kinds
+  ---
+  duration_ms: 10.718834
+  type: 'test'
+  ...
+# Subtest: explicit threshold selects native orbit and preserves exact price positions and facts
+ok 117 - explicit threshold selects native orbit and preserves exact price positions and facts
+  ---
+  duration_ms: 18.870625
+  type: 'test'
+  ...
+# Subtest: strict boundary, missing, zero, and invalid threshold inputs
+ok 118 - strict boundary, missing, zero, and invalid threshold inputs
+  ---
+  duration_ms: 13.916125
+  type: 'test'
+  ...
+# Subtest: portable work reuses validated canonical document without UI or storage
+ok 119 - portable work reuses validated canonical document without UI or storage
+  ---
+  duration_ms: 49.304125
+  type: 'test'
+  ...
+# Subtest: Curved semantic journey follows exact shared endpoints and survives reverse seek
+ok 120 - Curved semantic journey follows exact shared endpoints and survives reverse seek
+  ---
+  duration_ms: 42.044208
+  type: 'test'
+  ...
+# Subtest: Continuity rejects misaligned joins, discontinuous or closed routes and outside controls
+ok 121 - Continuity rejects misaligned joins, discontinuous or closed routes and outside controls
+  ---
+  duration_ms: 91.034417
+  type: 'test'
+  ...
+# Subtest: Content-first editorial guide is available on demand with three distinct propositions
+ok 122 - Content-first editorial guide is available on demand with three distinct propositions
+  ---
+  duration_ms: 0.957083
+  type: 'test'
+  ...
+# Subtest: Quadratic motion has exact endpoints and a curved midpoint
+ok 123 - Quadratic motion has exact endpoints and a curved midpoint
+  ---
+  duration_ms: 14.509917
+  type: 'test'
+  ...
+# Subtest: coverage gate refuses partial or still-only animation evidence, no incomplete aggregate score
+ok 124 - coverage gate refuses partial or still-only animation evidence, no incomplete aggregate score
+  ---
+  duration_ms: 20.225334
+  type: 'test'
+  ...
+# Subtest: complete synthetic fixture passes and vetoes cannot be averaged away
+ok 125 - complete synthetic fixture passes and vetoes cannot be averaged away
+  ---
+  duration_ms: 39.510916
+  type: 'test'
+  ...
+# Subtest: rejects reviewers who authored tasks and invalid digests, holdout developer leakage
+ok 126 - rejects reviewers who authored tasks and invalid digests, holdout developer leakage
+  ---
+  duration_ms: 60.085458
+  type: 'test'
+  ...
+# Subtest: checked-in development matrix has exact ten-domain coverage and no fictional holdout or scores
+ok 127 - checked-in development matrix has exact ten-domain coverage and no fictional holdout or scores
+  ---
+  duration_ms: 17.151
+  type: 'test'
+  ...
+# Subtest: Public explanation inventory is compact; full illustration and scenario runtime validation survives
+ok 128 - Public explanation inventory is compact; full illustration and scenario runtime validation survives
+  ---
+  duration_ms: 356.626542
+  type: 'test'
+  ...
+# Subtest: Quick explain auto-routes source-backed comparison, relation story and scenario; model survives portable round-trip
+ok 129 - Quick explain auto-routes source-backed comparison, relation story and scenario; model survives portable round-trip
+  ---
+  duration_ms: 242.703833
+  type: 'test'
+  ...
+# Subtest: Release-blocker: independent title, narration, arithmetic label and chart binding mutations cannot be re-imported
+ok 130 - Release-blocker: independent title, narration, arithmetic label and chart binding mutations cannot be re-imported
+  ---
+  duration_ms: 57.60175
+  type: 'test'
+  ...
+# Subtest: Source quotes, ambiguous metric extraction, relation direction and qualifiers fail closed
+ok 131 - Source quotes, ambiguous metric extraction, relation direction and qualifiers fail closed
+  ---
+  duration_ms: 3.719833
+  type: 'test'
+  ...
+# Subtest: One formula ID drives every projected result and chart at all 861 valid states
+ok 132 - One formula ID drives every projected result and chart at all 861 valid states
+  ---
+  duration_ms: 2339.351333
+  type: 'test'
+  ...
+# Subtest: Quick model has no direct mark-edit loophole; time/step selectors are explicit
+ok 133 - Quick model has no direct mark-edit loophole; time/step selectors are explicit
+  ---
+  duration_ms: 74.549167
+  type: 'test'
+  ...
+# Subtest: Actual SDK tool call and modular profile inventories; no new backend or required guide
+ok 134 - Actual SDK tool call and modular profile inventories; no new backend or required guide
+  ---
+  duration_ms: 873.441916
+  type: 'test'
+  ...
+# Subtest: Chinese answer excerpt and exact numerical tokens retain visible context
+ok 135 - Chinese answer excerpt and exact numerical tokens retain visible context
+  ---
+  duration_ms: 7.37175
+  type: 'test'
+  ...
+# Subtest: Every quick Story step has exactly its narrated headline, never a stale conclusion
+ok 136 - Every quick Story step has exactly its narrated headline, never a stale conclusion
+  ---
+  duration_ms: 3.136291
+  type: 'test'
+  ...
+# Subtest: Independent equation check rejects a wrong operator even with self-consistent authored checks
+ok 137 - Independent equation check rejects a wrong operator even with self-consistent authored checks
+  ---
+  duration_ms: 129.022792
+  type: 'test'
+  ...
+# Subtest: Explicit partitions conserve total and never infer mutually exclusive parts from a sum alone
+ok 138 - Explicit partitions conserve total and never infer mutually exclusive parts from a sum alone
+  ---
+  duration_ms: 16.610875
+  type: 'test'
+  ...
+# Subtest: Qualified relations retain the full sentence and avoid a definite causal arrow
+ok 139 - Qualified relations retain the full sentence and avoid a definite causal arrow
+  ---
+  duration_ms: 2.0755
+  type: 'test'
+  ...
+# Subtest: Balance bridge displays actual signed contributions and always conserves its calculated result
+ok 140 - Balance bridge displays actual signed contributions and always conserves its calculated result
+  ---
+  duration_ms: 145.917542
+  type: 'test'
+  ...
+# Subtest: No inferred partition from overlapping counts, preserve explicit missing versus zero
+ok 141 - No inferred partition from overlapping counts, preserve explicit missing versus zero
+  ---
+  duration_ms: 23.968167
+  type: 'test'
+  ...
+# Subtest: Source context expands a partial relation to its actual qualification, rejects cross-sentence edges
+ok 142 - Source context expands a partial relation to its actual qualification, rejects cross-sentence edges
+  ---
+  duration_ms: 2.146292
+  type: 'test'
+  ...
+# Subtest: A genuine chain retains every reached node and arrow; omitted supplied caveats return
+ok 143 - A genuine chain retains every reached node and arrow; omitted supplied caveats return
+  ---
+  duration_ms: 28.992625
+  type: 'test'
+  ...
+# Subtest: Explicit named input ranges reject a transposed source range even when every check matches
+ok 144 - Explicit named input ranges reject a transposed source range even when every check matches
+  ---
+  duration_ms: 1.204167
+  type: 'test'
+  ...
+# Subtest: Formula label aliases with exact result ID permit a qualified display label
+ok 145 - Formula label aliases with exact result ID permit a qualified display label
+  ---
+  duration_ms: 52.708292
+  type: 'test'
+  ...
+# Subtest: Authored vector scenes are anchored, narrated, not evidence; conditional beats contain no inferred arrow
+ok 146 - Authored vector scenes are anchored, narrated, not evidence; conditional beats contain no inferred arrow
+  ---
+  duration_ms: 334.541917
+  type: 'test'
+  ...
+# Subtest: Illustration subject must be sourced and used; low contrast rejected
+ok 147 - Illustration subject must be sourced and used; low contrast rejected
+  ---
+  duration_ms: 2.0605
+  type: 'test'
+  ...
+# Subtest: Response samples and current marker derive from the same formula in every state
+ok 148 - Response samples and current marker derive from the same formula in every state
+  ---
+  duration_ms: 138.191167
+  type: 'test'
+  ...
+# Subtest: No response plot for an unverified equation; unsupported source is not claimed verified
+ok 149 - No response plot for an unverified equation; unsupported source is not claimed verified
+  ---
+  duration_ms: 11.005834
+  type: 'test'
+  ...
+# Subtest: Low-contrast optional palette tones receive a receipt without mutating geometry or input
+ok 150 - Low-contrast optional palette tones receive a receipt without mutating geometry or input
+  ---
+  duration_ms: 121.782959
+  type: 'test'
+  ...
+# Subtest: Three independently composed art directions preserve the same supplied concept and sources
+ok 151 - Three independently composed art directions preserve the same supplied concept and sources
+  ---
+  duration_ms: 71.359792
+  type: 'test'
+  ...
+# Subtest: All three velocity fields integrate bounded independent particle trajectories and replay exactly
+ok 152 - All three velocity fields integrate bounded independent particle trajectories and replay exactly
+  ---
+  duration_ms: 338.335708
+  type: 'test'
+  ...
+# Subtest: Pressure bristles reproduce exactly and change with pressure; malformed inputs rejected
+ok 153 - Pressure bristles reproduce exactly and change with pressure; malformed inputs rejected
+  ---
+  duration_ms: 25.566916
+  type: 'test'
+  ...
+# Subtest: Focused disclosure for new expressive kinds and lettering
+ok 154 - Focused disclosure for new expressive kinds and lettering
+  ---
+  duration_ms: 4.538917
+  type: 'test'
+  ...
+# Subtest: compact silhouette accepts closed typed curves and retains deterministic generation
+ok 155 - compact silhouette accepts closed typed curves and retains deterministic generation
+  ---
+  duration_ms: 191.125959
+  type: 'test'
+  ...
+# Subtest: rejects open curves, out of bounds, bad paint, and invented factual metadata
+ok 156 - rejects open curves, out of bounds, bad paint, and invented factual metadata
+  ---
+  duration_ms: 3.699292
+  type: 'test'
+  ...
+# Subtest: material finish bounded and deterministic
+ok 157 - material finish bounded and deterministic
+  ---
+  duration_ms: 3657.666917
+  type: 'test'
+  ...
+# Subtest: guided streams follow a bounded custom silhouette
+ok 158 - guided streams follow a bounded custom silhouette
+  ---
+  duration_ms: 846.472041
+  type: 'test'
+  ...
+# Subtest: fixed lattice retains positions, size and color from 1 through full capacity
+ok 159 - fixed lattice retains positions, size and color from 1 through full capacity
+  ---
+  duration_ms: 6.005292
+  type: 'test'
+  ...
+# Subtest: rejects static excess capacity and omits invalid dynamic marks rather than misrepresenting count
+ok 160 - rejects static excess capacity and omits invalid dynamic marks rather than misrepresenting count
+  ---
+  duration_ms: 51.726708
+  type: 'test'
+  ...
+# Subtest: stream deterministic finite bounded procedural geometry
+ok 161 - stream deterministic finite bounded procedural geometry
+  ---
+  duration_ms: 104.524541
+  type: 'test'
+  ...
+# Subtest: pigment deterministic finite bounded procedural geometry
+ok 162 - pigment deterministic finite bounded procedural geometry
+  ---
+  duration_ms: 137.094917
+  type: 'test'
+  ...
+# Subtest: woven deterministic finite bounded procedural geometry
+ok 163 - woven deterministic finite bounded procedural geometry
+  ---
+  duration_ms: 95.541834
+  type: 'test'
+  ...
+# Subtest: volume deterministic finite bounded procedural geometry
+ok 164 - volume deterministic finite bounded procedural geometry
+  ---
+  duration_ms: 61.115416
+  type: 'test'
+  ...
+# Subtest: phase changes a spatial sculpture deterministically; invalid density and excessive animation fail closed
+ok 165 - phase changes a spatial sculpture deterministically; invalid density and excessive animation fail closed
+  ---
+  duration_ms: 29.795417
+  type: 'test'
+  ...
+# Subtest: flow is continuous across the old angle branch seam
+ok 166 - flow is continuous across the old angle branch seam
+  ---
+  duration_ms: 0.400084
+  type: 'test'
+  ...
+# Subtest: 130 original fixtures with independent private answer IDs and 13 domains
+ok 167 - 130 original fixtures with independent private answer IDs and 13 domains
+  ---
+  duration_ms: 0.731958
+  type: 'test'
+  ...
+# Subtest: all 390 baseline arms retain identical facts, references and controlled mode/style
+ok 168 - all 390 baseline arms retain identical facts, references and controlled mode/style
+  ---
+  duration_ms: 3060.357666
+  type: 'test'
+  ...
+# Subtest: public key relay rejects arbitrary issuers and strips other fields
+ok 169 - public key relay rejects arbitrary issuers and strips other fields
+  ---
+  duration_ms: 3.189416
+  type: 'test'
+  ...
+# Subtest: Layered scene compact curve, gradient, clip and geometry compile to canonical representation without mutation
+ok 170 - Layered scene compact curve, gradient, clip and geometry compile to canonical representation without mutation
+  ---
+  duration_ms: 195.448208
+  type: 'test'
+  ...
+# Subtest: Layered scene rejects missing and future clip targets, open paths, clipped masks, ambiguous or invisible fills
+ok 171 - Layered scene rejects missing and future clip targets, open paths, clipped masks, ambiguous or invisible fills
+  ---
+  duration_ms: 509.523875
+  type: 'test'
+  ...
+# Subtest: The visible title is not a duplicate of hidden metadata
+ok 172 - The visible title is not a duplicate of hidden metadata
+  ---
+  duration_ms: 109.495875
+  type: 'test'
+  ...
+# Subtest: Smooth contour traverses the exact authored points and closes without repeating a vertex
+ok 173 - Smooth contour traverses the exact authored points and closes without repeating a vertex
+  ---
+  duration_ms: 36.564291
+  type: 'test'
+  ...
+# Subtest: rectangle uses equal scale for both dimensions and responds to actual binding
+ok 174 - rectangle uses equal scale for both dimensions and responds to actual binding
+  ---
+  duration_ms: 226.897291
+  type: 'test'
+  ...
+# Subtest: track position and reservoir fill heights preserve exact ratio, zero and missing
+ok 175 - track position and reservoir fill heights preserve exact ratio, zero and missing
+  ---
+  duration_ms: 35.594083
+  type: 'test'
+  ...
+# Subtest: model requires exact row identities and rejects mixed shape configuration
+ok 176 - model requires exact row identities and rejects mixed shape configuration
+  ---
+  duration_ms: 0.885458
+  type: 'test'
+  ...
+# Subtest: single-row square binding changes both actual dimensions and rejects extra rows
+ok 177 - single-row square binding changes both actual dimensions and rejects extra rows
+  ---
+  duration_ms: 106.067084
+  type: 'test'
+  ...
+# Subtest: Original motif studies encode exact counts with uniform size in unequal cells and independent custom contours
+ok 178 - Original motif studies encode exact counts with uniform size in unequal cells and independent custom contours
+  ---
+  duration_ms: 237.528542
+  type: 'test'
+  ...
+# Subtest: Motif collection rejects overlapping cells, unknown rows, open contours and decorative animation flag
+ok 179 - Motif collection rejects overlapping cells, unknown rows, open contours and decorative animation flag
+  ---
+  duration_ms: 18.97375
+  type: 'test'
+  ...
+# Subtest: Explorer data projection preserves exact shared motif sizes, handles missing and invalid counts without invention
+ok 180 - Explorer data projection preserves exact shared motif sizes, handles missing and invalid counts without invention
+  ---
+  duration_ms: 137.434041
+  type: 'test'
+  ...
+# Subtest: Math commands and bounded sampled functions
+ok 181 - Math commands and bounded sampled functions
+  ---
+  duration_ms: 24.7105
+  type: 'test'
+  ...
+# Subtest: Semantic phrase cue compiles to reproducible clock and validates output
+ok 182 - Semantic phrase cue compiles to reproducible clock and validates output
+  ---
+  duration_ms: 55.846583
+  type: 'test'
+  ...
+# Subtest: Guide exposes authoritative schema; unsupported element rejected
+ok 183 - Guide exposes authoritative schema; unsupported element rejected
+  ---
+  duration_ms: 161.823
+  type: 'test'
+  ...
+# Subtest: Arrow crossing a label is reported without moving evidence
+ok 184 - Arrow crossing a label is reported without moving evidence
+  ---
+  duration_ms: 2.421167
+  type: 'test'
+  ...
+# Subtest: Opt-in static independent text repair reduces overlap, preserves text and returns change evidence
+ok 185 - Opt-in static independent text repair reduces overlap, preserves text and returns change evidence
+  ---
+  duration_ms: 6.638917
+  type: 'test'
+  ...
+# Subtest: Explorer function coefficient changes from exact bounded variable
+ok 186 - Explorer function coefficient changes from exact bounded variable
+  ---
+  duration_ms: 205.475
+  type: 'test'
+  ...
+# Subtest: Semantic narration chunks begin at cue boundaries and retain all words
+ok 187 - Semantic narration chunks begin at cue boundaries and retain all words
+  ---
+  duration_ms: 6.374375
+  type: 'test'
+  ...
+# Subtest: Explicit mixed canvas repair routes around a label without changing endpoints or other elements
+ok 188 - Explicit mixed canvas repair routes around a label without changing endpoints or other elements
+  ---
+  duration_ms: 31.35625
+  type: 'test'
+  ...
+# Subtest: Explicit recording timing and VTT preserve cue boundaries
+ok 189 - Explicit recording timing and VTT preserve cue boundaries
+  ---
+  duration_ms: 41.508167
+  type: 'test'
+  ...
+# Subtest: Focused guide is smaller and validates one real element kind
+ok 190 - Focused guide is smaller and validates one real element kind
+  ---
+  duration_ms: 83.351958
+  type: 'test'
+  ...
+# Subtest: Every topical guide example executes; every element example validates
+ok 191 - Every topical guide example executes; every element example validates
+  ---
+  duration_ms: 344.344875
+  type: 'test'
+  ...
+# Subtest: Explicit chart point tone preserves exact data and is optional
+ok 192 - Explicit chart point tone preserves exact data and is optional
+  ---
+  duration_ms: 0.376333
+  type: 'test'
+  ...
+# Subtest: Three story directions generate distinct bounded deterministic motion
+ok 193 - Three story directions generate distinct bounded deterministic motion
+  ---
+  duration_ms: 2.969
+  type: 'test'
+  ...
+# Subtest: Custom semantic motion validates targets, timing, and restores spotlight
+ok 194 - Custom semantic motion validates targets, timing, and restores spotlight
+  ---
+  duration_ms: 1.135042
+  type: 'test'
+  ...
+# Subtest: Directed retained element moves smoothly from its preceding step position
+ok 195 - Directed retained element moves smoothly from its preceding step position
+  ---
+  duration_ms: 15.574292
+  type: 'test'
+  ...
+# Subtest: Motion directions select an appropriate theme only when visual style is auto
+ok 196 - Motion directions select an appropriate theme only when visual style is auto
+  ---
+  duration_ms: 0.630041
+  type: 'test'
+  ...
+# Subtest: Story guides disclose exact individual actions without a full union
+ok 197 - Story guides disclose exact individual actions without a full union
+  ---
+  duration_ms: 54.490625
+  type: 'test'
+  ...
+# Subtest: Generalized motion samples exact arc-length, rotation, geometry, formula replacement and camera
+ok 198 - Generalized motion samples exact arc-length, rotation, geometry, formula replacement and camera
+  ---
+  duration_ms: 79.341834
+  type: 'test'
+  ...
+# Subtest: Generalized motion rejects invalid targets, geometry, overlap and unsupported combinations
+ok 199 - Generalized motion rejects invalid targets, geometry, overlap and unsupported combinations
+  ---
+  duration_ms: 85.882792
+  type: 'test'
+  ...
+# Subtest: 3D orbit interpolates camera coordinates and preserves framing between steps
+ok 200 - 3D orbit interpolates camera coordinates and preserves framing between steps
+  ---
+  duration_ms: 2.412834
+  type: 'test'
+  ...
+# Subtest: observed flow shows exact values and automatically derived signed changes with common scale
+ok 201 - observed flow shows exact values and automatically derived signed changes with common scale
+  ---
+  duration_ms: 149.950333
+  type: 'test'
+  ...
+# Subtest: actual scenario changes recompute derived values, including zero and negative
+ok 202 - actual scenario changes recompute derived values, including zero and negative
+  ---
+  duration_ms: 109.624708
+  type: 'test'
+  ...
+# Subtest: decimal differences are shown without binary rounding artifacts
+ok 203 - decimal differences are shown without binary rounding artifacts
+  ---
+  duration_ms: 36.648291
+  type: 'test'
+  ...
+# Subtest: growth fan is seeded, bounded, connected and nontrivial
+ok 204 - growth fan is seeded, bounded, connected and nontrivial
+  ---
+  duration_ms: 432.774166
+  type: 'test'
+  ...
+# Subtest: growth leaf is seeded, bounded, connected and nontrivial
+ok 205 - growth leaf is seeded, bounded, connected and nontrivial
+  ---
+  duration_ms: 256.815334
+  type: 'test'
+  ...
+# Subtest: growth coral is seeded, bounded, connected and nontrivial
+ok 206 - growth coral is seeded, bounded, connected and nontrivial
+  ---
+  duration_ms: 98.647375
+  type: 'test'
+  ...
+# Subtest: wash produces deterministic varied transparent pigment; static-only motion restriction
+ok 207 - wash produces deterministic varied transparent pigment; static-only motion restriction
+  ---
+  duration_ms: 1624.77575
+  type: 'test'
+  ...
+# Subtest: exact fiber counts, zero, missing, stable lanes and invalid values
+ok 208 - exact fiber counts, zero, missing, stable lanes and invalid values
+  ---
+  duration_ms: 155.132
+  type: 'test'
+  ...
+# Subtest: artistic director can choose data fibers without authoring geometry
+ok 209 - artistic director can choose data fibers without authoring geometry
+  ---
+  duration_ms: 7.408042
+  type: 'test'
+  ...
+# Subtest: organic network preserves exact nodes and directed edges, deterministic geometry and labels
+ok 210 - organic network preserves exact nodes and directed edges, deterministic geometry and labels
+  ---
+  duration_ms: 276.038042
+  type: 'test'
+  ...
+# Subtest: loom is deterministic and preserves exact strand identity and count under data changes
+ok 211 - loom is deterministic and preserves exact strand identity and count under data changes
+  ---
+  duration_ms: 140.107375
+  type: 'test'
+  ...
+# Subtest: all five layouts preserve IDs, labels, values and evidence at min and max item counts
+ok 212 - all five layouts preserve IDs, labels, values and evidence at min and max item counts
+  ---
+  duration_ms: 176.290583
+  type: 'test'
+  ...
+# Subtest: progressive story shows all generated elements and only explicit edges
+ok 213 - progressive story shows all generated elements and only explicit edges
+  ---
+  duration_ms: 1.166291
+  type: 'test'
+  ...
+# Subtest: unconnected network nodes stay unconnected
+ok 214 - unconnected network nodes stay unconnected
+  ---
+  duration_ms: 0.334959
+  type: 'test'
+  ...
+# Subtest: explicit focal relation and valid sources enforced
+ok 215 - explicit focal relation and valid sources enforced
+  ---
+  duration_ms: 4.240625
+  type: 'test'
+  ...
+# Subtest: plan and document exclusive
+ok 216 - plan and document exclusive
+  ---
+  duration_ms: 3.691791
+  type: 'test'
+  ...
+# Subtest: explorer plan retains stable numeric binding
+ok 217 - explorer plan retains stable numeric binding
+  ---
+  duration_ms: 140.22525
+  type: 'test'
+  ...
+# Subtest: review detects overlap, tiny labels and overflowing text without rewriting content
+ok 218 - review detects overlap, tiny labels and overflowing text without rewriting content
+  ---
+  duration_ms: 110.734792
+  type: 'test'
+  ...
+# Subtest: rescan overlap warning detects independent compact node and label
+ok 219 - rescan overlap warning detects independent compact node and label
+  ---
+  duration_ms: 238.0375
+  type: 'test'
+  ...
+# Subtest: short authoring guidance preserves facts, budgets prose and makes fields meaningful
+ok 220 - short authoring guidance preserves facts, budgets prose and makes fields meaningful
+  ---
+  duration_ms: 62.767041
+  type: 'test'
+  ...
+# Subtest: three modes use the same composition model
+ok 221 - three modes use the same composition model
+  ---
+  duration_ms: 147.544792
+  type: 'test'
+  ...
+# Subtest: story requires real steps
+ok 222 - story requires real steps
+  ---
+  duration_ms: 14.013958
+  type: 'test'
+  ...
+# Subtest: single composition mixes all four embedded engines and primitives
+ok 223 - single composition mixes all four embedded engines and primitives
+  ---
+  duration_ms: 47.166791
+  type: 'test'
+  ...
+# Subtest: nested engine invalid evidence rejected
+ok 224 - nested engine invalid evidence rejected
+  ---
+  duration_ms: 3.66575
+  type: 'test'
+  ...
+# Subtest: engine panel must fit canvas
+ok 225 - engine panel must fit canvas
+  ---
+  duration_ms: 25.443875
+  type: 'test'
+  ...
+# Subtest: explorer shared calculation updates text and ECharts
+ok 226 - explorer shared calculation updates text and ECharts
+  ---
+  duration_ms: 91.263416
+  type: 'test'
+  ...
+# Subtest: zero denominator becomes missing, negative profit preserved
+ok 227 - zero denominator becomes missing, negative profit preserved
+  ---
+  duration_ms: 1.615958
+  type: 'test'
+  ...
+# Subtest: reject forward formula reference and unsafe op
+ok 228 - reject forward formula reference and unsafe op
+  ---
+  duration_ms: 1.844667
+  type: 'test'
+  ...
+# Subtest: invalid variable ranges and values rejected
+ok 229 - invalid variable ranges and values rejected
+  ---
+  duration_ms: 1.394291
+  type: 'test'
+  ...
+# Subtest: engine binding target and duplicate text binding rejected
+ok 230 - engine binding target and duplicate text binding rejected
+  ---
+  duration_ms: 3.609167
+  type: 'test'
+  ...
+# Subtest: narrator syncs to completion, pause/resume, cancels stale callbacks
+ok 231 - narrator syncs to completion, pause/resume, cancels stale callbacks
+  ---
+  duration_ms: 0.507583
+  type: 'test'
+  ...
+# Subtest: caption-only fallback, pause and cancel do not call speech
+ok 232 - caption-only fallback, pause and cancel do not call speech
+  ---
+  duration_ms: 0.115542
+  type: 'test'
+  ...
+# Subtest: out of range or fractional count is missing, not clamped
+ok 233 - out of range or fractional count is missing, not clamped
+  ---
+  duration_ms: 13.122875
+  type: 'test'
+  ...
+# Subtest: explicit missing propagates through calculation and visualization, omitted input initializes
+ok 234 - explicit missing propagates through calculation and visualization, omitted input initializes
+  ---
+  duration_ms: 15.192875
+  type: 'test'
+  ...
+# Subtest: arithmetic handles signed inputs, division and percentage by zero and bounded overflow
+ok 235 - arithmetic handles signed inputs, division and percentage by zero and bounded overflow
+  ---
+  duration_ms: 0.5635
+  type: 'test'
+  ...
+# Subtest: one validated scenario revision projects into D3, ECharts and exact p5 counts
+ok 236 - one validated scenario revision projects into D3, ECharts and exact p5 counts
+  ---
+  duration_ms: 20.168
+  type: 'test'
+  ...
+# Subtest: Remote-only voices fall back to captions without sending speech
+ok 237 - Remote-only voices fall back to captions without sending speech
+  ---
+  duration_ms: 0.395292
+  type: 'test'
+  ...
+# Subtest: professional primitives and roles survive validation
+ok 238 - professional primitives and roles survive validation
+  ---
+  duration_ms: 15.393
+  type: 'test'
+  ...
+# Subtest: reject malformed curve and raw executable SVG
+ok 239 - reject malformed curve and raw executable SVG
+  ---
+  duration_ms: 1.926833
+  type: 'test'
+  ...
+# Subtest: reject invalid geometry and motion
+ok 240 - reject invalid geometry and motion
+  ---
+  duration_ms: 12.739833
+  type: 'test'
+  ...
+# Subtest: editable work round trip, no authority fields
+ok 241 - editable work round trip, no authority fields
+  ---
+  duration_ms: 13.62725
+  type: 'test'
+  ...
+# Subtest: semantic color palette meets 4.5:1 contrast against paper in every theme
+ok 242 - semantic color palette meets 4.5:1 contrast against paper in every theme
+  ---
+  duration_ms: 51.91325
+  type: 'test'
+  ...
+# Subtest: Engraving encodes distinct units with explicit maxima; markers match normalized radial lengths
+ok 243 - Engraving encodes distinct units with explicit maxima; markers match normalized radial lengths
+  ---
+  duration_ms: 114.455541
+  type: 'test'
+  ...
+# Subtest: Zero, missing and beyond-domain values are distinct; animation changes emphasis not coordinates
+ok 244 - Zero, missing and beyond-domain values are distinct; animation changes emphasis not coordinates
+  ---
+  duration_ms: 26.697708
+  type: 'test'
+  ...
+# Subtest: Engraving rejects missing axes and mixed-unit legacy mappings; Explorer preserves exact values
+ok 245 - Engraving rejects missing axes and mixed-unit legacy mappings; Explorer preserves exact values
+  ---
+  duration_ms: 89.672667
+  type: 'test'
+  ...
+# Subtest: Custom axis requires complete explicit geometry and rejects degenerate scales
+ok 246 - Custom axis requires complete explicit geometry and rejects degenerate scales
+  ---
+  duration_ms: 28.1345
+  type: 'test'
+  ...
+# Subtest: references have distinct IDs, URLs and explicit reuse limits
+ok 247 - references have distinct IDs, URLs and explicit reuse limits
+  ---
+  duration_ms: 0.83575
+  type: 'test'
+  ...
+# Subtest: semantic selection ranks relevance and never invents matches
+ok 248 - semantic selection ranks relevance and never invents matches
+  ---
+  duration_ms: 122.26875
+  type: 'test'
+  ...
+# Subtest: existing guide exposes all seven layers and bounded reference retrieval
+ok 249 - existing guide exposes all seven layers and bounded reference retrieval
+  ---
+  duration_ms: 4.360958
+  type: 'test'
+  ...
+# Subtest: detect distinct quality defects including edge-label intersection
+ok 250 - detect distinct quality defects including edge-label intersection
+  ---
+  duration_ms: 1.075959
+  type: 'test'
+  ...
+# Subtest: shared endpoints and disjoint labels are not automatically defects
+ok 251 - shared endpoints and disjoint labels are not automatically defects
+  ---
+  duration_ms: 1.120167
+  type: 'test'
+  ...
+# Subtest: render_work registration and discovery {"hasRenderer":false}
+ok 252 - render_work registration and discovery {"hasRenderer":false}
+  ---
+  duration_ms: 457.530084
+  type: 'test'
+  ...
+# Subtest: render_work registration and discovery {"enabled":false,"hasRenderer":true}
+ok 253 - render_work registration and discovery {"enabled":false,"hasRenderer":true}
+  ---
+  duration_ms: 265.702166
+  type: 'test'
+  ...
+# Subtest: render_work registration and discovery {"enabled":true,"hasRenderer":false}
+ok 254 - render_work registration and discovery {"enabled":true,"hasRenderer":false}
+  ---
+  duration_ms: 122.269292
+  type: 'test'
+  ...
+# Subtest: health reports patch version
+ok 255 - health reports patch version
+  ---
+  duration_ms: 0.188042
+  type: 'test'
+  ...
+# Subtest: semantic layout candidates preserve content, references, stable IDs and narrative
+ok 256 - semantic layout candidates preserve content, references, stable IDs and narrative
+  ---
+  duration_ms: 93.102042
+  type: 'test'
+  ...
+# Subtest: operational event contains only finite enumerations and numeric counts, never supplied text
+ok 257 - operational event contains only finite enumerations and numeric counts, never supplied text
+  ---
+  duration_ms: 16.660292
+  type: 'test'
+  ...
+# {"event":"oidc_jwks_fetch_failed","source":"official","errorType":"Error"}
+# {"event":"oidc_jwks_fetch_failed","source":"relay","errorType":"Error"}
+# {"event":"oidc_jwks_refresh","source":"official","count":1}
+# {"event":"oidc_jwks_renewed","issuer":"https://oidc.vercel.com/tubbans-projects-c58b36e6","count":1,"expires":1797194066258}
+# {"event":"oidc_jwks_renewed","issuer":"https://oidc.vercel.com","count":1,"expires":1797194066258}
+# {"event":"oidc_jwks_renewed","issuer":"https://oidc.vercel.com","count":1,"expires":1797194066258}
+# Subtest: production-only workload identity checks real RSA signatures, audience and expiration
+ok 258 - production-only workload identity checks real RSA signatures, audience and expiration
+  ---
+  duration_ms: 764.182833
+  type: 'test'
+  ...
+# Subtest: public key fetch refuses redirect and uses fixed official issuer with manual redirect handling
+ok 259 - public key fetch refuses redirect and uses fixed official issuer with manual redirect handling
+  ---
+  duration_ms: 37.420125
+  type: 'test'
+  ...
+# Subtest: cloud renewal refreshes both issuers with bounded expiry and does not extend failed issuer
+ok 260 - cloud renewal refreshes both issuers with bounded expiry and does not extend failed issuer
+  ---
+  duration_ms: 63.478833
+  type: 'test'
+  ...
+# Subtest: Frame references expand once and shift rigidly; authored input immutable
+ok 261 - Frame references expand once and shift rigidly; authored input immutable
+  ---
+  duration_ms: 135.317375
+  type: 'test'
+  ...
+# Subtest: Scene program refuses ambiguous or unsafe moves and cross-mode state
+ok 262 - Scene program refuses ambiguous or unsafe moves and cross-mode state
+  ---
+  duration_ms: 2.932291
+  type: 'test'
+  ...
+# Subtest: Named compact bindings lower to typed arithmetic, text and exact glyph count
+ok 263 - Named compact bindings lower to typed arithmetic, text and exact glyph count
+  ---
+  duration_ms: 204.652666
+  type: 'test'
+  ...
+# Subtest: Named data row binding is independent of row order, preserves other rows, rejects measured dataset
+ok 264 - Named data row binding is independent of row order, preserves other rows, rejects measured dataset
+  ---
+  duration_ms: 89.937875
+  type: 'test'
+  ...
+# Subtest: Published compact examples are executable through the same preflight
+ok 265 - Published compact examples are executable through the same preflight
+  ---
+  duration_ms: 214.437542
+  type: 'test'
+  ...
+# Subtest: Compact poses retain object identity and interpolate from previous authored state
+ok 266 - Compact poses retain object identity and interpolate from previous authored state
+  ---
+  duration_ms: 56.031042
+  type: 'test'
+  ...
+# Subtest: studio validates all six scene types
+ok 267 - studio validates all six scene types
+  ---
+  duration_ms: 16.187959
+  type: 'test'
+  ...
+# Subtest: rejects invalid graph edge
+ok 268 - rejects invalid graph edge
+  ---
+  duration_ms: 3.226875
+  type: 'test'
+  ...
+# Subtest: rejects duplicate node identifiers
+ok 269 - rejects duplicate node identifiers
+  ---
+  duration_ms: 2.270667
+  type: 'test'
+  ...
+# Subtest: rejects incomplete free positions
+ok 270 - rejects incomplete free positions
+  ---
+  duration_ms: 1.065625
+  type: 'test'
+  ...
+# Subtest: rejects unknown node evidence
+ok 271 - rejects unknown node evidence
+  ---
+  duration_ms: 1.42825
+  type: 'test'
+  ...
+# Subtest: rejects series length mismatch
+ok 272 - rejects series length mismatch
+  ---
+  duration_ms: 0.562958
+  type: 'test'
+  ...
+# Subtest: preserves null missing values and negative numbers
+ok 273 - preserves null missing values and negative numbers
+  ---
+  duration_ms: 0.655542
+  type: 'test'
+  ...
+# Subtest: rejects fractional quantity
+ok 274 - rejects fractional quantity
+  ---
+  duration_ms: 13.567833
+  type: 'test'
+  ...
+# Subtest: rejects excessive quantity marks
+ok 275 - rejects excessive quantity marks
+  ---
+  duration_ms: 61.679833
+  type: 'test'
+  ...
+# Subtest: rejects missing 3D coordinates
+ok 276 - rejects missing 3D coordinates
+  ---
+  duration_ms: 22.440416
+  type: 'test'
+  ...
+# Subtest: rejects executable payload field
+ok 277 - rejects executable payload field
+  ---
+  duration_ms: 6.120458
+  type: 'test'
+  ...
+# Subtest: two strict shader families compile and defaults are explicit
+ok 278 - two strict shader families compile and defaults are explicit
+  ---
+  duration_ms: 41.443542
+  type: 'test'
+  ...
+# Subtest: reject arbitrary code, external resources, wrong role, source/detail and out of range
+ok 279 - reject arbitrary code, external resources, wrong role, source/detail and out of range
+  ---
+  duration_ms: 14.188666
+  type: 'test'
+  ...
+# Subtest: reject over-budget and bound data channels; only valid story clocks drive motion
+ok 280 - reject over-budget and bound data channels; only valid story clocks drive motion
+  ---
+  duration_ms: 24.297542
+  type: 'test'
+  ...
+# Subtest: focused guide only contains selected family
+ok 281 - focused guide only contains selected family
+  ---
+  duration_ms: 2.86825
+  type: 'test'
+  ...
+# Subtest: actual MCP discovery accepts both focused family outputs
+ok 282 - actual MCP discovery accepts both focused family outputs
+  ---
+  duration_ms: 362.922542
+  type: 'test'
+  ...
+# Subtest: shader forbids existing opacity data channel and guided/print material fields
+ok 283 - shader forbids existing opacity data channel and guided/print material fields
+  ---
+  duration_ms: 3.258291
+  type: 'test'
+  ...
+# Subtest: GPU sculpture geometry is bounded deterministic and morph preserves identity
+ok 284 - GPU sculpture geometry is bounded deterministic and morph preserves identity
+  ---
+  duration_ms: 196.813042
+  type: 'test'
+  ...
+# Subtest: sculpture is accepted but cannot be misrepresented as measured geometry
+ok 285 - sculpture is accepted but cannot be misrepresented as measured geometry
+  ---
+  duration_ms: 23.728
+  type: 'test'
+  ...
+# Subtest: artboard story defaults to continuous cinematic and persistent explicit geometry state
+ok 286 - artboard story defaults to continuous cinematic and persistent explicit geometry state
+  ---
+  duration_ms: 168.116708
+  type: 'test'
+  ...
+# Subtest: poses reject unsafe swept bounds, non-native elements, manual timeline
+ok 287 - poses reject unsafe swept bounds, non-native elements, manual timeline
+  ---
+  duration_ms: 6.368125
+  type: 'test'
+  ...
+# Subtest: deterministic transforms preserve missing values and division by zero
+ok 288 - deterministic transforms preserve missing values and division by zero
+  ---
+  duration_ms: 3.633375
+  type: 'test'
+  ...
+# Subtest: scatter requires explicit numeric coordinates; intervals match observed values and combo is explicit
+ok 289 - scatter requires explicit numeric coordinates; intervals match observed values and combo is explicit
+  ---
+  duration_ms: 93.7445
+  type: 'test'
+  ...
+# Subtest: all themes validate, data remains unchanged
+ok 290 - all themes validate, data remains unchanged
+  ---
+  duration_ms: 130.807667
+  type: 'test'
+  ...
+# Subtest: auto resolves to mode and scene rather than arbitrary keyword
+ok 291 - auto resolves to mode and scene rather than arbitrary keyword
+  ---
+  duration_ms: 0.34275
+  type: 'test'
+  ...
+# Subtest: semantic palettes, geometry and surfaces are distinct
+ok 292 - semantic palettes, geometry and surfaces are distinct
+  ---
+  duration_ms: 0.379667
+  type: 'test'
+  ...
+# Subtest: artwork appearance is independently authored, not a named theme
+ok 293 - artwork appearance is independently authored, not a named theme
+  ---
+  duration_ms: 2.438875
+  type: 'test'
+  ...
+# Subtest: timeline validates references, range and order; interpolates positions and opacity
+ok 294 - timeline validates references, range and order; interpolates positions and opacity
+  ---
+  duration_ms: 36.7735
+  type: 'test'
+  ...
+# Subtest: one deterministic clock supports pause, seek, speed, looping and disposal
+ok 295 - one deterministic clock supports pause, seek, speed, looping and disposal
+  ---
+  duration_ms: 5.6805
+  type: 'test'
+  ...
+# Subtest: speech gate holds the shared clock until released
+ok 296 - speech gate holds the shared clock until released
+  ---
+  duration_ms: 0.266084
+  type: 'test'
+  ...
+# Subtest: coordinate-free mixed visual plan generates distinct bounded layouts with stable IDs
+ok 297 - coordinate-free mixed visual plan generates distinct bounded layouts with stable IDs
+  ---
+  duration_ms: 29.766625
+  type: 'test'
+  ...
+# Subtest: rich story steps and explorer bindings survive portrait compilation
+ok 298 - rich story steps and explorer bindings survive portrait compilation
+  ---
+  duration_ms: 114.032625
+  type: 'test'
+  ...
+# Subtest: explicit atlas returns three distinct exact mappings and mobile compositions, no chart
+ok 299 - explicit atlas returns three distinct exact mappings and mobile compositions, no chart
+  ---
+  duration_ms: 32.713959
+  type: 'test'
+  ...
+# Subtest: null and zero do not become invented marks; ordered/interval/mixed datasets not forced into atlas
+ok 300 - null and zero do not become invented marks; ordered/interval/mixed datasets not forced into atlas
+  ---
+  duration_ms: 5.540416
+  type: 'test'
+  ...
+# Subtest: old plan is rejected; conventional chart is deliberate, not automatic
+ok 301 - old plan is rejected; conventional chart is deliberate, not automatic
+  ---
+  duration_ms: 8.567625
+  type: 'test'
+  ...
+# Subtest: real MCP advertises no plan; routes and explicit chart gate function
+ok 302 - real MCP advertises no plan; routes and explicit chart gate function
+  ---
+  duration_ms: 108.376584
+  type: 'test'
+  ...
+# Subtest: template advisory detects repeated labelled rectangles; palette and heading shifts are not new concepts
+ok 303 - template advisory detects repeated labelled rectangles; palette and heading shifts are not new concepts
+  ---
+  duration_ms: 0.718041
+  type: 'test'
+  ...
+# (node:6162) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: AES-GCM encryption uses random nonces and binds work ID and revision; no plaintext or key in request
+ok 304 - AES-GCM encryption uses random nonces and binds work ID and revision; no plaintext or key in request
+  ---
+  duration_ms: 53.14725
+  type: 'test'
+  ...
+# Subtest: work persistence: capability, stable ID, optimistic version check, historical read, unauthorized isolation and cascade deletion
+ok 305 - work persistence: capability, stable ID, optimistic version check, historical read, unauthorized isolation and cascade deletion
+  ---
+  duration_ms: 125.97475
+  type: 'test'
+  ...
+# Subtest: request validation rejects plaintext, malformed nonce, out-of-range version, and extra key
+ok 306 - request validation rejects plaintext, malformed nonce, out-of-range version, and extra key
+  ---
+  duration_ms: 0.288417
+  type: 'test'
+  ...
+# Subtest: world-space coordinates preserve signed positions, sizes, explicit colors and motion
+ok 307 - world-space coordinates preserve signed positions, sizes, explicit colors and motion
+  ---
+  duration_ms: 17.96875
+  type: 'test'
+  ...
+# Subtest: relative mode rejects negative coordinates; world mode requires explicit dimensions
+ok 308 - relative mode rejects negative coordinates; world mode requires explicit dimensions
+  ---
+  duration_ms: 6.629708
+  type: 'test'
+  ...
+1..308
+# tests 308
+# suites 0
+# pass 308
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 13362.46825

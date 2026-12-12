@@ -1,0 +1,13 @@
+[
+  {
+    "name": "world2_visual_candidate",
+    "tools": [
+      "create_story",
+      "create_explorer",
+      "create_brief",
+      "explain",
+      "get_visual_guide"
+    ],
+    "toolsError": null
+  }
+]

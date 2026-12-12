@@ -1,0 +1,106 @@
+{
+  "question": "How does changing power or time change electricity used?",
+  "goal": "explore",
+  "mode": "explorer",
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Supplied answer",
+      "excerpt": "Illustrative electricity usage. Power ranges from 1 to 5 kW, initially 2 kW, in steps of 1 kW. Hours range from 1 to 5 h, initially 4 h, in steps of 1 h. Energy = Power × Hours. Assume constant power."
+    }
+  ],
+  "facts": [
+    {
+      "id": "power",
+      "source": "s1",
+      "quote": "Power ranges from 1 to 5 kW, initially 2 kW, in steps of 1 kW."
+    },
+    {
+      "id": "hours",
+      "source": "s1",
+      "quote": "Hours range from 1 to 5 h, initially 4 h, in steps of 1 h."
+    },
+    {
+      "id": "equation",
+      "source": "s1",
+      "quote": "Energy = Power × Hours."
+    },
+    {
+      "id": "assumption",
+      "source": "s1",
+      "quote": "Assume constant power."
+    }
+  ],
+  "takeaway": "equation",
+  "status": "illustrative",
+  "scenario": {
+    "inputs": [
+      {
+        "id": "power",
+        "label": "Power",
+        "unit": "kW",
+        "min": 1,
+        "max": 5,
+        "step": 1,
+        "initial": 2,
+        "source": "s1"
+      },
+      {
+        "id": "hours",
+        "label": "Time",
+        "unit": "h",
+        "min": 1,
+        "max": 5,
+        "step": 1,
+        "initial": 4,
+        "source": "s1"
+      }
+    ],
+    "formulas": [
+      {
+        "id": "energy",
+        "label": "Energy used",
+        "unit": "kWh",
+        "a": "power",
+        "b": "hours",
+        "op": "multiply",
+        "source": "s1"
+      }
+    ],
+    "results": [
+      "energy"
+    ],
+    "checks": [
+      {
+        "inputs": {
+          "power": 2,
+          "hours": 4
+        },
+        "expected": {
+          "energy": 8
+        }
+      },
+      {
+        "inputs": {
+          "power": 5,
+          "hours": 5
+        },
+        "expected": {
+          "energy": 25
+        }
+      }
+    ]
+  },
+  "art": {
+    "paper": "#F6F1E6",
+    "ink": "#20312D",
+    "palette": {
+      "green": "#3E7566",
+      "blue": "#5D8FA2",
+      "amber": "#D69B45",
+      "muted": "#87918A"
+    },
+    "font": "system",
+    "texture": "none"
+  }
+}

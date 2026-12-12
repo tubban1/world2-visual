@@ -1,0 +1,6 @@
+[
+  {
+    "type": "agent_message",
+    "text": "I can’t inspect `world2_visual_candidate` tools from the tools available in this session, so I can’t verify whether its `explain` tool is available. I’ll stop here as requested."
+  }
+]

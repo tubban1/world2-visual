@@ -1,0 +1,10 @@
+[
+  {
+    "type": "agent_message",
+    "text": "I’ll check the registered tool names for `world2_visual_candidate` and, if an explain tool is present, call it directly with your statement."
+  },
+  {
+    "type": "agent_message",
+    "text": "Available tools from `world2_visual_candidate`:\n\n- `mcp__world2_visual_candidate__create_brief`\n- `mcp__world2_visual_candidate__create_explorer`\n- `mcp__world2_visual_candidate__create_story`\n- `mcp__world2_visual_candidate__get_visual_guide`\n\nThere is no explain tool available, so I stopped without creating a brief."
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "question": "What can happen to one client request when it reaches a cache?",
+  "goal": "process",
+  "mode": "story",
+  "sources": [
+    {
+      "id": "answer",
+      "label": "Source answer",
+      "excerpt": "A client sends a request. The cache returns a stored response on a hit. A miss sends the request to the origin. No hit rate is specified."
+    }
+  ],
+  "facts": [
+    {
+      "id": "request",
+      "source": "answer",
+      "quote": "A client sends a request."
+    },
+    {
+      "id": "hit",
+      "source": "answer",
+      "quote": "The cache returns a stored response on a hit."
+    },
+    {
+      "id": "miss",
+      "source": "answer",
+      "quote": "A miss sends the request to the origin."
+    },
+    {
+      "id": "limit",
+      "source": "answer",
+      "quote": "No hit rate is specified."
+    }
+  ],
+  "beats": [
+    "request",
+    "hit",
+    "miss",
+    "limit"
+  ],
+  "takeaway": "request",
+  "voice": "silent",
+  "art": {
+    "paper": "#F7F5EF",
+    "ink": "#18313B",
+    "palette": {
+      "blue": "#247BA0",
+      "green": "#2A9D8F",
+      "amber": "#E9A23B",
+      "muted": "#718096"
+    },
+    "font": "system",
+    "stroke": 1.5,
+    "roughness": 0.04,
+    "texture": "none"
+  }
+}

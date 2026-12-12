@@ -1,0 +1,49 @@
+[
+  {
+    "type": "mcp_tool_call",
+    "tool": "explain",
+    "status": "completed",
+    "arguments": {
+      "question": "What does the illustrative inventory say?",
+      "goal": "overview",
+      "mode": "brief",
+      "sources": [
+        {
+          "id": "src1",
+          "label": "Source",
+          "excerpt": "Illustrative inventory. 12 books are available. This is not a forecast."
+        }
+      ],
+      "facts": [
+        {
+          "id": "inventory",
+          "source": "src1",
+          "quote": "Illustrative inventory. 12 books are available."
+        },
+        {
+          "id": "caveat",
+          "source": "src1",
+          "quote": "This is not a forecast."
+        }
+      ],
+      "takeaway": "inventory",
+      "metrics": [
+        {
+          "id": "books",
+          "source": "src1",
+          "quote": "12 books",
+          "label": "books available",
+          "value": 12,
+          "unit": "books"
+        }
+      ],
+      "status": "illustrative",
+      "voice": "silent"
+    },
+    "content": "[{'type': 'text', 'text': 'What does the illustrative inventory say? — Illustrative inventory. 12 books are available.\\nOpen the portable JSON in Web Studio or an MCP Apps host. No stored work or public share link was created.\\nSource/model consistency only; not independent source truth or comprehension verification.'}]"
+  },
+  {
+    "type": "agent_message",
+    "text": "Created the brief with the source and caveat preserved. The tool returned portable JSON; no stored work or public share link was created."
+  }
+]

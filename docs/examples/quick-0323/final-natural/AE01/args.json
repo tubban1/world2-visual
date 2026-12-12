@@ -1,0 +1,113 @@
+{
+  "question": "How does changing the width and height change the printed area?",
+  "goal": "explore",
+  "mode": "explorer",
+  "language": "en",
+  "status": "supplied",
+  "sources": [
+    {
+      "id": "answer",
+      "label": "Source answer",
+      "excerpt": "Illustrative rectangular print. Width ranges from 2 to 10 cm, initially 6 cm, in steps of 2 cm. Height ranges from 1 to 5 cm, initially 3 cm, in steps of 1 cm. Area = Width × Height. Margins are excluded."
+    }
+  ],
+  "facts": [
+    {
+      "id": "shape",
+      "source": "answer",
+      "quote": "Illustrative rectangular print."
+    },
+    {
+      "id": "width",
+      "source": "answer",
+      "quote": "Width ranges from 2 to 10 cm, initially 6 cm, in steps of 2 cm."
+    },
+    {
+      "id": "height",
+      "source": "answer",
+      "quote": "Height ranges from 1 to 5 cm, initially 3 cm, in steps of 1 cm."
+    },
+    {
+      "id": "area",
+      "source": "answer",
+      "quote": "Area = Width × Height."
+    },
+    {
+      "id": "margins",
+      "source": "answer",
+      "quote": "Margins are excluded."
+    }
+  ],
+  "takeaway": "area",
+  "scenario": {
+    "inputs": [
+      {
+        "id": "width",
+        "label": "Width",
+        "source": "answer",
+        "min": 2,
+        "max": 10,
+        "step": 2,
+        "initial": 6,
+        "unit": "cm"
+      },
+      {
+        "id": "height",
+        "label": "Height",
+        "source": "answer",
+        "min": 1,
+        "max": 5,
+        "step": 1,
+        "initial": 3,
+        "unit": "cm"
+      }
+    ],
+    "formulas": [
+      {
+        "id": "area",
+        "label": "Area",
+        "op": "multiply",
+        "a": "width",
+        "b": "height",
+        "source": "answer",
+        "unit": "cm²"
+      }
+    ],
+    "checks": [
+      {
+        "inputs": {
+          "width": 6,
+          "height": 3
+        },
+        "expected": {
+          "area": 18
+        }
+      },
+      {
+        "inputs": {
+          "width": 2,
+          "height": 1
+        },
+        "expected": {
+          "area": 2
+        }
+      }
+    ],
+    "results": [
+      "area"
+    ]
+  },
+  "art": {
+    "paper": "#F7F3EA",
+    "ink": "#173B3A",
+    "palette": {
+      "green": "#2D7770",
+      "amber": "#E5A34B",
+      "blue": "#7196A5",
+      "muted": "#82908A"
+    },
+    "font": "system",
+    "stroke": 0.5,
+    "texture": "none"
+  }
+}

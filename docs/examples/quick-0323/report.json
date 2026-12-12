@@ -1,0 +1,45 @@
+{
+  "version": "0.32.3",
+  "scope": "Developer-authored browser fixtures; not independent aesthetic approval",
+  "report": [
+    {
+      "mode": "story",
+      "states": [
+        0,
+        1,
+        2
+      ],
+      "mobileFit": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "mode": "explorer",
+      "states": [
+        {
+          "length": 3,
+          "width": 2,
+          "area": 6
+        },
+        {
+          "length": 1,
+          "width": 5,
+          "area": 5
+        },
+        {
+          "length": 5,
+          "width": 1,
+          "area": 5
+        },
+        {
+          "length": 4,
+          "width": 5,
+          "area": 20
+        }
+      ],
+      "mobileFit": true,
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

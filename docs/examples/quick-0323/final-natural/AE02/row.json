@@ -1,0 +1,123 @@
+{
+  "id": "AE02",
+  "mode": "explorer",
+  "request": "Previous assistant answer: Illustrative electricity usage. Power ranges from 1 to 5 kW, initially 2 kW, in steps of 1 kW. Hours range from 1 to 5 h, initially 4 h, in steps of 1 h. Energy = Power × Hours. Assume constant power.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. Make an interactive visual in which I can adjust both inputs and see the resulting energy use.",
+  "firstSuccessMs": 26466,
+  "elapsedMs": 30680,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 11,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "Assume constant power",
+        "found": true
+      }
+    ],
+    "model": false,
+    "pass": false
+  },
+  "equationReport": {
+    "status": "unverified",
+    "results": [
+      {
+        "id": "energy",
+        "status": "unverified"
+      }
+    ],
+    "inputRanges": [
+      {
+        "id": "power",
+        "status": "matched"
+      },
+      {
+        "id": "hours",
+        "status": "unverified"
+      }
+    ],
+    "equations": [
+      {
+        "id": "energy",
+        "source": "s1",
+        "status": "unverified",
+        "reason": "Unsupported or ambiguous equation notation"
+      }
+    ],
+    "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+  },
+  "visualReport": {
+    "art": {
+      "authoredPalette": true,
+      "subjects": [],
+      "scope": "Source references anchor illustration subjects, not depicted geometry or measured values",
+      "paletteAdjustments": [
+        {
+          "tone": "muted",
+          "requested": "#87918A",
+          "rendered": "#69706b",
+          "before": 2.891632026849428,
+          "after": 4.513435539272279
+        },
+        {
+          "tone": "amber",
+          "requested": "#D69B45",
+          "rendered": "#8e672e",
+          "before": 2.159365982252157,
+          "after": 4.514440974066142
+        },
+        {
+          "tone": "blue",
+          "requested": "#5D8FA2",
+          "rendered": "#4c7484",
+          "before": 3.151262699070027,
+          "after": 4.504691520785322
+        }
+      ]
+    },
+    "restoredSourceLimits": [],
+    "partition": null
+  },
+  "artEvidence": {
+    "sceneGroups": 0,
+    "vectorParts": 0,
+    "authoredPalette": true,
+    "response": false,
+    "storyBeats": 0
+  },
+  "visualStructure": [],
+  "frames": [
+    {
+      "tag": "case-0",
+      "sha256": "d97d4822c3578cdd067e9a14306ba99a6fbc6a566436ff11ed2662a53e710c02"
+    },
+    {
+      "tag": "case-1",
+      "sha256": "6cef4caf8ff78ff5aa6cae71f0d9b731636979aadeed808c5ca1c47450e8135f"
+    }
+  ]
+}

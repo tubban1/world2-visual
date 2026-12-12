@@ -1,0 +1,44 @@
+{
+  "question": "How do controlled experiments and field observations differ, and what can a pattern tell us about cause?",
+  "goal": "overview",
+  "sources": [
+    {
+      "id": "answer",
+      "label": "Source answer",
+      "excerpt": "A controlled experiment compares treatments under defined conditions. A field observation records patterns in an existing environment. A pattern alone does not establish causation."
+    }
+  ],
+  "facts": [
+    {
+      "id": "experiment",
+      "source": "answer",
+      "quote": "A controlled experiment compares treatments under defined conditions."
+    },
+    {
+      "id": "observation",
+      "source": "answer",
+      "quote": "A field observation records patterns in an existing environment."
+    },
+    {
+      "id": "limit",
+      "source": "answer",
+      "quote": "A pattern alone does not establish causation."
+    }
+  ],
+  "takeaway": "limit",
+  "art": {
+    "paper": "#FAF8F2",
+    "ink": "#20312D",
+    "palette": {
+      "green": "#367A68",
+      "amber": "#B58A43",
+      "muted": "#78827B",
+      "red": "#A75A4D"
+    },
+    "font": "system",
+    "stroke": 1.2,
+    "texture": "none"
+  },
+  "language": "en",
+  "mode": "brief"
+}

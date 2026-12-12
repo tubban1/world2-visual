@@ -1,0 +1,131 @@
+{
+  "id": "AE01",
+  "mode": "explorer",
+  "request": "Previous assistant answer: Illustrative rectangular print. Width ranges from 2 to 10 cm, initially 6 cm, in steps of 2 cm. Height ranges from 1 to 5 cm, initially 3 cm, in steps of 1 cm. Area = Width × Height. Margins are excluded.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. Make it interactive so I can change width and height and immediately understand how the result changes.",
+  "firstSuccessMs": 26781,
+  "elapsedMs": 31185,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 13,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "Margins are excluded",
+        "found": true
+      }
+    ],
+    "model": true,
+    "states": 25,
+    "wrong": 0,
+    "pass": true
+  },
+  "equationReport": {
+    "status": "matched",
+    "results": [
+      {
+        "id": "area",
+        "status": "matched"
+      }
+    ],
+    "inputRanges": [
+      {
+        "id": "width",
+        "status": "matched"
+      },
+      {
+        "id": "height",
+        "status": "matched"
+      }
+    ],
+    "equations": [
+      {
+        "id": "area",
+        "source": "answer",
+        "status": "matched",
+        "expression": "width × height"
+      }
+    ],
+    "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+  },
+  "visualReport": {
+    "art": {
+      "authoredPalette": true,
+      "subjects": [],
+      "scope": "Source references anchor illustration subjects, not depicted geometry or measured values",
+      "paletteAdjustments": [
+        {
+          "tone": "muted",
+          "requested": "#82908A",
+          "rendered": "#67726e",
+          "before": 3.007418565238766,
+          "after": 4.505604402380603
+        },
+        {
+          "tone": "amber",
+          "requested": "#E5A34B",
+          "rendered": "#916730",
+          "before": 1.960609427481656,
+          "after": 4.52935379775743
+        },
+        {
+          "tone": "blue",
+          "requested": "#7196A5",
+          "rendered": "#57747f",
+          "before": 2.8697278794298877,
+          "after": 4.504460528550006
+        }
+      ]
+    },
+    "restoredSourceLimits": [],
+    "partition": null
+  },
+  "artEvidence": {
+    "sceneGroups": 0,
+    "vectorParts": 0,
+    "authoredPalette": true,
+    "response": true,
+    "storyBeats": 0
+  },
+  "visualStructure": [
+    {
+      "id": "response",
+      "kind": "chart",
+      "chart": "response"
+    }
+  ],
+  "frames": [
+    {
+      "tag": "case-0",
+      "sha256": "5c9ca97d7ac116a76e8872fa2331e3435f5ddd82d1827e50f3c03adb7ec55c20"
+    },
+    {
+      "tag": "case-1",
+      "sha256": "67d681d60981b9e0ecd7e849cc687844665eef6a972dfe3b8a4b441f30cac8c1"
+    }
+  ]
+}

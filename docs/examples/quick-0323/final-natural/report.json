@@ -1,0 +1,639 @@
+{
+  "version": "0.32.3",
+  "scope": "Six art-and-content tasks (five new source passages, one targeted branching retest), fresh isolated Codex sessions, original art requested by natural language; separate structural art indicators and content oracle, not aesthetic or human-comprehension proof.",
+  "results": [
+    {
+      "id": "AB02",
+      "mode": "brief",
+      "request": "Previous assistant answer: Illustrative wetland survey. 24 waterbirds and 16 landbirds were observed. This is a single observation period, not a population estimate. No migration rates are supplied.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. Give the visual an expressive ecological character.",
+      "firstSuccessMs": 18957,
+      "elapsedMs": 21704,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 9,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "not a population estimate",
+            "found": true
+          },
+          {
+            "phrase": "No migration rates are supplied",
+            "found": true
+          }
+        ],
+        "metrics": [
+          {
+            "value": 24,
+            "found": true
+          },
+          {
+            "value": 16,
+            "found": true
+          }
+        ],
+        "pass": true
+      },
+      "visualReport": {
+        "art": {
+          "authoredPalette": true,
+          "subjects": [],
+          "scope": "Source references anchor illustration subjects, not depicted geometry or measured values",
+          "paletteAdjustments": [
+            {
+              "tone": "muted",
+              "requested": "#7C8879",
+              "rendered": "#636c61",
+              "before": 3.06935914893798,
+              "after": 4.510338073989665
+            },
+            {
+              "tone": "green",
+              "requested": "#557B5B",
+              "rendered": "#4e7154",
+              "before": 3.9712857763164737,
+              "after": 4.550732662952257
+            },
+            {
+              "tone": "amber",
+              "requested": "#D99A47",
+              "rendered": "#89622d",
+              "before": 2.0033934908028432,
+              "after": 4.509786964915603
+            },
+            {
+              "tone": "blue",
+              "requested": "#4C8290",
+              "rendered": "#42707d",
+              "before": 3.539928672858622,
+              "after": 4.513523759845158
+            }
+          ]
+        },
+        "restoredSourceLimits": [
+          {
+            "source": "survey",
+            "text": "This is a single observation period, not a population estimate."
+          }
+        ],
+        "partition": null
+      },
+      "artEvidence": {
+        "sceneGroups": 0,
+        "vectorParts": 0,
+        "authoredPalette": true,
+        "response": false,
+        "storyBeats": 0
+      },
+      "visualStructure": [
+        {
+          "id": "metrics_270",
+          "kind": "chart",
+          "chart": "horizontal"
+        }
+      ],
+      "frames": [
+        {
+          "tag": "main",
+          "sha256": "f79251fa09d099b65f5e2bba9f171ae6bf7c1bc82c2c2d4f49468e62fd4ba13b"
+        }
+      ]
+    },
+    {
+      "id": "AS01",
+      "mode": "story",
+      "request": "Previous assistant answer: Simplified camera process. Light enters through a lens. The aperture regulates how much light enters. The sensor records incoming light. No exposure settings are specified.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. Make a short animated explanation of the mechanism, using original illustrations and optional narration.",
+      "firstSuccessMs": null,
+      "elapsedMs": 55304,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": false
+    },
+    {
+      "id": "AB01",
+      "mode": "brief",
+      "request": "Previous assistant answer: A controlled experiment compares treatments under defined conditions. A field observation records patterns in an existing environment. A pattern alone does not establish causation.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. I want to see the difference between the two approaches at a glance.",
+      "firstSuccessMs": 52750,
+      "elapsedMs": 58207,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 5,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "does not establish causation",
+            "found": true
+          }
+        ],
+        "pass": true
+      },
+      "visualReport": {
+        "art": {
+          "authoredPalette": true,
+          "subjects": [],
+          "scope": "Source references anchor illustration subjects, not depicted geometry or measured values",
+          "paletteAdjustments": [
+            {
+              "tone": "muted",
+              "requested": "#78827B",
+              "rendered": "#6c746e",
+              "before": 3.7467078575565678,
+              "after": 4.534321813385297
+            },
+            {
+              "tone": "amber",
+              "requested": "#B58A43",
+              "rendered": "#8e6d35",
+              "before": 2.959639367024203,
+              "after": 4.505315015197912
+            }
+          ]
+        },
+        "restoredSourceLimits": [],
+        "partition": null
+      },
+      "artEvidence": {
+        "sceneGroups": 0,
+        "vectorParts": 0,
+        "authoredPalette": true,
+        "response": false,
+        "storyBeats": 0
+      },
+      "visualStructure": [],
+      "frames": [
+        {
+          "tag": "main",
+          "sha256": "430eb0d1e4696325e283d6cfa55a44012443b5bb303b9132c0f332f10c371fef"
+        }
+      ]
+    },
+    {
+      "id": "AS02",
+      "mode": "story",
+      "request": "Previous assistant answer: Simplified cache mechanism. A client sends a request. The cache returns a stored response on a hit. A miss sends the request to the origin. No hit rate is specified.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. Explain the two possible paths with an animated visual, without implying they both happen on every request.",
+      "firstSuccessMs": 31308,
+      "elapsedMs": 35079,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 18,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "No hit rate is specified",
+            "found": true
+          }
+        ],
+        "relations": [
+          {
+            "phrase": "client sends a request",
+            "found": true
+          },
+          {
+            "phrase": "cache returns a stored response on a hit",
+            "found": true
+          },
+          {
+            "phrase": "miss sends the request to the origin",
+            "found": true
+          }
+        ],
+        "pass": true
+      },
+      "visualReport": {
+        "art": {
+          "authoredPalette": true,
+          "subjects": [],
+          "scope": "Source references anchor illustration subjects, not depicted geometry or measured values",
+          "paletteAdjustments": [
+            {
+              "tone": "muted",
+              "requested": "#718096",
+              "rendered": "#647185",
+              "before": 3.682870245555387,
+              "after": 4.540178632279019
+            },
+            {
+              "tone": "green",
+              "requested": "#2A9D8F",
+              "rendered": "#227d72",
+              "before": 3.048842722791523,
+              "after": 4.53821413989531
+            },
+            {
+              "tone": "amber",
+              "requested": "#E9A23B",
+              "rendered": "#956726",
+              "before": 1.9866096645196605,
+              "after": 4.536551062840603
+            },
+            {
+              "tone": "blue",
+              "requested": "#247BA0",
+              "rendered": "#23789d",
+              "before": 4.3620972324990674,
+              "after": 4.5377073358345354
+            }
+          ]
+        },
+        "restoredSourceLimits": [],
+        "partition": null
+      },
+      "artEvidence": {
+        "sceneGroups": 0,
+        "vectorParts": 0,
+        "authoredPalette": true,
+        "response": false,
+        "storyBeats": 4
+      },
+      "visualStructure": [],
+      "frames": [
+        {
+          "tag": "scene-0",
+          "sha256": "a43326f84a12aedfada191b79f104501cf65378ccbf1a7e916260b78b8a56eb1"
+        },
+        {
+          "tag": "scene-1",
+          "sha256": "0359a273d64393b389eb218cc861323bf659c509eaad266b36711bba90a30f09"
+        },
+        {
+          "tag": "scene-2",
+          "sha256": "ca9e2ba972c18ee9f53e3a82188ee3ede2dd0bac23daad8facbe26d03633a26d"
+        },
+        {
+          "tag": "scene-3",
+          "sha256": "1064944d040c5970609dbaca50d8e5f5d6db809bc51a8f4e38ac0074d96b79ba"
+        }
+      ]
+    },
+    {
+      "id": "AE01",
+      "mode": "explorer",
+      "request": "Previous assistant answer: Illustrative rectangular print. Width ranges from 2 to 10 cm, initially 6 cm, in steps of 2 cm. Height ranges from 1 to 5 cm, initially 3 cm, in steps of 1 cm. Area = Width × Height. Margins are excluded.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. Make it interactive so I can change width and height and immediately understand how the result changes.",
+      "firstSuccessMs": 26781,
+      "elapsedMs": 31185,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 13,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "Margins are excluded",
+            "found": true
+          }
+        ],
+        "model": true,
+        "states": 25,
+        "wrong": 0,
+        "pass": true
+      },
+      "equationReport": {
+        "status": "matched",
+        "results": [
+          {
+            "id": "area",
+            "status": "matched"
+          }
+        ],
+        "inputRanges": [
+          {
+            "id": "width",
+            "status": "matched"
+          },
+          {
+            "id": "height",
+            "status": "matched"
+          }
+        ],
+        "equations": [
+          {
+            "id": "area",
+            "source": "answer",
+            "status": "matched",
+            "expression": "width × height"
+          }
+        ],
+        "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+      },
+      "visualReport": {
+        "art": {
+          "authoredPalette": true,
+          "subjects": [],
+          "scope": "Source references anchor illustration subjects, not depicted geometry or measured values",
+          "paletteAdjustments": [
+            {
+              "tone": "muted",
+              "requested": "#82908A",
+              "rendered": "#67726e",
+              "before": 3.007418565238766,
+              "after": 4.505604402380603
+            },
+            {
+              "tone": "amber",
+              "requested": "#E5A34B",
+              "rendered": "#916730",
+              "before": 1.960609427481656,
+              "after": 4.52935379775743
+            },
+            {
+              "tone": "blue",
+              "requested": "#7196A5",
+              "rendered": "#57747f",
+              "before": 2.8697278794298877,
+              "after": 4.504460528550006
+            }
+          ]
+        },
+        "restoredSourceLimits": [],
+        "partition": null
+      },
+      "artEvidence": {
+        "sceneGroups": 0,
+        "vectorParts": 0,
+        "authoredPalette": true,
+        "response": true,
+        "storyBeats": 0
+      },
+      "visualStructure": [
+        {
+          "id": "response",
+          "kind": "chart",
+          "chart": "response"
+        }
+      ],
+      "frames": [
+        {
+          "tag": "case-0",
+          "sha256": "5c9ca97d7ac116a76e8872fa2331e3435f5ddd82d1827e50f3c03adb7ec55c20"
+        },
+        {
+          "tag": "case-1",
+          "sha256": "67d681d60981b9e0ecd7e849cc687844665eef6a972dfe3b8a4b441f30cac8c1"
+        }
+      ]
+    },
+    {
+      "id": "AE02",
+      "mode": "explorer",
+      "request": "Previous assistant answer: Illustrative electricity usage. Power ranges from 1 to 5 kW, initially 2 kW, in steps of 1 kW. Hours range from 1 to 5 h, initially 4 h, in steps of 1 h. Energy = Power × Hours. Assume constant power.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. Make an interactive visual in which I can adjust both inputs and see the resulting energy use.",
+      "firstSuccessMs": 26466,
+      "elapsedMs": 30680,
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "failed",
+          "isError": false,
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "explain",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 11,
+      "contentReport": null,
+      "explanationModel": true,
+      "oracle": {
+        "sourceExcerpts": true,
+        "required": [
+          {
+            "phrase": "Assume constant power",
+            "found": true
+          }
+        ],
+        "model": false,
+        "pass": false
+      },
+      "equationReport": {
+        "status": "unverified",
+        "results": [
+          {
+            "id": "energy",
+            "status": "unverified"
+          }
+        ],
+        "inputRanges": [
+          {
+            "id": "power",
+            "status": "matched"
+          },
+          {
+            "id": "hours",
+            "status": "unverified"
+          }
+        ],
+        "equations": [
+          {
+            "id": "energy",
+            "source": "s1",
+            "status": "unverified",
+            "reason": "Unsupported or ambiguous equation notation"
+          }
+        ],
+        "scope": "Exact supplied equation expression match for supported syntax only; not independent source truth, label/unit semantics, or source completeness."
+      },
+      "visualReport": {
+        "art": {
+          "authoredPalette": true,
+          "subjects": [],
+          "scope": "Source references anchor illustration subjects, not depicted geometry or measured values",
+          "paletteAdjustments": [
+            {
+              "tone": "muted",
+              "requested": "#87918A",
+              "rendered": "#69706b",
+              "before": 2.891632026849428,
+              "after": 4.513435539272279
+            },
+            {
+              "tone": "amber",
+              "requested": "#D69B45",
+              "rendered": "#8e672e",
+              "before": 2.159365982252157,
+              "after": 4.514440974066142
+            },
+            {
+              "tone": "blue",
+              "requested": "#5D8FA2",
+              "rendered": "#4c7484",
+              "before": 3.151262699070027,
+              "after": 4.504691520785322
+            }
+          ]
+        },
+        "restoredSourceLimits": [],
+        "partition": null
+      },
+      "artEvidence": {
+        "sceneGroups": 0,
+        "vectorParts": 0,
+        "authoredPalette": true,
+        "response": false,
+        "storyBeats": 0
+      },
+      "visualStructure": [],
+      "frames": [
+        {
+          "tag": "case-0",
+          "sha256": "d97d4822c3578cdd067e9a14306ba99a6fbc6a566436ff11ed2662a53e710c02"
+        },
+        {
+          "tag": "case-1",
+          "sha256": "6cef4caf8ff78ff5aa6cae71f0d9b731636979aadeed808c5ca1c47450e8135f"
+        }
+      ]
+    }
+  ]
+}

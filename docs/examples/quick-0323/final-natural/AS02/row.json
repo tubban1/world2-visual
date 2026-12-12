@@ -1,0 +1,123 @@
+{
+  "id": "AS02",
+  "mode": "story",
+  "request": "Previous assistant answer: Simplified cache mechanism. A client sends a request. The cache returns a stored response on a hit. A miss sends the request to the origin. No hit rate is specified.\nUser follow-up: Make a beautiful, concise visual that helps an ordinary person understand this answer. Let the visual itself explain the content, rather than decorating the paragraphs. Preserve all important distinctions and limits. Explain the two possible paths with an animated visual, without implying they both happen on every request.",
+  "firstSuccessMs": 31308,
+  "elapsedMs": 35079,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "timeout": false,
+  "unexpected": 0,
+  "calls": [
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "failed",
+      "isError": false,
+      "error": null
+    },
+    {
+      "server": "world2_visual_candidate",
+      "tool": "explain",
+      "status": "completed",
+      "isError": false,
+      "error": null
+    }
+  ],
+  "ok": true,
+  "warnings": [],
+  "elements": 18,
+  "contentReport": null,
+  "explanationModel": true,
+  "oracle": {
+    "sourceExcerpts": true,
+    "required": [
+      {
+        "phrase": "No hit rate is specified",
+        "found": true
+      }
+    ],
+    "relations": [
+      {
+        "phrase": "client sends a request",
+        "found": true
+      },
+      {
+        "phrase": "cache returns a stored response on a hit",
+        "found": true
+      },
+      {
+        "phrase": "miss sends the request to the origin",
+        "found": true
+      }
+    ],
+    "pass": true
+  },
+  "visualReport": {
+    "art": {
+      "authoredPalette": true,
+      "subjects": [],
+      "scope": "Source references anchor illustration subjects, not depicted geometry or measured values",
+      "paletteAdjustments": [
+        {
+          "tone": "muted",
+          "requested": "#718096",
+          "rendered": "#647185",
+          "before": 3.682870245555387,
+          "after": 4.540178632279019
+        },
+        {
+          "tone": "green",
+          "requested": "#2A9D8F",
+          "rendered": "#227d72",
+          "before": 3.048842722791523,
+          "after": 4.53821413989531
+        },
+        {
+          "tone": "amber",
+          "requested": "#E9A23B",
+          "rendered": "#956726",
+          "before": 1.9866096645196605,
+          "after": 4.536551062840603
+        },
+        {
+          "tone": "blue",
+          "requested": "#247BA0",
+          "rendered": "#23789d",
+          "before": 4.3620972324990674,
+          "after": 4.5377073358345354
+        }
+      ]
+    },
+    "restoredSourceLimits": [],
+    "partition": null
+  },
+  "artEvidence": {
+    "sceneGroups": 0,
+    "vectorParts": 0,
+    "authoredPalette": true,
+    "response": false,
+    "storyBeats": 4
+  },
+  "visualStructure": [],
+  "frames": [
+    {
+      "tag": "scene-0",
+      "sha256": "a43326f84a12aedfada191b79f104501cf65378ccbf1a7e916260b78b8a56eb1"
+    },
+    {
+      "tag": "scene-1",
+      "sha256": "0359a273d64393b389eb218cc861323bf659c509eaad266b36711bba90a30f09"
+    },
+    {
+      "tag": "scene-2",
+      "sha256": "ca9e2ba972c18ee9f53e3a82188ee3ede2dd0bac23daad8facbe26d03633a26d"
+    },
+    {
+      "tag": "scene-3",
+      "sha256": "1064944d040c5970609dbaca50d8e5f5d6db809bc51a8f4e38ac0074d96b79ba"
+    }
+  ]
+}

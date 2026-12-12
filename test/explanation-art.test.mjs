@@ -11,9 +11,9 @@ test("Authored vector scenes are anchored, narrated, not evidence; conditional b
  assert.equal(p.document.elements.filter(e=>e.kind==="path").length,0);assert.equal(p.document.steps.length,3);
  assert.deepEqual(p.document.steps.map(s=>s.note),illustratedStory.facts.map(f=>f.quote));
  assert.ok(p.document.elements.some(e=>e.kind==="text"&&e.text==="Actual amounts depend on conditions."));
- assert.ok(p.document.elements.filter(e=>e.kind==="sceneGroup").every(e=>e.refs.length===0&&e.parts.length>=6));
+ assert.ok(p.document.elements.filter(e=>e.kind==="sceneGroup").every(e=>e.refs.includes("s")&&e.detail.includes("does not establish")&&e.parts.length>=6));
  assert.equal(p.document.art.paper,"#F7F1E4");
- assert.ok(p.document.steps.every((s,i)=>s.show.includes("beat_art_"+i)&&s.show.includes("beat_active_"+i)&&s.show.includes("art_notice")));
+ assert.ok(p.document.steps.every((s,i)=>s.show.includes("beat_art_"+i)&&s.show.includes("beat_active_"+i)&&s.show.includes("art_notice")&&s.show.includes("beat_caption_0")&&s.show.includes("beat_caption_2")));
  assert.equal(p.quality.warnings.length,0);
  const w=portableFromPresentation(p);validatePortableWork(w);
  w.document.elements.find(e=>e.id==="beat_art_0").parts[0].color="#000000";
@@ -38,3 +38,5 @@ test("No response plot for an unverified equation; unsupported source is not cla
  const a=structuredClone(responseExplorer);a.sources[0].excerpt=a.sources[0].excerpt.replace("Area = Length × Width.","Area may be calculated.");a.facts[0].quote="Area may be calculated.";
  const p=make(a);assert.equal(p.equationReport.status,"unverified");assert.ok(!p.document.elements.some(e=>e.chart==="response"));
 });
+
+test("Low-contrast optional palette tones receive a receipt without mutating geometry or input",()=>{const raw=structuredClone(illustratedStory);raw.art.palette.green="#C9C9C9";raw.art.palette.blue="#EEEEEE";const before=structuredClone(raw);const p=make(raw);assert.deepEqual(raw,before);assert.equal(p.visualReport.art.paletteAdjustments.length,2);assert.ok(p.visualReport.art.paletteAdjustments.every(a=>a.after>=4.5));assert.equal(p.document.explanation.art.palette.green,"#C9C9C9");assert.deepEqual(p.document.elements.find(e=>e.id==="beat_art_0").parts,make(illustratedStory).document.elements.find(e=>e.id==="beat_art_0").parts);validatePortableWork(portableFromPresentation(p));});
