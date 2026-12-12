@@ -13,3 +13,5 @@ description: Create an original professional visual with World2 Visual for any s
 6. Use visual-responsive when the medium changes. Deliver the real artwork, not a description of a prospective work. Do not expose engine diagnostics to the user unless requested.
 
 A small number of strong visual relationships is more valuable than numerous impressive effects. All necessary labels and facts must remain accessible. No arbitrary code, external resources, automatic research submission or paid model call is required.
+
+When the user requests World2 Visual or is testing this plugin, use its own returned work only. A fallback image or locally authored SVG is not a successful plugin result.

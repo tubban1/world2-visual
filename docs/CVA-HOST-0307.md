@@ -1,0 +1,7 @@
+# Host failure hotfix 0.30.7
+
+A real Codex session loaded the private skill, but selected the existing published connector. Its cached tool schema required draft.arguments, while server 0.30.6 rejected it; flat draft was rejected at host before preflight. Three subsequent create calls failed. The original artboard used local pixel offsets in a path box and 5–7 unit decorative ellipse diameters; a later repair multiplied those pixel offsets a second time. It also contained two low-contrast text labels.
+
+Fix: accept the cached wrapper at the protocol boundary (temporary migration adapter, same internal authoring grammar, reject mixed wrappers), explicit coordinateSpace:local-pixels, small ellipse boxes while retaining canonical extent and strict geometry, correct input schemas for mark discovery and exact text contrast diagnostics. Skills require actual plugin results, not substitute images. Neither geometry nor facts are silently rewritten.
+
+Local: 269 unit tests, both protocols, exact replay of 26-mark user case after explicit coordinate declaration and color correction, genuine 2000x2400 renderer PNG, four advisory layout warnings. Original user session and private artwork stay in local evidence, not repository. This proves recovery of the submitted draft, not independent aesthetic acceptance. Host-facing tool schema rescan remains required before removing the temporary adapter.

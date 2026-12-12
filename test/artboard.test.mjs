@@ -72,3 +72,11 @@ test("Named nested frames compose box-based elements into canonical geometry wit
 });
 
 test("Compact count preserves missing separately from observed zero",()=>{const a=structuredClone(artboardExample);for(const [id,count] of [["missing",null],["zero",0]])a.marks.push({kind:"count",id,box:[100,100,200,246],count,label:id,unit:"seeds",color:"#E8B06C"});const d=compileArtboard(a);assert.equal(d.elements.find(e=>e.id==="missing").count,null);assert.equal(d.elements.find(e=>e.id==="zero").count,0);assert.throws(()=>compileArtboard({...a,marks:a.marks.map(m=>m.id==="missing"?{...m,count:-1}:m)}));});
+
+test("Local pixel paths and small ellipse boxes preserve geometry without guessing",()=>{
+ const a=structuredClone(artboardExample);
+ a.marks=[{id:"line",kind:"path",box:[80,120,400,80],coordinateSpace:"local-pixels",commands:[["M",[0,20]],["L",[400,20]]],stroke:"#E8B06C"},{id:"grain",kind:"ellipse",box:[320,160,5,5],fill:"#F4E6C8"}];
+ const b=structuredClone(a);delete b.marks[0].coordinateSpace;b.marks[0].commands=[["M",[0,25]],["L",[100,25]]];
+ assert.deepEqual(compileArtboard(a),compileArtboard(b));
+ b.marks[0].commands=[["M",[0,20]],["L",[400,20]]];assert.throws(()=>compileArtboard(b),/coordinate space/);
+});

@@ -15,15 +15,15 @@ import {accessibleTone} from "../lib/authoring-workflow.mjs";
 import {contrast} from "../lib/creative.mjs";
 test("contrast repair advice is deterministic and accessible without mutating the input",()=>{for(const paper of ["#171D35","#F3EEE4","#777777"])for(const tone of ["#77819B","#C8C2B8","#777777"]){const c=accessibleTone(paper,tone);assert.ok(contrast(paper,c)>=4.5);assert.equal(c,accessibleTone(paper,tone));}});
 
-test("Flat preflight contract reuses create fields for all modes and rejects obsolete envelopes",async()=>{
+test("Flat preflight contract reuses create fields for all modes and accepts one cached host envelope",async()=>{
  const a=structuredClone(artboardExample);
  const story=structuredClone(a);story.steps=[{title:"First",show:["a","title"]},{title:"Next",show:story.marks.map(m=>m.id)}];
  assert.ok(preflight({mode:"story",artboard:story,story:{direction:"cinematic"}}).ok);
  assert.ok(preflight({mode:"explorer",artboard:a,explorer:{variables:[{id:"n",label:"Example",min:0,max:100,step:1,initial:20}],bindings:[{element:"label",field:"text",value:"n"}]}}).ok);
  assert.equal(preflight({mode:"brief",artboard:a,unknown:123}).ok,false);
- assert.equal(preflight({mode:"brief",arguments:{artboard:a}}).ok,false);
+ assert.deepEqual(preflight({mode:"brief",arguments:{artboard:a}}),preflight({mode:"brief",artboard:a}));
  const old=structuredClone(a);old.art.ink=old.art.paper;
  const r=preflight({mode:"brief",artboard:old});assert.equal(r.issues[0].path,"artboard.art.ink");assert.match(r.issues[0].message,/1.00:1/);
  assert.equal(old.art.ink,old.art.paper);
- await assert.rejects(previewDraft({mode:"brief",arguments:{artboard:a}}),/Unknown creation field/);
+ assert.equal((await previewDraft({mode:"brief",arguments:{artboard:a}})).image,null);
 });
