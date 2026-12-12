@@ -5,6 +5,7 @@ import {tmpdir} from "node:os";
 import {join} from "node:path";
 import {createHash} from "node:crypto";
 import {fileURLToPath,pathToFileURL} from "node:url";
+import {compileSemantic} from "../lib/semantic-story.mjs";
 import {normalizeRender} from "../lib/delivery.mjs";
 const root=fileURLToPath(new URL("../public/",import.meta.url));
 const origin="http://127.0.0.1:4182";
@@ -20,7 +21,7 @@ export async function renderWork(raw,{executablePath=process.env.CHROME_PATH,tim
  await ctx.route("**/*",async route=>{const u=new URL(route.request().url());if(u.origin!==origin||u.search)return route.abort();
  const path=u.pathname;let mime;
  if(path==="/")mime="text/html";
- else if(/^\/assets\/v0310-content\/(echarts|p5|konva|three|math|video|shader-field)\.js$/.test(path))mime="application/javascript";
+ else if(/^\/assets\/v0320\/(echarts|p5|konva|three|math|video|shader-field)\.js$/.test(path))mime="application/javascript";
  else if(/^\/(favicon\.ico|apple-touch-icon\.png|brand\/favicon-32\.png)$/.test(path))mime=path.endsWith(".ico")?"image/x-icon":"image/png";
  else return route.abort();
  try{return await route.fulfill({contentType:mime,body:await readFile(join(root,path==="/"?"index.html":path.slice(1)))})}catch{return route.abort()}
@@ -30,7 +31,8 @@ export async function renderWork(raw,{executablePath=process.env.CHROME_PATH,tim
  await page.evaluate(work=>window.dispatchEvent(new CustomEvent("openai:set_globals",{detail:{globals:{toolOutput:{structuredContent:{presentation:work}}}}})),request.work);
  await page.locator(".canvas-viewport > svg [data-element]").first().waitFor();
  if(request.values){for(const [id,n] of Object.entries(request.values)){const v=request.work.explorer.variables.find(x=>x.id===id);await page.getByRole("slider",{name:v.label,exact:true}).fill(String(n));}await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))))}
- if(request.time!==undefined){const s=page.getByRole("slider",{name:({zh:"播放进度",en:"Timeline position",de:"Zeitposition",fr:"Position temporelle"}[request.work.document.language]??"Timeline position")});const max=Number(await s.getAttribute("max"));if(!Number.isFinite(max)||request.time>max)throw Error("Requested time outside rendered timeline");await s.fill(String(request.time));}
+ if(request.step!==undefined){const work=request.work,timeline=work.story.timeline??(work.story.semantic?compileSemantic(work.story.semantic,work.document,work.story.rate):null);if(timeline){request.time=Math.max(timeline.cues[request.step],(timeline.cues[request.step+1]??timeline.duration)-.02);}else{const next=({en:"Next",zh:"下一步",de:"Weiter",fr:"Suivant"})[work.document.language];for(let i=0;i<request.step;i++)await page.getByRole("button",{name:next,exact:true}).click();await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))))}}
+ if(request.time!==undefined){const s=page.getByRole("slider",{name:({zh:"播放进度",en:"Timeline position",de:"Zeitposition",fr:"Position temporelle"}[request.work.document.language]??"Timeline position")});if(!await s.count())throw Error("This is a step-only Story: use a step selector instead of time");const max=Number(await s.getAttribute("max"));if(!Number.isFinite(max)||request.time>max)throw Error("Requested time outside rendered timeline");await s.fill(String(request.time));}
  await page.evaluate(()=>document.fonts.ready);
  await page.waitForFunction(()=>[...document.querySelectorAll('.canvas-viewport [data-visible="1"][data-math-state]')].every(e=>e.dataset.mathState==="ready")&&[...document.querySelectorAll('.canvas-viewport .engine-shell')].every(e=>["ready","error"].includes(e.dataset.renderState)));
  const labels=request.work.document.language==="zh"?{png:"导出 PNG",svg:"导出 SVG"}:{png:"Export PNG",svg:"Export SVG"};

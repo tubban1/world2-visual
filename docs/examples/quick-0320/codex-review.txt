@@ -1,0 +1,24 @@
+## Release decision: **Do not accept 0.32.0 yet**
+
+The quick path has a solid internal consistency design, and the supplied screenshots show the intended content rendering. But the Story screenshot exposes a contradiction at a key moment, and the evidence here does not establish fresh-agent performance or public-host availability. I reviewed the code and checked the supplied screenshots; I did not run tests or make changes.
+
+| Gate | Result | Evidence |
+|---|---|---|
+| **P0 — Single semantic model and tamper/reimport** | **Pass, with scope limits** | The tests cover portable round-tripping and rejection of edits to displayed facts, narration, formulas, bindings, chart values, and relation paths. This establishes model-to-visual consistency, not whether the model is true to its source. |
+| **P1 — Quick one-call flow** | **Partial** | The tool accepts one `explain` call and the browser test exercises it locally. The benchmark script describes fresh-agent trials, but no results are included here; tool selection and time-to-success remain unverified. |
+| **P2 — Goal routing** | **Pass** | `auto` maps overview/process/explore to Brief/Story/Explorer, with an explicit mode override. |
+| **P3 — Continuous narration and step export** | **Partial** | Story creates semantic cues and supports local device voice with captions. Browser evidence mocks speech; it does not verify audible playback. Step export is covered locally, but host availability is unverified. |
+| **P4 — All-state calculation labels and graphics** | **Partial** | Explorer uses one formula model for result text and chart values, and tests cover all 861 valid input pairs. The fixture screenshot is readable at its supplied size. The authored formula is still not semantically checked against the source formula; internal checks can confirm a self-consistent but incorrectly transcribed model. |
+| **P5 — Modular profiles** | **Pass, code-level** | In-memory SDK tests cover all, brief, story, and explorer tool inventories. |
+| **P6 — Limits and delivery claims** | **Partial** | Outputs label illustrative/scenario data and disclose assumptions. The delivery contract explicitly says no stored work or public share link is created; the configured viewer URL does not prove the host is reachable or can load this work. |
+
+### Highest-severity defect
+
+**Story can show a takeaway that conflicts with the active step.** In the supplied Story screenshot, the headline says “The battery supplies the home later,” while the diagram and explanatory sentence show panels charging the battery. The takeaway is a fixed headline included in every step, so the visual moment can assert a different relationship from the one being narrated. Make the visible takeaway step-specific or suppress it when it does not match the active relation; add a regression check for every step.
+
+### Next fixes
+
+1. Correct the Story step/headline mismatch and review each transition’s visible claims against its narration.
+2. Attach and inspect the fresh-agent benchmark results before claiming P1; treat fixture runs as implementation evidence only.
+3. Keep formula/source alignment explicitly unverified unless an independent check validates the transcription. The existing checks mostly establish that authored expected values agree with authored formulas.
+4. Verify the configured host and portable-work loading in a real supported host before claiming availability. No public-host or human comprehension evidence is present in this review.

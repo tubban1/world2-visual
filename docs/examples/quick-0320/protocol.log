@@ -1,0 +1,9 @@
+initialize 2025-11-25 { name: 'world2-visual', version: '0.32.0' }
+4 user-intent tools + guide; catalog bytes 33054
+PASS curated references and tailored brief direction
+PASS create_brief
+PASS create_story
+PASS create_explorer
+PASS quick explanation
+Resource ui://world2-visual/studio-v291.html 1194818 domain https://127.0.0.1:4182
+PASS exactly one resource; nine obsolete addresses rejected
