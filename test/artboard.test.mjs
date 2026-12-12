@@ -7,3 +7,28 @@ test("Artboard guide example is executable and count glyphs remain exact",()=>{a
 
 test("Wide brush strokes and pixel count sizes are explicit; only decoration may bleed",()=>{const a=structuredClone(artboardExample);a.marks[0].strokeWidth=42;assert.equal(compileArtboard(a).elements[0].stroke,42);a.marks[0].commands=[["M",[0,120]],["L",[800,120]]];assert.throws(()=>compileArtboard(a),/outside canvas/);a.marks[0].bleed=true;assert.throws(()=>compileArtboard(a),/decorative/);a.marks[0].refs=[];assert.equal(compileArtboard(a).elements[0].x,0);a.marks.push({kind:"count",id:"count",box:[100,100,200,246],count:12,label:"Seeds",unit:"seeds",color:"#E8B06C",size:30});assert.equal(compileArtboard(a).elements.at(-1).appearance.size,.15);});
 test("Independent author envelope isolates invalid JSON, retains missing tasks and exact failure reason",async()=>{const {unpackWorks}=await import("./creative-quality/round4/packets.mjs");const tasks=[{id:"a"},{id:"b"},{id:"c"}];const r=unpackWorks({works:[{id:"a",artboardJson:'{"title":"Good"}'},{id:"b",artboardJson:'{"x":seventy}'}]},tasks);assert.deepEqual(r[0].artboard,{title:"Good"});assert.match(r[1].error,/Artwork JSON/);assert.equal(r[2].error,"Missing/duplicate task");assert.equal(unpackWorks({authorError:"Timed out"},tasks)[0].error,"Timed out");});
+
+test("Local geometry, polygon shorthand and gradient compile identically to explicit vectors",()=>{
+ const a=structuredClone(artboardExample),b=structuredClone(a);
+ a.marks[0]={id:"a",kind:"path",box:[100,100,400,200],points:[[0,100],[50,0],[100,100]],closed:true,gradient:{colors:["#152936","#8AD4CA","#F4E6C8"],angle:90},refs:["given"]};
+ b.marks[0]={id:"a",kind:"path",commands:[["M",[100,300]],["L",[300,100]],["L",[500,300]],["Z"]],paint:{type:"linear",from:[50,0],to:[50,100],stops:[{at:0,color:"#152936"},{at:.5,color:"#8AD4CA"},{at:1,color:"#F4E6C8"}]},refs:["given"]};
+ assert.deepEqual(compileArtboard(a),compileArtboard(b));
+ assert.ok(JSON.stringify(a.marks[0]).length<JSON.stringify(b.marks[0]).length);
+ a.marks[0]={id:"a",kind:"path",box:[100,100,400,200],commands:[["M",[0,50]],["C",[20,0],[80,100],[100,50]]],stroke:"#F4E6C8"};
+ const e=compileArtboard(a).elements[0];
+ assert.deepEqual(absolute(e,e.commands[1].to),[500,200]);
+ assert.deepEqual(absolute(e,e.commands[1].control),[180,100]);
+});
+test("Compact authoring rejects ambiguous inputs, out-of-bounds local geometry and unknown code",()=>{
+ const a=structuredClone(artboardExample),m={id:"a",kind:"path",box:[100,100,400,200],points:[[0,0],[100,100]],stroke:"#F4E6C8"};
+ const bad=[
+  [{commands:[["M",[0,0]],["L",[100,100]]]},/exactly one/],
+  [{points:[[0,0],[101,100]]},/0–100/],
+  [{points:["left",[100,100]]},/not anchors/],
+  [{box:[500,100,400,200]},/box outside canvas/],
+  [{closed:true},/three points/],
+  [{gradient:{colors:["#152936","#F4E6C8"]},fill:"#FFFFFF"},/exactly one/],
+  [{script:"alert(1)"},/Unrecognized/]
+ ];
+ for(const [patch,re] of bad){a.marks[0]={...m,...patch};assert.throws(()=>compileArtboard(a),re);}
+});

@@ -11,8 +11,8 @@ for(const t of tasks){let chosen=null;
  if(args.mode===t.mode&&args.arguments&&Object.keys(args).every(k=>["mode","arguments"].includes(k))){args=args.arguments;actions.push("unwrap draft transport")}
  if(args.marks&&!args.artboard&&!args.document){args={artboard:args};actions.push("wrap artboard root")}
  else if(args.elements&&!args.artboard&&!args.document){args={document:args};actions.push("wrap document root")}
- let p=preflight({mode:t.mode,arguments:args});
- for(let i=0;!p.ok&&i<6;i++){const q=p.issues[0],m=q.path.match(/^(artboard|document)\.art\.palette\.(\w+)$/);if(q.code!=="contrast"||!m)break;const a=args[m[1]].art,key=m[2],old=a.palette[key],next=accessibleTone(a.paper,old);a.palette[key]=next;actions.push({repair:q.path,from:old,to:next});p=preflight({mode:t.mode,arguments:args});}
+ let p=preflight({mode:t.mode,...args});
+ for(let i=0;!p.ok&&i<6;i++){const q=p.issues[0],m=q.path.match(/^(artboard|document)\.art\.palette\.(\w+)$/);if(q.code!=="contrast"||!m)break;const a=args[m[1]].art,key=m[2],old=a.palette[key],next=accessibleTone(a.paper,old);a.palette[key]=next;actions.push({repair:q.path,from:old,to:next});p=preflight({mode:t.mode,...args});}
  attempts.push({id:t.id,attempt,actions,ok:p.ok,issues:p.issues??[]});
  if(p.ok&&!chosen)chosen={...t,ok:true,args,concept:r.concept,attempt,diagnosticActions:actions};
  }catch(e){attempts.push({id:t.id,attempt,actions,ok:false,error:e.message.slice(0,300)})}}

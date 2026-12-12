@@ -1,0 +1,162 @@
+{
+  "title": "Study of a luminous fault",
+  "summary": "An original abstract study of two plates separated by a luminous seam; no quantitative data.",
+  "canvas": {
+    "width": 800,
+    "height": 500
+  },
+  "art": {
+    "paper": "#101D2C",
+    "ink": "#F3E5D0",
+    "font": "serif"
+  },
+  "marks": [
+    {
+      "kind": "path",
+      "id": "left",
+      "box": [
+        60,
+        75,
+        365,
+        365
+      ],
+      "points": [
+        [
+          0,
+          7
+        ],
+        [
+          100,
+          0
+        ],
+        [
+          78,
+          42
+        ],
+        [
+          98,
+          67
+        ],
+        [
+          70,
+          100
+        ],
+        [
+          0,
+          92
+        ]
+      ],
+      "closed": true,
+      "gradient": {
+        "colors": [
+          "#173A4D",
+          "#5B8290",
+          "#203645"
+        ],
+        "angle": 90
+      }
+    },
+    {
+      "kind": "path",
+      "id": "right",
+      "box": [
+        360,
+        70,
+        380,
+        375
+      ],
+      "points": [
+        [
+          30,
+          0
+        ],
+        [
+          100,
+          8
+        ],
+        [
+          100,
+          93
+        ],
+        [
+          0,
+          100
+        ],
+        [
+          31,
+          65
+        ],
+        [
+          8,
+          43
+        ]
+      ],
+      "closed": true,
+      "gradient": {
+        "colors": [
+          "#A76B4C",
+          "#4D3840",
+          "#202D40"
+        ],
+        "angle": 90
+      }
+    },
+    {
+      "kind": "path",
+      "id": "seam",
+      "box": [
+        310,
+        75,
+        160,
+        365
+      ],
+      "points": [
+        [
+          73,
+          0
+        ],
+        [
+          23,
+          42
+        ],
+        [
+          71,
+          67
+        ],
+        [
+          0,
+          100
+        ]
+      ],
+      "stroke": "#EBC293",
+      "strokeWidth": 4
+    },
+    {
+      "kind": "text",
+      "id": "title",
+      "box": [
+        56,
+        18,
+        680,
+        42
+      ],
+      "text": "A fault in the quiet",
+      "size": 30,
+      "font": "serif",
+      "weight": "regular"
+    },
+    {
+      "kind": "text",
+      "id": "caption",
+      "box": [
+        58,
+        453,
+        690,
+        30
+      ],
+      "text": "TWO PLATES  /  ONE SEAM",
+      "size": 20,
+      "tracking": 0.12
+    }
+  ]
+}

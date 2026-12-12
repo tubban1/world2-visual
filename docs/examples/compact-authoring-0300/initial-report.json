@@ -1,0 +1,67 @@
+{
+  "version": "0.30.0",
+  "scope": "Developer-authored equivalence fixture; not independent creative quality evidence",
+  "rows": [
+    {
+      "id": "compact",
+      "inputBytes": 979,
+      "available": true,
+      "status": "frame-rendered",
+      "scope": "single-frame",
+      "mode": "brief",
+      "sha256": "f12a54edfc3f4b4164238889ccdc54819fe069a6dbeb067b068b341521c87250",
+      "width": 1600,
+      "height": 1000,
+      "bytes": 200228,
+      "frame": {},
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "caption"
+          ],
+          "message": "Small label at normal reading width: caption"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "limits": "Pixels captured; not a visual review or proof of facts/behavior."
+    },
+    {
+      "id": "explicit",
+      "inputBytes": 1218,
+      "available": true,
+      "status": "frame-rendered",
+      "scope": "single-frame",
+      "mode": "brief",
+      "sha256": "f12a54edfc3f4b4164238889ccdc54819fe069a6dbeb067b068b341521c87250",
+      "width": 1600,
+      "height": 1000,
+      "bytes": 200228,
+      "frame": {},
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "caption"
+          ],
+          "message": "Small label at normal reading width: caption"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "limits": "Pixels captured; not a visual review or proof of facts/behavior."
+    }
+  ],
+  "reduction": 0.19622331691297212
+}

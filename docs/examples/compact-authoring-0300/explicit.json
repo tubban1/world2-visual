@@ -1,0 +1,230 @@
+{
+  "title": "Study of a luminous fault",
+  "summary": "An original abstract study of two plates separated by a luminous seam; no quantitative data.",
+  "canvas": {
+    "width": 800,
+    "height": 500
+  },
+  "art": {
+    "paper": "#101D2C",
+    "ink": "#F3E5D0",
+    "font": "serif"
+  },
+  "marks": [
+    {
+      "kind": "path",
+      "id": "left",
+      "commands": [
+        [
+          "M",
+          [
+            60,
+            100.55
+          ]
+        ],
+        [
+          "L",
+          [
+            425,
+            75
+          ]
+        ],
+        [
+          "L",
+          [
+            344.7,
+            228.3
+          ]
+        ],
+        [
+          "L",
+          [
+            417.7,
+            319.55
+          ]
+        ],
+        [
+          "L",
+          [
+            315.5,
+            440
+          ]
+        ],
+        [
+          "L",
+          [
+            60,
+            410.8
+          ]
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "paint": {
+        "type": "linear",
+        "from": [
+          50,
+          0
+        ],
+        "to": [
+          50,
+          100
+        ],
+        "stops": [
+          {
+            "at": 0,
+            "color": "#173A4D"
+          },
+          {
+            "at": 0.5,
+            "color": "#5B8290"
+          },
+          {
+            "at": 1,
+            "color": "#203645"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "path",
+      "id": "right",
+      "commands": [
+        [
+          "M",
+          [
+            474,
+            70
+          ]
+        ],
+        [
+          "L",
+          [
+            740,
+            100
+          ]
+        ],
+        [
+          "L",
+          [
+            740,
+            418.75
+          ]
+        ],
+        [
+          "L",
+          [
+            360,
+            445
+          ]
+        ],
+        [
+          "L",
+          [
+            477.8,
+            313.75
+          ]
+        ],
+        [
+          "L",
+          [
+            390.4,
+            231.25
+          ]
+        ],
+        [
+          "Z"
+        ]
+      ],
+      "paint": {
+        "type": "linear",
+        "from": [
+          50,
+          0
+        ],
+        "to": [
+          50,
+          100
+        ],
+        "stops": [
+          {
+            "at": 0,
+            "color": "#A76B4C"
+          },
+          {
+            "at": 0.5,
+            "color": "#4D3840"
+          },
+          {
+            "at": 1,
+            "color": "#202D40"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "path",
+      "id": "seam",
+      "stroke": "#EBC293",
+      "strokeWidth": 4,
+      "commands": [
+        [
+          "M",
+          [
+            426.8,
+            75
+          ]
+        ],
+        [
+          "L",
+          [
+            346.8,
+            228.3
+          ]
+        ],
+        [
+          "L",
+          [
+            423.6,
+            319.55
+          ]
+        ],
+        [
+          "L",
+          [
+            310,
+            440
+          ]
+        ]
+      ]
+    },
+    {
+      "kind": "text",
+      "id": "title",
+      "box": [
+        56,
+        18,
+        680,
+        42
+      ],
+      "text": "A fault in the quiet",
+      "size": 30,
+      "font": "serif",
+      "weight": "regular"
+    },
+    {
+      "kind": "text",
+      "id": "caption",
+      "box": [
+        58,
+        453,
+        690,
+        30
+      ],
+      "text": "TWO PLATES  /  ONE SEAM",
+      "size": 20,
+      "tracking": 0.12
+    }
+  ]
+}
