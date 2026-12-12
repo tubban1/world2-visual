@@ -1,0 +1,218 @@
+[
+  {
+    "id": "U01-1",
+    "domain": "science",
+    "mode": "story",
+    "prompt": "Explain how a closed electric circuit lights a bulb; open switch interrupts the path, closed switch completes it. Show both states, no voltages or currents."
+  },
+  {
+    "id": "U01-2",
+    "domain": "science",
+    "mode": "brief",
+    "prompt": "Illustrate a leaf exchanging carbon dioxide and oxygen during photosynthesis in light; no rates, no invented proportions."
+  },
+  {
+    "id": "U01-3",
+    "domain": "science",
+    "mode": "story",
+    "prompt": "Show a solid cube melting into liquid in a conceptual sequence; material remains, shape changes. No temperatures, times or volume claims."
+  },
+  {
+    "id": "U02-1",
+    "domain": "business",
+    "mode": "brief",
+    "prompt": "Three fictional order statuses: received 8, packed 5, shipped 3. These are separate current groups, not a conversion funnel. Label sample counts."
+  },
+  {
+    "id": "U02-2",
+    "domain": "business",
+    "mode": "brief",
+    "prompt": "Compare two illustrative offers: A CHF 18 per month, B CHF 12 per month plus CHF 30 once. Show exact terms; no assumed contract duration."
+  },
+  {
+    "id": "U02-3",
+    "domain": "business",
+    "mode": "explorer",
+    "prompt": "Illustrative revenue model: sell n units at CHF 7 each; n ranges 0–20, initially 8, integer. Revenue=7n. Show exact changing result."
+  },
+  {
+    "id": "U03-1",
+    "domain": "education",
+    "mode": "brief",
+    "prompt": "Teach the distinction between a vowel and a consonant using A and B as examples. No invented phonetic rules."
+  },
+  {
+    "id": "U03-2",
+    "domain": "education",
+    "mode": "story",
+    "prompt": "Show the three steps of folding a sheet of paper in half twice, then opening it to see four equal regions. Use clear visual states."
+  },
+  {
+    "id": "U03-3",
+    "domain": "education",
+    "mode": "explorer",
+    "prompt": "Let a learner choose whole-number side 1–9 cm, initially 4, for a square. Show area side squared in cm² and changing geometry."
+  },
+  {
+    "id": "U04-1",
+    "domain": "architecture",
+    "mode": "brief",
+    "prompt": "Visualize an imaginary reading pavilion with an open roof aperture and soft daylight on a bench. Artistic, no measured plan."
+  },
+  {
+    "id": "U04-2",
+    "domain": "architecture",
+    "mode": "brief",
+    "prompt": "Show two adjacent rectangular rooms, A 4×3 m and B 2×3 m, joined along a 3 m side. Schematic; do not invent windows or doors."
+  },
+  {
+    "id": "U04-3",
+    "domain": "architecture",
+    "mode": "story",
+    "prompt": "Explain a conceptual courtyard building from solid mass to open central void to surrounding rooms. No measured area or real building."
+  },
+  {
+    "id": "U05-1",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Create an abstract visual poem about a copper leaf suspended over a pool of ink. No factual quantities."
+  },
+  {
+    "id": "U05-2",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Express the feeling of a distant echo using one dominant shape and spatial decay, not a labeled diagram."
+  },
+  {
+    "id": "U05-3",
+    "domain": "art",
+    "mode": "brief",
+    "prompt": "Create an original visual study of a torn silver membrane catching warm light against a deep blue void. No measured properties."
+  },
+  {
+    "id": "U06-1",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "Sample greenhouse temperatures: A 14, B 19, C missing, D 17 °C. Exact values and missingness; no ordering beyond labels."
+  },
+  {
+    "id": "U06-2",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "Three sample donations: CHF 25, CHF 40, CHF 15. Show exact amounts and total CHF 80, no percentages required."
+  },
+  {
+    "id": "U06-3",
+    "domain": "data",
+    "mode": "brief",
+    "prompt": "Illustrative survey counts: 6 walking, 9 cycling, 3 bus. Show exact counts and the largest category, no inferred causes."
+  },
+  {
+    "id": "U07-1",
+    "domain": "knowledge",
+    "mode": "brief",
+    "prompt": "Show only these dependencies: Print requires Draft and Review; Archive requires Print. No extra links or weights."
+  },
+  {
+    "id": "U07-2",
+    "domain": "knowledge",
+    "mode": "brief",
+    "prompt": "Explain distinction: hypothesis proposes an explanation; experiment tests predictions; evidence can support or challenge hypothesis. No claim of proof."
+  },
+  {
+    "id": "U07-3",
+    "domain": "knowledge",
+    "mode": "brief",
+    "prompt": "Map these three categories: pear and peach are fruit; carrot is vegetable. No invented properties or nutritional values."
+  },
+  {
+    "id": "U08-1",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "An imaginary mechanical iris opens, then closes. Preserve the same aperture and blades in all states; no measured speeds."
+  },
+  {
+    "id": "U08-2",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "An abstract ring stretches into an oval then returns to a ring. Show genuine form change, no measured dimensions."
+  },
+  {
+    "id": "U08-3",
+    "domain": "motion",
+    "mode": "story",
+    "prompt": "Show a paper fan opening from narrow to wide, then held open. No measured angles; preserve identity of the fan."
+  },
+  {
+    "id": "U09-1",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Split 24 illustrative tokens into red and blue. Red integer 0–24 initially 9; blue=24−red. Show total constant."
+  },
+  {
+    "id": "U09-2",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Let distance d vary 0–12 km, integer, initially 5; rate fixed CHF 2/km, total=2d. Exact display and visual response."
+  },
+  {
+    "id": "U09-3",
+    "domain": "interaction",
+    "mode": "explorer",
+    "prompt": "Select number of rows 1–6, initially 3, of 4 chairs each. Total=4×rows, exact changing count."
+  },
+  {
+    "id": "U10-1",
+    "domain": "generative",
+    "mode": "brief",
+    "prompt": "An original decorative pattern of branching veins forming an asymmetric shell. No botanical or quantitative claim."
+  },
+  {
+    "id": "U10-2",
+    "domain": "generative",
+    "mode": "brief",
+    "prompt": "Create a visual composition of intertwining threads that gradually loosen into open space. No data."
+  },
+  {
+    "id": "U10-3",
+    "domain": "generative",
+    "mode": "brief",
+    "prompt": "Create a patterned mineral-like cross-section with layers and a focal irregular opening. Imaginary, not geology data."
+  },
+  {
+    "id": "U11-1",
+    "domain": "space",
+    "mode": "brief",
+    "prompt": "An imagined suspended bronze ribbon above a dark plinth, expressive depth and directional light. No measurements."
+  },
+  {
+    "id": "U11-2",
+    "domain": "space",
+    "mode": "brief",
+    "prompt": "Show two cubes of side 1 m centered at (0,0,0) and (0,2,0) metres, rotate if supported. No other measured objects."
+  },
+  {
+    "id": "U11-3",
+    "domain": "space",
+    "mode": "brief",
+    "prompt": "Create an imaginary floating arrangement of three different sculptural forms at different depths. No measured distances."
+  },
+  {
+    "id": "U12-1",
+    "domain": "metaphor",
+    "mode": "brief",
+    "prompt": "Visual metaphor: trust is a bridge built from separate pieces, not a measurable relationship or a claim about people."
+  },
+  {
+    "id": "U12-2",
+    "domain": "metaphor",
+    "mode": "brief",
+    "prompt": "Express competing priorities as two currents meeting around one still island. No quantities or causal claims."
+  },
+  {
+    "id": "U12-3",
+    "domain": "metaphor",
+    "mode": "brief",
+    "prompt": "Visual metaphor for a question opening a new possibility: a narrow opening in a layered surface. No factual quantities."
+  }
+]

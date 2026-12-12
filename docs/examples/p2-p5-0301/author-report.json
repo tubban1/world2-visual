@@ -1,0 +1,38 @@
+{
+  "model": "gpt-6-luna",
+  "effort": "low",
+  "budget": 90000,
+  "packetCount": 16,
+  "attempted": 52,
+  "total": 52,
+  "quota": false,
+  "taskDigest": "ab0905d4354f3f2b8036f917a6660fbd1f2282256742ee8f1640aa6305ead71b",
+  "scope": "One independent session per treatment/domain packet; first pass only, no rescue; not individual independent replicates or human review.",
+  "groups": {
+    "A": {
+      "total": 4,
+      "attempted": 4,
+      "valid": 1
+    },
+    "B": {
+      "total": 4,
+      "attempted": 4,
+      "valid": 0
+    },
+    "C": {
+      "total": 4,
+      "attempted": 4,
+      "valid": 0
+    },
+    "D": {
+      "total": 4,
+      "attempted": 4,
+      "valid": 0
+    },
+    "holdout": {
+      "total": 36,
+      "attempted": 36,
+      "valid": 7
+    }
+  }
+}

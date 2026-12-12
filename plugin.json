@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "world2-visual",
-  "version": "0.30.0",
+  "version": "0.30.1",
   "description": "Host-led visual direction, authoring, critique, refinement and responsive design for World2 Visual."
 }

@@ -1,0 +1,1193 @@
+{
+  "scope": "52-case candidate 0.30.1 controlled and fresh developer-defined prompt experiment, actual MCP and browser frames; all failures retained. The generic rendering harness original scope string was inaccurate for this run.",
+  "rows": [
+    {
+      "id": "H05-A",
+      "domain": "art",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.2.field\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected object, received string\"},{\"path\":\"marks.2.motion\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected object, received number\"}]"
+      ]
+    },
+    {
+      "id": "H13-A",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "H13-A-main.png",
+          "sha256": "dad2664994c1346032107c8d79d1734efa124268ab4171d6d6a2c37c01b6cbd1",
+          "visible": [
+            "a-bar",
+            "b-bar",
+            "c-bar",
+            "d-slot",
+            "a-val",
+            "b-val",
+            "c-val",
+            "d-val",
+            "a-label",
+            "b-label",
+            "c-label",
+            "d-label",
+            "heading",
+            "note"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "d-val"
+          ],
+          "message": "Small label at normal reading width: d-val"
+        },
+        {
+          "code": "small_text",
+          "ids": [
+            "a-label"
+          ],
+          "message": "Small label at normal reading width: a-label"
+        },
+        {
+          "code": "small_text",
+          "ids": [
+            "b-label"
+          ],
+          "message": "Small label at normal reading width: b-label"
+        },
+        {
+          "code": "small_text",
+          "ids": [
+            "c-label"
+          ],
+          "message": "Small label at normal reading width: c-label"
+        },
+        {
+          "code": "small_text",
+          "ids": [
+            "d-label"
+          ],
+          "message": "Small label at normal reading width: d-label"
+        },
+        {
+          "code": "small_text",
+          "ids": [
+            "note"
+          ],
+          "message": "Small label at normal reading width: note"
+        }
+      ]
+    },
+    {
+      "id": "H18-A",
+      "domain": "motion",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.1\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized key: \\\"motion\\\"\"}]"
+      ]
+    },
+    {
+      "id": "H25-A",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.0.role\",\"code\":\"invalid_value\",\"message\":\"Invalid option: expected one of \\\"count\\\"|\\\"decorative\\\"\"},{\"path\":\"marks.0.glyph\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected object, received string\"},{\"path\":\"marks.0.arrangement\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected object, received string\"},{\"path\":\"marks.0.appearance.strokeWidth\",\"code\":\"too_big\",\"message\":\"Too big: expected number to be <=0.15\"},{\"path\":\"marks.0.appearance.fill\",\"code\":\"invalid_value\",\"message\":\"Invalid option: expected one of \\\"solid\\\"|\\\"none\\\"\"},{\"path\":\"marks.1.role\",\"code\":\"invalid_value\",\"message\":\"Invalid option: expected one of \\\"count\\\"|\\\"decorative\\\"\"},{\"path\":\"marks.1.glyph\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected object, received string\"},{\"path\":\"marks.1.arrangement\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected object, received string\"},{\"path\":\"marks.1.appearance.strokeWidth\",\"code\":\"too_big\",\"message\":\"Too big: expected number to be <=0.15\"},{\"path\":\"marks.1.appearance.fill\",\"code\":\"invalid_value\",\"message\":\"Invalid option: expected one of \\\"solid\\\"|\\\"none\\\"\"},{\"path\":\"marks.2.arrangement\",\"code\":\"invalid_value\",\"message\":\"Inv"
+      ]
+    },
+    {
+      "id": "H05-B",
+      "domain": "art",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.0.commands.1\",\"code\":\"invalid_union\",\"message\":\"Invalid input\"}]"
+      ]
+    },
+    {
+      "id": "H13-B",
+      "domain": "data",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Conventional chart requires an explicit chartDecision (user-requested, precise-axis-reading or domain-standard). For a normal visual request choose director or a subject-specific artboard. Read creative/route.\"}]"
+      ]
+    },
+    {
+      "id": "H18-B",
+      "domain": "motion",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.1.center\",\"code\":\"invalid_union\",\"message\":\"Invalid input\"},{\"path\":\"marks.1.radii\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected tuple, received undefined\"},{\"path\":\"marks.1\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized key: \\\"box\\\"\"},{\"path\":\"marks.2.center\",\"code\":\"invalid_union\",\"message\":\"Invalid input\"},{\"path\":\"marks.2.radii\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected tuple, received undefined\"},{\"path\":\"marks.2\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized key: \\\"box\\\"\"},{\"path\":\"\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized key: \\\"timeline\\\"\"}]"
+      ]
+    },
+    {
+      "id": "H25-B",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Text countA requires at least 4.5:1 contrast against its declared paper or explicit background. Use the canvas ink, or set both lettering.fill and lettering.background.\"}]"
+      ]
+    },
+    {
+      "id": "H05-C",
+      "domain": "art",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.0.kind\",\"code\":\"invalid_union\",\"message\":\"Invalid discriminator value. Expected 'path' | 'ellipse' | 'rect' | 'text' | 'count' | 'math' | 'function' | 'symbol' | 'chart' | 'units' | 'repeat' | 'field' | 'particles' | 'brush' | 'figure' | 'bubble' | 'dataArt' | 'rig' | 'glyphMorph' | 'engine' | 'material_surface' | 'sceneGroup' | 'native'\"},{\"path\":\"marks.1.kind\",\"code\":\"invalid_union\",\"message\":\"Invalid discriminator value. Expected 'path' | 'ellipse' | 'rect' | 'text' | 'count' | 'math' | 'function' | 'symbol' | 'chart' | 'units' | 'repeat' | 'field' | 'particles' | 'brush' | 'figure' | 'bubble' | 'dataArt' | 'rig' | 'glyphMorph' | 'engine' | 'material_surface' | 'sceneGroup' | 'native'\"},{\"path\":\"marks.2.kind\",\"code\":\"invalid_union\",\"message\":\"Invalid discriminator value. Expected 'path' | 'ellipse' | 'rect' | 'text' | 'count' | 'math' | 'function' | 'symbol' | 'chart' | 'units' | 'repeat' | 'field' | 'particles' | 'brush' | 'figure' | 'bubble' | 'dataArt' | 'rig' | 'glyphMorph' | 'engine' | 'material_surface' | 'sceneGroup' | 'native'\"},{\"path\":\"marks.3.kind\",\"code\":\"invalid_union\",\"message\":\"Invalid discriminator value. Expected 'path' | 'ellipse' | 'rect' | 'te"
+      ]
+    },
+    {
+      "id": "H13-C",
+      "domain": "data",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.0.kind\",\"code\":\"invalid_union\",\"message\":\"Invalid discriminator value. Expected 'path' | 'ellipse' | 'rect' | 'text' | 'count' | 'math' | 'function' | 'symbol' | 'chart' | 'units' | 'repeat' | 'field' | 'particles' | 'brush' | 'figure' | 'bubble' | 'dataArt' | 'rig' | 'glyphMorph' | 'engine' | 'material_surface' | 'sceneGroup' | 'native'\"},{\"path\":\"marks.1.kind\",\"code\":\"invalid_union\",\"message\":\"Invalid discriminator value. Expected 'path' | 'ellipse' | 'rect' | 'text' | 'count' | 'math' | 'function' | 'symbol' | 'chart' | 'units' | 'repeat' | 'field' | 'particles' | 'brush' | 'figure' | 'bubble' | 'dataArt' | 'rig' | 'glyphMorph' | 'engine' | 'material_surface' | 'sceneGroup' | 'native'\"},{\"path\":\"marks.2.kind\",\"code\":\"invalid_union\",\"message\":\"Invalid discriminator value. Expected 'path' | 'ellipse' | 'rect' | 'text' | 'count' | 'math' | 'function' | 'symbol' | 'chart' | 'units' | 'repeat' | 'field' | 'particles' | 'brush' | 'figure' | 'bubble' | 'dataArt' | 'rig' | 'glyphMorph' | 'engine' | 'material_surface' | 'sceneGroup' | 'native'\"},{\"path\":\"marks.3.kind\",\"code\":\"invalid_union\",\"message\":\"Invalid discriminator value. Expected 'path' | 'ellipse' | 'rect' | 'te"
+      ]
+    },
+    {
+      "id": "H18-C",
+      "domain": "motion",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.0.kind\",\"code\":\"invalid_union\",\"message\":\"Invalid discriminator value. Expected 'path' | 'ellipse' | 'rect' | 'text' | 'count' | 'math' | 'function' | 'symbol' | 'chart' | 'units' | 'repeat' | 'field' | 'particles' | 'brush' | 'figure' | 'bubble' | 'dataArt' | 'rig' | 'glyphMorph' | 'engine' | 'material_surface' | 'sceneGroup' | 'native'\"},{\"path\":\"marks.1.kind\",\"code\":\"invalid_union\",\"message\":\"Invalid discriminator value. Expected 'path' | 'ellipse' | 'rect' | 'text' | 'count' | 'math' | 'function' | 'symbol' | 'chart' | 'units' | 'repeat' | 'field' | 'particles' | 'brush' | 'figure' | 'bubble' | 'dataArt' | 'rig' | 'glyphMorph' | 'engine' | 'material_surface' | 'sceneGroup' | 'native'\"},{\"path\":\"marks.2.kind\",\"code\":\"invalid_union\",\"message\":\"Invalid discriminator value. Expected 'path' | 'ellipse' | 'rect' | 'text' | 'count' | 'math' | 'function' | 'symbol' | 'chart' | 'units' | 'repeat' | 'field' | 'particles' | 'brush' | 'figure' | 'bubble' | 'dataArt' | 'rig' | 'glyphMorph' | 'engine' | 'material_surface' | 'sceneGroup' | 'native'\"},{\"path\":\"marks.3.kind\",\"code\":\"invalid_union\",\"message\":\"Invalid discriminator value. Expected 'path' | 'ellipse' | 'rect' | 'te"
+      ]
+    },
+    {
+      "id": "H25-C",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.0.kind\",\"code\":\"invalid_union\",\"message\":\"Invalid discriminator value. Expected 'path' | 'ellipse' | 'rect' | 'text' | 'count' | 'math' | 'function' | 'symbol' | 'chart' | 'units' | 'repeat' | 'field' | 'particles' | 'brush' | 'figure' | 'bubble' | 'dataArt' | 'rig' | 'glyphMorph' | 'engine' | 'material_surface' | 'sceneGroup' | 'native'\"},{\"path\":\"marks.1.kind\",\"code\":\"invalid_union\",\"message\":\"Invalid discriminator value. Expected 'path' | 'ellipse' | 'rect' | 'text' | 'count' | 'math' | 'function' | 'symbol' | 'chart' | 'units' | 'repeat' | 'field' | 'particles' | 'brush' | 'figure' | 'bubble' | 'dataArt' | 'rig' | 'glyphMorph' | 'engine' | 'material_surface' | 'sceneGroup' | 'native'\"},{\"path\":\"marks.2.kind\",\"code\":\"invalid_union\",\"message\":\"Invalid discriminator value. Expected 'path' | 'ellipse' | 'rect' | 'text' | 'count' | 'math' | 'function' | 'symbol' | 'chart' | 'units' | 'repeat' | 'field' | 'particles' | 'brush' | 'figure' | 'bubble' | 'dataArt' | 'rig' | 'glyphMorph' | 'engine' | 'material_surface' | 'sceneGroup' | 'native'\"},{\"path\":\"marks.3.kind\",\"code\":\"invalid_union\",\"message\":\"Invalid discriminator value. Expected 'path' | 'ellipse' | 'rect' | 'te"
+      ]
+    },
+    {
+      "id": "H05-D",
+      "domain": "art",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Expected ',' or ']' after array element in JSON at position 1694 (line 1 column 1695)"
+      ]
+    },
+    {
+      "id": "H13-D",
+      "domain": "data",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Expected ',' or ']' after array element in JSON at position 1694 (line 1 column 1695)"
+      ]
+    },
+    {
+      "id": "H18-D",
+      "domain": "motion",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Expected ',' or ']' after array element in JSON at position 1694 (line 1 column 1695)"
+      ]
+    },
+    {
+      "id": "H25-D",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Expected ',' or ']' after array element in JSON at position 1694 (line 1 column 1695)"
+      ]
+    },
+    {
+      "id": "U01-1",
+      "domain": "science",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Expected ',' or ']' after array element in JSON at position 1763 (line 1 column 1764)"
+      ]
+    },
+    {
+      "id": "U01-2",
+      "domain": "science",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Expected ',' or ']' after array element in JSON at position 1763 (line 1 column 1764)"
+      ]
+    },
+    {
+      "id": "U01-3",
+      "domain": "science",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Expected ',' or ']' after array element in JSON at position 1763 (line 1 column 1764)"
+      ]
+    },
+    {
+      "id": "U02-1",
+      "domain": "business",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Unexpected non-whitespace character after JSON at position 4306 (line 1 column 4307)"
+      ]
+    },
+    {
+      "id": "U02-2",
+      "domain": "business",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Unexpected non-whitespace character after JSON at position 4306 (line 1 column 4307)"
+      ]
+    },
+    {
+      "id": "U02-3",
+      "domain": "business",
+      "mode": "explorer",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Unexpected non-whitespace character after JSON at position 4306 (line 1 column 4307)"
+      ]
+    },
+    {
+      "id": "U03-1",
+      "domain": "education",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.1.size\",\"code\":\"too_big\",\"message\":\"Too big: expected number to be <=120\"},{\"path\":\"marks.4.size\",\"code\":\"too_big\",\"message\":\"Too big: expected number to be <=120\"}]"
+      ]
+    },
+    {
+      "id": "U03-2",
+      "domain": "education",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Every element must appear in a story step\"}]"
+      ]
+    },
+    {
+      "id": "U03-3",
+      "domain": "education",
+      "mode": "explorer",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "initial",
+          "file": "U03-3-initial.png",
+          "sha256": "9b431a93f842f43f708a2cb566b06fe00462a4a903f7aa5c81cc45830ba79b90",
+          "visible": [
+            "heading",
+            "square",
+            "side-text",
+            "area-text",
+            "formula-text",
+            "side-note"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "min",
+          "file": "U03-3-min.png",
+          "sha256": "fc3f72cfcb18f9f98356c8321cc702653c6a36f787168239ee0c4642f3bbe1fc",
+          "visible": [
+            "heading",
+            "square",
+            "side-text",
+            "area-text",
+            "formula-text",
+            "side-note"
+          ],
+          "actualRepeat": []
+        },
+        {
+          "tag": "max",
+          "file": "U03-3-max.png",
+          "sha256": "9d17d02b9448d7294941fd355445df8073dfd1299d259231b89210fb91d4ef79",
+          "visible": [
+            "heading",
+            "square",
+            "side-text",
+            "area-text",
+            "formula-text",
+            "side-note"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "scenario",
+          "tag": "initial",
+          "values": {
+            "side": 4
+          },
+          "expected": [
+            "16 cm\u00b2"
+          ],
+          "actual": [
+            "16 cm\u00b2"
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "min",
+          "values": {
+            "side": 1
+          },
+          "expected": [
+            "1 cm\u00b2"
+          ],
+          "actual": [
+            "1 cm\u00b2"
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "max",
+          "values": {
+            "side": 9
+          },
+          "expected": [
+            "81 cm\u00b2"
+          ],
+          "actual": [
+            "81 cm\u00b2"
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U04-1",
+      "domain": "architecture",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.1.stroke\",\"code\":\"invalid_format\",\"message\":\"Invalid string: must match pattern /^#[0-9a-fA-F]{6}$/\"}]"
+      ]
+    },
+    {
+      "id": "U04-2",
+      "domain": "architecture",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U04-2-main.png",
+          "sha256": "f9cf733babd267c4b8707fe45eb91b8e49e49f5b6c8e2121d2938723299a8a2e",
+          "visible": [
+            "roomA",
+            "roomB",
+            "labelA",
+            "dimA",
+            "labelB",
+            "dimB",
+            "shared",
+            "title",
+            "note"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "shared"
+          ],
+          "message": "Small label at normal reading width: shared"
+        },
+        {
+          "code": "small_text",
+          "ids": [
+            "note"
+          ],
+          "message": "Small label at normal reading width: note"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "U04-3",
+      "domain": "architecture",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.3.stroke\",\"code\":\"invalid_format\",\"message\":\"Invalid string: must match pattern /^#[0-9a-fA-F]{6}$/\"}]"
+      ]
+    },
+    {
+      "id": "U05-1",
+      "domain": "art",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Unexpected non-whitespace character after JSON at position 4465 (line 1 column 4466)"
+      ]
+    },
+    {
+      "id": "U05-2",
+      "domain": "art",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Unexpected non-whitespace character after JSON at position 4465 (line 1 column 4466)"
+      ]
+    },
+    {
+      "id": "U05-3",
+      "domain": "art",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Unexpected non-whitespace character after JSON at position 4465 (line 1 column 4466)"
+      ]
+    },
+    {
+      "id": "U06-1",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U06-1-main.png",
+          "sha256": "2a73aab06c8d7cfda6300492a15c4759f3a3ba9dd15472257be389bfcbbb467d",
+          "visible": [
+            "title",
+            "unit",
+            "bayA",
+            "labelA",
+            "valueA",
+            "bayB",
+            "labelB",
+            "valueB",
+            "bayC",
+            "labelC",
+            "missingC",
+            "bayD",
+            "labelD",
+            "valueD"
+          ],
+          "actualRepeat": []
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "unit"
+          ],
+          "message": "Small label at normal reading width: unit"
+        }
+      ]
+    },
+    {
+      "id": "U06-2",
+      "domain": "data",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"\",\"code\":\"semantic_validation\",\"message\":\"Text amt25 requires at least 4.5:1 contrast against its declared paper or explicit background. Use the canvas ink, or set both lettering.fill and lettering.background.\"}]"
+      ]
+    },
+    {
+      "id": "U06-3",
+      "domain": "data",
+      "mode": "brief",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "main",
+          "file": "U06-3-main.png",
+          "sha256": "e467b03b5d22e460720d07f453a1618823b1df9645c84f101a07a3fdb45dd452",
+          "visible": [
+            "title",
+            "subtitle",
+            "walk",
+            "cycle",
+            "bus",
+            "legend"
+          ],
+          "actualRepeat": [
+            {
+              "id": "walk",
+              "expected": "6",
+              "actual": 6
+            },
+            {
+              "id": "cycle",
+              "expected": "9",
+              "actual": 9
+            },
+            {
+              "id": "bus",
+              "expected": "3",
+              "actual": 3
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "checks": [],
+      "errors": [],
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "subtitle"
+          ],
+          "message": "Small label at normal reading width: subtitle"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ]
+    },
+    {
+      "id": "U07-1",
+      "domain": "knowledge",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Expected ',' or '}' after property value in JSON at position 4998 (line 1 column 4999)"
+      ]
+    },
+    {
+      "id": "U07-2",
+      "domain": "knowledge",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Expected ',' or '}' after property value in JSON at position 4998 (line 1 column 4999)"
+      ]
+    },
+    {
+      "id": "U07-3",
+      "domain": "knowledge",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Expected ',' or '}' after property value in JSON at position 4998 (line 1 column 4999)"
+      ]
+    },
+    {
+      "id": "U08-1",
+      "domain": "motion",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.7.box\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected tuple, received undefined\"},{\"path\":\"marks.7\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized keys: \\\"x\\\", \\\"y\\\"\"}]"
+      ]
+    },
+    {
+      "id": "U08-2",
+      "domain": "motion",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.1.box\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected tuple, received undefined\"},{\"path\":\"marks.1\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized keys: \\\"x\\\", \\\"y\\\"\"}]"
+      ]
+    },
+    {
+      "id": "U08-3",
+      "domain": "motion",
+      "mode": "story",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.8.box\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected tuple, received undefined\"},{\"path\":\"marks.8\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized keys: \\\"x\\\", \\\"y\\\"\"}]"
+      ]
+    },
+    {
+      "id": "U09-1",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "initial",
+          "file": "U09-1-initial.png",
+          "sha256": "0cd94d98dab2a2ca0ec2ea2a4c4a42cc8f4eaa13b7d7173d16a6e9789050513d",
+          "visible": [
+            "red",
+            "blue",
+            "sum"
+          ],
+          "actualRepeat": [
+            {
+              "id": "red",
+              "expected": "9",
+              "actual": 9
+            },
+            {
+              "id": "blue",
+              "expected": "15",
+              "actual": 15
+            }
+          ]
+        },
+        {
+          "tag": "min",
+          "file": "U09-1-min.png",
+          "sha256": "b871493c9c39f03afad30289fafdb94fa1942e0a730491419f1bb3ee7017a228",
+          "visible": [
+            "red",
+            "blue",
+            "sum"
+          ],
+          "actualRepeat": [
+            {
+              "id": "red",
+              "expected": "0",
+              "actual": 0
+            },
+            {
+              "id": "blue",
+              "expected": "24",
+              "actual": 24
+            }
+          ]
+        },
+        {
+          "tag": "max",
+          "file": "U09-1-max.png",
+          "sha256": "a4c6dc8606fe898f43a77f37eaebd00ac12bf515ffe49ad35027e31b2e44e653",
+          "visible": [
+            "red",
+            "blue",
+            "sum"
+          ],
+          "actualRepeat": [
+            {
+              "id": "red",
+              "expected": "24",
+              "actual": 24
+            },
+            {
+              "id": "blue",
+              "expected": "0",
+              "actual": 0
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "scenario",
+          "tag": "initial",
+          "values": {
+            "redN": 9
+          },
+          "expected": [
+            "15 tokens"
+          ],
+          "actual": [
+            "15 tokens"
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "min",
+          "values": {
+            "redN": 0
+          },
+          "expected": [
+            "24 tokens"
+          ],
+          "actual": [
+            "24 tokens"
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "max",
+          "values": {
+            "redN": 24
+          },
+          "expected": [
+            "0 tokens"
+          ],
+          "actual": [
+            "0 tokens"
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U09-2",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "initial",
+          "file": "U09-2-initial.png",
+          "sha256": "0e404dfd81b6d7211875723de5d1084f0338e7bd633163461e9d5462dfe9c6c8",
+          "visible": [
+            "km",
+            "distanceLabel",
+            "rate",
+            "total"
+          ],
+          "actualRepeat": [
+            {
+              "id": "km",
+              "expected": "5",
+              "actual": 5
+            }
+          ]
+        },
+        {
+          "tag": "min",
+          "file": "U09-2-min.png",
+          "sha256": "eeb70b1e4e84e066605734c96583ff315f02e113508736ee01a1716f90f0f849",
+          "visible": [
+            "km",
+            "distanceLabel",
+            "rate",
+            "total"
+          ],
+          "actualRepeat": [
+            {
+              "id": "km",
+              "expected": "0",
+              "actual": 0
+            }
+          ]
+        },
+        {
+          "tag": "max",
+          "file": "U09-2-max.png",
+          "sha256": "6ee5a3eb6f3034432a8f4a4be3f5cbcfe77dba595ff89d7fabe9f15daeb5ad0a",
+          "visible": [
+            "km",
+            "distanceLabel",
+            "rate",
+            "total"
+          ],
+          "actualRepeat": [
+            {
+              "id": "km",
+              "expected": "12",
+              "actual": 12
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "scenario",
+          "tag": "initial",
+          "values": {
+            "d": 5
+          },
+          "expected": [
+            "10 CHF"
+          ],
+          "actual": [
+            "10 CHF"
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "min",
+          "values": {
+            "d": 0
+          },
+          "expected": [
+            "0 CHF"
+          ],
+          "actual": [
+            "0 CHF"
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "max",
+          "values": {
+            "d": 12
+          },
+          "expected": [
+            "24 CHF"
+          ],
+          "actual": [
+            "24 CHF"
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U09-3",
+      "domain": "interaction",
+      "mode": "explorer",
+      "status": "rendered",
+      "frames": [
+        {
+          "tag": "initial",
+          "file": "U09-3-initial.png",
+          "sha256": "3ce8387246dad5907e778e9ef9daa5052d985d3291fef42494c63db413c43108",
+          "visible": [
+            "chairs",
+            "rowsLabel",
+            "total"
+          ],
+          "actualRepeat": [
+            {
+              "id": "chairs",
+              "expected": "12",
+              "actual": 12
+            }
+          ]
+        },
+        {
+          "tag": "min",
+          "file": "U09-3-min.png",
+          "sha256": "cbdc5355ee054fc84f419010a36bbfbce86b30d592dba36fca4d67aa87bf877b",
+          "visible": [
+            "chairs",
+            "rowsLabel",
+            "total"
+          ],
+          "actualRepeat": [
+            {
+              "id": "chairs",
+              "expected": "4",
+              "actual": 4
+            }
+          ]
+        },
+        {
+          "tag": "max",
+          "file": "U09-3-max.png",
+          "sha256": "bbd262387b9887bfa4a8ef14ad868fa725e96f70a5fc81e7efc6f9d18a1a4531",
+          "visible": [
+            "chairs",
+            "rowsLabel",
+            "total"
+          ],
+          "actualRepeat": [
+            {
+              "id": "chairs",
+              "expected": "24",
+              "actual": 24
+            }
+          ]
+        }
+      ],
+      "issues": [],
+      "checks": [
+        {
+          "type": "scenario",
+          "tag": "initial",
+          "values": {
+            "rows": 3
+          },
+          "expected": [
+            "12 chairs"
+          ],
+          "actual": [
+            "12 chairs"
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "min",
+          "values": {
+            "rows": 1
+          },
+          "expected": [
+            "4 chairs"
+          ],
+          "actual": [
+            "4 chairs"
+          ],
+          "pass": true
+        },
+        {
+          "type": "scenario",
+          "tag": "max",
+          "values": {
+            "rows": 6
+          },
+          "expected": [
+            "24 chairs"
+          ],
+          "actual": [
+            "24 chairs"
+          ],
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "U10-1",
+      "domain": "generative",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Expected ',' or '}' after property value in JSON at position 7543 (line 1 column 7544)"
+      ]
+    },
+    {
+      "id": "U10-2",
+      "domain": "generative",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Expected ',' or '}' after property value in JSON at position 7543 (line 1 column 7544)"
+      ]
+    },
+    {
+      "id": "U10-3",
+      "domain": "generative",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "Expected ',' or '}' after property value in JSON at position 7543 (line 1 column 7544)"
+      ]
+    },
+    {
+      "id": "U11-1",
+      "domain": "space",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"art\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected object, received undefined\"},{\"path\":\"marks.0.box\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected tuple, received undefined\"},{\"path\":\"marks.0\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized keys: \\\"x\\\", \\\"y\\\", \\\"w\\\", \\\"h\\\"\"},{\"path\":\"marks.1\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized keys: \\\"x\\\", \\\"y\\\", \\\"w\\\", \\\"h\\\"\"},{\"path\":\"marks.2\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized keys: \\\"x\\\", \\\"y\\\", \\\"w\\\", \\\"h\\\"\"},{\"path\":\"marks.3\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized keys: \\\"x\\\", \\\"y\\\", \\\"w\\\", \\\"h\\\"\"},{\"path\":\"marks.4.center\",\"code\":\"invalid_union\",\"message\":\"Invalid input\"},{\"path\":\"marks.4.radii\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected tuple, received undefined\"},{\"path\":\"marks.4\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized keys: \\\"x\\\", \\\"y\\\", \\\"w\\\", \\\"h\\\"\"},{\"path\":\"marks.5.box\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected tuple, received undefined\"},{\"path\":\"marks.5\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized keys: \\\"x\\\", \\\"y\\\", \\\"w\\\", \\\"h\\\", \\\"fontSize\\\"\"},{\"path\":\"marks.6.box\",\"code\":\"invalid_type\",\"message\":\"Invalid "
+      ]
+    },
+    {
+      "id": "U11-2",
+      "domain": "space",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"elements.0.scene.title\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected string, received undefined\"},{\"path\":\"elements.0.scene.nodes\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected array, received undefined\"},{\"path\":\"elements.0.scene.edges\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected array, received undefined\"},{\"path\":\"elements.0.scene\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized key: \\\"objects\\\"\"},{\"path\":\"elements.0\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized key: \\\"label\\\"\"},{\"path\":\"elements.1.scene.title\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected string, received undefined\"},{\"path\":\"elements.1.scene.nodes\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected array, received undefined\"},{\"path\":\"elements.1.scene.edges\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected array, received undefined\"},{\"path\":\"elements.1.scene\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized key: \\\"objects\\\"\"},{\"path\":\"elements.1\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized key: \\\"label\\\"\"},{\"path\":\"elements.2\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized keys: \\\"fontSize\\\", \\\"color\\\"\"}]"
+      ]
+    },
+    {
+      "id": "U11-3",
+      "domain": "space",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"art\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected object, received undefined\"},{\"path\":\"marks.0\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized keys: \\\"x\\\", \\\"y\\\", \\\"w\\\", \\\"h\\\"\"},{\"path\":\"marks.1\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized keys: \\\"x\\\", \\\"y\\\", \\\"w\\\", \\\"h\\\"\"},{\"path\":\"marks.2\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized keys: \\\"x\\\", \\\"y\\\", \\\"w\\\", \\\"h\\\"\"},{\"path\":\"marks.3\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized keys: \\\"x\\\", \\\"y\\\", \\\"w\\\", \\\"h\\\"\"},{\"path\":\"marks.4\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized keys: \\\"x\\\", \\\"y\\\", \\\"w\\\", \\\"h\\\"\"},{\"path\":\"marks.5\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized keys: \\\"x\\\", \\\"y\\\", \\\"w\\\", \\\"h\\\"\"},{\"path\":\"marks.6.box\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected tuple, received undefined\"},{\"path\":\"marks.6\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized keys: \\\"x\\\", \\\"y\\\", \\\"w\\\", \\\"h\\\", \\\"fontSize\\\"\"},{\"path\":\"marks.7.box\",\"code\":\"invalid_type\",\"message\":\"Invalid input: expected tuple, received undefined\"},{\"path\":\"marks.7\",\"code\":\"unrecognized_keys\",\"message\":\"Unrecognized keys: \\\"x\\\", \\\"y\\\", \\\"w\\\", \\\"h\\\", \\\"fontSize\\\"\"}]"
+      ]
+    },
+    {
+      "id": "U12-1",
+      "domain": "metaphor",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"artboard.art.palette.amber\",\"code\":\"contrast\",\"message\":\"Contrast 4.49:1 against paper; need 4.5:1. Suggested accessible tone: #985F39. Or omit this optional palette key. Decorative mark fills do not belong in the semantic palette.\"}]"
+      ]
+    },
+    {
+      "id": "U12-2",
+      "domain": "metaphor",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.1.stroke\",\"code\":\"invalid_format\",\"message\":\"Invalid string: must match pattern /^#[0-9a-fA-F]{6}$/\"},{\"path\":\"marks.2.stroke\",\"code\":\"invalid_format\",\"message\":\"Invalid string: must match pattern /^#[0-9a-fA-F]{6}$/\"},{\"path\":\"marks.3.stroke\",\"code\":\"invalid_format\",\"message\":\"Invalid string: must match pattern /^#[0-9a-fA-F]{6}$/\"}]"
+      ]
+    },
+    {
+      "id": "U12-3",
+      "domain": "metaphor",
+      "mode": "brief",
+      "status": "failed",
+      "frames": [],
+      "issues": [],
+      "checks": [],
+      "errors": [
+        "[{\"path\":\"marks.2.stroke\",\"code\":\"invalid_format\",\"message\":\"Invalid string: must match pattern /^#[0-9a-fA-F]{6}$/\"},{\"path\":\"marks.5.stroke\",\"code\":\"invalid_format\",\"message\":\"Invalid string: must match pattern /^#[0-9a-fA-F]{6}$/\"}]"
+      ]
+    }
+  ]
+}

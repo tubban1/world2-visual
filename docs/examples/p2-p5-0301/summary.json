@@ -1,0 +1,11 @@
+{
+  "attempted": 52,
+  "valid": 8,
+  "rendered": 8,
+  "frames": 16,
+  "doubleReviewed": 8,
+  "factVeto": 2,
+  "pass": 0,
+  "jsonParseFailure": 19,
+  "eligibleMean": 74.5
+}

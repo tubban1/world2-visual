@@ -1,0 +1,411 @@
+{
+  "input": {
+    "title": "A suspended copper fold",
+    "summary": "Imaginary copper ribbon over a dark plinth; artistic study, not measured geometry.",
+    "canvas": {
+      "width": 1000,
+      "height": 700
+    },
+    "art": {
+      "paper": "#101925",
+      "ink": "#E7DCC6",
+      "font": "serif",
+      "texture": "grain",
+      "textureStrength": 0.025
+    },
+    "marks": [
+      {
+        "id": "floor",
+        "kind": "rect",
+        "box": [
+          45,
+          470,
+          910,
+          180
+        ],
+        "gradient": {
+          "colors": [
+            "#253340",
+            "#121C29"
+          ],
+          "angle": 90
+        }
+      },
+      {
+        "id": "shadow",
+        "kind": "ellipse",
+        "center": [
+          510,
+          545
+        ],
+        "radii": [
+          270,
+          54
+        ],
+        "paint": {
+          "type": "radial",
+          "center": [
+            50,
+            50
+          ],
+          "radius": 50,
+          "stops": [
+            {
+              "at": 0,
+              "color": "#05090F",
+              "opacity": 0.8
+            },
+            {
+              "at": 1,
+              "color": "#05090F",
+              "opacity": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": "plinth",
+        "kind": "sceneGroup",
+        "label": "Oblique plinth, layered faces",
+        "box": [
+          210,
+          454,
+          580,
+          185
+        ],
+        "parts": [
+          {
+            "id": "side",
+            "role": "object",
+            "kind": "vector",
+            "box": [
+              0,
+              25,
+              100,
+              70
+            ],
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                52,
+                30
+              ],
+              [
+                100,
+                0
+              ],
+              [
+                100,
+                65
+              ],
+              [
+                52,
+                100
+              ],
+              [
+                0,
+                65
+              ]
+            ],
+            "color": "#1C2832"
+          },
+          {
+            "id": "top",
+            "role": "object",
+            "kind": "vector",
+            "box": [
+              0,
+              0,
+              100,
+              56
+            ],
+            "points": [
+              [
+                0,
+                50
+              ],
+              [
+                48,
+                0
+              ],
+              [
+                100,
+                50
+              ],
+              [
+                52,
+                100
+              ]
+            ],
+            "color": "#3D4A53"
+          },
+          {
+            "id": "front",
+            "role": "object",
+            "kind": "vector",
+            "box": [
+              0,
+              28,
+              52,
+              67
+            ],
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                100,
+                43
+              ],
+              [
+                100,
+                100
+              ],
+              [
+                0,
+                65
+              ]
+            ],
+            "color": "#303C48"
+          }
+        ]
+      },
+      {
+        "id": "rear",
+        "kind": "material_surface",
+        "label": "Rear copper ribbon",
+        "box": [
+          242,
+          164,
+          480,
+          330
+        ],
+        "material": "metal",
+        "color": "#8C4D33",
+        "shape": "vector",
+        "points": [
+          [
+            0,
+            20
+          ],
+          [
+            29,
+            0
+          ],
+          [
+            75,
+            3
+          ],
+          [
+            100,
+            34
+          ],
+          [
+            82,
+            57
+          ],
+          [
+            55,
+            40
+          ],
+          [
+            22,
+            42
+          ],
+          [
+            4,
+            66
+          ]
+        ],
+        "light": {
+          "angle": -45,
+          "roughness": 0.46,
+          "metalness": 0.7,
+          "relief": 0.45
+        },
+        "grain": 0.15,
+        "gloss": 0.8
+      },
+      {
+        "id": "fold",
+        "kind": "material_surface",
+        "label": "Front copper fold",
+        "box": [
+          287,
+          137,
+          436,
+          370
+        ],
+        "material": "metal",
+        "color": "#C47749",
+        "shape": "vector",
+        "points": [
+          [
+            4,
+            8
+          ],
+          [
+            35,
+            0
+          ],
+          [
+            64,
+            18
+          ],
+          [
+            100,
+            67
+          ],
+          [
+            82,
+            100
+          ],
+          [
+            55,
+            76
+          ],
+          [
+            24,
+            34
+          ],
+          [
+            0,
+            45
+          ]
+        ],
+        "light": {
+          "angle": -45,
+          "roughness": 0.55,
+          "metalness": 0.55,
+          "relief": 0.32
+        },
+        "grain": 0.18,
+        "gloss": 0.68
+      },
+      {
+        "id": "edge",
+        "kind": "path",
+        "box": [
+          287,
+          137,
+          436,
+          370
+        ],
+        "points": [
+          [
+            4,
+            8
+          ],
+          [
+            35,
+            0
+          ],
+          [
+            64,
+            18
+          ],
+          [
+            100,
+            67
+          ],
+          [
+            82,
+            100
+          ]
+        ],
+        "stroke": "#E7B785",
+        "strokeWidth": 2,
+        "opacity": 0.65
+      },
+      {
+        "id": "title",
+        "kind": "text",
+        "box": [
+          60,
+          48,
+          850,
+          55
+        ],
+        "text": "A suspended copper fold",
+        "font": "serif",
+        "size": 39,
+        "weight": "regular"
+      },
+      {
+        "id": "caption",
+        "kind": "text",
+        "box": [
+          64,
+          650,
+          870,
+          34
+        ],
+        "text": "LIGHT STUDY  /  IMAGINED FORM",
+        "size": 19,
+        "tracking": 0.12
+      }
+    ]
+  },
+  "preflight": {
+    "ok": true,
+    "mode": "brief",
+    "route": "artboard",
+    "elementCount": 8,
+    "operators": [
+      "vector",
+      "sceneGroup",
+      "material_surface",
+      "text"
+    ],
+    "warnings": [
+      {
+        "code": "small_text",
+        "ids": [
+          "caption"
+        ],
+        "message": "Small label at normal reading width: caption"
+      },
+      {
+        "code": "duplicate_title",
+        "ids": [
+          "title"
+        ],
+        "message": "Title repeats in the canvas; use the space for the takeaway."
+      }
+    ],
+    "structure": "[[[\"vector\",null,[{\"op\":\"M\",\"to\":[0,0]},{\"op\":\"L\",\"to\":[100,0]},{\"op\":\"L\",\"to\":[100,100]},{\"op\":\"L\",\"to\":[0,100]},{\"op\":\"Z\"}],null,null,null,null,null,null,null,null,null],5,2,3],[[\"vector\",null,[{\"op\":\"M\",\"to\":[100,50]},{\"op\":\"C\",\"control\":[100,77.6142374915397],\"control2\":[77.61423749153968,100],\"to\":[50,100]},{\"op\":\"C\",\"control\":[22.385762508460328,100],\"control2\":[0,77.6142374915397],\"to\":[0,50]},{\"op\":\"C\",\"control\":[0,22.385762508460306],\"control2\":[22.385762508460328,0],\"to\":[50,0]},{\"op\":\"C\",\"control\":[77.61423749153968,0],\"control2\":[100,22.385762508460306],\"to\":[100,50]},{\"op\":\"Z\"}],n",
+    "next": "Render and inspect the real work. No aesthetic or fact verification is implied."
+  },
+  "receipt": {
+    "available": true,
+    "status": "frame-rendered",
+    "scope": "single-frame",
+    "mode": "brief",
+    "sha256": "8abaf1ba16dc0db1968e993b64fdc6fd4d3f02807a2fdddc49faa3d32f423b76",
+    "width": 2000,
+    "height": 1400,
+    "bytes": 467721,
+    "frame": {},
+    "warnings": [
+      {
+        "code": "small_text",
+        "ids": [
+          "caption"
+        ],
+        "message": "Small label at normal reading width: caption"
+      },
+      {
+        "code": "duplicate_title",
+        "ids": [
+          "title"
+        ],
+        "message": "Title repeats in the canvas; use the space for the takeaway."
+      }
+    ],
+    "limits": "Pixels captured; not a visual review or proof of facts/behavior."
+  }
+}

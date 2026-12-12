@@ -14,3 +14,5 @@ description: Compile reliable original World2 Visual compositions using focused 
 - Do not add code, URLs or unknown fields to the grammar. Do not claim rendered success until the actual work is returned.
 
 - For straight silhouettes, use path points with closed:true; for local curves or polygons, add box:[x,y,w,h] and use numeric 0–100 coordinates. Use gradient:{colors:[hex,hex],angle:90} for simple material shading; use full paint for precise stops. These compile to existing vectors, not subject templates.
+
+- Material surfaces can use base color with derived highlights/shadows, explicit light, and local polygon points. SceneGroup parts support local boxes and polygons. Use real spatial arrangement, not generic decorations.

@@ -32,3 +32,27 @@ test("Compact authoring rejects ambiguous inputs, out-of-bounds local geometry a
  ];
  for(const [patch,re] of bad){a.marks[0]={...m,...patch};assert.throws(()=>compileArtboard(a),re);}
 });
+
+const surfaceBoard=()=>({title:"Abstract relief study",summary:"Fictional folded surfaces, no measured content.",canvas:{width:800,height:500},art:{paper:"#141E2A",ink:"#F0E8D7"},marks:[
+ {kind:"sceneGroup",id:"depth",label:"Layered plinth",box:[70,100,650,350],parts:[{id:"side",role:"object",kind:"vector",box:[5,10,90,80],points:[[0,10],[75,0],[100,25],[90,100],[0,80]],color:"#303D4F"}]},
+ {kind:"material_surface",id:"fold",label:"Copper fold",box:[200,110,400,300],material:"metal",shape:"vector",points:[[0,10],[70,0],[100,40],[70,100],[0,80]],color:"#A76B4C",light:{angle:-35,roughness:.28,metalness:.8,relief:.5}},
+ {kind:"text",id:"title",box:[70,25,650,60],text:"Folded light",size:35}
+]});
+test("Compact spatial parts and physical material compile to strict canonical geometry",()=>{
+ const a=surfaceBoard(),d=compileArtboard(a),[g,m]=d.elements;
+ assert.equal(g.parts[0].x,5);assert.equal(g.parts[0].commands.at(-1).op,"Z");
+ assert.equal(m.physics.type,"lighting");assert.equal(m.physics.lightAngle,-35);assert.equal(m.physics.metalness,.8);
+ assert.match(m.highlight,/^#[0-9a-f]{6}$/i);assert.match(m.shadow,/^#[0-9a-f]{6}$/i);
+ const b=structuredClone(a);b.marks[1].physics={type:"lighting"};assert.throws(()=>compileArtboard(b),/no explicit physics/);
+ b.marks[1]=structuredClone(a.marks[1]);b.marks[1].shape="ellipse";assert.throws(()=>compileArtboard(b),/vector shape/);
+ b.marks[1]=structuredClone(a.marks[1]);b.marks[0].parts[0].box=[10,20,95,80];assert.throws(()=>compileArtboard(b),/outside local scene/);
+});
+test("Bounded visual revision changes only target geometry and protects facts and labels",()=>{
+ const a=surfaceBoard(),before=compileArtboard(a),b=structuredClone(a);
+ b.revisions=[{id:"fold",scope:"decorative",purpose:"Refine light direction",set:{light:{angle:70,elevation:32,roughness:.5}}}];
+ const after=compileArtboard(b);assert.deepEqual(before.elements[0],after.elements[0]);assert.deepEqual(before.elements[2],after.elements[2]);assert.equal(after.elements[1].physics.lightAngle,70);assert.equal(a.marks[1].light.angle,-35);assert.equal(after.elements[1].label,before.elements[1].label);
+ b.revisions[0].set={label:"Changed claim"};assert.throws(()=>compileArtboard(b),/visual properties/);
+ b.revisions[0].set={light:{angle:70}};b.sources=[{id:"s",label:"Source"}];assert.throws(()=>compileArtboard(b),/evidence-free/);
+ b.sources=[];b.revisions[0].id="title";assert.throws(()=>compileArtboard(b),/decorative geometry/);
+ b.revisions[0].id="fold";b.revisions[0].set={light:{angle:70},physics:{type:"lighting"}};assert.throws(()=>compileArtboard(b),/Ambiguous revision/);
+});

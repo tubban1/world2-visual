@@ -1,0 +1,70 @@
+{
+  "version": "0.30.1",
+  "scope": "Developer-authored static decorative revision; no independent aesthetic approval",
+  "changed": [
+    "edge",
+    "fold",
+    "rear"
+  ],
+  "unchanged": 5,
+  "rows": [
+    {
+      "stage": "before",
+      "available": true,
+      "status": "frame-rendered",
+      "scope": "single-frame",
+      "mode": "brief",
+      "sha256": "8abaf1ba16dc0db1968e993b64fdc6fd4d3f02807a2fdddc49faa3d32f423b76",
+      "width": 2000,
+      "height": 1400,
+      "bytes": 467721,
+      "frame": {},
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "caption"
+          ],
+          "message": "Small label at normal reading width: caption"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "limits": "Pixels captured; not a visual review or proof of facts/behavior."
+    },
+    {
+      "stage": "after",
+      "available": true,
+      "status": "frame-rendered",
+      "scope": "single-frame",
+      "mode": "brief",
+      "sha256": "7591c4810c92d5d53637d43fec081b62b4c57e978fe1945da4f3f912e05ffe92",
+      "width": 2000,
+      "height": 1400,
+      "bytes": 493096,
+      "frame": {},
+      "warnings": [
+        {
+          "code": "small_text",
+          "ids": [
+            "caption"
+          ],
+          "message": "Small label at normal reading width: caption"
+        },
+        {
+          "code": "duplicate_title",
+          "ids": [
+            "title"
+          ],
+          "message": "Title repeats in the canvas; use the space for the takeaway."
+        }
+      ],
+      "limits": "Pixels captured; not a visual review or proof of facts/behavior."
+    }
+  ]
+}
