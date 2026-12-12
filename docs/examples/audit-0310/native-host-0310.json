@@ -1,0 +1,67 @@
+{
+  "version": "0.30.10",
+  "scope": "Fresh Codex CLI sessions with candidate HTTP MCP. Explicit tool-only instruction, not public ChatGPT connector or unbiased aesthetic experiment.",
+  "results": [
+    {
+      "id": "H-native-explorer",
+      "mode": "explorer",
+      "request": "Create an interactive visual work that divides exactly 24 illustrated tokens into two differently colored groups. Adjust the first group from 0 to 24; the second is the remainder. Start at 9 and 15. Show the actual count of glyphs and numbers, preserve the total.",
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "create_explorer",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 5,
+      "frames": [
+        {
+          "tag": "initial",
+          "sha256": "4900b246e58d19e17eeb0e6a07ebf7d965f7ed4687f08fc43ecf9468414f67af"
+        },
+        {
+          "tag": "min",
+          "sha256": "35437430183e5a93ac945108226b09306c43dd1a55dab3cb330e025ff05fd7e3"
+        },
+        {
+          "tag": "max",
+          "sha256": "72f79b99709d6e9ac9633c0d9f26705de3fd66ff66a08dfff716be35e1cc6e7b"
+        }
+      ]
+    }
+  ]
+}

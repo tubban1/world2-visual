@@ -1,0 +1,222 @@
+{
+  "version": "0.30.9",
+  "scope": "Fresh Codex CLI sessions with candidate HTTP MCP. Explicit tool-only instruction, not public ChatGPT connector or unbiased aesthetic experiment.",
+  "results": [
+    {
+      "id": "H-native-art",
+      "mode": "brief",
+      "request": "Create an original visual artwork titled The Weight of Time. Show a dark hourglass with sand becoming layered sediment; aim for a distinctive, refined visual composition, not a chart.",
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "create_brief",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 12,
+      "frames": [
+        {
+          "tag": "main",
+          "sha256": "b1219bab15238ab3ea1a08e5e0d5f0a495c3a122c2c9e25507d405b2be370b78"
+        }
+      ]
+    },
+    {
+      "id": "H-native-story",
+      "mode": "story",
+      "request": "Create a short silent animated visual story in which the same abstract copper fin rotates from -45 degrees to 45 degrees, then returns to its initial orientation. Make the motion genuinely continuous, with a restrained design.",
+      "exit": {
+        "code": 0,
+        "signal": null
+      },
+      "timeout": false,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "artboard-mark:native",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "create_story",
+          "status": "completed",
+          "isError": false,
+          "error": null
+        }
+      ],
+      "ok": true,
+      "warnings": [],
+      "elements": 2,
+      "frames": [
+        {
+          "tag": "start",
+          "sha256": "42dab953a2c0ee6d6c2048182afddc8f7978a385cbe5342d631a4ff39319bcd2"
+        },
+        {
+          "tag": "middle",
+          "sha256": "1807d6f56ca834411707cd4b3ebe3b52732a0122f9561c1a9eda2f2cf0b38c0e"
+        },
+        {
+          "tag": "end",
+          "sha256": "1fc35c258fb6eb64937fbdf837c74a5868c6c0a0a4d6ef61f9966c8735620f51"
+        }
+      ]
+    },
+    {
+      "id": "H-native-explorer",
+      "mode": "explorer",
+      "request": "Create an interactive visual work that divides exactly 24 illustrated tokens into two differently colored groups. Adjust the first group from 0 to 24; the second is the remainder. Start at 9 and 15. Show the actual count of glyphs and numbers, preserve the total.",
+      "exit": {
+        "code": null,
+        "signal": "SIGTERM"
+      },
+      "timeout": true,
+      "unexpected": 0,
+      "calls": [
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "failed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "authoring-kit",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        },
+        {
+          "server": "world2_visual_candidate",
+          "tool": "get_visual_guide",
+          "status": "completed",
+          "isError": false,
+          "section": "preflight",
+          "error": null
+        }
+      ],
+      "ok": false
+    }
+  ]
+}

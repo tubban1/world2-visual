@@ -59,5 +59,3 @@
 .sr-content[hidden]{display:none!important}
 
 /* Keep dense native static artwork readable without introducing controls. */
-.canvas-viewport[data-reading-pan="true"]{overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain}
-.canvas-viewport[data-reading-pan="true"]>svg{width:max(100%,var(--readable-width));max-width:none;height:auto;touch-action:pan-x pan-y}

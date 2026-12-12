@@ -22,3 +22,7 @@ description: Compile reliable original World2 Visual compositions using focused 
 For each creation mode, consult the returned `modeSyntax` fragment and exact schema. Story requires at least two artboard.steps with existing mark IDs; Explorer uses sibling explorer with declared variable/formula IDs in binding.value, never inline expressions. Brief has neither. Compact count:null is missing; count:0 is a measured zero.
 
 - Prefer the sceneProgram returned by creative/authoring-kit: put sequence (Story) or scenario (Explorer) inside artboard. Sequence may reference frames and shift whole groups from original positions; scenario uses mark and named row IDs, not numeric row indices. Never combine compact and canonical state descriptions.
+
+- Sequence pose sets absolute rotation and uniform scale for an individual visible native mark; use identical IDs across states. This is not a path deformation or hinge solver. Use actual rig or morph operators if the task requires those behaviors.
+
+- An exact count mark renders the whole group of glyphs, with one mark per group, nonempty label/unit and at least 100×100 box. Bind each group to its declared input or derived value, not individual symbols. For conserved totals derive the complement with subtract.
